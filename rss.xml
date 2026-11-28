@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sat, 28 Nov 2026 21:17:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:22:46 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ISA 만기자금, 연금계좌로 옮기면 추가 한도 300만원? 계산법과 60일 체크리스트</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/isa-maturity-pension-transfer-tax-credit-60-days/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/isa-maturity-pension-transfer-tax-credit-60-days/</guid>
+      <category>금융</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>만기된 ISA 잔액을 연금저축이나 IRP로 옮길 때 추가되는 세액공제 한도는 얼마일까요? 전환액의 10%, 최대 300만원이라는 계산법과 만기 후 60일 기한, 납입 연도 확인법을 국세청과 법령 원문으로 정리합니다.</description>
+    </item>
     <item>
       <title>CMA·파킹통장, 예금자보호 어디까지? 1억원 한도와 비상금 점검법</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/cma-parking-account-deposit-protection-1eok/</link>
@@ -242,14 +250,6 @@
       <category>금융</category>
       <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
       <description>성인 자녀가 부모님에게 10년 동안 증여세 없이 받을 수 있는 금액은 5,000만원입니다. 아버지와 어머니에게 각각 받아 1억원이 된다는 설명은 공제 기준을 증여자 개인이 아니라 관계 묶음으로 보기 때문에 틀립니다.</description>
-    </item>
-    <item>
-      <title>부모님 건보료 피부양자, 11월에 바뀌는 이유와 지역가입자 계산</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-health-dependent/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-health-dependent/</guid>
-      <category>금융</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <description>피부양자는 소득 합계 연 2,000만원과 재산세 과세표준 5억 4천만원을 모두 채워야 유지됩니다. 11월에 전년도 소득과 6월 1일 재산 자료가 새로 반영되므로 탈락 통지도 그때 몰립니다.</description>
     </item>
   </channel>
 </rss>
