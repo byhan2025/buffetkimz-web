@@ -130,8 +130,8 @@ export type TodayData = {
   tool: { label: string; cta: string; href: string; note: string };
 };
 
-const AS_OF = "2026-11-29T06:10:00+09:00";
-const NEXT_CHECK = "2026-11-29T08:20:00+09:00";
+const AS_OF = "2026-11-29T08:23:00+09:00";
+const NEXT_CHECK = "2026-11-29T13:30:00+09:00";
 
 /** 등락률 계산 기준 — 퍼센트마다 분모를 다시 쓰지 않고 여기서 한 번 밝힌다. */
 const CHANGE_BASIS = "전일 종가 대비";
@@ -143,7 +143,7 @@ export const today: TodayData = {
   status: "ok",
   staleAfterDays: 3,
   scheduleConnected: true,
-  updatedAtLabel: "11/28 08:25",
+  updatedAtLabel: "11/29 08:23",
   cadence: "하루 네 번(06:00 · 08:20 · 13:30 · 19:00) 자동 확인",
   stripNote: `등락률은 ${CHANGE_BASIS}입니다. 지표마다 마지막 확인 시각이 다르고, 값은 참고용입니다.`,
 
@@ -308,9 +308,9 @@ export const today: TodayData = {
         "누구에게 — 2013년 3월 이전 가입·재가입 조건이 없는 실손 계약",
       ],
       publishedAt: "2026-11-19",
-      asOf: "2026-11-29T06:10:00+09:00",
-      fetchedAt: "2026-11-29T06:10:00+09:00",
-      nextCheckAt: "2026-11-29T08:20:00+09:00",
+      asOf: "2026-11-29T08:23:00+09:00",
+      fetchedAt: "2026-11-29T08:23:00+09:00",
+      nextCheckAt: "2026-11-29T13:30:00+09:00",
       status: "ok",
       sourceLabel: "금융위원회 보도자료 (2026. 11. 19.)",
       sourceUrl: "https://www.fsc.go.kr/no010101/88173",
@@ -329,9 +329,9 @@ export const today: TodayData = {
         "누구에게 — 사업소득이 있는 개인. 보험 모집수당만 있는 경우는 제외 대상입니다",
         "확인 — 홈택스·손택스에서 고지 여부와 금액을 조회하고, 1천만원이 넘으면 분납을 고릅니다",
       ],
-      asOf: "2026-11-29T06:10:00+09:00",
-      fetchedAt: "2026-11-29T06:10:00+09:00",
-      nextCheckAt: "2026-11-29T08:20:00+09:00",
+      asOf: "2026-11-29T08:23:00+09:00",
+      fetchedAt: "2026-11-29T08:23:00+09:00",
+      nextCheckAt: "2026-11-29T13:30:00+09:00",
       status: "ok",
       sourceLabel: "국세청 — 중간예납 안내 (납부기한 2026. 11. 30.)",
       sourceUrl: "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7674&mi=2237",
@@ -351,9 +351,9 @@ export const today: TodayData = {
         "확인 — 금융사 마감 시각을 피해 12월 29~30일에 이체를 마칩니다",
       ],
       publishedAt: "2026-07-01",
-      asOf: "2026-11-29T06:10:00+09:00",
-      fetchedAt: "2026-11-29T06:10:00+09:00",
-      nextCheckAt: "2026-11-29T08:20:00+09:00",
+      asOf: "2026-11-29T08:23:00+09:00",
+      fetchedAt: "2026-11-29T08:23:00+09:00",
+      nextCheckAt: "2026-11-29T13:30:00+09:00",
       status: "ok",
       sourceLabel: "소득세법 제59조의3 (연금계좌세액공제)",
       sourceUrl: "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032880515",
@@ -371,9 +371,9 @@ export const today: TodayData = {
         "결과 — 한국시간 12월 10일 새벽 4시에 결정과 점도표가, 4시 30분에 기자회견이 나옵니다",
       ],
       publishedAt: "2026-11-28",
-      asOf: "2026-11-29T06:10:00+09:00",
-      fetchedAt: "2026-11-29T06:10:00+09:00",
-      nextCheckAt: "2026-11-29T08:20:00+09:00",
+      asOf: "2026-11-29T08:23:00+09:00",
+      fetchedAt: "2026-11-29T08:23:00+09:00",
+      nextCheckAt: "2026-11-29T13:30:00+09:00",
       status: "ok",
       sourceLabel: "CME 페드워치 · 미 연준 FOMC 일정 (2026. 11. 28. 04:05 확인)",
       sourceUrl: "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
@@ -386,8 +386,8 @@ export const today: TodayData = {
 
   ai: {
     label: "AI 정리",
-    asOf: "2026-11-29T06:10:00+09:00",
-    asOfLabel: "기준 11. 29. 06:10",
+    asOf: "2026-11-29T08:23:00+09:00",
+    asOfLabel: "기준 11. 29. 08:23",
     sourceLabel: "WSJ · CNBC · Reuters · 금융위원회 · 한국은행 (11. 29. 아침 확인)",
     sourceUrl: "https://www.fsc.go.kr/no040101?cnId=3554&curPage=1",
     lines: [
