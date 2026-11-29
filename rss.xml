@@ -9,8 +9,24 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 29 Nov 2026 04:39:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:06:17 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>고혈압: 수치가 내려가도 혈관과 심장·콩팥이 남기는 기록</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-hypertension-target-organ/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-hypertension-target-organ/</guid>
+      <category>보험</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>혈압약을 복용해 수치가 정상 범위로 내려왔다면 약의 효과일 뿐 혈관 관리가 끝났다는 뜻이 아닙니다. 수축기 140·이완기 90 mmHg 기준과 가정혈압의 의미, 좌심실 비대·고혈압성 콩팥병(투석 원인 22.2%) 기전 및 I10~I13 코드 차이를 정리했습니다.</description>
+    </item>
+    <item>
+      <title>뇌졸중: 뇌경색과 뇌출혈, 응급 1분과 약관 코드 I60·I63·I69의 경계</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-stroke-infarction-hemorrhage/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-stroke-infarction-hemorrhage/</guid>
+      <category>보험</category>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>뇌혈관이 막히는 허혈성 뇌경색(I63)과 터지는 출혈성 뇌출혈(I60·I61)은 초기 대응과 영상 진단이 다릅니다. 일과성 허혈 발작(G45)의 90일 내 재발 위험과 뇌출혈·뇌졸중·뇌혈관질환 담보의 코드 경계를 함께 정리했습니다.</description>
+    </item>
     <item>
       <title>ISA 만기자금, 연금계좌로 옮기면 추가 한도 300만원? 계산법과 60일 체크리스트</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/isa-maturity-pension-transfer-tax-credit-60-days/</link>
@@ -234,22 +250,6 @@
       <category>노후준비</category>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <description>조기 5년은 30% 깎이고 연기 5년은 36% 붙습니다. 두 숫자를 같은 저울에 올리려면 '몇 살에 누적액이 다시 같아지는가'로 바꿔야 합니다. 출생연도별 개시연령 확인부터 손익분기 계산까지 순서대로 정리했습니다.</description>
-    </item>
-    <item>
-      <title>청약통장에 25만 원씩 — 넣는 돈과 인정되는 돈이 다르다</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-subscription-25/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-subscription-25/</guid>
-      <category>경제</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <description>주택청약종합저축은 월 2만~50만 원을 넣을 수 있지만, 순위를 가르는 저축총액에는 월 25만원까지만 인정됩니다. 25만원씩 10년이면 3,000만원, 10만원씩이면 1,200만원입니다.</description>
-    </item>
-    <item>
-      <title>이자·배당이 2,000만 원을 넘을 때 — 전액이 아니라 초과분부터 세율이 오른다</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-financial-income-2000/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-financial-income-2000/</guid>
-      <category>금융</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <description>금융소득 2,000만원을 넘기면 전액에 누진세율이 붙는다고 오해하기 쉽습니다. 실제로는 2,000만원까지 14%로 계산하고, 초과분에 내 한계세율과 14%의 차이만큼만 더 붙는 비교과세 구조입니다.</description>
     </item>
   </channel>
 </rss>
