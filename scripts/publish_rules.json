@@ -111,6 +111,7 @@
     "_dash_comment": "줄표(—)는 설명을 덧붙이는 만능 연결부로 쓰이면 문장 리듬이 균질해진다(2026-11-24 전수 감사 §5-1: 글 1,000자당 5.5~7.4개). 새 글은 편당 3개 이하를 권한다.",
     "quotes_error": 26,
     "quotes_warn": 19,
+    "_emphasis_comment": "2026-11-29 폐지·대체: 굵게 표시(bold_per_1000_*)와 따옴표 상한(quotes_*)은 gates.emphasis_marks가 대신한다. 본문·노출 문구에 `**`·`***`·`\"\"`·`''`·둥근따옴표가 있으면 기호 하나라도 발행을 막는다.",
     "exclaim_warn": 2,
     "reading_chars_per_minute": 255,
     "reading_min": 3,
@@ -670,6 +671,12 @@
       "description_requires_number": true,
       "level": "error",
       "archive_level": "warn"
+    },
+    "emphasis_marks": {
+      "enabled": true,
+      "level": "error",
+      "archive_level": "error",
+      "_comment": "AI 티가 나는 강조 기호(`**`·`***`·`\"\"`·`''`·둥근따옴표)를 본문과 노출 문구에서 금지한다(2026-11-29 사용자 지시). HTML 태그·링크 주소·인라인 코드 안의 기호는 세지 않는다. 아카이브도 error — 한 번 들이면 다시 들이지 않는다."
     },
     "information_gain": {
       "enabled": true,

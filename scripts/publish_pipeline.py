@@ -119,6 +119,109 @@ def plain_len(body: str) -> int:
     return len(re.sub(r"\s", "", strip_code(body)))
 
 
+def strip_nonprose(text: str) -> str:
+    """사람이 읽는 문장만 남긴다 — 코드블록·인라인 코드·HTML 태그·링크 주소는 뺀다.
+
+    강조 기호 검사는 이 문자열 위에서 한다. `<p class="q">` 같은 마크업의 따옴표나
+    링크 URL 은 화면 글자가 아니므로 위반으로 세지 않는다(2026-11-29 전수 정리).
+    """
+    t = re.sub(r"```[\s\S]*?```", " ", text or "")
+    t = re.sub(r"`[^`\n]*`", " ", t)
+    t = re.sub(r"<[^>]*>", " ", t)
+    t = re.sub(r"\]\([^)]*\)", "]", t)
+    return t
+
+
+# AI 티가 나는 강조 기호 — 본문·노출 문구에서 쓰지 않는다(2026-11-29 사용자 지시).
+#   `**`/`***` 굵게 표시, 큰따옴표·작은따옴표·둥근따옴표로 감싼 강조.
+EMPHASIS_MARKS = ("**", '"', "'", "\u201c", "\u201d", "\u2018", "\u2019")
+MARK_LABEL = {"**": "굵게 표시 `**`", '"': "큰따옴표", "'": "작은따옴표"}
+
+
+def find_emphasis_marks(text: str) -> list[tuple[str, str]]:
+    """강조 기호 위치와 앞뒤 문맥을 돌려준다 — (기호, '…앞뒤…') 목록."""
+    flat = strip_nonprose(text)
+    hits: list[tuple[str, str]] = []
+    for mark in EMPHASIS_MARKS:
+        start = 0
+        while True:
+            idx = flat.find(mark, start)
+            if idx < 0:
+                break
+            snippet = flat[max(0, idx - 12) : idx + len(mark) + 12].replace("\n", " ").strip()
+            hits.append((mark, snippet))
+            start = idx + len(mark)
+    return hits
+
+
+def check_emphasis_marks(post: "Post", cfg, mode: str = "archive") -> list[Finding]:
+    """본문·노출 문구의 강조 기호를 막는다 — 기호 대신 문장으로 강조한다."""
+    level = gate_level(cfg, "emphasis_marks", mode)
+    if not level:
+        return []
+    out: list[Finding] = []
+
+    body_hits = find_emphasis_marks(post.body)
+    if body_hits:
+        kinds = ", ".join(sorted({MARK_LABEL.get(m, "따옴표") for m, _ in body_hits}))
+        first = body_hits[0][1]
+        out.append(
+            Finding(
+                level,
+                "emphasis-mark",
+                f"본문에 강조 기호 {len(body_hits)}개({kinds}) — 기호로 강조하지 말고 문장으로 풀어 쓰세요: …{first}…",
+            )
+        )
+
+    fm_hits: list[tuple[str, str, str]] = []
+    for path, value in visible_fm_strings(post.fm):
+        for mark, snippet in find_emphasis_marks(value):
+            fm_hits.append((path, mark, snippet))
+    if fm_hits:
+        path, mark, snippet = fm_hits[0]
+        out.append(
+            Finding(
+                level,
+                "emphasis-mark-frontmatter",
+                f"노출 문구에 강조 기호가 {len(fm_hits)}개 있습니다 — {path}의 {MARK_LABEL.get(mark, '따옴표')}: …{snippet}…",
+            )
+        )
+    return out
+
+
+# frontmatter 중 화면·검색·카드에 그대로 나가는 글자만 검사한다(주소·식별자는 제외).
+FM_SKIP_KEYS = {
+    "url",
+    "href",
+    "toolHref",
+    "thumb",
+    "image",
+    "imageUrl",
+    "app",
+    "slug",
+    "id",
+    "cards",
+    "market",
+    "rules",
+    "file",
+    "path",
+}
+
+
+def visible_fm_strings(node, path: str = "frontmatter"):
+    """frontmatter에서 사람이 읽는 문자열만 (경로, 값)으로 펼친다."""
+    if isinstance(node, dict):
+        for key, value in node.items():
+            if str(key) in FM_SKIP_KEYS:
+                continue
+            yield from visible_fm_strings(value, f"{path}.{key}")
+    elif isinstance(node, list):
+        for i, value in enumerate(node):
+            yield from visible_fm_strings(value, f"{path}[{i}]")
+    elif isinstance(node, str):
+        yield path, node
+
+
 def reading_minutes(body: str, cfg) -> int:
     lim = cfg["limits"]
     per = lim["reading_chars_per_minute"]
@@ -547,12 +650,7 @@ def check_body(post: Post, cfg, mode: str) -> list[Finding]:
     if h2 < lim["headings_h2_min"]:
         out.append(Finding("error", "body-h2", f"소제목(`##`)이 {h2}개 — 최소 {lim['headings_h2_min']}개가 필요합니다."))
 
-    bold = len(re.findall(r"\*\*[^*\n]+\*\*", body))
-    density = bold * 1000 / max(chars, 1)
-    if density > lim["bold_per_1000_error"]:
-        out.append(Finding("error", "style-bold", f"굵게 표시가 1,000자당 {density:.1f}개 — 기준 {lim['bold_per_1000_error']}개를 넘습니다."))
-    elif density > lim["bold_per_1000_warn"]:
-        out.append(Finding("warn", "style-bold", f"굵게 표시가 1,000자당 {density:.1f}개 — 조금 줄이면 읽기 편합니다."))
+    # 굵게 표시(`**`)는 밀도가 아니라 사용 자체를 막는다 — check_emphasis_marks가 판정한다(2026-11-29).
 
     # 줄표(—) 상한 — 만능 연결부로 쓰면 문장 리듬이 기계적으로 읽힌다(2026-11-24 전수 감사 §5-1)
     dashes = body.count("—")
@@ -574,11 +672,7 @@ def check_body(post: Post, cfg, mode: str) -> list[Finding]:
             )
         )
 
-    quotes = len(re.findall(r"[\"“”'‘’]", body))
-    if quotes > lim["quotes_error"]:
-        out.append(Finding("error", "style-quotes", f"따옴표 {quotes}개 — 아카이브 문체는 인용이 꼭 필요할 때만 씁니다."))
-    elif quotes > lim["quotes_warn"]:
-        out.append(Finding("warn", "style-quotes", f"따옴표 {quotes}개 — 남발하지 않았는지 확인하세요."))
+    # 따옴표 개수 상한은 폐지 — 강조 기호는 check_emphasis_marks가 0개로 강제한다(2026-11-29).
 
     exclaim = len(re.findall(r"!", body))
     if exclaim > lim["exclaim_warn"]:
@@ -1003,6 +1097,7 @@ def validate_post(post: Post, cfg, archive: list[Post], mode: str = "archive") -
     findings += check_required(post, cfg, mode)
     findings += check_sources(post, cfg, mode)
     findings += check_body(post, cfg, mode)
+    findings += check_emphasis_marks(post, cfg, mode)
     findings += check_forbidden(post, cfg)
     findings += check_placeholders(post, cfg)
     findings += check_pii(post, cfg)

@@ -13,7 +13,7 @@ tags: ["국민연금", "기금운용", "회복수익률"]
 sources:
   - label: "국민연금공단 기금운용본부 — 기금 현황(2026년 9월 말 적립금 1,663.7조 원·자산군별 비중·2026년 목표 포트폴리오)"
     url: "https://fund.nps.or.kr/main.do?menuCd=DP_HPMA03"
-  - label: "국민연금공단 기금운용본부 — 보도자료 '국민연금 2026년 상반기 기금적립금 1,866조원'(2026-08-28, 6월 말 27.22%·자산군별 수익률)"
+  - label: "국민연금공단 기금운용본부 — 보도자료 국민연금 2026년 상반기 기금적립금 1,866조원(2026-08-28, 6월 말 27.22%·자산군별 수익률)"
     url: "https://fund.nps.or.kr/impa/nscvrgdatadtl/getOHEF0014M0.do?hmpgBbsCd=BS20240174&pstId=ZZ202600000000000957"
   - label: "국민연금공단 기금운용본부 — 월간공시 자산군별 포트폴리오 운용 현황 및 수익률(2026년 8월 말 기준)"
     url: "https://fund.nps.or.kr/impa/edwmpblnt/getOHEF0006M0.do?tmpltdataSn=5957"

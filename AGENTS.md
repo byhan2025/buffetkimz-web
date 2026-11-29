@@ -10,11 +10,22 @@
 - **만들 때**: `frontend-design`(색·타이포·레이아웃 계획을 먼저 글자로) → `ui-ux-pro-max`(값·스택 지침 검색) → `hallmark`의 Floor와 `DESIGN.md`(우리 규격).
   · `read_file .agents/skills/frontend-design/SKILL.md`
   · `python3 .agents/skills/ui-ux-pro-max/scripts/search.py "<제품·주제 2~5단어>" --design-system` / `--domain ux|style|color|typography` / `--stack astro`
+  · **생성물 티 금지**: 제목 한 단어만 색·이탤릭 강조, 순서 없는 `01/02/03` 번호, 영문 ALL-CAPS 상단 라벨, 버튼 끝 `→`, 모든 카드에 일률적 `fade-up`/hover 남발, "제출" 같은 모호한 버튼명("계산하기"·"저장" 등 동작명 사용) 금지.
 - **점검할 때**: `hallmark`의 `sloplint.mjs`(기계 판정, FAIL 0까지) → `web-design-guidelines`(접근성·포커스·폼·모션 체크리스트) → 1440·390 캡처로 눈 확인.
   · `node .agents/skills/hallmark/scripts/sloplint.mjs <파일|폴더> --genre editorial --render`
   · `read_file .agents/skills/web-design-guidelines/references/command.md`
   · 감사 절차는 `.agents/skills/hallmark/references/redesign.md`의 `audit` 항, 판단 게이트는 `references/gates.md`
 - 새 페이지·카드가 `DESIGN.md`를 벗어나야 한다면, 먼저 `DESIGN.md`를 고치고 그 이유를 커밋 메시지에 남긴다(문서와 화면이 조용히 갈라지지 않게).
+
+## 문구 — AI 티 나는 강조 기호 금지 (2026-11-29)
+
+- **글 본문·노출 문구에 `""`, `''`, `**`, `***`(둥근따옴표 포함)를 쓰지 않는다.** 굵게·따옴표로 강조하지 말고
+  문장으로 푼다(예: `**입력의 형태**` → `입력의 형태`, `"부족"이라고` → `부족이라고`). 인용이 꼭 필요한 말은
+  `-라고`·`-다는`·`-인지`로 문장에 붙인다. 대상은 `src/content/posts/*.md`의 본문과 frontmatter `title`·`description`·
+  `summary`·`gain`·`compare.*`·`tags`, 그리고 `src/data`·`src/pages`·`src/components`의 화면 문자열이다.
+  HTML 태그 속성(`class="q"`)·링크 URL·인라인 코드 안의 기호는 세지 않는다. 개인정보 마스킹(`010-****-5678`)은 정상 표기다.
+- 게이트: `python3 scripts/publish_pipeline.py validate` 의 `emphasis_marks`(error, 아카이브 포함) → 기호가 하나라도 있으면 발행이 선다.
+  수치 점검: `python3 scripts/audit_emphasis_marks.py`(목표 0개, 위반 시 종료 코드 1). 단위 테스트: `scripts/test_publish_gates.py`의 `EmphasisMarkTest`.
 
 ## 검증
 
@@ -25,7 +36,10 @@ npm run verify:vault                                            # 전용 도구�
 ```
 
 - 라이브 확인은 `scripts/capture_live_v*.py` 계열 캡처로 남긴다. 캡처 경로를 보고에 적는다.
+- 로컬 동적 UI(계산기·전용 도구실 등)를 Playwright로 검증할 때는 `.agents/skills/webapp-testing/SKILL.md` 절차(`scripts/with_server.py` + `wait_for_load_state('networkidle')` 선대기 → 스크린샷·DOM 정찰 → 셀렉터 실행)를 따른다. `networkidle` 전에 DOM을 검사하지 않는다.
 - 문구·숫자 일관성은 `verify:*` 스크립트가 본다. 새 불변식이 생기면 규칙을 글로 쓰기 전에 스크립트로 만든다.
+- **보고 전 자기 점검**: 중요한 기획·구조·수치 판단을 보고하기 전에는 `.agents/skills/discernment-nudge/SKILL.md` 기준에 따라
+  숨은 가정·사실 근거·빠진 맥락 2~3가지를 스스로 짚고 넘어간다.
 - 계산기·도구(앱스토어 카드 51장)를 손대면 `.agents/skills/README.md` 색인에서 해당 스킬을 먼저 읽는다: 용어·요율→`domain-modeling`·`research`, 계산→`tdd-seam`, 시안→`prototype`, 등록 6곳 부담→`improve-codebase-architecture`.
 
 ## 경계

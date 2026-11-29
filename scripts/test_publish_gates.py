@@ -95,6 +95,41 @@ class AnswerFirstTest(unittest.TestCase):
         self.assertGreaterEqual(levels(found)["warn"], 1)
 
 
+class EmphasisMarkTest(unittest.TestCase):
+    """2026-11-29 지시 — 본문·노출 문구에 AI 티 나는 강조 기호를 쓰지 않는다."""
+
+    def setUp(self) -> None:
+        self.tmp = pathlib.Path(tempfile.mkdtemp(prefix="gate-em-"))
+
+    def test_굵게_표시가_있으면_차단(self) -> None:
+        body = pipe.GOOD_BODY if hasattr(pipe, "GOOD_BODY") else GOOD_BODY
+        post = make_post(self.tmp, body=body.replace("900만원입니다", "**900만원**입니다"))
+        found = pipe.check_emphasis_marks(post, CFG, "draft")
+        self.assertIn("emphasis-mark", codes(found))
+        self.assertEqual(levels(found)["error"], 1)
+
+    def test_따옴표_강조가_있으면_차단(self) -> None:
+        body = GOOD_BODY + "\n\n한도는 '900만원'이고, \"올해\" 기준입니다.\n"
+        post = make_post(self.tmp, body=body)
+        found = pipe.check_emphasis_marks(post, CFG, "draft")
+        self.assertIn("emphasis-mark", codes(found))
+
+    def test_노출_문구의_따옴표도_차단(self) -> None:
+        post = make_post(self.tmp, title="연금계좌 '세액공제' 900만원 한도")
+        found = pipe.check_emphasis_marks(post, CFG, "draft")
+        self.assertIn("emphasis-mark-frontmatter", codes(found))
+
+    def test_HTML_속성과_코드_안_기호는_세지_않는다(self) -> None:
+        body = GOOD_BODY + '\n<p class="keyline">연금계좌는 900만원까지 공제됩니다.</p>\n\n`**`는 기호다.\n'
+        post = make_post(self.tmp, body=body)
+        self.assertEqual(pipe.check_emphasis_marks(post, CFG, "draft"), [])
+
+    def test_아카이브도_차단한다(self) -> None:
+        post = make_post(self.tmp, body=GOOD_BODY.replace("900만원입니다", "**900만원**입니다"))
+        found = pipe.check_emphasis_marks(post, CFG, "archive")
+        self.assertEqual(levels(found)["error"], 1)
+
+
 class InformationGainTest(unittest.TestCase):
     def setUp(self) -> None:
         self.tmp = pathlib.Path(tempfile.mkdtemp(prefix="gate-ig-"))
