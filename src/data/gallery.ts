@@ -106,12 +106,12 @@ export const galleryItems: GalleryItem[] = [
   /* quant-screening-daily:BEGIN — render_quant_cards.mjs --gallery가 매일 이 블록만 새로 씁니다 */
   {
     id: "quant-screening-daily",
-    title: "4대 시장 퀀트 스크리닝 (11/29)",
+    title: "4대 시장 퀀트 스크리닝 (11/30)",
     tagline: "골든 시그널로 본 4종목",
     summary:
-      "11월 29일 일요일 휴장 기준 08:20 퀀트 스크리닝에서도 총 200종목 중 134개가 골든 시그널을 유지했습니다. 미국 주식 펩시코(100점)·미국 ETF XLP(100점)·국내 주식 셀트리온(100점)·국내 ETF KBSTAR 국고채30년(100점)이 시장별 1위이며, 내일 11월 30일(월) 개장을 앞둔 주말 점검용입니다.",
+      "11월 30일 월요일 개장 전 08:20 퀀트 스크리닝에서도 총 200종목 중 134개가 골든 시그널을 유지했습니다. 미국 주식 펩시코(100점)·미국 ETF XLP(100점)·국내 주식 셀트리온(100점)·국내 ETF KBSTAR 국고채30년(100점)이 시장별 1위이며, S&P500 선물 7,313.5·나스닥100 선물 26,822.5·원/달러 1,333.02원으로 한 주 출발을 대기하고 있습니다.",
     category: "cardnews",
-    createdAt: "2026-11-29",
+    createdAt: "2026-11-30",
     tags: ["퀀트 스크리닝", "골든 시그널", "미국 주식", "국내 주식", "ETF"],
     slides: [
       { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 펩시코·미국 ETF XLP·국내 주식 셀트리온·국내 ETF 국고채30년", caption: "표지 — 골든 시그널로 본 4종목" },
@@ -119,10 +119,10 @@ export const galleryItems: GalleryItem[] = [
       { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — 미국 필수소비재 섹터 $92.68 (+0.41%), 거래량 약 1,221.5만 주, RSI / 제공 64.4, 골든 시그널 / 제공 100점", caption: "미국 ETF 1위 — 미국 필수소비재 섹터 $92.68 (+0.41%)" },
       { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — 셀트리온 221,000원 (+2.55%), 거래량 약 64.5만 주, RSI / 제공 58.1, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — 셀트리온 221,000원 (+2.55%)" },
       { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — KBSTAR 국고채30년 59,155원 (+0.38%), 거래량 약 6.8만 주, RSI / 제공 63.5, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — KBSTAR 국고채30년 59,155원 (+0.38%)" },
-      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "내일 개장 전, 세 가지 체크포인트 — 미국장 S&P500 7,297.49 (+1.60%) / 나스닥 +2.31%, 국내 수급 코스피 4,915.68 (+4.34%) / 코스닥 708.99 (+8.13%), 환율·일정 원/달러 주간거래 1,333.0원", caption: "마무리 — 개장 전 체크포인트 3" },
+      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 S&P500 선물 7,313.5 / 나스닥100 선물 26,822.5, 국내 수급 코스피 4,915.68 (+4.34%) / 코스닥 708.99 (+8.13%), 환율·일정 원/달러 1,333.02원 / 종소세 중간예납 마감", caption: "마무리 — 개장 전 체크포인트 3" },
     ],
     basis:
-      "기준 2026. 11. 29 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
+      "기준 2026. 11. 30 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
     related: [{ label: "오늘의 시장 확인 — 데일리 브리프", href: "/board/" }],
   },
   /* quant-screening-daily:END */
