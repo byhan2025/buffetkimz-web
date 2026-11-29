@@ -49,7 +49,7 @@
   },
   "llms": {
    "present": true,
-   "bytes": 41430,
+   "bytes": 41427,
    "links": 154,
    "has_h1": true,
    "has_summary": true,
@@ -89,7 +89,7 @@
     "ImageObject",
     "AboutPage"
    ],
-   "text_len": 5607,
+   "text_len": 5601,
    "images": 4,
    "img_no_alt": 0,
    "internal_links": 147,
@@ -723,7 +723,7 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 8236,
+   "text_len": 8232,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 134,
@@ -2792,7 +2792,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3909,
+   "text_len": 3905,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 136,
@@ -3365,7 +3365,7 @@
     "ImageObject",
     "WebSite"
    ],
-   "text_len": 17192,
+   "text_len": 17182,
    "images": 10,
    "img_no_alt": 0,
    "internal_links": 257,
@@ -3487,7 +3487,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6463,
+   "text_len": 6431,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 149,
@@ -3521,7 +3521,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 5752,
+   "text_len": 5754,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -3555,7 +3555,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6728,
+   "text_len": 6719,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 146,
@@ -3657,7 +3657,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7506,
+   "text_len": 7507,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 146,
@@ -3753,7 +3753,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9903,
+   "text_len": 9901,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 151,
@@ -3787,7 +3787,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 5940,
+   "text_len": 5950,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -3821,7 +3821,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8634,
+   "text_len": 8624,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -3889,7 +3889,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 5701,
+   "text_len": 5669,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -3923,7 +3923,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6743,
+   "text_len": 6742,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -4271,7 +4271,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6095,
+   "text_len": 6080,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -4305,7 +4305,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8619,
+   "text_len": 8617,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -4346,7 +4346,7 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 18183,
+   "text_len": 18177,
    "images": 62,
    "img_no_alt": 0,
    "internal_links": 316,
@@ -4378,7 +4378,7 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 5139,
+   "text_len": 5135,
    "images": 13,
    "img_no_alt": 0,
    "internal_links": 164,
@@ -4489,8 +4489,8 @@
   },
   "/posts/insurance-coverage-conditions/": {
    "noindex": false,
-   "title": "보장은 '가입금액'이 아니라 '지급 조건'에서 갈린다 · buffetkimz",
-   "title_len": 42,
+   "title": "보장은 가입금액이 아니라 지급 조건에서 갈린다 · buffetkimz",
+   "title_len": 38,
    "description_len": 79,
    "h1": 1,
    "h2": 10,
@@ -4514,7 +4514,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6689,
+   "text_len": 6672,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 151,
@@ -4548,7 +4548,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7379,
+   "text_len": 7345,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -4650,7 +4650,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7003,
+   "text_len": 6980,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 149,
@@ -4684,7 +4684,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7769,
+   "text_len": 7734,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 149,
@@ -4711,7 +4711,7 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 3745,
+   "text_len": 3743,
    "images": 8,
    "img_no_alt": 0,
    "internal_links": 149,
@@ -4754,8 +4754,8 @@
   },
   "/posts/invest-dca-rule/": {
    "noindex": false,
-   "title": "적립식이 유리한 이유는 수익률이 아니라 '실수 횟수'에 있다 · buffetkimz",
-   "title_len": 46,
+   "title": "적립식이 유리한 이유는 수익률이 아니라 실수 횟수에 있다 · buffetkimz",
+   "title_len": 44,
    "description_len": 76,
    "h1": 1,
    "h2": 9,
@@ -4779,7 +4779,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6169,
+   "text_len": 6146,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 149,
@@ -4813,7 +4813,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 5755,
+   "text_len": 5746,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -4881,7 +4881,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6409,
+   "text_len": 6408,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -4949,7 +4949,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6668,
+   "text_len": 6656,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 147,
@@ -4983,7 +4983,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7528,
+   "text_len": 7519,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 154,
@@ -5085,7 +5085,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8509,
+   "text_len": 8503,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -5153,7 +5153,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8053,
+   "text_len": 8049,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 148,
@@ -5164,7 +5164,7 @@
    "noindex": false,
    "title": "연금 계좌 4종 구조 — 일반·ISA·연금저축·IRP, 세금이 붙는 시점이 다르다 · buffetkimz",
    "title_len": 58,
-   "description_len": 83,
+   "description_len": 81,
    "h1": 1,
    "h2": 9,
    "jsonld": [
@@ -5187,7 +5187,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8188,
+   "text_len": 8171,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 153,
@@ -5221,7 +5221,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8931,
+   "text_len": 8911,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 155,
@@ -5232,7 +5232,7 @@
    "noindex": false,
    "title": "연말 연금저축 600·IRP 900·ISA 전환 300 — 공제 한도와 결정세액 체크 · buffetkimz",
    "title_len": 60,
-   "description_len": 111,
+   "description_len": 109,
    "h1": 1,
    "h2": 9,
    "jsonld": [
@@ -5255,7 +5255,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8075,
+   "text_len": 8063,
    "images": 7,
    "img_no_alt": 0,
    "internal_links": 156,
@@ -5289,7 +5289,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7643,
+   "text_len": 7627,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 155,
@@ -5323,7 +5323,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8522,
+   "text_len": 8520,
    "images": 7,
    "img_no_alt": 0,
    "internal_links": 156,
@@ -5357,7 +5357,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8589,
+   "text_len": 8574,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 155,
@@ -5391,7 +5391,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6453,
+   "text_len": 6451,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 147,
@@ -5459,7 +5459,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6885,
+   "text_len": 6865,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 152,
@@ -5516,7 +5516,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 5607,
+   "text_len": 5593,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 145,
@@ -5575,7 +5575,7 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 3301,
+   "text_len": 3299,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 143,
@@ -5609,7 +5609,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7234,
+   "text_len": 7206,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 153,
@@ -5620,7 +5620,7 @@
    "noindex": false,
    "title": "국민연금 조기·연기, 손익분기 나이를 계산하는 순서 · buffetkimz",
    "title_len": 41,
-   "description_len": 119,
+   "description_len": 117,
    "h1": 1,
    "h2": 11,
    "jsonld": [
@@ -5643,7 +5643,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9546,
+   "text_len": 9527,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 150,
@@ -5711,7 +5711,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7571,
+   "text_len": 7569,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 150,
