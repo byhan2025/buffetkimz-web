@@ -24,6 +24,7 @@
   `-라고`·`-다는`·`-인지`로 문장에 붙인다. 대상은 `src/content/posts/*.md`의 본문과 frontmatter `title`·`description`·
   `summary`·`gain`·`compare.*`·`tags`, 그리고 `src/data`·`src/pages`·`src/components`의 화면 문자열이다.
   HTML 태그 속성(`class="q"`)·링크 URL·인라인 코드 안의 기호는 세지 않는다. 개인정보 마스킹(`010-****-5678`)은 정상 표기다.
+  본문에 박아 넣는 `<strong>`·`<em>` 태그도 같은 강조로 본다(걷어낸다).
 - 게이트: `python3 scripts/publish_pipeline.py validate` 의 `emphasis_marks`(error, 아카이브 포함) → 기호가 하나라도 있으면 발행이 선다.
   수치 점검: `python3 scripts/audit_emphasis_marks.py`(목표 0개, 위반 시 종료 코드 1). 단위 테스트: `scripts/test_publish_gates.py`의 `EmphasisMarkTest`.
 

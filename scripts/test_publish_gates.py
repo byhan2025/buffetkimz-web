@@ -124,6 +124,12 @@ class EmphasisMarkTest(unittest.TestCase):
         post = make_post(self.tmp, body=body)
         self.assertEqual(pipe.check_emphasis_marks(post, CFG, "draft"), [])
 
+    def test_본문에_박은_strong_태그도_차단(self) -> None:
+        body = GOOD_BODY + "\n한도는 <strong>900만원</strong>입니다.\n"
+        post = make_post(self.tmp, body=body)
+        found = pipe.check_emphasis_marks(post, CFG, "draft")
+        self.assertIn("emphasis-mark", codes(found))
+
     def test_아카이브도_차단한다(self) -> None:
         post = make_post(self.tmp, body=GOOD_BODY.replace("900만원입니다", "**900만원**입니다"))
         found = pipe.check_emphasis_marks(post, CFG, "archive")

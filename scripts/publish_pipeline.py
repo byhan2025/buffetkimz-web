@@ -137,6 +137,9 @@ def strip_nonprose(text: str) -> str:
 EMPHASIS_MARKS = ("**", '"', "'", "\u201c", "\u201d", "\u2018", "\u2019")
 MARK_LABEL = {"**": "굵게 표시 `**`", '"': "큰따옴표", "'": "작은따옴표"}
 
+# 마크다운 본문에 직접 박아 넣은 굵게·기울임 태그도 같은 강조다(2026-11-29 실측: 글 5편에 10개).
+EMPHASIS_TAG = re.compile(r"</?(?:strong|b|em|i)>|<(strong|b|em|i)\s[^>]*>", re.I)
+
 
 def find_emphasis_marks(text: str) -> list[tuple[str, str]]:
     """강조 기호 위치와 앞뒤 문맥을 돌려준다 — (기호, '…앞뒤…') 목록."""
@@ -170,6 +173,16 @@ def check_emphasis_marks(post: "Post", cfg, mode: str = "archive") -> list[Findi
                 level,
                 "emphasis-mark",
                 f"본문에 강조 기호 {len(body_hits)}개({kinds}) — 기호로 강조하지 말고 문장으로 풀어 쓰세요: …{first}…",
+            )
+        )
+
+    tag_hits = EMPHASIS_TAG.findall(post.body)
+    if tag_hits:
+        out.append(
+            Finding(
+                level,
+                "emphasis-mark",
+                f"본문에 굵게·기울임 태그 {len(tag_hits)}개 — 태그로 강조하지 말고 문장으로 푸세요(`<strong>` 등을 걷어냅니다).",
             )
         )
 
