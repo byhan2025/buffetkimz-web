@@ -68,7 +68,7 @@ const QUESTION_TEXT: { no: number; short: string; text: string; note?: string }[
     text: "최근 3개월 이내 진찰·검사로 질병 진단, 질병의심소견, 치료·입원·수술·투약을 받은 사실",
     note: "3개월 전에 처방받아 아직 복용 중인 약도 포함합니다.",
   },
-  { no: 2, short: "1년", text: "최근 1년 이내 재검사(추가검사)를 받은 사실", note: "자료에 재검사 표기가 없으면 '해당 없음'이 아니라 직접 확인으로 봅니다." },
+  { no: 2, short: "1년", text: "최근 1년 이내 재검사(추가검사)를 받은 사실", note: "자료에 재검사 표기가 없으면 해당 없음이 아니라 직접 확인으로 봅니다." },
   { no: 3, short: "2년", text: "최근 2년 이내 입원·수술을 받은 사실" },
   { no: 4, short: "5년", text: "최근 5년 이내 7일 이상 치료 또는 30일 이상 약 복용" },
   { no: 5, short: "10대 질병", text: "최근 5년 이내 10대 질병 진단·치료", note: "암, 백혈병, 고혈압, 협심증, 심근경색, 심장판막증, 간경화증, 뇌졸중, 당뇨병, 에이즈" },
@@ -271,7 +271,7 @@ function SimpyeongPane({ compact = false }: { compact?: boolean }) {
               </ul>
             )}
             <p className="mt-2 text-[11.5px] leading-relaxed text-ink-faint" role="status" aria-live="polite">
-              {busy ? status : status || "심평원 '내 진료정보 열람'에서 내려받은 파일을 그대로 올리면 됩니다."}
+              {busy ? status : status || "심평원 내 진료정보 열람에서 내려받은 파일을 그대로 올리면 됩니다."}
             </p>
             {error && <p className="mt-2 rounded-lg bg-[#fbeee8] px-3 py-2 text-[11.5px] leading-relaxed text-clay">{error}</p>}
           </Panel>

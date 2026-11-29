@@ -43,7 +43,7 @@ export const KIND: Record<
       `지금 소득이 끊기면 ${Math.floor(c.months)}개월에서 멈춥니다. 자산이 적어서가 아니라, 3개월치가 현금으로 남아 있지 않아서입니다. 이 상태에서는 값이 싼 순간에 팔아야 하는 일이 생깁니다.`,
     check: (c) =>
       `월 필수 지출 ${c.monthly.toLocaleString("ko-KR")}만 원 × ${c.buffer}개월 = ${Math.round(c.eMan).toLocaleString("ko-KR")}만 원이 어디에 있는지`,
-    action: "비상금 3개월치를 '지금 꺼낼 수 있는 통장'으로 모으면 얼마인지 계산",
+    action: "비상금 3개월치를 지금 꺼낼 수 있는 통장으로 모으면 얼마인지 계산",
     tool: { label: "실업급여로 받는 돈 확인", href: "/apps/unemployment-benefit/run" },
     post: { label: "비상금 3개월·6개월 기준", href: "/posts/finance-emergency-fund-3-6" },
   },

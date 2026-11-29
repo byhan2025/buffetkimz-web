@@ -74,7 +74,7 @@ export default function RetirementFlow({ compact = false }: { compact?: boolean 
   )}(오늘 가치)으로 계산됩니다. 목표 ${manLabel(target)}과 ${manLabel(Math.abs(gap))} 차이 — 추가 확인 필요.`;
 
   const checks = [
-    `국민연금 예상액(월 ${manLabel(nps)})은 입력값입니다. 국민연금공단 '내 연금 알아보기'의 확정 예상액과 대조하세요.`,
+    `국민연금 예상액(월 ${manLabel(nps)})은 입력값입니다. 국민연금공단 내 연금 알아보기의 확정 예상액과 대조하세요.`,
     `목표와의 차이 ${manLabel(Math.abs(gap))}는 가정에 따라 달라집니다. 물가 3.0%·수익률 2.0%처럼 불리한 조건도 넣어 보세요.`,
     `퇴직연금 ${manLabel(result.dcAtRetire)}은 ${result.payoutYears}년에 나눠 받는 것으로 계산했습니다. 일시금·연금 수령 방식과 운용 지시를 확인하세요.`,
   ];

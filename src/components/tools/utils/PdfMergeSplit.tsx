@@ -38,7 +38,7 @@ export function parsePageSpec(spec: string, pageCount: number): { pages: number[
     const token = tokenRaw.trim();
     if (!token) continue;
     const m = token.match(/^(\d+)(?:\s*[-~]\s*(\d+))?$/);
-    if (!m) return { pages: [], error: `'${token}'을(를) 알아볼 수 없습니다. 숫자와 하이픈만 씁니다.` };
+    if (!m) return { pages: [], error: `${token} 부분을 페이지 번호로 알아볼 수 없습니다. 숫자와 하이픈만 씁니다.` };
     const a = Number(m[1]);
     const b = m[2] ? Number(m[2]) : a;
     if (a < 1 || b < 1) return { pages: [], error: "페이지 번호는 1부터 시작합니다." };
@@ -115,11 +115,11 @@ export default function PdfMergeSplit({
     const added: MergeItem[] = [];
     for (const file of list) {
       if (!file.type.includes("pdf") && !file.name.toLowerCase().endsWith(".pdf")) {
-        setMergeError(`'${file.name}'은(는) PDF가 아닙니다.`);
+        setMergeError(`${file.name} 파일은 PDF가 아닙니다.`);
         continue;
       }
       if (file.size > MAX_FILE_BYTES) {
-        setMergeError(`'${file.name}'이(가) ${sizeLabel(file.size)}입니다. 60MB 이하 파일만 다룹니다.`);
+        setMergeError(`${file.name} 파일이 ${sizeLabel(file.size)}입니다. 60MB 이하 파일만 다룹니다.`);
         continue;
       }
       try {

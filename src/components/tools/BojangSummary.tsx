@@ -359,7 +359,7 @@ ${checks ? `<h2>확인할 점</h2><ul>${checks}</ul>` : ""}
 
 <div class="foot">
   담보 이름을 기준으로 묶은 참고용 정리입니다. 그룹 구분은 실무에서 쓰는 묶음이며 법정 기준이 아닙니다. 실제 지급 여부·금액·면책은 가입 약관과 보험사 심사에 따릅니다.
-  금액을 읽지 못한 담보는 0원이 아니라 '확인 필요'로 남겼습니다. 일당·한도 담보는 정액 합계에 더하지 않았습니다.
+  금액을 읽지 못한 담보는 0원이 아니라 확인 필요로 남겼습니다. 일당·한도 담보는 정액 합계에 더하지 않았습니다.
 </div>
 </body></html>`;
 }
@@ -417,7 +417,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
     setErr("");
     const doc = readDocument(text);
     if (!doc.rowCount) {
-      setErr("담보 줄을 찾지 못했습니다. '담보명 … 가입금액 …' 형태인지 확인하거나 아래 표에 직접 추가해 주세요.");
+      setErr("담보 줄을 찾지 못했습니다. 담보명 … 가입금액 … 형태인지 확인하거나 아래 표에 직접 추가해 주세요.");
       setSideState(s, { text, source });
       return;
     }
@@ -623,7 +623,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
     ctx.font = `400 21px ${FONT}`;
     const notes = [
       "담보 이름을 기준으로 묶은 참고용 정리입니다. 그룹 구분은 법정 기준이 아닙니다.",
-      "일당·한도 담보는 정액 합계에 더하지 않았고, 읽지 못한 금액은 '확인 필요'로 남겼습니다.",
+      "일당·한도 담보는 정액 합계에 더하지 않았고, 읽지 못한 금액은 확인 필요로 남겼습니다.",
       "실제 지급 여부·금액은 가입 약관과 보험사 심사에 따릅니다.",
       `기준일 ${baseDate} · buffetkimz.com`,
     ];
@@ -659,7 +659,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
     applyText("before", SAMPLES.before, "예시 자료(가상) · 보유");
     applyText("after", SAMPLES.after, "예시 자료(가상) · 제안");
     setSide("before");
-    setStatus("가상 예시(보유+제안)를 넣었습니다. 아래 '기존 · 제안 비교'에서 기둥 이동과 보험료 변화를 보세요.");
+    setStatus("가상 예시(보유+제안)를 넣었습니다. 아래 기존 · 제안 비교에서 기둥 이동과 보험료 변화를 보세요.");
   };
 
   return (
@@ -1013,7 +1013,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
         <ResultStat
           label="확인할 점"
           value={`${summary.checks.filter((c) => c.level === "check").length}개`}
-          sub="0원이 아니라 '표에 없음'으로 남깁니다"
+          sub="0원이 아니라 표에 없음으로 남깁니다"
         />
       </div>
 

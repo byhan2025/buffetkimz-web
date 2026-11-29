@@ -27,6 +27,9 @@
   본문에 박아 넣는 `<strong>`·`<em>` 태그도 같은 강조로 본다(걷어낸다).
 - 게이트: `python3 scripts/publish_pipeline.py validate` 의 `emphasis_marks`(error, 아카이브 포함) → 기호가 하나라도 있으면 발행이 선다.
   수치 점검: `python3 scripts/audit_emphasis_marks.py`(목표 0개, 위반 시 종료 코드 1). 단위 테스트: `scripts/test_publish_gates.py`의 `EmphasisMarkTest`.
+- 화면 문자열의 작은따옴표는 2026-11-29 2차 패스에서 174쌍을 문장으로 풀었다(도구 설명·alt·자료앨범 캡션·약관·리포트 문구).
+  잔존 점검은 `python3 scripts/audit_ui_quotes.py`(보고용, 0쌍이면 정상). 예외는 두 곳뿐이다 — `src/data/board.ts`의 스토리 대사·기사 제목 인용(인용부호가 읽기를 돕는다)과 `src/data/year-end-tax.ts`의 보도자료 원제.
+  새 문구를 넣을 때 인용이 필요하면 `-라고`·`-다는`·`-인지`로 붙이거나 `…라는 제목`·`…라는 표기`로 이름을 밝힌다.
 
 ## 검증
 

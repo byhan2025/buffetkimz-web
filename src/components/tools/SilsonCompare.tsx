@@ -649,7 +649,7 @@ export default function SilsonCompare({ compact = false }: { compact?: boolean }
               onChange={setCoveredPartial}
               max={visit === "inpatient" ? 30000000 : 3000000}
               step={10000}
-              hint="영수증 '본인부담금' 합계(공단부담금 제외)."
+              hint="영수증 본인부담금 합계(공단부담금 제외)."
             />
             <AmountField
               label="급여 · 전액 본인부담금"
@@ -677,7 +677,7 @@ export default function SilsonCompare({ compact = false }: { compact?: boolean }
               onChange={(v) => setNonKey("general", v)}
               max={visit === "inpatient" ? 30000000 : 3000000}
               step={10000}
-              hint="상급병실료 차액은 여기 말고 아래 '상급병실료 차액' 칸에 넣으세요."
+              hint="상급병실료 차액은 여기 말고 아래 상급병실료 차액 칸에 넣으세요."
             />
             <Segmented
               label="비급여 구분"

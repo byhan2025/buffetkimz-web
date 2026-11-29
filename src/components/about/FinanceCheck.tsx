@@ -46,7 +46,7 @@ export type FinanceCheckProps = {
 const RECS: Record<Interest, Rec> = {
   pension: {
     consult: [
-      "연금은 적립보다 인출이 어렵습니다. 넣는 금액보다 '언제부터, 얼마씩, 몇 년 동안' 받을지가 노후의 현금흐름을 정합니다.",
+      "연금은 적립보다 인출이 어렵습니다. 넣는 금액보다 언제부터 얼마씩 몇 년 동안 받을지가 노후의 현금흐름을 정합니다.",
       "국민·퇴직·개인연금을 한 줄로 세우고, 사적연금 1,500만 원 경계에서 세금이 어떻게 갈리는지까지 같은 화면에서 확인합니다.",
     ],
     apps: [
@@ -64,7 +64,7 @@ const RECS: Record<Interest, Rec> = {
       { name: "투자 복리·세후 수익률 계산기", href: "/apps/compound-return/run", note: "일반·ISA·연금저축 과세 방식 비교" },
       { name: "한국형 타임머신", href: "/apps/trade-timemachine", note: "계획을 과거 봉에 1만 번 다시 걸어 보기" },
     ],
-    post: { title: "적립식이 유리한 이유는 수익률이 아니라 '실수 횟수'에 있다", href: "/posts/invest-dca-rule" },
+    post: { title: "적립식이 유리한 이유는 수익률이 아니라 실수 횟수에 있다", href: "/posts/invest-dca-rule" },
   },
   tax: {
     consult: [
