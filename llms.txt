@@ -4,13 +4,13 @@
 
 운영: buffetkimz(개인 금융 콘텐츠 기록). 편집 원칙: ① 금융위·금감원·국세청·공단·법령 원문을 먼저 확인하고 기준일을 남깁니다. ② 자동화 초안은 사람이 다시 읽습니다. ③ 계산은 방문자 브라우저 안에서만 하고 입력값을 서버로 보내지 않습니다. ④ 특정 상품·운용사를 권하지 않습니다.
 
-이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 11. 29.입니다. 글 61편 · 계산기 33종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
+이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 11. 30.입니다. 글 62편 · 계산기 33종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
 
 인용하실 때: 숫자와 조건에는 그 글의 기준일을 함께 밝혀 주세요. 제도·약관·금리는 기준일 이후 바뀔 수 있어, 기준일 없는 인용은 독자에게 오해를 만듭니다. 1차 출처 URL은 각 글 하단 "기준과 출처"에 있습니다.
 
 ## 핵심 구역
 
-- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 61편, 8개 분야
+- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 62편, 8개 분야
 - [앱스토어](https://byhan2025.github.io/buffetkimz-web/apps/): 가입 없이 쓰는 계산기 33종
 - [자료앨범](https://byhan2025.github.io/buffetkimz-web/gallery/): 카드뉴스·인포그래픽 22세트
 - [금융생활학교(아카데미)](https://byhan2025.github.io/buffetkimz-web/academy/): 6 STEP 41강 중 17강 공개 · 초등·청소년·첫 월급·가계·자산형성·은퇴 6트랙
@@ -21,7 +21,7 @@
 
 ## 자산리포트 — 분야
 
-- [금융](https://byhan2025.github.io/buffetkimz-web/posts/finance/): 금리와 대출, 환율과 통장. 뉴스의 첫 문장과 내 계좌 사이에 놓인 몇 단계를 풀어 씁니다. (22편)
+- [금융](https://byhan2025.github.io/buffetkimz-web/posts/finance/): 금리와 대출, 환율과 통장. 뉴스의 첫 문장과 내 계좌 사이에 놓인 몇 단계를 풀어 씁니다. (23편)
 - [투자](https://byhan2025.github.io/buffetkimz-web/posts/invest/): 수익률 이야기보다 먼저, 얼마를 잃고도 버틸 수 있는 구조를 적습니다. (5편)
 - [경제](https://byhan2025.github.io/buffetkimz-web/posts/economy/): 지표 하나가 내 살림에 닿기까지의 경로를 따라갑니다. 환율, 물가, 금리, 성장. (6편)
 - [보험](https://byhan2025.github.io/buffetkimz-web/posts/insurance/): 약관과 증권을 읽는 기준. 지급되는 조건과 지급되지 않는 조건을 함께 보고, 담보의 빈 칸을 순서대로 확인합니다. (10편)
@@ -32,6 +32,7 @@
 
 ## 자산리포트 — 글 (최신순)
 
+- [리볼빙은 최소결제로 끝나지 않는다, 100만원 결제액의 이월 비용 계산법](https://byhan2025.github.io/buffetkimz-web/posts/revolving-minimum-payment-carryover-cost/): 금융 · 기준일 2026. 11. 30. · 신용카드 리볼빙(일부결제금액이월약정)은 최소결제액만 내면 끝나는 제도가 아닙니다. 100만원 중 90만원을…
 - [고혈압: 수치가 내려가도 혈관과 심장·콩팥이 남기는 기록](https://byhan2025.github.io/buffetkimz-web/posts/insurance-hypertension-target-organ/): 보험 · 기준일 2026. 11. 29. · 혈압약을 복용해 수치가 정상 범위로 내려왔다면 약의 효과일 뿐 혈관 관리가 끝났다는 뜻이 아닙니다. 수축기…
 - [뇌졸중: 뇌경색과 뇌출혈, 응급 1분과 약관 코드 I60·I63·I69의 경계](https://byhan2025.github.io/buffetkimz-web/posts/insurance-stroke-infarction-hemorrhage/): 보험 · 기준일 2026. 11. 29. · 뇌혈관이 막히는 허혈성 뇌경색(I63)과 터지는 출혈성 뇌출혈(I60·I61)은 초기 대응과 영상 진단이…
 - [ISA 만기자금, 연금계좌로 옮기면 추가 한도 300만원? 계산법과 60일 체크리스트](https://byhan2025.github.io/buffetkimz-web/posts/isa-maturity-pension-transfer-tax-credit-60-days/): 금융 · 기준일 2026. 11. 29. · 만기된 ISA 잔액을 연금저축이나 IRP로 옮길 때 추가되는 세액공제 한도는 얼마일까요? 전환액의 10%,…
