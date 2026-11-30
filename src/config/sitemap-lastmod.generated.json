@@ -1,5 +1,5 @@
 {
-  "default": "2026-11-30",
+  "default": "2026-12-01",
   "paths": {
     "/posts/ai-coverage-tool": "2026-11-21",
     "/posts/ai-work-order": "2026-11-21",
@@ -13,6 +13,7 @@
     "/posts/economy-rate-hike-timetable": "2026-11-26",
     "/posts/economy-seoul-redev-supply": "2026-11-23",
     "/posts/economy-service-prices": "2026-11-21",
+    "/posts/economy-stabilization-fund-mortgage-capacity": "2026-12-01",
     "/posts/economy-subscription-25": "2026-11-22",
     "/posts/finance-buy-vs-jeonse-breakeven": "2026-11-25",
     "/posts/finance-emergency-fund-3-6": "2026-11-25",
@@ -66,6 +67,7 @@
     "/posts/revolving-minimum-payment-carryover-cost": "2026-11-30",
     "/posts/silson-switch-2026": "2026-11-21",
     "/posts/year-end-credit-card-deduction-2026": "2026-11-28",
+    "/posts/year-end-credit-info-15min-check": "2026-12-01",
     "/gallery/quant-screening-daily": "2026-11-30",
     "/gallery/asset-rebalance-hand": "2026-11-22",
     "/gallery/retire-drawdown-hand": "2026-11-22",
@@ -88,7 +90,7 @@
     "/gallery/pension-accounts": "2026-11-22",
     "/gallery/pension-draw-order": "2026-11-22",
     "/gallery/pension-retire-checklist": "2026-11-22",
-    "/board": "2026-11-28",
+    "/board": "2026-12-01",
     "/letters/2026-11-21": "2026-11-21"
   }
 }
