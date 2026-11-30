@@ -2,6 +2,10 @@
 """주제 허브·글 상세 기둥 캡처 (2026-11-30) — 로컬 dist를 1440·390·320으로 남긴다.
 
 가로 넘침(document.scrollWidth > innerWidth)과 콘솔 오류도 함께 세어 JSON으로 남긴다.
+
+먼저 도메인 루트 빌드를 해 둔다: `bash scripts/build_with_lock.sh build`
+  (배포 직후의 dist는 /buffetkimz-web/ 접두가 붙은 서브패스 빌드라 이 스크립트가 서빙하는
+   루트 주소에서 자산이 404가 난다. 그 상태를 만나면 아래에서 먼저 멈춘다.)
 """
 from __future__ import annotations
 
@@ -35,6 +39,10 @@ SIZES = [(1440, 1000), (390, 844), (320, 720)]
 
 
 def main() -> int:
+    index = DIST / "index.html"
+    if index.is_file() and "/buffetkimz-web/_astro" in index.read_text(encoding="utf-8"):
+        print("dist가 서브패스 빌드입니다. 먼저 `bash scripts/build_with_lock.sh build`로 도메인 루트 빌드를 하세요.")
+        return 2
     OUT.mkdir(parents=True, exist_ok=True)
     report = []
     server = subprocess.Popen(
