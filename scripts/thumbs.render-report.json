@@ -1,21 +1,16 @@
 [
   {
-    "slug": "economy-stabilization-fund-mortgage-capacity",
-    "out": "public/thumbs/economy-stabilization-fund-mortgage-capacity.webp",
-    "bytes": 30848,
+    "slug": "year-end-credit-info-15min-check",
+    "out": "public/thumbs/year-end-credit-info-15min-check.webp",
+    "bytes": 44990,
     "lines": [
       {
-        "text": "증안펀드 20조",
+        "text": "점수보다 먼저",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "주담대 100조를",
-        "size": 64,
-        "overflow": false
-      },
-      {
-        "text": "지우는 산수",
+        "text": "등록정보 15분",
         "size": 64,
         "overflow": false
       }

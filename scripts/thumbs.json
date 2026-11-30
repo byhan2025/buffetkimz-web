@@ -1126,6 +1126,24 @@
    "sub": "위험가중치 100%와 20%, 다섯 배 차이",
    "date": "2026.12.01",
    "alt": "어두운 배경의 저울 위에 놓인 놋쇠 추와 두꺼운 대출 서류 묶음, 한쪽으로 기운 저울대"
+  },
+  {
+   "slug": "year-end-credit-info-15min-check",
+   "out": "public/thumbs/year-end-credit-info-15min-check.webp",
+   "art": "downloads/thumbs-raw/year-end-credit-info-15min-check.png",
+   "badge": [
+    "금융 · 신용",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "점수보다 먼저",
+    "등록정보 15분"
+   ],
+   "accentLine": 1,
+   "sub": "NICE·KCB 점수, Credit4U 기록, 이의제기 순서",
+   "date": "2026.12.01",
+   "alt": "어두운 원목 책상 위 황동 스탠드 불빛 아래 놓인 스마트폰과 체크리스트 클립보드, 흐릿한 표가 인쇄된 서류와 만년필"
   }
  ]
 }
