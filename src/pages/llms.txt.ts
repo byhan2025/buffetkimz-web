@@ -4,6 +4,7 @@ import { ACADEMY, ACADEMY_LESSONS, ACADEMY_STEPS, openLessonCount } from "@/data
 import { apps } from "@/data/apps";
 import { categories, categoryName } from "@/data/categories";
 import { galleryItems } from "@/data/gallery";
+import { topicHubs } from "@/data/topic-hubs";
 import { existsInPublic } from "@/lib/card-assets";
 import { allPosts, postPath } from "@/lib/posts";
 import { pageUrl } from "@/lib/schema";
@@ -21,8 +22,9 @@ import { pageUrl } from "@/lib/schema";
  *   글·계산기·카드·강의 개수를 손으로 적으면 새 글이 들어온 날 숫자가 어긋난다.
  *   이 파일은 빌드할 때 컬렉션과 데이터 파일을 그대로 읽어 센다(사람이 고칠 숫자 0).
  *
- * 색인 대상이 아닌 것(/run·/search·/topics·검색 인덱스 JSON·비밀번호 잠금 도구실)은
+ * 색인 대상이 아닌 것(/run·/search·/topics/{hub}/{글} 이동 페이지·검색 인덱스 JSON·비밀번호 잠금 도구실)은
  * 여기에도 싣지 않는다 — llms.txt는 "인용해도 되는 공개 지면"의 목록이어야 한다.
+ * 2026-11-30 — /topics 허브(8개)는 내용이 있는 안내면이라 여기 실린다.
  */
 
 /** 한 줄 설명을 문맥에 맞는 길이로 자른다(문장 중간에서 끊기면 말줄임표) */
@@ -86,6 +88,23 @@ export const GET: APIRoute = async () => {
   for (const c of categories) {
     const count = posts.filter((p) => p.data.category === c.slug).length;
     lines.push(link(c.name, `/posts/${c.slug}`, `${c.lead} (${count}편)`));
+  }
+  lines.push("");
+
+  /* ── 주제 허브 ────────────────────────────────────────────────────── */
+  lines.push("## 주제 허브 — 분야별 공식 기관과 계산기");
+  lines.push("");
+  for (const c of categories) {
+    const hub = topicHubs.find((h) => h.slug === c.slug);
+    const count = posts.filter((p) => p.data.category === c.slug).length;
+    if (!hub) continue;
+    lines.push(
+      link(
+        `${c.name} 허브`,
+        `/topics/${c.slug}`,
+        `먼저 알아둘 3가지, 공식 기관 ${hub.links.length}곳, 계산기 ${hub.tools.length}종, 기록 ${count}편`,
+      ),
+    );
   }
   lines.push("");
 

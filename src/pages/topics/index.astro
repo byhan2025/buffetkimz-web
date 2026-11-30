@@ -1,5 +1,146 @@
 ---
-import Redirect from "@/components/Redirect.astro";
+/**
+ * 주제 허브 인덱스 — `/topics/` (v9.10.0, 2026-11-30).
+ *
+ * 여덟 분야를 한눈에 고르는 안내면이다. 카드마다 그 주제의 첫 질문, 기록 편수, 계산기 수,
+ * 공식 기관 수를 보여 주고 허브로 보낸다. 숫자는 전부 데이터에서 센다.
+ *
+ * v9.9.2까지 이 주소는 /posts 로 보내는 이동 페이지였다. 이제 내용이 있는 색인 대상이다.
+ */
+import Base from "@/layouts/Base.astro";
+import HomePill from "@/components/HomePill.astro";
+import { withBase, site } from "@/config/site";
+import { categories } from "@/data/categories";
+import { topicHubs, validateTopicHubs } from "@/data/topic-hubs";
+import { allPosts } from "@/lib/posts";
+import { breadcrumbList, graph, pageUrl, partOfWebsite } from "@/lib/schema";
+
+const posts = await allPosts();
+validateTopicHubs(posts.map((p) => p.id));
+
+const countOf = (slug: string) => posts.filter((p) => p.data.category === slug).length;
+const rows = categories.map((c) => {
+  const hub = topicHubs.find((h) => h.slug === c.slug)!;
+  return {
+    category: c,
+    question: hub.questions[0],
+    posts: countOf(c.slug),
+    tools: hub.tools.length,
+    links: hub.links.length,
+  };
+});
+const totalPosts = rows.reduce((n, r) => n + r.posts, 0);
+const totalTools = rows.reduce((n, r) => n + r.tools, 0);
+
+const jsonLd = graph([
+  {
+    "@type": "CollectionPage",
+    "@id": `${pageUrl("/topics")}#webpage`,
+    name: "주제 허브 — 여덟 분야의 공식 기관과 계산기",
+    description:
+      "금융, 투자, 경제, 보험, 노후준비, 연금, AI, 철학·에세이 여덟 주제마다 먼저 알아둘 세 가지, 공식 기관 링크, 계산기, 기록을 한 화면에 모았습니다.",
+    url: pageUrl("/topics"),
+    inLanguage: "ko-KR",
+    isPartOf: partOfWebsite,
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: rows.map((r, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: `${r.category.name} 허브`,
+        url: pageUrl(`/topics/${r.category.slug}`),
+      })),
+    },
+  },
+  breadcrumbList([
+    { name: "홈", path: "/" },
+    { name: "주제 허브", path: "/topics" },
+  ]),
+]);
 ---
 
-<Redirect to="/posts" title="자산리포트로 이동" />
+<Base
+  title="주제 허브 — 여덟 분야의 공식 기관과 계산기"
+  description="금융, 투자, 경제, 보험, 노후준비, 연금, AI, 철학·에세이 여덟 주제마다 먼저 알아둘 세 가지, 공식 기관 링크, 계산기, 기록을 한 화면에 모았습니다."
+  path="/topics"
+  jsonLd={jsonLd}
+>
+  <section class="scene-sky border-b border-line/70">
+    <div class="wrap py-9 md:py-14">
+      <HomePill />
+      <nav class="flex flex-wrap items-center gap-2 text-[12px] text-ink-faint" aria-label="위치">
+        <a href={withBase("/")} class="inline-flex min-h-[44px] items-center hover:text-ink md:min-h-[24px]">홈</a>
+        <span aria-hidden="true">/</span>
+        <span class="text-ink-muted">주제 허브</span>
+      </nav>
+
+      <h1 class="h-display mt-5 max-w-[18ch] text-ink">주제 허브</h1>
+      <p class="lede mt-4 max-w-[58ch]">
+        같은 질문이면 같은 곳을 봅니다. 여덟 주제마다 먼저 알아둘 세 가지, 확인할 공식 기관, 내 숫자를 넣어 볼
+        계산기, 기준일을 붙여 남긴 기록을 한 화면에 모았습니다.
+      </p>
+      <ul class="mt-5 flex flex-wrap gap-2">
+        <li class="chip">주제 8개</li>
+        <li class="chip">기록 {totalPosts}편</li>
+        <li class="chip">계산기 연결 {totalTools}칸</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="scene-white" aria-labelledby="topics-list-title">
+    <div class="wrap py-10 md:py-14">
+      <h2 id="topics-list-title" class="text-[13px] font-semibold tracking-[0.01em] text-ink-faint">
+        확인하려는 주제를 고르세요
+      </h2>
+
+      <ul class="mt-4 grid gap-4 md:grid-cols-2 xl:grid-cols-3" data-topic-hub-grid>
+        {rows.map((row) => (
+          <li>
+            <a
+              href={withBase(`/topics/${row.category.slug}`)}
+              class="group card card-lift flex h-full flex-col p-5 md:p-6"
+              style={`border-left:3px solid ${row.category.tone}`}
+            >
+              <span class="text-[21px] font-bold tracking-[-0.032em] text-ink group-hover:text-brand-deep">
+                {row.category.name}
+              </span>
+              <span class="mt-2 block text-[13.5px] leading-[1.7] text-ink-muted">{row.question}</span>
+              <span class="mt-3 block text-[13px] leading-[1.7] text-ink-faint">{row.category.lead}</span>
+              <span class="mono mt-auto pt-4 text-[11.5px] text-ink-faint">
+                기록 {row.posts}편, 계산기 {row.tools}종, 공식 기관 {row.links}곳
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <div class="mt-10 grid gap-4 rounded-2xl border border-line bg-paper-deep/55 p-5 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:p-6">
+        <div>
+          <p class="text-[15px] font-bold text-ink">허브를 다 읽은 뒤에는 목록과 도구로 이어집니다</p>
+          <p class="mt-1.5 text-[13px] leading-[1.7] text-ink-muted">
+            허브는 그 주제에서 무엇을 확인할지 정하는 자리이고, 기록 전체와 계산기는 각각 자산리포트와
+            앱스토어에 모여 있습니다.
+          </p>
+        </div>
+        <p class="flex flex-wrap gap-x-4 gap-y-1 text-[13px]">
+          <a href={withBase("/posts")} class="inline-flex min-h-[44px] items-center font-semibold text-brand-deep link">
+            자산리포트 전체
+          </a>
+          <a href={withBase("/apps")} class="inline-flex min-h-[44px] items-center text-ink-soft link">
+            앱스토어
+          </a>
+          <a href={withBase("/board")} class="inline-flex min-h-[44px] items-center text-ink-soft link">
+            데일리 브리프
+          </a>
+        </p>
+      </div>
+
+      <p class="mt-6 text-[12px] leading-[1.7] text-ink-faint">
+        각 허브에 적힌 숫자는 이 사이트가 확인한 기준일 {site.baseDateLabel} 기준입니다. 제도와 약관은
+        바뀔 수 있으니 결정 전에 공식 기관의 원문을 다시 확인하세요.
+      </p>
+
+      <HomePill position="bottom" />
+    </div>
+  </section>
+</Base>

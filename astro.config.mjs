@@ -9,6 +9,14 @@ import remarkGfm from 'remark-gfm';
 import { rehypeAdBreak } from './src/lib/rehype-ad-break.mjs';
 import { rehypeTableWrap } from './src/lib/rehype-table-wrap.mjs';
 import { rehypeNoStrikethrough } from './src/lib/rehype-no-strikethrough.mjs';
+import { categories } from './src/data/categories.ts';
+
+/**
+ * 색인 대상인 주제 허브 경로 — `src/data/categories.ts`의 8개 분야 (2026-11-30).
+ * /topics 와 /topics/{hub} 는 내용이 있는 안내면이라 사이트맵에 넣고,
+ * /topics/{hub}/{postId} 이동 페이지만 뺀다.
+ */
+const TOPIC_HUB_PATHS = categories.map((c) => `/topics/${c.slug}`);
 
 /**
  * 배포 주소 분기.
@@ -217,14 +225,25 @@ export default defineConfig({
       //          'noindex + 사이트맵'이 서로 모순된다. 목록은 `src/data/apps.ts`의 archived 항목과 같다.
       // 2026-11-25 — 여기 목록은 **noindex 로 나가는 경로 가족**과 짝을 이뤄야 한다.
       //   새 noindex 페이지 가족을 만들면 이 filter에도 같은 접두를 넣는다(사이트맵 × noindex 모순 방지).
-      //   현재 noindex: /search · /404 · /apps/*\/run · /topics · /tools · archived 앱/
+      //   현재 noindex: /search · /404 · /apps/*\/run · /topics/*\/*(이동 페이지) · /tools · archived 앱/
+      //   2026-11-30 — /topics 와 /topics/{hub} 는 실제 허브 화면이 되어 색인·사이트맵 대상이다.
       //   그리고 빈 분야·빈 카드세트·빈 소식지(그 상태가 되면 `scripts/audit_index_thin.py`가 알린다).
-      filter: (page) =>
-        !page.includes('/run') &&
-        !page.includes('/search') &&
-        !page.includes('/tools') &&
-        !page.includes('/topics') &&
-        !ARCHIVED_PATHS.some((p) => page.includes(p)),
+      filter: (page) => {
+        const url = new URL(page);
+        const prefix = BASE.replace(/\/$/, '');
+        let path = url.pathname;
+        if (prefix && (path === prefix || path.startsWith(`${prefix}/`))) path = path.slice(prefix.length) || '/';
+        path = path.replace(/\/$/, '') || '/';
+        // 2026-11-30 — 주제 허브(/topics, /topics/{hub})만 색인 대상으로 남긴다.
+        if (path === '/topics' || TOPIC_HUB_PATHS.includes(path)) return true;
+        if (path.startsWith('/topics/')) return false;
+        return (
+          !page.includes('/run') &&
+          !page.includes('/search') &&
+          !page.includes('/tools') &&
+          !ARCHIVED_PATHS.some((p) => page.includes(p))
+        );
+      },
       changefreq: 'weekly',
       // v9.5.1(2026-11-28 전수 점검) — 모든 URL이 11.24로 고정돼 11.27 글까지 반영되지 않았다.
       //   prebuild(`scripts/gen_site_basis.mjs`)가 페이지별 기준일 표를 만들고, 여기서 그 값을 쓴다.

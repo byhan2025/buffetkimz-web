@@ -77,6 +77,12 @@ ROUTES = [
     ("post-new-emergency", "/posts/finance-emergency-fund-3-6/"),
     # 2026-11-25 13:15 — 연금저축·IRP 900만 원(표 4행·비교 카드·출처 6건)
     ("post-new-pension-credit", "/posts/finance-pension-900-credit-check/"),
+    # 2026-11-30 — 주제 허브(핵심 카드 3장·공식 링크 표·도구 카드·기록 목록·카드뉴스 그리드)
+    ("topics-index", "/topics/"),
+    ("topics-finance", "/topics/finance/"),
+    ("topics-insurance", "/topics/insurance/"),
+    ("topics-pension", "/topics/pension/"),
+    ("topics-philosophy", "/topics/philosophy/"),
     # 2026-11-25 19:15 — ISA 가입 전 확인 5가지(표·비교 카드·출처 4건이 한 화면에)
     ("post-new-isa", "/posts/isa-before-you-open-checklist/"),
     # 2026-11-26 06:15 — 예금자보호 1억 원 계산법(표 4행·비교 카드·출처 4건이 한 화면에)

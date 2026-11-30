@@ -10,9 +10,11 @@ import TrackDock from "@/components/learn/TrackDock.astro";
 import { affiliateDisclosure } from "@/config/monetization";
 import HomePill from "@/components/HomePill.astro";
 import Guide from "@/components/guide/Guide.astro";
+import PostGuideRail from "@/components/PostGuideRail.astro";
+import { hubBySlug } from "@/data/topic-hubs";
 import { nextReading } from "@/data/journey";
 import { withBase, absolute } from "@/config/site";
-import { categoryBySlug, categoryName } from "@/data/categories";
+import { categoryBySlug } from "@/data/categories";
 import { allPosts, postPath, formatDate, summaryOf, toolOf, seriesOf, nextInSeries, seriesTotalOf } from "@/lib/posts";
 import { thumbOf, thumbAltOf, thumbSize } from "@/lib/thumbs";
 import { cardThumb } from "@/lib/card-assets";
@@ -189,6 +191,25 @@ const byTag = all.filter(
 );
 const recent = all.filter((p) => p.id !== post.id && !sameCategory.some((s) => s.id === p.id));
 const related = [...sameCategory, ...byTag, ...recent].slice(0, 3);
+
+/**
+ * v9.10.0 — 오른쪽 기둥에 올리는 세 가지.
+ * 주제 허브 링크는 categories.ts의 분야 slug로 만들고, 문구의 숫자는 허브 데이터에서 센다.
+ * (허브 데이터가 없는 분야가 생기면 hubBySlug가 undefined라 아래에서 기본 문구로 떨어진다.)
+ */
+const topicHub = hubBySlug(post.data.category);
+const hubGuide = {
+  name: category.name,
+  href: `/topics/${category.slug}`,
+  note: topicHub
+    ? `공식 기관 ${topicHub.links.length}곳과 계산기 ${topicHub.tools.length}종을 한 화면에 모았습니다.`
+    : `${category.name}에서 확인할 기관과 계산기를 한 화면에 모았습니다.`,
+};
+const relatedItems = related.map((p) => ({
+  title: p.data.title,
+  href: postPath(p),
+  meta: `${formatDate(p.data.publishedAt)}, ${p.data.readingMinutes}분`,
+}));
 
 /**
  * v6.1 읽기 여정 — 같은 트랙의 다음 글, 트랙이 끝나면 이 글의 도구.
@@ -464,33 +485,6 @@ const jsonLd = graph([
             <Content />
           </div>
 
-          {/* 말미 ①-1 관련 글 (최대 3) */}
-          {
-            related.length > 0 && (
-              <section class="mt-14 max-w-[66ch] border-t border-line pt-6" aria-labelledby="related-heading" data-post-related>
-                <h2 id="related-heading" class="text-[11px] font-bold tracking-[0.16em] text-ink-faint">
-                  함께 읽는 기록
-                </h2>
-                <ul class="mt-3 divide-y divide-line-soft">
-                  {related.map((p) => (
-                    <li>
-                      <a href={withBase(postPath(p))} class="group flex items-start justify-between gap-4 py-3">
-                        <span class="min-w-0">
-                          <span class="block text-[14.5px] font-semibold leading-snug text-ink group-hover:text-brand-deep">
-                            {p.data.title}
-                          </span>
-                          <span class="mono mt-1 block text-[11.5px] text-ink-faint">
-                            {categoryName(p.data.category)} · {formatDate(p.data.publishedAt)} · {p.data.readingMinutes}분
-                          </span>
-                        </span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            )
-          }
-
           {/* 말미 ①-2 도구 연결 — 관련 글과 자리를 나눈 별도 카드 (이 글에서 도구로 가는 한 곳) */}
           <section class="mt-12 max-w-[66ch]" aria-labelledby="tool-heading" data-post-tool>
             <div class="card border border-line bg-paper-deep/35 p-5">
@@ -646,7 +640,17 @@ const jsonLd = graph([
 
           <HomePill position="bottom" />
 
-          {/* 말미 ③ 390px — 데스크톱 사이드바의 '기준과 출처 · 브랜드 카드'를 본문 끝으로 흡수 (접이식 아님) */}
+          {/* 말미 ③ 390px — 오른쪽 기둥의 도구·허브·관련 글을 화면 폭이 좁을 때 여기서 한 번 그린다 */}
+          <section class="mt-12 border-t border-line pt-7 lg:hidden" aria-label="이 글의 도구와 이어 읽을 글" data-post-sidebar-mobile-rail>
+            <PostGuideRail
+              tool={{ name: tool.name, what: tool.what, cta: tool.cta, href: withBase(tool.href) }}
+              hub={{ name: hubGuide.name, href: withBase(hubGuide.href), note: hubGuide.note }}
+              related={relatedItems.map((r) => ({ ...r, href: withBase(r.href) }))}
+              size="wide"
+            />
+          </section>
+
+          {/* 말미 ④ 390px — 데스크톱 사이드바의 '기준과 출처 · 브랜드 카드'를 본문 끝으로 흡수 (접이식 아님) */}
           <section class="mt-14 border-t border-line pt-7 lg:hidden" aria-labelledby="mobile-basis-heading" data-post-sidebar-mobile>
             <h2 id="mobile-basis-heading" class="text-[11px] font-bold tracking-[0.16em] text-ink-faint">기준과 출처</h2>
             <p class="mt-2 text-[12.5px] leading-relaxed text-ink-muted">
@@ -685,7 +689,13 @@ const jsonLd = graph([
         </div>
 
         <aside class="hidden space-y-8 lg:block lg:border-l lg:border-line lg:pl-8" data-post-sidebar>
-          <div>
+          <PostGuideRail
+            tool={{ name: tool.name, what: tool.what, cta: tool.cta, href: withBase(tool.href) }}
+            hub={{ name: hubGuide.name, href: withBase(hubGuide.href), note: hubGuide.note }}
+            related={relatedItems.map((r) => ({ ...r, href: withBase(r.href) }))}
+          />
+
+          <div class="border-t border-line pt-4">
             <h2 class="text-[12px] font-semibold tracking-[0.01em] text-ink-faint">기준과 출처</h2>
             <p class="mt-2 text-[12.5px] leading-relaxed text-ink-muted">
               이 글은 <time datetime={basisIso} class="mono">{basisDots}</time> 기준으로 확인했습니다. 제도와

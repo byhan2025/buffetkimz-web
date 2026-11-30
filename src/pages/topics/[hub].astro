@@ -1,12 +1,393 @@
 ---
-import Redirect from "@/components/Redirect.astro";
-import { categories } from "@/data/categories";
+/**
+ * 주제별 허브 — `/topics/[hub]/` (v9.10.0, 2026-11-30).
+ *
+ * 이 화면이 하는 일
+ *  · 한 분야에서 처음 확인할 세 가지, 공식 기관 링크, 바로 쓸 계산기, 이 주제의 기록,
+ *    카드뉴스와 데일리 브리프를 한 장에 모은다. 글 목록(/posts/[category])은 여기서 이어진다.
+ *
+ * v9.9.2까지 이 주소는 /posts/[category] 로 보내는 이동 페이지였다. 이제 내용이 있는 화면이므로
+ * 색인 대상이고(사이트맵 포함), 이동 페이지는 /topics/[hub]/[slug] 만 남는다.
+ *
+ * 값을 손으로 적지 않는다 — 분야 이름·설명은 categories.ts, 도구는 apps.ts, 칼럼·카드는 글·자료 데이터에서 온다.
+ */
+import Base from "@/layouts/Base.astro";
+import HomePill from "@/components/HomePill.astro";
+import AdSlot from "@/components/AdSlot.astro";
+import { withBase, site } from "@/config/site";
+import { categories, categoryBySlug } from "@/data/categories";
+import { boardEntries } from "@/data/board";
+import { topicHubs, hubBySlug, resolveTools, validateTopicHubs, type TopicHub } from "@/data/topic-hubs";
+import { galleryById, slidesLabel } from "@/lib/gallery";
+import { cardThumb } from "@/lib/card-assets";
+import { allPosts, postPath, formatDate } from "@/lib/posts";
+import { thumbOf, thumbSize, topicThumbs, topicThumbAlts } from "@/lib/thumbs";
+import { breadcrumbList, graph, pageUrl, partOfWebsite } from "@/lib/schema";
 
 export async function getStaticPaths() {
-  return categories.map((c) => ({ params: { hub: c.slug }, props: { to: `/posts/${c.slug}` } }));
+  const list = await allPosts();
+  validateTopicHubs(list.map((p) => p.id));
+  return categories.map((c) => {
+    const hub = hubBySlug(c.slug);
+    if (!hub) throw new Error(`주제 허브 데이터가 없습니다: ${c.slug}`);
+    return { params: { hub: c.slug }, props: { hub } };
+  });
 }
 
-const { to } = Astro.props;
+const { hub } = Astro.props as { hub: TopicHub };
+const category = categoryBySlug(hub.slug)!;
+
+/** 이 허브의 글 — 최신순(컬렉션이 이미 최신순이다) */
+const all = await allPosts();
+const posts = all.filter((p) => p.data.category === hub.slug);
+const byId = new Map(posts.map((p) => [p.id, p]));
+const picks = hub.posts.map((id) => byId.get(id)).filter((p) => p !== undefined);
+const rest = posts.filter((p) => !hub.posts.includes(p.id)).slice(0, 3);
+
+const tools = resolveTools(hub);
+const cards = hub.gallery
+  .map((id) => galleryById(id))
+  .filter((c) => c !== undefined)
+  .map((c) => ({ set: c, cover: c.slides[0], count: c.slides.length }));
+const boardNotes = boardEntries.filter((e) => (hub.board as string[]).includes(e.category));
+const latestBoard = boardNotes[0];
+const thumb = topicThumbs[hub.slug] ?? "/thumbs/topic-philosophy.webp";
+const thumbAlt = topicThumbAlts[hub.slug] ?? `${category.name} 기록 대표 이미지`;
+const thumbDim = thumbSize(thumb);
+const others = categories.filter((c) => c.slug !== hub.slug);
+const hostOf = (url: string) => {
+  try {
+    return new URL(url).host.replace(/^www\./, "");
+  } catch {
+    return url;
+  }
+};
+
+const jsonLd = graph([
+  {
+    "@type": "CollectionPage",
+    "@id": `${pageUrl(`/topics/${hub.slug}`)}#webpage`,
+    name: `${category.name} 허브`,
+    description: `${category.lead} 공식 기관 링크, 계산기 ${tools.length}종, 기록 ${posts.length}편을 한 화면에 모았습니다.`,
+    url: pageUrl(`/topics/${hub.slug}`),
+    inLanguage: "ko-KR",
+    isPartOf: partOfWebsite,
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: posts.slice(0, 20).map((p, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: p.data.title,
+        url: pageUrl(postPath(p)),
+      })),
+    },
+  },
+  breadcrumbList([
+    { name: "홈", path: "/" },
+    { name: "주제 허브", path: "/topics" },
+    { name: category.name, path: `/topics/${hub.slug}` },
+  ]),
+]);
 ---
 
-<Redirect to={to} title="자산리포트로 이동" />
+<Base
+  title={`${category.name} 허브 — 먼저 볼 세 가지와 공식 기관, 계산기`}
+  description={`${category.name}: ${category.lead} 공식 기관 링크 ${hub.links.length}곳, 계산기 ${tools.length}종, 기록 ${posts.length}편을 한 화면에 모았습니다.`}
+  path={`/topics/${hub.slug}`}
+  jsonLd={jsonLd}
+>
+  <section class="scene-sky border-b border-line/70">
+    <div class="wrap py-9 md:py-12">
+      <HomePill />
+      <nav class="flex flex-wrap items-center gap-2 text-[12px] text-ink-faint" aria-label="위치">
+        <a href={withBase("/")} class="inline-flex min-h-[44px] items-center hover:text-ink md:min-h-[24px]">홈</a>
+        <span aria-hidden="true">/</span>
+        <a href={withBase("/topics")} class="inline-flex min-h-[44px] items-center hover:text-ink md:min-h-[24px]">주제 허브</a>
+        <span aria-hidden="true">/</span>
+        <span class="text-ink-muted">{category.name}</span>
+      </nav>
+
+      <div class="mt-5 grid gap-6 md:grid-cols-[minmax(0,1fr)_300px] md:items-end md:gap-10">
+        <div>
+          <div class="flex flex-wrap items-baseline gap-3">
+            <h1 class="h-display text-ink">{category.name}</h1>
+          </div>
+          <p class="lede mt-3 max-w-[56ch]">{category.lead}</p>
+          <ul class="mt-5 flex flex-wrap gap-2">
+            <li class="chip">기록 {posts.length}편</li>
+            <li class="chip">계산기 {tools.length}종</li>
+            <li class="chip">공식 기관 {hub.links.length}곳</li>
+          </ul>
+          <p class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px]">
+            <a href={withBase(`/posts/${hub.slug}`)} class="link font-semibold text-brand-deep">
+              {category.name} 기록 전체 보기
+            </a>
+            {tools[0] && (
+              <a href={withBase(tools[0].href)} class="link text-ink-muted">
+                {tools[0].name}
+              </a>
+            )}
+          </p>
+        </div>
+        <div class="post-thumb max-w-[360px] md:max-w-none">
+          <img
+            src={withBase(thumb)}
+            alt={`${thumbAlt} — ${category.name} 허브`}
+            width={thumbDim.width}
+            height={thumbDim.height}
+            fetchpriority="high"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* ── 핵심 3가지 ─────────────────────────────────────────────── */}
+  <section class="scene-white border-b border-line" aria-labelledby="hub-facts-title">
+    <div class="wrap py-10 md:py-14">
+      <h2 id="hub-facts-title" class="h-section text-ink">먼저 알아둘 세 가지</h2>
+      <p class="mt-2 max-w-[58ch] text-[14.5px] leading-[1.75] text-ink-muted">
+        {category.name}에서 결정을 내리기 전에 확인할 순서입니다.
+      </p>
+      <ul class="mt-3 max-w-[62ch] space-y-1 text-[13.5px] leading-[1.7] text-ink-soft" data-hub-questions>
+        {hub.questions.map((q) => (
+          <li>Q. {q}</li>
+        ))}
+      </ul>
+
+      <ol class="mt-7 grid gap-4 md:grid-cols-3" data-hub-facts>
+        {hub.facts.map((fact) => (
+          <li class="flex flex-col rounded-2xl border border-line bg-surface p-5" data-hub-fact>
+            <p class="text-[15.5px] font-bold leading-[1.5] tracking-[-0.022em] text-ink">{fact.title}</p>
+            <p class="mt-2.5 text-[13.5px] leading-[1.75] text-ink-muted">{fact.body}</p>
+            {fact.source && (
+              <p class="mt-auto pt-4 text-[12px] leading-[1.6] text-ink-faint">
+                확인{" "}
+                <a href={fact.source.url} target="_blank" rel="noopener noreferrer" class="link text-ink-soft">
+                  {fact.source.label}
+                  <span class="sr-only"> (새 창)</span>
+                </a>
+              </p>
+            )}
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  {/* ── 공식 자료·기관 ─────────────────────────────────────────── */}
+  <section class="scene-cream border-b border-line" aria-labelledby="hub-links-title">
+    <div class="wrap py-10 md:py-12">
+      <div class="grid gap-6 lg:grid-cols-[300px_minmax(0,1fr)] lg:gap-12">
+        <div>
+          <h2 id="hub-links-title" class="h-section text-ink">{hub.linksLabel}</h2>
+          <p class="mt-2 text-[13px] leading-[1.7] text-ink-muted">
+            링크는 모두 새 창에서 열립니다. 화면에 적힌 숫자는 이 기관의 공표 자료와 견줘 읽으세요.
+          </p>
+        </div>
+        <ul class="divide-y divide-line border-y border-line" data-hub-links>
+          {hub.links.map((link) => (
+            <li>
+              <a
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group flex min-h-[56px] flex-wrap items-baseline gap-x-3 gap-y-1 py-3.5"
+              >
+                <span class="text-[15px] font-semibold text-ink group-hover:text-brand-deep">{link.org}</span>
+                <span class="mono text-[11.5px] text-ink-faint">{hostOf(link.url)}</span>
+                <span class="w-full text-[13px] leading-[1.65] text-ink-muted sm:w-auto">{link.what}</span>
+                <span class="sr-only"> (새 창에서 열립니다)</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  {/* ── 계산기·도구 ────────────────────────────────────────────── */}
+  <section class="scene-white border-b border-line" aria-labelledby="hub-tools-title">
+    <div class="wrap py-10 md:py-14">
+      <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+        <h2 id="hub-tools-title" class="h-section text-ink">바로 쓰는 계산기</h2>
+        <a href={withBase("/apps")} class="inline-flex min-h-[44px] items-center text-[13px] font-semibold text-brand-deep link">
+          앱스토어 전체 보기
+        </a>
+      </div>
+
+      <ul class="mt-6 grid gap-4 sm:grid-cols-2" data-hub-tools>
+        {tools.map((tool) => (
+          <li class="card flex flex-col p-5">
+            <p class="text-[16px] font-bold leading-[1.45] tracking-[-0.026em] text-ink">{tool.name}</p>
+            {tool.what && <p class="mt-2 text-[13px] leading-[1.7] text-ink-muted">{tool.what}</p>}
+            <a
+              href={withBase(tool.href)}
+              class="btn btn-line mt-4 inline-flex min-h-[44px] items-center self-start px-4 text-[13.5px]"
+            >
+              {tool.cta}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-4 text-[12px] leading-[1.7] text-ink-faint">
+        계산은 방문자 브라우저 안에서만 하고, 입력한 값은 서버로 보내지 않습니다.
+      </p>
+    </div>
+  </section>
+
+  {/* ── 이 주제의 기록 ─────────────────────────────────────────── */}
+  <section class="scene-cream border-b border-line" aria-labelledby="hub-posts-title">
+    <div class="wrap py-10 md:py-14">
+      <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+        <div>
+          <h2 id="hub-posts-title" class="h-section text-ink">이 주제의 기록</h2>
+          <p class="mt-2 text-[13.5px] leading-[1.7] text-ink-muted">
+            기준일과 1차 출처를 붙여 남긴 글 {posts.length}편 중, 먼저 읽을 셋입니다.
+          </p>
+        </div>
+        <a
+          href={withBase(`/posts/${hub.slug}`)}
+          class="inline-flex min-h-[44px] items-center text-[13px] font-semibold text-brand-deep link"
+        >
+          {category.name} 기록 {posts.length}편 모두 보기
+        </a>
+      </div>
+
+      <ul class="mt-6 divide-y divide-line border-y border-line" data-hub-picks>
+        {picks.map((post) => (
+          <li>
+            <a href={withBase(postPath(post))} class="group flex items-start gap-4 py-4">
+              <img
+                src={withBase(thumbOf(post))}
+                alt=""
+                width="96"
+                height="60"
+                loading="lazy"
+                decoding="async"
+                class="mt-0.5 h-[60px] w-[96px] shrink-0 rounded-lg border border-line object-cover"
+              />
+              <span class="min-w-0">
+                <span class="block text-[15.5px] font-semibold leading-[1.45] text-ink group-hover:text-brand-deep">
+                  {post.data.title}
+                </span>
+                <span class="mt-1 block text-[13px] leading-[1.65] text-ink-muted">
+                  {post.data.description}
+                </span>
+                <span class="mono mt-1.5 block text-[11.5px] text-ink-faint">
+                  {formatDate(post.data.publishedAt)} · {post.data.readingMinutes}분
+                </span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      {rest.length > 0 && (
+        <>
+          <h3 class="mt-9 text-[13px] font-semibold tracking-[0.01em] text-ink-faint">최근에 남긴 기록</h3>
+          <ul class="mt-2 divide-y divide-line-soft">
+            {rest.map((post) => (
+              <li>
+                <a href={withBase(postPath(post))} class="group flex flex-wrap items-baseline gap-x-3 gap-y-1 py-3">
+                  <span class="text-[14px] font-semibold leading-snug text-ink group-hover:text-brand-deep">
+                    {post.data.title}
+                  </span>
+                  <span class="mono ml-auto text-[11.5px] text-ink-faint">{formatDate(post.data.publishedAt)}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </div>
+  </section>
+
+  {/* ── 카드뉴스·데일리 브리프 ─────────────────────────────────── */}
+  <section class="scene-white border-b border-line" aria-labelledby="hub-cards-title">
+    <div class="wrap py-10 md:py-14">
+      <h2 id="hub-cards-title" class="h-section text-ink">카드뉴스와 데일리 브리프</h2>
+
+      {cards.length > 0 && (
+        <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-hub-cards>
+          {cards.map(({ set, cover, count }) => (
+            <li class="card overflow-hidden">
+              <a href={withBase(`/gallery/${set.id}/`)} class="group block p-4">
+                {cover && (
+                  <img
+                    src={withBase(cardThumb(cover.src))}
+                    alt={cover.alt}
+                    width="240"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                    class="aspect-[4/5] w-full rounded-lg border border-line object-cover"
+                  />
+                )}
+                <span class="mt-3 block text-[14.5px] font-semibold leading-snug text-ink group-hover:text-brand-deep">
+                  {set.title}
+                </span>
+                <span class="mt-1 block text-[12.5px] leading-[1.65] text-ink-muted">{set.tagline}</span>
+                <span class="mono mt-1.5 block text-[11.5px] text-ink-faint">
+                  {slidesLabel(count)} · {formatDate(new Date(`${set.createdAt}T00:00:00+09:00`))}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      <div class="mt-6 rounded-2xl border border-line bg-paper-deep/55 p-5" data-hub-board>
+        <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+          <p class="text-[15px] font-bold text-ink">데일리 브리프에 이 주제 메모 {boardNotes.length}건</p>
+          <a
+            href={withBase("/board")}
+            class="inline-flex min-h-[44px] items-center text-[13px] font-semibold text-brand-deep link"
+          >
+            데일리 브리프 열어 보기
+          </a>
+        </div>
+        <p class="mt-1.5 text-[13px] leading-[1.7] text-ink-muted">
+          하루 세 번 확인한 자료 중 글로 키우기 전의 메모입니다. 이 주제와 맞닿는 분류는{" "}
+          {hub.board.join(", ")}
+          입니다.
+        </p>
+        {latestBoard && (
+          <p class="mt-2 text-[12.5px] leading-[1.65] text-ink-faint">
+            가장 최근 메모는 {latestBoard.date}자료입니다.
+          </p>
+        )}
+      </div>
+
+      <div class="mt-8">
+        <AdSlot id={`topics-${hub.slug}-bottom`} size="leaderboard" region="article-bottom" />
+      </div>
+
+      <div class="mt-8">
+        <h3 class="text-[13px] font-semibold tracking-[0.01em] text-ink-faint">다른 주제</h3>
+        <ul class="mt-2 flex flex-wrap gap-2">
+          {others.map((c) => (
+            <li>
+              <a
+                href={withBase(`/topics/${c.slug}`)}
+                class="inline-flex min-h-[44px] items-center rounded-full border border-line bg-surface px-3.5 text-[13px] text-ink-soft hover:border-brand/40 hover:text-ink"
+              >
+                {c.name}
+              </a>
+            </li>
+          ))}
+          <li>
+            <a
+              href={withBase("/topics")}
+              class="inline-flex min-h-[44px] items-center rounded-full border border-brand/30 bg-brand-soft px-3.5 text-[13px] font-semibold text-brand-deep"
+            >
+              주제 허브 전체
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <HomePill position="bottom" />
+    </div>
+  </section>
+</Base>

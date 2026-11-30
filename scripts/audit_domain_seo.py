@@ -47,9 +47,10 @@ REQUIRED_TYPES = {
     "/letters/": {"CollectionPage"},
 }
 # noindex 여야 하는 경로 접두(색인되면 안 되는 화면)
-MUST_NOINDEX = ("/search", "/404", "/topics/", "/tools/")
+# 2026-11-30 — /topics 허브는 색인 대상으로 바뀌었다(이동 페이지 /topics/{hub}/{slug} 는 페이지가 직접 noindex).
+MUST_NOINDEX = ("/search", "/404", "/tools/")
 # 사이트맵에 들어가면 안 되는 경로 접두
-SITEMAP_FORBIDDEN = ("/search", "/404", "/topics/", "/tools/")
+SITEMAP_FORBIDDEN = ("/search", "/404", "/tools/")
 # 광고 자리 최소 개수(본문 하단·목록·도구 하단)
 MIN_AD_SLOTS = 3
 # OG 기본 이미지 규격
@@ -527,7 +528,7 @@ def main() -> int:
     must_noindex_missing = []
     for pre in MUST_NOINDEX:
         hit = [p for p in noindex_pages if p.replace(site + prefix, "").startswith(pre)]
-        if not hit and pre != "/404" and pre != "/topics/":
+        if not hit and pre != "/404":
             must_noindex_missing.append(pre)
     rep.check("index.noindex_pages_present", not must_noindex_missing, {"missing": must_noindex_missing})
 

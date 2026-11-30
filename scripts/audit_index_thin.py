@@ -10,7 +10,7 @@
 
 무엇을 보나
   · <meta name="robots"> 가 index 인 페이지의 <main> 본문 글자수(공백 제외)
-  · noindex 여야 하는 경로(/search · /404 · /topics · /tools · */run)가 실제로 noindex 인지
+  · noindex 여야 하는 경로(/search · /404 · /tools · */run)가 실제로 noindex 인지
   · 사이트맵에 noindex 페이지가 섞였는지
 
 사용
@@ -37,7 +37,9 @@ DEFAULT_OUT = pathlib.Path("/workspace/reports/buffetkimz-web/thin-content-audit
 TAG = re.compile(r"<[^>]+>")
 WS = re.compile(r"\s+")
 # 색인이 금지된 화면 — robots.txt가 아니라 각 페이지의 meta robots가 책임진다
-MUST_NOINDEX = ("/search", "/404", "/topics/", "/tools/")
+# 2026-11-30 — /topics 허브(8개)는 내용이 있는 안내면이 되어 색인 대상이 됐다.
+#   이동 페이지만 남은 /topics/{hub}/{slug} 는 각 페이지가 스스로 noindex 로 나간다.
+MUST_NOINDEX = ("/search", "/404", "/tools/")
 
 
 def text_len(html: str) -> int:

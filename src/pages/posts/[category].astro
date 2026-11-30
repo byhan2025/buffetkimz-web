@@ -123,6 +123,18 @@ const jsonLd = graph([
           <ul class="mt-5 flex flex-wrap gap-2">
             {category.covers.map((c) => <li class="chip">{c}</li>)}
           </ul>
+
+          {/* v9.10.0 — 목록 위에서 이 분야의 허브(핵심 3가지·공식 기관·계산기)로 갈 수 있게 한다 */}
+          <p class="mt-4 text-[13px] leading-[1.7]">
+            <a
+              href={withBase(`/topics/${category.slug}`)}
+              class="link font-semibold text-brand-deep"
+              data-category-hub-link={category.slug}
+            >
+              {category.name} 허브 가이드
+            </a>
+            <span class="text-ink-muted"> — 먼저 알아둘 세 가지와 공식 기관, 계산기를 한 화면에서 봅니다.</span>
+          </p>
         </div>
 
         <!-- 분야 대표이미지 — 7대 주제별 그림(글에 썸네일이 없을 때 쓰는 같은 그림) -->
@@ -253,6 +265,18 @@ const jsonLd = graph([
           <a href={withBase("/search")} class="mt-6 inline-flex min-h-[44px] items-center text-[13px] font-semibold text-brand-deep link">
             이 분야의 글 검색하기
           </a>
+          <ul class="mt-4 space-y-1 border-t border-line-soft pt-3 text-[13px]">
+            <li>
+              <a href={withBase(`/topics/${category.slug}`)} class="inline-flex min-h-[44px] items-center text-ink-soft link">
+                {category.name} 허브 가이드
+              </a>
+            </li>
+            <li>
+              <a href={withBase("/topics")} class="inline-flex min-h-[44px] items-center text-ink-soft link">
+                주제 허브 전체 보기
+              </a>
+            </li>
+          </ul>
         </aside>
       </div>
     </div>
