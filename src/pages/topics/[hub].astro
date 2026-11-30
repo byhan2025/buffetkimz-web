@@ -246,7 +246,9 @@ const jsonLd = graph([
         <div>
           <h2 id="hub-posts-title" class="h-section text-ink">이 주제의 기록</h2>
           <p class="mt-2 text-[13.5px] leading-[1.7] text-ink-muted">
-            기준일과 1차 출처를 붙여 남긴 글 {posts.length}편 중, 먼저 읽을 셋입니다.
+            {posts.length > 3
+              ? `기준일과 1차 출처를 붙여 남긴 글 ${posts.length}편 중, 먼저 읽을 ${picks.length}편입니다.`
+              : `기준일과 1차 출처를 붙여 남긴 글 ${posts.length}편입니다.`}
           </p>
         </div>
         <a
