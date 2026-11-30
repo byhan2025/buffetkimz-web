@@ -64,7 +64,11 @@ deploy_from_mirror() {  # mirror의 gh-pages를 최신으로 맞추고 dist로 �
   cd - >/dev/null
   sync_tree "$MIRROR"
   cd "$MIRROR"
-  if git status --porcelain | grep -q .; then
+  # set -o pipefail 아래에서 `git status --porcelain | grep -q .` 는 grep이 첫 줄을 읽고 먼저 끝나면
+  # git status가 SIGPIPE(141)로 죽어 파이프라인 종료값이 141이 되고, 변경이 있어도 'else'로 간다.
+  # 2026-12-01 06:20 통합 배포에서 실제로 이렇게 'gh-pages 변경 없음 — 푸시 생략'이 찍혀 푸시가
+  # 건너뛰어졌다(델타가 클수록 잘 난다). 문자열 비교로 바꿔 파이프를 없앤다.
+  if [ -n "$(git status --porcelain)" ]; then
     git add -A
     git -c user.name="byhan2025" -c user.email="byhan2025@users.noreply.github.com" \
         commit -q -m "deploy: $(date -u +%Y-%m-%dT%H:%MZ) ($BASE_PATH)"
