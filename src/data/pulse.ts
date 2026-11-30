@@ -49,7 +49,7 @@ export const pulseGroups: PulseGroup[] = [
         title: "해외주식은 결제일이 귀속연도를 정합니다",
         line: "미국 주식은 T+1, 국내·홍콩·일본은 T+2입니다. 12월 31일 체결한 매도는 어느 시장이든 다음 해 소득입니다.",
         meta: "소득세법 제94조·제102조 · 기준 11. 22.",
-        href: "/posts/invest-overseas-stock-tax",
+        href: "/posts/overseas-stock-capital-gains-tax-2026",
         cta: "양도세 읽기",
       },
       {

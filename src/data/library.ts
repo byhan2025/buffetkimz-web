@@ -98,7 +98,7 @@ export const librarySeries: LibrarySeries[] = [
     no: "01",
     title: "연금·노후 설계",
     line: "넣을 때와 받을 때를 따로 계산합니다.",
-    postIds: ["pension-tax-order", "retire-fixed-cost"],
+    postIds: ["pension-master-01-four-accounts", "retire-fixed-cost"],
   },
   {
     id: "invest-tax",
@@ -171,8 +171,8 @@ export const allLibrarySeries: LibrarySeries[] = [...librarySeries, pensionMaste
  */
 export const firstReads: { id: string; reason: string }[] = [
   {
-    id: "pension-tax-order",
-    reason: "12월 31일 전에 확인할 순서 — 연금 글이 많아도 이 한 편이면 시작점이 잡힙니다.",
+    id: "pension-master-03-yearend-900",
+    reason: "12월 31일 전에 확인할 600·900·300 세 숫자 — 연금 글이 많아도 이 한 편이면 시작점이 잡힙니다.",
   },
   {
     id: "retire-fixed-cost",

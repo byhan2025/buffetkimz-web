@@ -30,7 +30,7 @@ export const DEPTH_LEVEL: Record<Depth, 1 | 2 | 3> = {
  */
 const POST_DEPTH_OVERRIDE: Record<string, Depth> = {
   "invest-bond-duration": "심화",
-  "invest-overseas-stock-tax": "실무",
+  "overseas-stock-capital-gains-tax-2026": "실무",
   "isa-pension-300": "실무",
   "finance-rate-gap": "실무",
   "pension-early-withdrawal-165": "실무",

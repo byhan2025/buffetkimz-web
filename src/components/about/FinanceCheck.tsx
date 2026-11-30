@@ -75,7 +75,7 @@ const RECS: Record<Interest, Rec> = {
       { name: "연금저축·IRP 세액공제 계산기", href: "/apps/pension-tax/run", note: "올해 남은 한도와 12월 전 채울 금액" },
       { name: "연금 인출·세금 시뮬레이터", href: "/apps/pension-draw/run", note: "받을 때의 세금까지 이어서" },
     ],
-    post: { title: "연금저축 900만원보다 먼저 계산해야 할 것", href: "/posts/pension-tax-order" },
+    post: { title: "연말 연금저축 600·IRP 900, 채우기 전에 볼 것", href: "/posts/pension-master-03-yearend-900" },
   },
   risk: {
     consult: [

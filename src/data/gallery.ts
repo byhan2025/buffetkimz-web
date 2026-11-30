@@ -1179,7 +1179,7 @@ export const galleryItems: GalleryItem[] = [
     basis:
       "소득세법 제59조의3·제21조, 국세청 연말정산·연금계좌 세액공제 안내 · 기준 2026. 11. 22. · 총급여 5,500만 원 이하 16.5%(지방소득세 포함) 가정",
     related: [
-      { label: "연금저축 900만원보다 먼저 계산해야 할 것", href: "/posts/pension-tax-order" },
+      { label: "연말 연금저축 600·IRP 900, 채우기 전에 볼 것", href: "/posts/pension-master-03-yearend-900" },
       { label: "연금저축·IRP 세액공제 계산기", href: "/apps/pension-tax/run" },
     ],
   },

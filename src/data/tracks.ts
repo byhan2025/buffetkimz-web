@@ -107,7 +107,7 @@ export const TRACKS: Track[] = [
         no: 1,
         name: "내 칸 진단",
         question: "내 연금·절세 칸은 몇 개이고, 올해 얼마를 더 넣을 수 있나",
-        posts: ["pension-master-01-four-accounts", "pension-tax-order"],
+        posts: ["pension-master-01-four-accounts"],
         planned: [
           {
             slug: "pension-three-numbers-lookup",

@@ -299,7 +299,7 @@ export const HUB_CALCULATORS = [
 /** 이 지도와 이어지는 글 — slug는 실제 발행 글과 짝이어야 한다(빌드에서 확인). */
 export const HUB_POSTS = [
   "year-end-credit-card-deduction-2026",
-  "finance-pension-900-credit-check",
+  "pension-master-03-yearend-900",
   "gohyang-love-donation-200k-2026",
 ] as const;
 

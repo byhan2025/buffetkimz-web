@@ -29,7 +29,7 @@ export const AUDIENCES: Audience[] = [
     label: "사회초년생",
     summary: "첫 월급에서 계좌와 순서를 먼저 정합니다. 비상금, 연금계좌, 적립 규칙 순서로 확인합니다.",
     tools: ["pension", "compound-return", "silson"],
-    posts: ["finance-emergency-fund-3-6", "pension-tax-order", "invest-dca-rule"],
+    posts: ["finance-emergency-fund-3-6", "pension-master-01-four-accounts", "invest-dca-rule"],
   },
   {
     id: "worker",

@@ -34,7 +34,7 @@ const readingTracks: ReadingTrack[] = [
   {
     name: "연금·노후",
     steps: [
-      { id: "pension-tax-order", stage: "입문" },
+      { id: "pension-master-01-four-accounts", stage: "입문" },
       { id: "isa-pension-300", stage: "심화" },
       { id: "retire-fixed-cost", stage: "심화" },
     ],

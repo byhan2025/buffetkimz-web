@@ -141,7 +141,7 @@ export const BRANCHES: ConciergeBranch[] = [
         question: "올해 납입액으로 받을 세액공제와 12월 31일 전에 채울 금액",
         calc: "pension-tax",
         calcLine: "900만 원 한도와 남은 금액, 예상 공제액",
-        postId: "finance-pension-900-credit-check",
+        postId: "pension-master-03-yearend-900",
         kind: "situation",
       },
       {

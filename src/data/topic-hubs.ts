@@ -307,7 +307,7 @@ export const topicHubs: TopicHub[] = [
     ],
     posts: [
       "pension-master-01-four-accounts",
-      "pension-savings-600-irp-900-year-end-tax-credit",
+      "pension-master-03-yearend-900",
       "pension-master-05-draw-1500",
     ],
     gallery: ["pension-accounts", "pension-900-3d", "pension-1500-3d"],
