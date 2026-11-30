@@ -1,16 +1,21 @@
 [
   {
-    "slug": "year-end-credit-card-deduction-2026",
-    "out": "public/thumbs/year-end-credit-card-deduction-2026.webp",
-    "bytes": 44492,
+    "slug": "economy-stabilization-fund-mortgage-capacity",
+    "out": "public/thumbs/economy-stabilization-fund-mortgage-capacity.webp",
+    "bytes": 30848,
     "lines": [
       {
-        "text": "같은 2,000만 원",
+        "text": "증안펀드 20조",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "공제 75만 vs 150만",
+        "text": "주담대 100조를",
+        "size": 64,
+        "overflow": false
+      },
+      {
+        "text": "지우는 산수",
         "size": 64,
         "overflow": false
       }

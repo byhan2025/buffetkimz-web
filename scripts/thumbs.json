@@ -1107,6 +1107,25 @@
    "sub": "총급여 25% 문턱을 넘긴 결제수단이 공제율을 정합니다",
    "date": "2026.11.28",
    "alt": "어두운 책상 위에 펼친 카드 명세서와 계산기, 그 옆에 기준선을 그은 자와 접힌 영수증 — 총급여 25% 기준선을 넘긴 금액을 세는 자리"
+  },
+  {
+   "slug": "economy-stabilization-fund-mortgage-capacity",
+   "out": "public/thumbs/economy-stabilization-fund-mortgage-capacity.webp",
+   "art": "downloads/thumbs-raw/economy-stabilization-fund-mortgage-capacity.png",
+   "badge": [
+    "경제 · 금리",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "증안펀드 20조",
+    "주담대 100조를",
+    "지우는 산수"
+   ],
+   "accentLine": 1,
+   "sub": "위험가중치 100%와 20%, 다섯 배 차이",
+   "date": "2026.12.01",
+   "alt": "어두운 배경의 저울 위에 놓인 놋쇠 추와 두꺼운 대출 서류 묶음, 한쪽으로 기운 저울대"
   }
  ]
 }
