@@ -374,8 +374,8 @@ export const topicHubs: TopicHub[] = [
     ],
     tools: [
       { href: "/money-lens", name: "돈의 나이테", what: "내 자산을 화폐 가치로 다시 읽는 네 단계 진단입니다.", cta: "진단 열어 보기" },
-      { app: "money-ring" },
       { app: "text-counter" },
+      { app: "privacy-masker" },
     ],
     posts: ["philosophy-numbers-are-questions"],
     gallery: [],

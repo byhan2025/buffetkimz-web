@@ -309,7 +309,9 @@ const jsonLd = graph([
   {/* ── 카드뉴스·데일리 브리프 ─────────────────────────────────── */}
   <section class="scene-white border-b border-line" aria-labelledby="hub-cards-title">
     <div class="wrap py-10 md:py-14">
-      <h2 id="hub-cards-title" class="h-section text-ink">카드뉴스와 데일리 브리프</h2>
+      <h2 id="hub-cards-title" class="h-section text-ink">
+        {cards.length > 0 ? "카드뉴스와 데일리 브리프" : "데일리 브리프"}
+      </h2>
 
       {cards.length > 0 && (
         <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-hub-cards>
