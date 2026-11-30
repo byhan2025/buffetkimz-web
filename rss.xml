@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 30 Nov 2026 04:37:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:13:42 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>일과성 허혈발작(TIA): 잠깐 사라져도 응급 신호인 이유와 G45·I63 경계</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-tia-transient-ischemic-attack/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-tia-transient-ischemic-attack/</guid>
+      <category>보험</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>말이 꼬이거나 한쪽 힘이 빠졌다가 몇 분 만에 돌아오는 일과성 허혈발작(TIA)은 뇌혈관 협착이나 혈전 원인이 남아 있다는 경고입니다. CT가 정상이더라도 확산강조 MRI 확인이 필요한 이유와 G45·I63 약관 코드 차이를 정리했습니다.</description>
+    </item>
     <item>
       <title>금리인하요구권, 신용이 좋아졌다면 대출이자 다시 점검하세요</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/rate-reduction-right-loan-interest-check/</link>
@@ -242,14 +250,6 @@
       <category>보험</category>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <description>2026년 장기요양보험료는 세대당 월 1만8,362원, 20년이면 441만 원입니다. 부모님이 4등급으로 3년 재가급여를 쓰면 내 몫은 월 21만1,455원, 공단이 119만8,245원을 냅니다.</description>
-    </item>
-    <item>
-      <title>연금저축 600만 원 먼저, IRP 300만 원 다음 — 900만 원 배분의 조건</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/pension-savings-vs-irp-order/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/pension-savings-vs-irp-order/</guid>
-      <category>연금</category>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>직장인이 900만 원 세액공제를 채우는 순서는 연금저축 600만 원, IRP 300만 원입니다. 공제액은 148만 5,000원으로 같고, 갈리는 것은 IRP의 위험자산 70% 한도와 계좌 수수료, 인출 조건입니다.</description>
     </item>
   </channel>
 </rss>
