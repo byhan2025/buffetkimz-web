@@ -30,6 +30,17 @@
 - [AI](https://byhan2025.github.io/buffetkimz-web/posts/ai/): 써 보지 않은 사용 후기는 쓰지 않습니다. 실제 업무에 붙여 보고 남은 기록만 올립니다. (2편)
 - [철학·에세이](https://byhan2025.github.io/buffetkimz-web/posts/philosophy/): 계산이 끝난 뒤에 남는 질문들. 돈을 버는 일과 쓰는 일, 설명하는 일에 대한 짧은 글. (1편)
 
+## 주제 허브 — 분야별 공식 기관과 계산기
+
+- [금융 허브](https://byhan2025.github.io/buffetkimz-web/topics/finance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 4종, 기록 24편
+- [투자 허브](https://byhan2025.github.io/buffetkimz-web/topics/invest/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 4종, 기록 5편
+- [경제 허브](https://byhan2025.github.io/buffetkimz-web/topics/economy/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 6편
+- [보험 허브](https://byhan2025.github.io/buffetkimz-web/topics/insurance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 4종, 기록 11편
+- [노후준비 허브](https://byhan2025.github.io/buffetkimz-web/topics/retire/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 3편
+- [연금 허브](https://byhan2025.github.io/buffetkimz-web/topics/pension/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 4종, 기록 12편
+- [AI 허브](https://byhan2025.github.io/buffetkimz-web/topics/ai/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 2편
+- [철학·에세이 허브](https://byhan2025.github.io/buffetkimz-web/topics/philosophy/): 먼저 알아둘 3가지, 공식 기관 3곳, 계산기 3종, 기록 1편
+
 ## 자산리포트 — 글 (최신순)
 
 - [일과성 허혈발작(TIA): 잠깐 사라져도 응급 신호인 이유와 G45·I63 경계](https://byhan2025.github.io/buffetkimz-web/posts/insurance-tia-transient-ischemic-attack/): 보험 · 기준일 2026. 11. 30. · 말이 꼬이거나 한쪽 힘이 빠졌다가 몇 분 만에 돌아오는 일과성 허혈발작(TIA)은 뇌혈관 협착이나 혈전 원…
