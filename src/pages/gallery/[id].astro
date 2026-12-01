@@ -25,7 +25,7 @@ import HomePill from "@/components/HomePill.astro";
 import AdSlot from "@/components/AdSlot.astro";
 import { withBase, absolute } from "@/config/site";
 import { GALLERY_CATEGORIES, galleryItems, type GalleryItem } from "@/data/gallery";
-import { allPosts, postPath, formatDate, categoryLabel } from "@/lib/posts";
+import { allPosts, postPath, formatDate, categoryLabel, seriesTotalOf } from "@/lib/posts";
 import { cardThumb, existsInPublic } from "@/lib/card-assets";
 import { cardSetsOfPost } from "@/lib/gallery";
 import { stageOfCard } from "@/lib/tracks";
@@ -36,11 +36,15 @@ export async function getStaticPaths() {
   const posts = await allPosts();
   return galleryItems.map((item) => ({
     params: { id: item.id },
-    props: { item, post: posts.find((p) => p.id === item.post) },
+    props: { item, post: posts.find((p) => p.id === item.post), collection: posts },
   }));
 }
 
-const { item, post } = Astro.props as { item: GalleryItem; post: Awaited<ReturnType<typeof allPosts>>[number] | undefined };
+const { item, post, collection } = Astro.props as {
+  item: GalleryItem;
+  post: Awaited<ReturnType<typeof allPosts>>[number] | undefined;
+  collection: Awaited<ReturnType<typeof allPosts>>;
+};
 
 const catLabel = GALLERY_CATEGORIES.find((c) => c.id === item.category)?.label ?? item.category;
 const path = `/gallery/${item.id}`;
@@ -70,6 +74,25 @@ const relatedPostLink = relatedPost
 const relatedTool = item.related?.find((r) => r.href.startsWith("/apps/") || r.href.startsWith("/tools/") || r.href.startsWith("/calendar"));
 
 const siblingSets = post ? cardSetsOfPost(post.id).filter((s) => s.id !== item.id) : [];
+
+/**
+ * 한 장짜리 카드도 "빈 페이지"로 읽히지 않게 — 같은 가이드(시리즈)의 다른 편을 바로 잇는다.
+ * 카드는 본문을 줄인 것이므로, 근거 조문과 계산은 원문 글에 있다는 사실을 함께 적는다.
+ * 2026-12-02 얇은 색인 보강: 세트 1장 페이지의 본문이 600자에 못 미치던 두 곳을 이 블록이 메운다.
+ */
+const series = post?.data.series;
+const seriesTotal = post ? seriesTotalOf(collection, post) : 0;
+const seriesNeighbors = series
+  ? collection
+      .filter((p) => p.data.series?.name === series.name && p.id !== post!.id)
+      .sort((a, b) => {
+        const da = Math.abs((a.data.series?.no ?? 0) - series.no);
+        const db = Math.abs((b.data.series?.no ?? 0) - series.no);
+        if (da !== db) return da - db;
+        return (a.data.series?.no ?? 0) - (b.data.series?.no ?? 0);
+      })
+      .slice(0, 3)
+  : [];
 
 /**
  * v9.1.0 P2 — 카드 → 글 역링크 1줄 (양방향 순환의 남은 반쪽).
@@ -351,6 +374,34 @@ const description = `${item.tagline} ${item.summary}`.slice(0, 155);
                     ))}
                   </p>
                 )}
+              </section>
+            )
+          }
+
+          {/* 같은 시리즈의 다른 편 — 카드 1장 페이지의 이어 읽기 */}
+          {
+            series && seriesNeighbors.length > 0 && (
+              <section class="mt-8 border-t border-line pt-6" aria-labelledby="cnp-series">
+                <h2 id="cnp-series" class="text-[13px] font-bold text-ink">같은 가이드의 다른 편</h2>
+                <p class="mt-1.5 max-w-[58ch] text-[12.5px] leading-[1.75] text-ink-muted">
+                  이 카드는 {series.name} {seriesTotal}편 가운데 {series.no}편의 내용을 {countLabel}으로 줄인 것입니다.
+                  근거 조문과 계산 과정은 원문 글에 있습니다.
+                </p>
+                <ol class="mt-3 divide-y divide-line-soft border-t border-line-soft">
+                  {seriesNeighbors.map((p) => (
+                    <li>
+                      <a
+                        href={withBase(postPath(p))}
+                        class="flex min-h-[44px] items-center gap-3 py-2 text-[13.5px] text-ink-soft hover:text-ink"
+                      >
+                        <span class="mono shrink-0 whitespace-nowrap text-[12px] font-semibold text-brand">
+                          [{p.data.series?.no ?? 0}/{seriesTotal}]
+                        </span>
+                        <span class="min-w-0">{p.data.title}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ol>
               </section>
             )
           }

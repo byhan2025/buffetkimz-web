@@ -1,16 +1,16 @@
 [
   {
-    "slug": "pension-account-government-bond-20y-compound",
-    "out": "public/thumbs/pension-account-government-bond-20y-compound.webp",
-    "bytes": 36998,
+    "slug": "finance-personal-deduction-2026",
+    "out": "public/thumbs/finance-personal-deduction-2026.webp",
+    "bytes": 60206,
     "lines": [
       {
-        "text": "20년 4.945%",
+        "text": "부양가족 1명당",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "2.63배로 남는 조건",
+        "text": "150만 원의 조건",
         "size": 64,
         "overflow": false
       }

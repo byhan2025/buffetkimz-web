@@ -20,6 +20,7 @@ const latestYear = years[0]?.year;
 const posts = await allPosts();
 const postTitle = new Map(posts.map((p) => [p.id, p.data.title]));
 const postCategory = new Map(posts.map((p) => [p.id, categoryName(p.data.category)]));
+const postSummary = new Map(posts.map((p) => [p.id, p.data.summary]));
 
 const latest = letters[0];
 const jsonLd = graph([
@@ -126,6 +127,12 @@ const jsonLd = graph([
                     </a>
                   </h3>
 
+                  {letter.data.posts[0] && postSummary.get(letter.data.posts[0]) && (
+                    <p class="mt-2 line-clamp-3 text-[12.5px] leading-[1.65] text-ink-muted">
+                      {postSummary.get(letter.data.posts[0])}
+                    </p>
+                  )}
+
                   <ul class="mt-2.5 space-y-1.5">
                     {letter.data.posts.map((slug) => (
                       <li class="text-[13px] leading-[1.6] text-ink-muted">
@@ -154,12 +161,60 @@ const jsonLd = graph([
         ))
       }
 
-      <div class="mt-10 border-t border-line pt-5">
-        <p class="text-[12.5px] leading-[1.7] text-ink-muted">
-          소식지는 사이트에 올린 글 가운데 숫자와 조건을 확인한 것만 골라 다시 묶은 것입니다. 호에 실린
-          숫자와 조건의 출처는 각 호 하단과 원문 글에서 확인할 수 있습니다.
+      <section class="mt-10 border-t border-line pt-6" aria-labelledby="letter-basis">
+        <h2 id="letter-basis" class="text-[19px] font-bold tracking-[-0.03em] text-ink">소식지에 싣는 것</h2>
+        <p class="mt-2 max-w-[58ch] text-[13.5px] leading-[1.75] text-ink-muted">
+          새 글을 요약해 다시 쓰지 않습니다. 그날 확인한 글 가운데 숫자와 조건을 원문에서 대조한 것만 골라,
+          무엇을 골랐는지와 어디서 확인했는지를 한 장에 적습니다. 호는 채널·메시지에 그대로 붙일 수 있는
+          본문과, 원문 글로 돌아가는 사이트 링크로 나눠 두었습니다.
         </p>
-      </div>
+
+        <dl class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-xl border border-line bg-white p-4">
+            <dt class="text-[13px] font-bold text-ink">고른 기준</dt>
+            <dd class="mt-1 text-[12.5px] leading-[1.65] text-ink-muted">
+              숫자와 조건을 1차 자료에서 확인하지 못한 글은 싣지 않습니다.
+            </dd>
+          </div>
+          <div class="rounded-xl border border-line bg-white p-4">
+            <dt class="text-[13px] font-bold text-ink">붙이는 값</dt>
+            <dd class="mt-1 text-[12.5px] leading-[1.65] text-ink-muted">
+              모든 숫자에 기준일을 붙입니다. 기준일이 다르면 같은 숫자도 다른 값이 됩니다.
+            </dd>
+          </div>
+          <div class="rounded-xl border border-line bg-white p-4">
+            <dt class="text-[13px] font-bold text-ink">되돌아갈 곳</dt>
+            <dd class="mt-1 text-[12.5px] leading-[1.65] text-ink-muted">
+              호 하단의 출처 목록에서 금융위원회·국세청·법령 원문으로 바로 갑니다. 출처를 확인하지 못한
+              숫자는 호에 싣지 않습니다.
+            </dd>
+          </div>
+          <div class="rounded-xl border border-line bg-white p-4">
+            <dt class="text-[13px] font-bold text-ink">싣지 않는 것</dt>
+            <dd class="mt-1 text-[12.5px] leading-[1.65] text-ink-muted">
+              단기 시황 중계와 종목 매매 판단, 특정 보험사나 상품을 미는 문구는 넣지 않습니다.
+            </dd>
+          </div>
+        </dl>
+
+        <ul class="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-[12.5px]">
+          <li>
+            <a href={withBase("/posts")} class="inline-flex min-h-[44px] items-center font-semibold text-brand-deep link md:min-h-[24px]">
+              자산리포트 글 {posts.length}편 전체 보기
+            </a>
+          </li>
+          <li>
+            <a href={withBase("/topics")} class="inline-flex min-h-[44px] items-center font-semibold text-brand-deep link md:min-h-[24px]">
+              주제 허브
+            </a>
+          </li>
+          <li>
+            <a href={withBase("/principles")} class="inline-flex min-h-[44px] items-center font-semibold text-brand-deep link md:min-h-[24px]">
+              편집 원칙
+            </a>
+          </li>
+        </ul>
+      </section>
 
       <HomePill position="bottom" />
     </div>

@@ -167,6 +167,30 @@ def main() -> int:
         or " · ".join(f"{p.split('/')[-1]} {badge_count[p]}개" for p in P1_BADGE_PAGES),
     )
 
+    # ── M4 옛 주소 이동 페이지가 한국어 안내면인가 (2026-12-02 정책 정리) ──
+    # Astro 기본 틀은 `<title>Redirecting to: …</title>`인 영어 페이지를 만든다. 빌드 훅이
+    # 같은 주소·noindex·canonical을 유지한 채 한국어 안내면으로 다시 쓰므로, 남은 영어 틀은 0이어야 하고
+    # 이동 페이지는 모두 lang="ko"여야 한다.
+    redirect_pages = 0
+    english_redirects: list[str] = []
+    non_korean: list[str] = []
+    for html in DIST.rglob("*.html"):
+        text = html.read_text(encoding="utf-8", errors="ignore")
+        if 'http-equiv="refresh"' not in text:
+            continue
+        redirect_pages += 1
+        page = page_path(html)
+        if "Redirecting to:" in text:
+            english_redirects.append(page)
+        elif not re.search(r'<html[^>]*\blang="ko"', text, re.I):
+            non_korean.append(page)
+    check(
+        "M4 옛 주소 이동 페이지 한국어 (영어 틀 0)",
+        not english_redirects and not non_korean,
+        ", ".join((english_redirects + non_korean)[:5])
+        or f"이동 페이지 {redirect_pages}개 모두 한국어 안내면",
+    )
+
     # ── M3 허브 신선도 — 배포 직전 게이트 ─────────────────────────────────
     as_of = dt.datetime.fromisoformat(data["asOf"]).astimezone(KST)
     age_days = (dt.datetime.now(KST) - as_of).total_seconds() / 86400

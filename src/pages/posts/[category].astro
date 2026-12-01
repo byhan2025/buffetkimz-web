@@ -4,7 +4,7 @@ import PostCards from "@/components/PostCards.astro";
 import HomePill from "@/components/HomePill.astro";
 import AdSlot from "@/components/AdSlot.astro";
 import { withBase, site } from "@/config/site";
-import { categories } from "@/data/categories";
+import { categories, categoryName } from "@/data/categories";
 import { appBySlug } from "@/data/apps";
 import { allPosts, postsByCategory, postPath, formatDate, sourceOrgLine, toolOf, seriesTotalOf } from "@/lib/posts";
 import { thumbOf, thumbAltOf, topicThumbs } from "@/lib/thumbs";
@@ -57,6 +57,31 @@ const toCard = (p: (typeof posts)[number]) => {
 };
 
 const others = categories.filter((c) => c.slug !== category.slug);
+
+/**
+ * 글이 한두 편뿐인 분야(철학·에세이, AI)에서 "빈 칸"으로 읽히지 않게 하는 이어 읽기.
+ * 새 글을 지어내지 않고, 이미 발행한 글 중 같은 문제를 다룬 기록만 골라 건다.
+ * 문장은 그 분야의 실제 성격(숫자 뒤의 판단 / 도구를 붙여 본 기록)을 설명한다.
+ */
+const ALSO_READ: Record<string, { slugs: string[]; intro: string }> = {
+  philosophy: {
+    slugs: ["invest-dividend-total-return", "ai-work-order"],
+    intro:
+      "숫자가 답을 내도 그 답을 어떻게 받아들일지는 따로 정해야 합니다. 무엇을 세느냐에 따라 결론이 바뀌는 기록과, 일을 맡기기 전에 판단을 정해 두는 기록을 곁에 둡니다.",
+  },
+  ai: {
+    slugs: ["philosophy-numbers-are-questions", "invest-dca-rule"],
+    intro:
+      "도구가 대신하는 일과 사람이 남겨야 할 판단을 나눠 쓴 기록입니다. 결과를 어떻게 읽을지, 실수를 줄이는 규칙을 어떻게 둘지 다룬 글을 곁에 둡니다.",
+  },
+};
+const alsoReadCfg = posts.length <= 2 ? ALSO_READ[category.slug] : undefined;
+const alsoRead = (alsoReadCfg?.slugs ?? [])
+  .map((slug) => collection.find((p) => p.id === slug))
+  .filter((p): p is (typeof collection)[number] => Boolean(p));
+
+/** 다른 분야 글도 카드로 보여 주므로 카드의 분야 라벨은 글의 실제 분야에서 가져온다. */
+const toCardAny = (p: (typeof posts)[number]) => ({ ...toCard(p), categoryName: categoryName(p.data.category) });
 
 /**
  * v7.1 — 연금·퇴직 마스터 가이드 6편.
@@ -170,6 +195,17 @@ const jsonLd = graph([
                   <a href={withBase("/posts")} class="link font-semibold text-ink-soft">자산리포트 전체 목록</a>과
                   소식지에 함께 실립니다.
                 </p>
+              </section>
+            )
+          }
+          {
+            alsoRead.length > 0 && (
+              <section class="mb-8" data-category-also-read={category.slug} aria-labelledby="also-read">
+                <h2 id="also-read" class="text-[19px] font-bold tracking-[-0.03em] text-ink">이어 읽는 기록</h2>
+                <p class="mt-2 max-w-[58ch] text-[13px] leading-[1.75] text-ink-muted">{alsoReadCfg?.intro}</p>
+                <div class="mt-4">
+                  <PostCards items={alsoRead.map(toCardAny)} columns={2} total={alsoRead.length} />
+                </div>
               </section>
             )
           }

@@ -1162,6 +1162,42 @@
    "sub": "1억 원이 2억 6,256만 원, 세금은 계좌가 가른다",
    "date": "2026.12.02",
    "alt": "어두운 목재 책상 위에 놓인 은색 만년필과 접힌 채 저녁 빛을 받는 장기 채권 서류, 뒤편으로 흐릿한 창살 그림자"
+  },
+  {
+   "slug": "retire-housing-pension-2026",
+   "out": "public/thumbs/retire-housing-pension-2026.webp",
+   "art": "downloads/thumbs-raw/retire-housing-pension-2026.png",
+   "badge": [
+    "노후 · 주택연금",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "초기보증료 1.0%",
+    "4억 원이면 400만 원"
+   ],
+   "accentLine": 1,
+   "sub": "72세·4억 원 월 133만 8,000원, 5년 환급까지",
+   "date": "2026.12.02",
+   "alt": "어두운 서재 책상 위의 작은 도자기 집 모형과 봉인된 서류, 황동 스탠드 불빛 — 주택연금의 담보 주택과 보증 조건"
+  },
+  {
+   "slug": "finance-personal-deduction-2026",
+   "out": "public/thumbs/finance-personal-deduction-2026.webp",
+   "art": "downloads/thumbs-raw/finance-personal-deduction-2026.png",
+   "badge": [
+    "금융 · 연말정산",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "부양가족 1명당",
+    "150만 원의 조건"
+   ],
+   "accentLine": 1,
+   "sub": "소득 100만 원 기준과 추가공제 4가지",
+   "date": "2026.12.02",
+   "alt": "어두운 원목 책상 위에 펼친 가족관계 기록장과 돋보기, 끈으로 묶은 신고 서류 — 부양가족 공제 요건 확인"
   }
  ]
 }

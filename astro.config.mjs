@@ -154,6 +154,82 @@ function normalizeAmpInHref() {
   };
 }
 
+/**
+ * 옛 주소 이동 페이지를 한국어로 다시 쓴다 (2026-12-02 정책 정리).
+ *
+ * Astro의 `redirects`는 정적 빌드에서 영어 기본 틀(`Redirecting to: …`)을 만든다. 기능은 맞지만
+ * 독자가 북마크·옛 링크로 들어왔을 때 100ms 동안 영어 문장이 번쩍이고, 사이트의 한국어 문구와
+ * 톤이 어긋난다. 이동 규칙(무엇을 어디로 보내는지)은 위 `redirects` 한 곳에 그대로 두고,
+ * 빌드가 끝난 뒤 **그 틀이 만든 HTML만** 찾아 같은 주소·같은 noindex·같은 canonical을 가진
+ * 한국어 안내면으로 바꾼다. 새 리다이렉트를 추가해도 이 손질은 자동으로 따라간다.
+ *
+ * 판별은 Astro 기본 틀의 첫 줄(`<!doctype html><title>Redirecting to: `)로만 한다 — 손으로 쓴
+ * 다른 페이지를 건드리지 않기 위해서다.
+ */
+function localizeRedirectPages() {
+  return {
+    name: 'buffetkimz:localize-redirect-pages',
+    hooks: {
+      'astro:build:done': async ({ dir }) => {
+        const { readdir, readFile, writeFile } = await import('node:fs/promises');
+        const { join } = await import('node:path');
+        const root = fileURLToPath(dir);
+        const esc = (s) =>
+          s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        const absoluteUrl = (u) => {
+          try {
+            return new URL(u, SITE).href;
+          } catch {
+            return u;
+          }
+        };
+        const page = (url) => `<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주소가 바뀌었습니다 — buffetkimz</title>
+<meta http-equiv="refresh" content="0;url=${esc(url)}">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="${esc(absoluteUrl(url))}">
+<style>
+  html { background: #faf9f6; color: #0b1b29; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+  main { max-width: 34rem; font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; }
+  p { margin: 0 0 12px; font-size: 15.5px; line-height: 1.7; letter-spacing: -0.012em; }
+  .t { font-size: 20px; font-weight: 700; letter-spacing: -0.03em; }
+  a { display: inline-flex; min-height: 44px; align-items: center; font-weight: 600; color: #1233b8; }
+</style>
+</head>
+<body>
+<main>
+<p class="t">이 도구의 주소가 바뀌었습니다.</p>
+<p>잠시 뒤 새 주소로 이동합니다. 자동으로 넘어가지 않으면 아래 링크를 눌러 주세요.</p>
+<p><a href="${esc(url)}">새 주소로 이동</a></p>
+</main>
+</body>
+</html>
+`;
+        const walk = async (path) => {
+          for (const entry of await readdir(path, { withFileTypes: true })) {
+            const full = join(path, entry.name);
+            if (entry.isDirectory()) {
+              await walk(full);
+              continue;
+            }
+            if (!entry.name.endsWith('.html')) continue;
+            const html = await readFile(full, 'utf8');
+            const m = html.match(/^<!doctype html><title>Redirecting to: .*?<\/title><meta http-equiv="refresh" content="0;url=(.*?)">/);
+            if (!m) continue;
+            await writeFile(full, page(m[1]), 'utf8');
+          }
+        };
+        await walk(root);
+      },
+    },
+  };
+}
+
 export default defineConfig({
   site: SITE,
   base: BASE,
@@ -219,6 +295,7 @@ export default defineConfig({
   integrations: [
     react(),
     normalizeAmpInHref(),
+    localizeRedirectPages(),
     sitemap({
       // 실행 화면·검색·옛 주소 이동 페이지는 사이트맵에서 뺀다
       // v8.8.0 — 보관함(archived) 도구도 뺀다. 앱스토어·검색에서 숨긴 페이지를 사이트맵에 올리면
