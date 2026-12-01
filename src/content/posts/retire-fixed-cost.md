@@ -11,7 +11,7 @@ baseDate: 2026-11-21
 readingMinutes: 9
 series:
   name: "연금 지도"
-  no: 2
+  no: 1
 app: "retirement-flow"
 toolTitle: "은퇴 계산 열기"
 toolHref: "/apps/retirement-flow/run"

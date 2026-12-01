@@ -219,14 +219,16 @@ def main() -> int:
             check(not plain, "검색 페이지 도구 이름 미노출", f"{plain}" if plain else "0건")
             # 배포 빌드는 서브패스에 걸리므로 현재 주소 기준 상대 경로로 받는다.
             idx = page.evaluate("async () => (await fetch(new URL('../search-index.json', location.href))).text()")
-            hits = [t for t in ["키워드랩", "InsureCRM", "보장분석 상담 가이드", "bojang", "keyword-portal"] if t in idx]
+            # 2026-12-02 — "bojang"은 공개 도구 `보장분석 요약기`(/apps/bojang-summary)의 id와 겹쳐 오탐이 났다.
+            #   잠금 대상은 `bojang-counsel-guide` 하나이므로 그 주소로 좁혀 잰다.
+            hits = [t for t in ["키워드랩", "InsureCRM", "보장분석 상담 가이드", "bojang-counsel-guide", "keyword-portal"] if t in idx]
             check(not hits, "search-index.json 미노출", f"{hits}" if hits else "0건")
             check(overflow(page) == 0, "검색 페이지 가로 넘침 0", f"{overflow(page)}px")
 
             # 7) 앱스토어 진열대 숫자·목록 정합
             page.goto(f"{base}/apps/", wait_until="networkidle")
-            check(page.locator("[data-store-item='coverage-check']").count() == 1, "보장 점검 시뮬레이터(독자용)는 유지")
-            check(page.locator("[data-store-item='trade-timemachine']").count() == 1, "타임머신은 유지")
+            check(page.locator("[data-desk-app='coverage-check']").count() == 1, "보장 점검 시뮬레이터(독자용)는 유지")
+            check(page.locator("[data-desk-app='trade-timemachine']").count() == 1, "타임머신은 유지")
 
             check(not errors, "콘솔·페이지 오류 0", f"{len(errors)}건 {errors[:3]}" if errors else "0건")
             ctx.close()

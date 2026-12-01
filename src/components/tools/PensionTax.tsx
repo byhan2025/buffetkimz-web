@@ -139,7 +139,7 @@ export default function PensionTax({ compact = false }: { compact?: boolean }) {
       </div>
 
       {!compact && (
-        <div className="mt-4 overflow-hidden rounded-xl border border-line bg-white">
+        <div className="mt-4 overflow-x-auto rounded-xl border border-line bg-white">
           <table className="w-full border-collapse text-[12.5px]">
             <caption className="sr-only">납입액별 예상 세액공제액</caption>
             <thead>

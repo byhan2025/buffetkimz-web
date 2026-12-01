@@ -47,7 +47,7 @@ console.log(JSON.stringify({
   tracks: tracks.TRACKS.map(t => ({id: t.id, status: t.status,
     stages: t.stages.map(s => ({no: s.no, name: s.name, posts: s.posts, tool: s.tool, card: s.card, lesson: s.lesson ?? null,
       badges: s.badges}))})),
-  apps: apps.apps.map(a => ({slug: a.slug, internal: !!a.internal, archived: !!a.archived})),
+  apps: apps.apps.map(a => ({slug: a.slug, internal: !!a.internal, archived: !!a.archived, runMode: a.runMode ?? null})),
 }));
 """
 
@@ -144,9 +144,14 @@ def main() -> int:
     check("P3 단계 도구 실행 화면에 RunExit", not run_miss, ", ".join(run_miss[:3]) or "3/3")
     check("P3b RunExit가 그 단계로 링크", not run_bad, ", ".join(run_bad[:3]) or "3/3")
 
+    # 2026-12-02 전수 감사 — `runMode: "form"`(진료자료 활용 동의서)은 화면 아래에 '소개 페이지' 링크와
+    #   브레드크럼이 있고, 서식 도구라 '계산을 마쳤습니다' 출구(RunExit)를 일부러 붙이지 않았다
+    #   (src/pages/apps/[slug]/run.astro 2026-11-27 주석). 게이트가 그 결정을 따라가지 못해 실패하던 자리다.
     dead = [a["slug"] for a in d["apps"]
-            if a["internal"] and not a["archived"] and "data-run-exit=" not in html_of(f"/apps/{a['slug']}/run/")]
-    check("P3c 정예 도구 실행 화면 막다른 길 0", not dead, ", ".join(dead[:5]) or f"{sum(1 for a in d['apps'] if a['internal'] and not a['archived'])}종 전부 출구 있음")
+            if a["internal"] and not a["archived"] and a.get("runMode") != "form"
+            and "data-run-exit=" not in html_of(f"/apps/{a['slug']}/run/")]
+    check("P3c 정예 도구 실행 화면 막다른 길 0", not dead, ", ".join(dead[:5]) or
+          f"{sum(1 for a in d['apps'] if a['internal'] and not a['archived'] and a.get('runMode') != 'form')}종 전부 출구 있음(서식 도구 제외)")
 
     # ── P4 실행 화면에는 독이 없다 ────────────────────────────────────
     with_dock = [a["slug"] for a in d["apps"]

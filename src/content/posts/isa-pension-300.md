@@ -8,7 +8,7 @@ publishedAt: 2026-11-21
 readingMinutes: 6
 series:
   name: "연금 지도"
-  no: 3
+  no: 2
 app: "pension-tax"
 question: "ISA 돈, 연금계좌로 옮기면 뭐가 달라지나"
 tags: ["ISA", "연금저축", "세액공제"]
