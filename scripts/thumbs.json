@@ -1144,6 +1144,24 @@
    "sub": "NICE·KCB 점수, Credit4U 기록, 이의제기 순서",
    "date": "2026.12.01",
    "alt": "어두운 원목 책상 위 황동 스탠드 불빛 아래 놓인 스마트폰과 체크리스트 클립보드, 흐릿한 표가 인쇄된 서류와 만년필"
+  },
+  {
+   "slug": "pension-account-government-bond-20y-compound",
+   "out": "public/thumbs/pension-account-government-bond-20y-compound.webp",
+   "art": "downloads/thumbs-raw/pension-account-government-bond-20y-compound.png",
+   "badge": [
+    "연금 · 국채",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "20년 4.945%",
+    "2.63배로 남는 조건"
+   ],
+   "accentLine": 1,
+   "sub": "1억 원이 2억 6,256만 원, 세금은 계좌가 가른다",
+   "date": "2026.12.02",
+   "alt": "어두운 목재 책상 위에 놓인 은색 만년필과 접힌 채 저녁 빛을 받는 장기 채권 서류, 뒤편으로 흐릿한 창살 그림자"
   }
  ]
 }

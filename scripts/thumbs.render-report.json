@@ -1,16 +1,16 @@
 [
   {
-    "slug": "year-end-credit-info-15min-check",
-    "out": "public/thumbs/year-end-credit-info-15min-check.webp",
-    "bytes": 44990,
+    "slug": "pension-account-government-bond-20y-compound",
+    "out": "public/thumbs/pension-account-government-bond-20y-compound.webp",
+    "bytes": 36998,
     "lines": [
       {
-        "text": "점수보다 먼저",
+        "text": "20년 4.945%",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "등록정보 15분",
+        "text": "2.63배로 남는 조건",
         "size": 64,
         "overflow": false
       }
