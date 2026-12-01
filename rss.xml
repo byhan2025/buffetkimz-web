@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 01 Dec 2026 21:37:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:55:55 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>부양가족 1명당 150만 원, 연말정산 인적공제 — 12월 31일 기준으로 보는 순서</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-personal-deduction-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-personal-deduction-2026/</guid>
+      <category>금융</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>기본공제는 부양가족 1명당 연 150만 원입니다. 부모는 60세 이상, 자녀는 20세 이하, 형제자매는 20세 이하이거나 60세 이상이면서 연 소득금액 100만 원 이하여야 합니다. 70세 이상은 100만 원, 장애인은 200만 원이 더 붙고, 대상 여부는 12월 31일 기준으로 판정합니다.</description>
+    </item>
     <item>
       <title>연금계좌 국채 20년 4.945%, 2.63배로 남는 조건</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/pension-account-government-bond-20y-compound/</link>
@@ -18,6 +26,14 @@
       <category>연금</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description>11월 개인투자용 국채 20년물은 표면 4.155%에 가산 0.79%를 더한 4.945%입니다. 만기까지 두면 1억 원이 2억 6,256만 원이 되고, 전용계좌는 15.4%를 떼어 2억 3,753만 원, IRP는 4.4%를 떼어 2억 5,101만 원입니다.</description>
+    </item>
+    <item>
+      <title>주택연금 초기보증료 1.0% — 4억 원이면 400만 원, 월 133만 8,000원</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/retire-housing-pension-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/retire-housing-pension-2026/</guid>
+      <category>노후준비</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026년 3월 1일 이후 신규 신청부터 주택연금 초기보증료가 주택가격의 1.0%로 내려갔습니다. 4억 원 집이면 600만 원이 400만 원이 되고, 72세 4억 원 기준 월지급금은 129만 7,000원에서 133만 8,000원으로 올랐습니다.</description>
     </item>
     <item>
       <title>증안펀드 20조 가정 시 주담대 여력 최대 100조 원, 위험가중치 산수</title>
@@ -234,22 +250,6 @@
       <category>금융</category>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
       <description>ISA는 계좌 안 이익과 손실을 합친 순이익 200만 원(서민형 400만 원)까지 비과세하고, 넘는 금액은 9.9%로 떼는 계좌입니다. 3년을 채우지 못하면 받은 혜택을 돌려내야 하니, 묶어 둘 돈인지부터 확인합니다.</description>
-    </item>
-    <item>
-      <title>장기요양보험료 20년 441만 원, 3년 돌봄에 공단이 4,915만 원</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-ltc-premium-worth/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-ltc-premium-worth/</guid>
-      <category>보험</category>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026년 장기요양보험료는 세대당 월 1만8,362원, 20년이면 441만 원입니다. 부모님이 4등급으로 3년 재가급여를 쓰면 내 몫은 월 21만1,455원, 공단이 119만8,245원을 냅니다.</description>
-    </item>
-    <item>
-      <title>금리·환율이 오르면 내 고정비 3곳이 먼저 오른다</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-fixed-cost-check/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-fixed-cost-check/</guid>
-      <category>경제</category>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>기준금리가 멈춘 10월에도 신규취급액 COFIX는 3.62%로 올랐습니다. 대출 약정서, 카드 할부 명세서, 외화·구독 결제 — 세 장의 서류에서 무엇을 어떤 순서로 확인해야 하는지 정리했습니다.</description>
     </item>
   </channel>
 </rss>
