@@ -1,5 +1,5 @@
 {
-  "default": "2026-12-01",
+  "default": "2026-12-02",
   "paths": {
     "/posts/ai-coverage-tool": "2026-11-21",
     "/posts/ai-work-order": "2026-11-21",
@@ -43,6 +43,7 @@
     "/posts/isa-before-you-open-checklist": "2026-11-25",
     "/posts/isa-pension-300": "2026-11-21",
     "/posts/overseas-stock-capital-gains-tax-2026": "2026-11-27",
+    "/posts/pension-account-government-bond-20y-compound": "2026-12-02",
     "/posts/pension-after-60-continue-breakeven": "2026-11-27",
     "/posts/pension-early-withdrawal-165": "2026-11-22",
     "/posts/pension-fund-loss-recovery-math": "2026-11-28",
@@ -82,7 +83,7 @@
     "/gallery/pension-accounts": "2026-11-22",
     "/gallery/pension-draw-order": "2026-11-22",
     "/gallery/pension-retire-checklist": "2026-11-22",
-    "/board": "2026-12-01",
+    "/board": "2026-12-02",
     "/letters/2026-11-21": "2026-11-21"
   }
 }
