@@ -106,23 +106,23 @@ export const galleryItems: GalleryItem[] = [
   /* quant-screening-daily:BEGIN — render_quant_cards.mjs --gallery가 매일 이 블록만 새로 씁니다 */
   {
     id: "quant-screening-daily",
-    title: "4대 시장 퀀트 스크리닝 (12/01)",
+    title: "4대 시장 퀀트 스크리닝 (12/02)",
     tagline: "골든 시그널로 본 4종목",
     summary:
-      "12월 1일 화요일 개장 전 08:20 퀀트 스크리닝에서 미국 주식 테슬라(100점)·미국 ETF XLC(100점)·국내 주식 LG전자(100점)·국내 ETF KODEX 코스닥150레버리지(100점)가 시장별 1위입니다. 직전 거래일 코스피는 5,221.17(+6.21%)로 급반등했고, 미국장은 S&P500 7,344.73(+0.65%)·나스닥 24,479.21(+1.45%)로 올랐습니다.",
+      "12월 2일 수요일 개장 전 08:20 퀀트 스크리닝에서 미국 주식 테슬라(100점)·미국 ETF XLC(100점)·국내 주식 메리츠금융지주(100점)·국내 ETF KODEX 자동차(95점)가 시장별 1위입니다. 직전 거래일 코스피는 5,284.58(+1.21%)로 4거래일 연속 올랐고, 미국장은 S&P500 7,404.20(+0.81%)·나스닥 24,800.05(+1.31%)로 3거래일 연속 상승했습니다.",
     category: "cardnews",
-    createdAt: "2026-12-01",
+    createdAt: "2026-12-02",
     tags: ["퀀트 스크리닝", "골든 시그널", "미국 주식", "국내 주식", "ETF"],
     slides: [
-      { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 테슬라·미국 ETF XLC·국내 주식 LG전자·국내 ETF 코스닥150 2배", caption: "표지 — 골든 시그널로 본 4종목" },
-      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 / 제공 스크리닝 1위 — 테슬라 $413.73 (+3.43%), 거래량 약 4,564만 주, RSI / 제공 61.3, 골든 시그널 / 제공 100점", caption: "미국 주식 1위 — 테슬라 $413.73 (+3.43%)" },
-      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — 미국 통신서비스 섹터 $109.26 (+1.66%), 거래량 약 505.5만 주, RSI / 제공 54.3, 골든 시그널 / 제공 100점", caption: "미국 ETF 1위 — 미국 통신서비스 섹터 $109.26 (+1.66%)" },
-      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — LG전자 154,500원 (+6.70%), 거래량 약 131.5만 주, RSI / 제공 59.0, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — LG전자 154,500원 (+6.70%)" },
-      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — 코스닥150레버리지 4,915원 (+7.67%), 거래량 약 1억 7,355만 주, RSI / 제공 62.1, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — 코스닥150레버리지 4,915원 (+7.67%)" },
-      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 S&P500 7,344.73 / 나스닥 24,479.21, 국내 수급 LG전자 +6.70% / 현대모비스 +5.31% / 현대차 +4.83%, 환율·제도 원/달러 1,324.8원 (-13.1원)", caption: "마무리 — 개장 전 체크포인트 3" },
+      { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 테슬라·미국 ETF XLC·국내 주식 메리츠금융·국내 ETF KODEX 자동차", caption: "표지 — 골든 시그널로 본 4종목" },
+      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 / 제공 스크리닝 1위 — 테슬라 $424.46 (+2.59%), 거래량 약 3,479만 주, RSI / 제공 63.4, 골든 시그널 / 제공 100점", caption: "미국 주식 1위 — 테슬라 $424.46 (+2.59%)" },
+      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — 미국 통신서비스 섹터 $110.89 (+1.49%), 거래량 약 790.5만 주, RSI / 제공 56.8, 골든 시그널 / 제공 100점", caption: "미국 ETF 1위 — 미국 통신서비스 섹터 $110.89 (+1.49%)" },
+      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — 메리츠금융지주 133,300원 (+2.46%), 거래량 약 15.0만 주, RSI / 제공 53.8, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — 메리츠금융지주 133,300원 (+2.46%)" },
+      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — KODEX 자동차 22,320원 (-0.84%), 거래량 약 18.3만 주, RSI / 제공 50.7, 골든 시그널 / 제공 95점", caption: "국내 ETF 1위 — KODEX 자동차 22,320원 (-0.84%)" },
+      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 S&P500 7,404.20 / 나스닥 24,800.05, 국내 수급 코스피 5,284.58 (+1.21%) / 코스닥 731.72 (-0.66%), 환율·제도 원/달러 1,326.1원 (+1.3원)", caption: "마무리 — 개장 전 체크포인트 3" },
     ],
     basis:
-      "기준 2026. 12. 01 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
+      "기준 2026. 12. 02 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
     related: [{ label: "오늘의 시장 확인 — 데일리 브리프", href: "/board/" }],
   },
   /* quant-screening-daily:END */
