@@ -9,15 +9,23 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 30 Nov 2026 23:55:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:16:49 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>증안펀드 20조가 지우는 주담대 여력 100조, 위험가중치 산수</title>
+      <title>증안펀드 20조 가정 시 주담대 여력 최대 100조 원, 위험가중치 산수</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-stabilization-fund-mortgage-capacity/</link>
       <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-stabilization-fund-mortgage-capacity/</guid>
       <category>경제</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>증안펀드 20조 원은 위험가중치 100%로 위험가중자산 20조 원을 늘립니다. 주담대는 20%라 같은 자본으로 100조 원이 가능해, 20조 원 출자는 주담대 여력 100조 원을 지우는 것과 같습니다. 잔액 958조 7,000억 원의 10.4%, 3억 원에 0.1%포인트는 연 30만 원입니다.</description>
+      <description>증안펀드가 20조 원으로 확대되고 위험가중치 100%가 유지되며 은행 위험가중자산(RWA) 한도가 고정돼 있다는 시나리오에서, 신규 주담대 위험가중치 하한 20%를 적용하면 단순 자본 환산상 최대 100조 원 여력에 해당합니다. 확정 수치가 아닌 가정 시나리오와 대출 1억~5억 원당 금리 영향 계산입니다.</description>
+    </item>
+    <item>
+      <title>알츠하이머병: 기억이 지워지는 순서와 치매보험 CDR 기준</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-alzheimer-dementia-cdr/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-alzheimer-dementia-cdr/</guid>
+      <category>보험</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>알츠하이머병은 베타아밀로이드 플라크와 타우 엉킴으로 시냅스가 줄면서 기억 회로부터 손상되는 병입니다. 건망증과 치매를 가르는 일상기능 기준, CDR 점수와 90일 지속 조건, 중증치매 담보가 실제로 닿는 환자가 3% 남짓이라는 점을 정리했습니다.</description>
     </item>
     <item>
       <title>신용점수보다 먼저 볼 것: 연말 15분 신용정보 점검법</title>
@@ -242,14 +250,6 @@
       <category>노후준비</category>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <description>조기 5년은 30% 깎이고 연기 5년은 36% 붙습니다. 두 숫자를 같은 저울에 올리려면 몇 살에 누적액이 다시 같아지는지로 바꿔야 합니다. 출생연도별 개시연령 확인부터 손익분기 계산까지 순서대로 정리했습니다.</description>
-    </item>
-    <item>
-      <title>청약통장에 25만 원씩 — 넣는 돈과 인정되는 돈이 다르다</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-subscription-25/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-subscription-25/</guid>
-      <category>경제</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <description>주택청약종합저축은 월 2만~50만 원을 넣을 수 있지만, 순위를 가르는 저축총액에는 월 25만원까지만 인정됩니다. 25만원씩 10년이면 3,000만원, 10만원씩이면 1,200만원입니다.</description>
     </item>
   </channel>
 </rss>
