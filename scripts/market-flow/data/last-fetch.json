@@ -1,0 +1,18 @@
+{
+ "runs": {
+  "2026-12-01|close": {
+   "date": "2026-12-01",
+   "label": "장마감",
+   "fetchedAt": "2026-12-01T21:08:58+09:00",
+   "file": "2026-12-01.json",
+   "marketStatus": "CLOSE"
+  }
+ },
+ "latest": {
+  "date": "2026-12-01",
+  "label": "장마감",
+  "fetchedAt": "2026-12-01T21:08:58+09:00",
+  "file": "2026-12-01.json",
+  "marketStatus": "CLOSE"
+ }
+}

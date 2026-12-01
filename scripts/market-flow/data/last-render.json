@@ -1,0 +1,26 @@
+{
+ "runs": {
+  "2026-12-01|장마감": {
+   "date": "2026-12-01",
+   "label": "장마감",
+   "renderedAt": "2026-12-01T12:45:25.910Z",
+   "files": [
+    "market-2026-12-01-01.png",
+    "market-2026-12-01-02.png",
+    "market-2026-12-01-03.png"
+   ],
+   "dir": "/workspace/reports/buffetkimz-web/market-cards"
+  }
+ },
+ "latest": {
+  "date": "2026-12-01",
+  "label": "장마감",
+  "renderedAt": "2026-12-01T12:45:25.910Z",
+  "files": [
+   "market-2026-12-01-01.png",
+   "market-2026-12-01-02.png",
+   "market-2026-12-01-03.png"
+  ],
+  "dir": "/workspace/reports/buffetkimz-web/market-cards"
+ }
+}

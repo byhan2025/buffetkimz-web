@@ -319,6 +319,40 @@
     color: var(--color-on-night-muted);
   }
 
+  /* 시장 지도로 가는 줄 — 지표 아래에서 업종 지도로 한 걸음 (2026-12-01) */
+  .mboard-map {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2px 12px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgb(255 255 255 / 0.1);
+    min-height: 44px;
+  }
+
+  .mboard-map-name {
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-color: rgb(255 255 255 / 0.35);
+    text-underline-offset: 3px;
+  }
+
+  .mboard-map-note {
+    font-size: 12px;
+    color: var(--color-on-night-muted);
+  }
+
+  .mboard-map:hover .mboard-map-name,
+  .mboard-map:focus-visible .mboard-map-name {
+    color: #ffffff;
+    text-decoration-color: #ffffff;
+  }
+
   /* 확인 시각 + 출처 — 한 줄 점으로 이어 붙이지 않고 두 줄로 나눈다 */
   .mboard-meta {
     display: flex;

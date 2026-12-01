@@ -12,6 +12,7 @@
  */
 import { hubStamp, today as hub } from "@/data/today";
 import type { Indicator } from "@/data/today";
+import { withBase } from "@/config/site";
 
 const FEATURED = ["usdkrw", "kospi", "sp500", "ktb3y"];
 const featured = FEATURED.map((id) => hub.indicators.find((i) => i.id === id)).filter(
@@ -120,4 +121,10 @@ const dirClass = (d: Indicator["direction"]) =>
   <p class="mboard-note">
     지표마다 마지막 확인 시각이 다릅니다. 등락률은 전일 종가·직전 고시 대비이며, 값은 참고용입니다.
   </p>
+
+  {/* 2026-12-01 — 지수에서 업종으로 한 걸음. 장마감 뒤 업종 거래대금을 복기하는 화면으로 보낸다. */}
+  <a class="mboard-map" href={withBase("/market-map")} data-market-map-link>
+    <span class="mboard-map-name">오늘의 시장 지도</span>
+    <span class="mboard-map-note">업종 거래대금과 주도 섹터를 한 장에</span>
+  </a>
 </div>

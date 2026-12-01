@@ -116,6 +116,16 @@ const jsonLd = graph([
           <li class="chip">최근 확인 {boardDateLabel(latestDate)}</li>
           <li class="chip">금융 코너는 1차 출처와 함께</li>
         </ul>
+
+        {/* 2026-12-01 — 브리프를 읽고 업종 단위로 더 내려가 볼 때. 지도는 장마감 뒤 갱신된다. */}
+        <p class="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2">
+          <a class="btn btn-secondary btn-sm" href={withBase("/market-map")} data-market-map-link>
+            오늘의 시장 지도 열기
+          </a>
+          <span class="text-[12.5px] leading-relaxed text-ink-muted">
+            장이 끝난 뒤 어느 업종에 거래대금이 몰렸는지 한 장으로 복기해 둡니다.
+          </span>
+        </p>
       </div>
 
       <div class="note-box mt-6 flex flex-col gap-1.5 md:flex-row md:items-start md:gap-6">

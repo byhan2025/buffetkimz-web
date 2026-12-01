@@ -28,6 +28,7 @@ import {
   gallerySlideCount,
 } from "@/data/gallery";
 import { boardEntries } from "@/data/board";
+import marketFlow from "@/data/market-flow/latest.json";
 
 const path = stripBase(Astro.url.pathname);
 const isActive = (match: string) =>
@@ -50,6 +51,13 @@ function chipFor(href?: string): string {
   if (href.startsWith("/gallery/?cat=")) return `${galleryCategoryCount(href.split("=")[1] ?? "")}세트`;
   if (href === "/calendar") return `${calendar.length}건`;
   if (href === "/board") return `${boardEntries.length}건`;
+  // 오늘의 시장 지도 — 숫자 대신 언제 것인지(수집 기준일·회차)를 붙인다(빌드 시 latest.json에서 읽는다).
+  if (href === "/market-map") {
+    const mf = marketFlow as { date?: string; label?: string };
+    if (!mf.date) return "";
+    const [, mm, dd] = mf.date.split("-");
+    return `${Number(mm)}/${Number(dd)}${mf.label?.includes("마감") ? " 마감" : ""}`;
+  }
   return "";
 }
 
@@ -64,8 +72,8 @@ const splitMenu = (children: NavChild[]) => ({
  * 자산리포트는 하위 메뉴가 곧 분류, 나머지는 항목이다.
  */
 const menuCountText = (item: (typeof nav)[number], menu: { live: NavChild[] }) => {
-  // v9.2.0 — 게시판(kind: "board")은 분류가 아닌 별도 코너이므로 'N개 분류'에 세지 않는다
-  const n = menu.live.filter((c) => c.href !== item.href && c.kind !== "board").length;
+  // v9.2.0 — 게시판(kind: "board")·시장 지도(kind: "daily")는 분류가 아닌 별도 발행물이므로 'N개 분류'에 세지 않는다
+  const n = menu.live.filter((c) => c.href !== item.href && !c.kind).length;
   return item.match === "/posts" ? `${n}개 분류` : `${n}개 항목`;
 };
 ---
