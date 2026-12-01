@@ -6,9 +6,9 @@
 
   A. 주요 페이지 × 1280/390 — HTTP 200 · 콘솔 오류 0 · 가로 넘침 0
   B. 앱스토어(/apps)
-     · 카드 수·섹션 수는 store.ts에서 센 값 · 검색창 → 카테고리 칩 → 자주 쓰는 앱 → 전체 목록 순서
-     · 카드 배지 1~2개(무료 배지 0) · 영문 섹션 라벨(APP STORE·FINANCE 등) 0
-     · 검색 '퇴직' 걸림 · 390 접힘 8 + 나머지 보기
+     · 바탕화면 아이콘 수는 store.ts에서 센 값 · 분류 앵커(#cat-…) 3개 · 영문 섹션 라벨 0
+     · 아이콘 → 창 · 최소화해도 작업표시줄 탭 유지 · 탭 복원 · 닫으면 탭도 사라짐
+     · 시작 메뉴 '퇴직' 검색 / 390 스마트폰 홈(4열·독 4칸·상세 시트)
   C. 4열 이상 표 — 390에서 카드로 펼쳐짐(가로 스크롤 0 · data-label 있음) / 1280은 표 그대로
   D. 홈·소개 장식 번호(01~05) 0 · 홈 모듈 격자 문구
   E. 연금 마스터 6편 — 카드·상세 `[n/6]` · 글 하단 '다음 편 이어 읽기' + 짝꿍 계산기
@@ -164,79 +164,114 @@ with sync_playwright() as p:
     check("A2 콘솔 오류 0", not console_errors, " | ".join(console_errors[:3]))
     check("A3 가로 넘침 0", not overflow, ", ".join(overflow[:4]))
 
-    # ---------------------------------------------------------------- B 앱스토어
+    # ---------------------------------------------------------------- B 작업실(/apps)
     ctx, pg, errors = page_at(1280, 0)
     pg.goto(url("/apps/"), wait_until="networkidle")
     pg.wait_for_timeout(700)
-    cards = pg.eval_on_selector_all("[data-store-item]", "els => els.length")
-    per_section = pg.eval_on_selector_all(
-        "[data-store-cat]", "els => els.map(e => e.querySelectorAll('[data-store-item]').length)"
-    )
     counts = data_counts()
-    want_cards = counts.get("store")
-    want_sections = counts.get("cats")
+    want = counts.get("store")
+    desk_icons = pg.eval_on_selector_all("[data-desk-app]", "els => els.length")
     check(
-        f"B1 앱스토어 진열 {want_cards}칸(도구 + 달력 + 앨범 · store.ts)",
-        want_cards is not None and cards == want_cards,
-        f"화면 {cards} / 데이터 {want_cards}",
-    )
-    check(
-        f"B2 카테고리별 진열 {want_sections}",
-        want_sections is not None and per_section == want_sections,
-        f"화면 {per_section} / 데이터 {want_sections}",
+        f"B1 바탕화면 아이콘 {want}칸(도구 + 달력 + 앨범 · store.ts)",
+        want is not None and desk_icons == want,
+        f"화면 {desk_icons} / 데이터 {want}",
     )
 
-    order = pg.evaluate(
-        """() => [...document.querySelectorAll('.store-hero, .store-search-row, .store-tabs, .store-quick, .store-body')]
-             .map(e => e.className.split(' ')[0])"""
+    anchors = pg.evaluate(
+        """() => ["finance", "insurance", "utility"].filter(k => document.getElementById("cat-" + k))"""
     )
     check(
-        "B3 순서 = 검색창 → 카테고리 칩 → 자주 쓰는 앱 → 전체 목록",
-        order[:5] == ["store-hero", "store-search-row", "store-tabs", "store-quick", "store-body"],
-        str(order),
-    )
-
-    badges = pg.eval_on_selector_all(
-        "[data-store-item]", "els => els.map(e => e.querySelectorAll('.store-badge').length)"
-    )
-    check(
-        "B4 카드 배지 1~2개 · '무료' 배지 0",
-        all(1 <= n <= 2 for n in badges) and pg.eval_on_selector_all(".store-badge--free", "e => e.length") == 0,
-        f"min {min(badges)} max {max(badges)}",
+        "B2 분류 앵커 3개(#cat-finance·insurance·utility) — 헤더 하위 메뉴 주소 유지",
+        len(anchors) == 3,
+        ", ".join(anchors),
     )
 
     body_text = pg.inner_text("body")
-    en_labels = [s for s in ("APP STORE", "FINANCE · INVEST", "HOW IT WORKS", "PENSION · RETIRE") if s in body_text]
-    check("B5 영문 섹션 라벨 0", not en_labels, ", ".join(en_labels))
+    en_labels = [
+        s
+        for s in ("APP STORE", "FINANCE · INVEST", "HOW IT WORKS", "PENSION · RETIRE", "RISK · COVERAGE")
+        if s in body_text
+    ]
+    check("B3 영문 섹션 라벨 0", not en_labels, ", ".join(en_labels))
 
-    quick = pg.eval_on_selector_all("[data-quick-app]", "els => els.length")
-    check("B6 자주 쓰는 앱 4칸", quick == 4, str(quick))
-
-    # 검색
-    pg.fill("[data-store-search]", "퇴직")
-    pg.wait_for_timeout(500)
-    shown = pg.eval_on_selector_all(
-        "[data-store-item]:not([hidden])", "els => els.map(e => e.dataset.storeItem)"
-    )
-    check("B7 검색 '퇴직' 동작", 1 <= len(shown) <= 6, ", ".join(shown[:6]))
-    pg.fill("[data-store-search]", "")
+    # 창 열기 → 최소화(탭 유지) → 탭으로 복원 → 닫기
+    pg.click('[data-desk-app="silson-compare"]')
+    pg.wait_for_timeout(400)
+    opened = pg.evaluate("() => !document.querySelector('[data-win=\"silson-compare\"]').hidden")
+    tabs1 = pg.eval_on_selector_all(".dw-tab", "els => els.length")
+    pg.click('[data-win="silson-compare"] [data-win-min]')
     pg.wait_for_timeout(300)
+    minimized = pg.evaluate(
+        """() => {
+            const w = document.querySelector('[data-win="silson-compare"]');
+            const tab = document.querySelector('.dw-tab');
+            return { hidden: w.hidden, tabs: document.querySelectorAll('.dw-tab').length, docked: tab && tab.dataset.min === '1' };
+        }"""
+    )
+    pg.click(".dw-tab")
+    pg.wait_for_timeout(300)
+    restored = pg.evaluate("() => !document.querySelector('[data-win=\"silson-compare\"]').hidden")
+    check(
+        "B4 아이콘 → 창 열림 · 최소화해도 작업표시줄 탭 유지 · 탭으로 복원",
+        opened and tabs1 == 1 and minimized["hidden"] and minimized["tabs"] == 1 and minimized["docked"] and restored,
+        f"열림 {opened} 탭 {tabs1} 최소화 {minimized} 복원 {restored}",
+    )
+    pg.click('[data-win="silson-compare"] [data-win-close]')
+    pg.wait_for_timeout(250)
+    check(
+        "B5 창 닫기 → 탭도 사라짐",
+        pg.eval_on_selector_all(".dw-tab", "els => els.length") == 0,
+        "",
+    )
+
+    # 시작 메뉴 검색
+    pg.click("[data-start-btn]")
+    pg.wait_for_timeout(300)
+    start_visible = pg.is_visible("[data-start]")
+    pg.fill("[data-start-search]", "퇴직")
+    pg.wait_for_timeout(400)
+    hits = pg.eval_on_selector_all(
+        "[data-start-item]", "els => els.filter(e => !e.parentElement.hidden).map(e => e.textContent.trim())"
+    )
+    check(
+        "B6 시작 메뉴가 열리고 '퇴직' 검색이 걸린다",
+        start_visible and 1 <= len(hits) <= 6,
+        ", ".join(hits[:4]),
+    )
+    pg.fill("[data-start-search]", "")
+    pg.keyboard.press("Escape")
+    pg.wait_for_timeout(200)
     ctx.close()
 
-    # 390 — 접힘
+    # 390 — 스마트폰 홈 화면 + 상세 시트
     ctx, pg, errors = page_at(390, 0)
     pg.goto(url("/apps/"), wait_until="networkidle")
     pg.wait_for_timeout(700)
-    fold = pg.evaluate(
-        """() => { const sec = [...document.querySelectorAll('[data-store-cat]')].find(s => s.dataset.storeCat === 'utility');
-                   const items = [...sec.querySelectorAll('[data-store-item]')];
-                   const btn = sec.querySelector('[data-store-more]');
-                   return {vis: items.filter(i => !i.hidden).length, more: btn && !btn.hidden, label: btn?.textContent}; }"""
+    grid = pg.eval_on_selector_all(".dw-app", "els => els.length")
+    cols = pg.evaluate(
+        """() => getComputedStyle(document.querySelector('.dw-grid')).gridTemplateColumns.split(' ').length"""
     )
-    check("B8 390 유용한앱 접힘 8 + 나머지 보기", fold["vis"] == 8 and bool(fold["more"]), str(fold))
-    # 캡처
+    dock = pg.eval_on_selector_all(".dw-dock-item", "els => els.length")
+    check(
+        "B7 390 스마트폰 홈 — 앱 아이콘 4열 격자 · 하단 독 4칸",
+        grid == want and cols == 4 and dock == 4,
+        f"아이콘 {grid} / 열 {cols} / 독 {dock}",
+    )
+    pg.click('[data-app="silson-compare"]')
+    pg.wait_for_timeout(600)
+    sheet_open = pg.is_visible("[data-sheet]")
+    dup_ids = pg.evaluate("() => [...document.querySelectorAll('[data-sheet] [id]')].length")
+    sheet_cta = pg.evaluate(
+        """() => document.querySelector('[data-sheet] .dw-btn-primary')?.getAttribute('href')"""
+    )
+    pg.click("[data-sheet] .dw-sheet-x")
+    pg.wait_for_timeout(300)
+    check(
+        "B8 탭하면 상세 시트가 열리고 바로 실행 링크·닫기가 있다",
+        sheet_open and dup_ids == 0 and bool(sheet_cta) and not pg.is_visible("[data-sheet]"),
+        f"시트 {sheet_open} 중복 id {dup_ids} → {sheet_cta}",
+    )
     pg.screenshot(path=str(OUT / "apps-390.png"), full_page=False)
-    pg.evaluate("() => window.scrollTo(0, 0)")
     ctx.close()
 
     ctx, pg, errors = page_at(1280, 0)
