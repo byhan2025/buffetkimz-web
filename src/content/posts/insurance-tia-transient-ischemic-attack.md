@@ -10,7 +10,7 @@ baseDate: 2026-11-30
 readingMinutes: 7
 series:
   name: "약관 해독"
-  no: 9
+  no: 10
 app: "coverage-check"
 gain: "질병관리청 국가건강정보포털(2026. 10. 23. 업데이트)과 미국 질병통제예방센터(CDC) 기준을 토대로 일과성 허혈발작의 기전과 앞순환계·뒷순환계 증상, CT 정상 시 추가 MRI·혈관검사가 필요한 이유, 그리고 약관상 G45와 I63 코드 구분 기준을 한 흐름으로 정리했습니다."
 gainType: "clearer-answer"

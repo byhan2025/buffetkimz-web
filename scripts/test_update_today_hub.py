@@ -105,14 +105,16 @@ class UpdateTextTest(unittest.TestCase):
         self.assertEqual(before, after)
 
     def test_ok_run_can_mark_one_card_failed(self):
-        payload = self.ok_payload(items=[{"id": "mid-tax-2026", "status": "failed"}])
+        before = read(self.text, "item", "unclaimed-pension-1710")
+        as_of_line = next(line for line in before.splitlines() if line.strip().startswith("asOf:"))
+        payload = self.ok_payload(items=[{"id": "unclaimed-pension-1710", "status": "failed"}])
         updated, plan = hub.update_text(self.text, payload)
         self.assertEqual(plan["items"][0]["status"], "failed")
-        block = read(updated, "item", "mid-tax-2026")
+        block = read(updated, "item", "unclaimed-pension-1710")
         self.assertIn('status: "failed"', block)
         self.assertIn("lastGoodAsOf", block)
         # 실패 카드는 기준 시각을 올리지 않는다 — 직전 값을 그대로 보여 준다
-        self.assertIn('asOf: AS_OF', block)
+        self.assertIn(as_of_line, block)
 
     def test_highlights_and_ai_replaced(self):
         payload = self.ok_payload(

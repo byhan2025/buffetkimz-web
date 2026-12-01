@@ -10,7 +10,7 @@ baseDate: 2026-12-01
 readingMinutes: 17
 series:
   name: "약관 해독"
-  no: 10
+  no: 11
 app: "coverage-check"
 gain: "보건복지부의 2023년 치매역학·실태조사와 중앙치매센터 중증도 추정치를 나란히 놓아, 중증치매 담보가 실제로 닿는 환자 비중을 0.3%라는 숫자로 확인하고, 금융감독원이 2019년에 정리한 치매 진단 기준과 2025년 간병보험 민원 안내를 약관 확인 순서로 묶었습니다."
 gainType: "clearer-answer"
