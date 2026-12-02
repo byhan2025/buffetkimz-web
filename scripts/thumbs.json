@@ -1217,6 +1217,25 @@
    "sub": "600만 원을 12번에 나눠 넣으면 달라집니다",
    "date": "2026.12.02",
    "alt": "어두운 책상 위에 12칸으로 나눈 저축표와 동전, 계산기 — 월 50만 원씩 12개월 적금의 이자를 계산하는 자리"
+  },
+  {
+   "slug": "economy-daycare-fee-6pct-where-it-goes",
+   "out": "public/thumbs/economy-daycare-fee-6pct-where-it-goes.webp",
+   "art": "downloads/thumbs-raw/economy-daycare-fee-6pct-where-it-goes.png",
+   "badge": [
+    "경제 · 보육",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "0~2세 보육료 6%",
+    "고지서는 그대로",
+    "어린이집이 받는다"
+   ],
+   "accentLine": 0,
+   "sub": "부모부담보육료 0원, 6%가 가는 곳",
+   "date": "2026.12.03",
+   "alt": "어두운 어린이집 교실 책상 위에 놓인 국그릇과 반찬 접시, 펼친 원아 명부와 연필, 서리 낀 창으로 드는 아침 빛"
   }
  ]
 }
