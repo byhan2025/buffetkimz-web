@@ -158,10 +158,12 @@ export const CHECKLIST: ChecklistItem[] = [
   {
     id: "rent",
     title: "월세 세액공제",
-    amount: "연 750만원 한도 · 15~17%",
+    amount: "연 1,000만원 한도 · 15~17%",
     match: { rent: true },
     body: "총급여 8,000만원 이하 무주택 세대주가 대상입니다. 월세액을 낸 계좌이체 내역과 임대차계약서, 주민등록등본을 확인합니다.",
-    source: "소득세법 제59조의4 제6항",
+    source: "조세특례제한법 제95조의2",
+    href: "/posts/monthly-rent-tax-credit-2026-checklist",
+    hrefLabel: "요건 5가지로 보기",
   },
   {
     id: "home-savings",

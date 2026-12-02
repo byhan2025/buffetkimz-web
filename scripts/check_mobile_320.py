@@ -100,6 +100,8 @@ ROUTES = [
     ("post-new-card-deduction", "/posts/year-end-credit-card-deduction-2026/"),
     # 2026-12-02 19:15 — 적금 12개월 이자 계산(표 2개·비교 카드·출처 5건)
     ("post-new-savings-interest", "/posts/savings-500k-4pct-12month-interest/"),
+    # 2026-12-03 06:05 — 월세 세액공제 요건 5가지(표 2개·비교 카드·출처 6건)
+    ("post-new-rent-credit", "/posts/monthly-rent-tax-credit-2026-checklist/"),
     # v9.2.0 — 데일리 브리프 게시판(분류 필터 알약·회차 배지·출처 링크가 한 화면에 모인 곳)
     ("board", "/board/"),
 ]

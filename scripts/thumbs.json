@@ -1236,6 +1236,24 @@
    "sub": "부모부담보육료 0원, 6%가 가는 곳",
    "date": "2026.12.03",
    "alt": "어두운 어린이집 교실 책상 위에 놓인 국그릇과 반찬 접시, 펼친 원아 명부와 연필, 서리 낀 창으로 드는 아침 빛"
+  },
+  {
+   "slug": "monthly-rent-tax-credit-2026-checklist",
+   "out": "public/thumbs/monthly-rent-tax-credit-2026-checklist.webp",
+   "art": "downloads/thumbs-raw/monthly-rent-tax-credit-2026-checklist.png",
+   "badge": [
+    "금융 · 연말정산",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "연 1,000만 원까지",
+    "17%면 170만 원"
+   ],
+   "accentLine": 1,
+   "sub": "12월 31일 무주택과 계약서 주소가 먼저입니다",
+   "date": "2026.12.03",
+   "alt": "어두운 책상 위에 나란히 놓은 임대차계약서와 주민등록등본, 계좌 이체 내역서와 계산기, 옆에 둔 형광펜"
   }
  ]
 }
