@@ -1,6 +1,6 @@
 {
   "slug": "economy-daycare-fee-6pct-where-it-goes",
-  "reviewedDraftHash": "sha256:7fd3a63fdc9927401f1439f0b4ced82d666659dba7f474e728fbc48b19a42634",
+  "reviewedDraftHash": "sha256:2f0b407b93127423b377c2bae23bc014fedd0f944a5f79c433153d7fe992d0ba",
   "hashAlgo": "sha256",
   "hashSource": "draft-file",
   "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/economy-daycare-fee-6pct-where-it-goes.md",
@@ -15,7 +15,7 @@
   "p0": [],
   "blocking": false,
   "reviewer": "보반과장 + 뮤즈대리",
-  "reviewedAt": "2026-12-03T05:42:46+09:00",
+  "reviewedAt": "2026-12-03T05:44:49+09:00",
   "rubric": {
     "content": 30,
     "evidence": 25,
@@ -122,14 +122,14 @@
     ],
     "reviewedAt": "2026-12-03T05:58:00+09:00"
   },
-  "reruns": 1,
+  "reruns": 2,
   "maxReruns": 3,
   "gate": {
     "minTotal": 90,
     "requireHashBinding": true
   },
   "generator": "scripts/generate_review_json.py",
-  "generatedAt": "2026-12-03T05:42:46+09:00",
+  "generatedAt": "2026-12-03T05:44:49+09:00",
   "warnings": [],
   "draft": {
     "title": "0~2세 보육료 6% 인상, 0세반 월 3만 5,040원은 어린이집으로",
