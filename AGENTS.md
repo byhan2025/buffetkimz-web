@@ -45,7 +45,8 @@
   python3 scripts/audit_number_checks.py --slug <글> --fetch-sources   # sources URL 본문을 받아 대조(7일 캐시)
   python3 scripts/audit_number_checks.py --all-numeric                 # 수치 20개 이상 글 전부
   python3 scripts/publish_pipeline.py numbers --slug <글>              # 같은 일을 파이프라인에서
-  python3 scripts/publish_pipeline.py validate --check-numbers         # 최근 5편 검산 요약을 경고·정보로 붙임
+  python3 scripts/publish_pipeline.py validate                          # 2026-12-02 이후·변경 글은 검산까지 자동(필수 게이트)
+  python3 scripts/publish_pipeline.py validate --check-numbers-all      # 이전 아카이브 글까지 검산(경고·정보로만)
   ```
 - **결과 보는 법**: 리포트는 `reports/buffetkimz-web/number-checks/<글>.md`(사람용)와 `.json`(기계용).
   · `일치` 원문에 그대로 · `반올림` 자릿수/단위만 다름 · `계산근거` 글 안 계산으로 설명됨 · `근거기록` 법령 상수·계산 근거를 적어 둠 ·
@@ -57,8 +58,7 @@
 - **법령·제도 상수**(15.4%·16.5%·13.2%·9.9%·5.5%·4.4%·3.3%·22%·250만 원·1,500만 원·55세)는
   `scripts/number_checks_constants.json` 에 근거 조문과 함께 한 번만 적는다. 법이 바뀌면 이 파일을 고친다.
   글 하나에서만 쓰는 계산 근거는 `scripts/number_checks_known.json` 에 `document` 슬러그와 함께 적는다.
-- 게이트를 세우지 않는다(`validate --check-numbers` 는 경고·정보만). 수치 검산으로 발행을 막아야 할지는
-  대표님이 정한다.
+- **필수 게이트 (2026-12-02 대표님 동의)**: **2026-12-02 이후 신규·수정 글은 `audit_number_checks` 90점 이상·논리 불일치 0건 필수 게이트를 통과해야 발행한다** — `publish_pipeline.py validate`·`ingest`가 플래그 없이 자동으로 돌리고, 미달·불일치(`figure-inconsistent`·`ratio-leap`·`ratio-mismatch`)는 ERROR로 발행을 세운다. 대상은 `publishedAt`/`baseDate`가 2026-12-02 이후인 글과 `origin/main` 대비 새로 들어왔거나 고친 글이다. 이전 아카이브 글은 `--check-numbers` 계열에서만 경고·정보로 본다(기존 글 때문에 배포가 서지 않게). 기준은 `scripts/publish_rules.json`의 `gates.number_checks`.
 
 ## 검증
 

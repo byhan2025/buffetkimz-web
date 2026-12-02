@@ -1,7 +1,7 @@
 {
   "_comment": "buffetkimz.com 발행 파이프라인 v2 규칙. 코드(scripts/publish_pipeline.py)를 고치지 않고 이 파일만 고쳐 게이트를 조정한다.",
-  "version": "2.3.0",
-  "updatedAt": "2026-11-21",
+  "version": "2.4.0",
+  "updatedAt": "2026-12-02",
   "categories": {
     "finance": {
       "name": "금융",
@@ -703,6 +703,16 @@
       "max_age_days": 7,
       "level": "error",
       "archive_level": "warn"
+    },
+    "number_checks": {
+      "enabled": true,
+      "date_from": "2026-12-02",
+      "min_score": 90,
+      "fetch_sources": true,
+      "fetch_limit": 8,
+      "change_base": "origin/main",
+      "level": "error",
+      "_comment": "2026-12-02 대표님 동의로 잠근 필수 게이트. date_from 이후 발행·기준일 글과 change_base 대비 바뀐 글은 audit_number_checks 90점 이상 + 내부 논리 불일치(figure-inconsistent·ratio-leap·ratio-mismatch) 0건을 통과해야 발행한다. 판정 수준은 error 하나뿐이다 — archive_level을 두지 않는다(게이트 대상은 새 글·고친 글이고, 이전 글은 --check-numbers 계열에서만 경고·정보). fetch_sources는 sources URL 본문을 받아 대조하며 7일 캐시를 쓴다 — 원문 서버가 막혀 미확인 수치가 늘면 점수가 내려가 발행이 선다(그때는 labels에 수치를 적거나 number_checks_known.json에 근거를 남긴다)."
     },
     "links": {
       "enabled": true,

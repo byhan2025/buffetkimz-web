@@ -305,5 +305,55 @@ class RealCorpusTest(unittest.TestCase):
             self.assertLessEqual(s["score"], 100, slug)
 
 
+class PostObjectTest(unittest.TestCase):
+    """글 객체를 그대로 넘겨 검산한다 — 발행 파이프라인 필수 게이트가 쓰는 경로(초안 포함)."""
+
+    def _args(self):
+        import argparse
+
+        return argparse.Namespace(
+            no_collected=True, no_factcheck=True, fetch_sources=False, fetch_limit=0
+        )
+
+    def test_초안_파일도_검산한다(self):
+        import pathlib
+        import tempfile
+
+        import publish_pipeline as pipe
+
+        tmp = pathlib.Path(tempfile.mkdtemp(prefix="nc-draft-"))
+        path = tmp / "게이트-초안.md"
+        path.write_text(
+            "---\n"
+            'title: "게이트 초안 검산"\n'
+            "category: pension\n"
+            "publishedAt: 2026-12-02\n"
+            "---\n\n"
+            "연금저축 한도는 합산 900만원입니다.\n",
+            encoding="utf-8",
+        )
+        fm, body = pipe.parse_markdown(path.read_text(encoding="utf-8"))
+        post = pipe.Post(slug="gate-draft", path=path, fm=fm, body=pipe.norm(body))
+        report = nc.run_post_object(post, self._args(), [], kind="draft")
+        self.assertEqual(report["document"]["id"], "gate-draft")
+        self.assertEqual(report["document"]["kind"], "draft")
+        self.assertIn("900만원", [f["raw"] for f in report["figures"]])
+        self.assertGreaterEqual(report["summary"]["material"], 1)
+
+    def test_발행된_글과_같은_결과(self):
+        import argparse
+
+        import publish_pipeline as pipe
+
+        slug = "insurance-parkinson-dopamine-g20"
+        path = pipe.POSTS_DIR / f"{slug}.md"
+        fm, body = pipe.parse_markdown(path.read_text(encoding="utf-8"))
+        post = pipe.Post(slug=slug, path=path, fm=fm, body=pipe.norm(body))
+        by_object = nc.run_post_object(post, self._args(), [])
+        by_slug = nc.run_post(slug, self._args(), [])
+        self.assertEqual(by_object["summary"]["score"], by_slug["summary"]["score"])
+        self.assertEqual(by_object["summary"]["counts"], by_slug["summary"]["counts"])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

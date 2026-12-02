@@ -25,6 +25,11 @@ loupist 의 `Number checks` 방식을 우리 발행 파이프라인에 옮긴 �
   python3 scripts/audit_number_checks.py --threads /workspace/tmp/morning-threads-draft.json
   python3 scripts/audit_number_checks.py --slug economy-stabilization-fund-mortgage-capacity --quiet
 
+발행 파이프라인 연동(2026-12-02 필수 게이트)
+  `publish_pipeline.py validate`·`ingest`가 2026-12-02 이후·변경 글에 이 검산을 플래그 없이 자동 실행하고,
+  90점 미만이나 내부 논리 불일치(figure-inconsistent·ratio-leap·ratio-mismatch) 1건은 ERROR로 발행을 세운다.
+  글 객체를 그대로 받는 `run_post_object()`가 그 경로다(초안은 아직 posts 폴더에 없다).
+
 종료 코드
   0 점수 기준 통과 · 1 미달(재검수) · 2 사용 오류
 
@@ -1738,24 +1743,25 @@ def post_corpus(post: pipe.Post, extra: list[Segment], collected: bool, factchec
     return corpus, failures
 
 
-def run_post(slug: str, args, extra: list[Segment]) -> dict | None:
-    path = POSTS_DIR / f"{slug}.md"
-    if not path.exists():
-        return None
-    fm, body = pipe.parse_markdown(path.read_text(encoding="utf-8"))
-    if fm is None:
-        return None
-    post = pipe.Post(slug=slug, path=path, fm=fm, body=pipe.norm(body))
+def run_post_object(post: pipe.Post, args, extra: list[Segment], kind: str = "post") -> dict:
+    """이미 읽어 둔 글(발행된 글·적재 전 초안)을 같은 규칙으로 검산한다.
+
+    발행 파이프라인의 필수 게이트(`publish_pipeline.check_number_checks`)가 이 함수를 부른다 —
+    초안은 아직 `src/content/posts/`에 없으므로 슬러그로 다시 찾지 않고 넘겨받은 객체를 쓴다.
+    """
     figures, body_text = collect_post_figures(post)
     corpus, failures = post_corpus(
         post, extra, not args.no_collected, not args.no_factcheck,
         fetch=getattr(args, "fetch_sources", False), fetch_limit=getattr(args, "fetch_limit", 12),
     )
+    path = post.path
+    resolved = path.resolve() if path else None
+    shown = str(resolved.relative_to(WORKSPACE)) if resolved and WORKSPACE in resolved.parents else str(path)
     report = run_document(
         document={
-            "id": slug,
-            "kind": "post",
-            "path": str(path.relative_to(WORKSPACE)),
+            "id": post.slug,
+            "kind": kind,
+            "path": shown,
             "title": post.title,
         },
         figures=figures,
@@ -1765,6 +1771,17 @@ def run_post(slug: str, args, extra: list[Segment]) -> dict | None:
     )
     report["document"]["fetchFailures"] = failures
     return report
+
+
+def run_post(slug: str, args, extra: list[Segment]) -> dict | None:
+    path = POSTS_DIR / f"{slug}.md"
+    if not path.exists():
+        return None
+    fm, body = pipe.parse_markdown(path.read_text(encoding="utf-8"))
+    if fm is None:
+        return None
+    post = pipe.Post(slug=slug, path=path, fm=fm, body=pipe.norm(body))
+    return run_post_object(post, args, extra)
 
 
 def run_file(path: Path, args, extra: list[Segment]) -> dict | None:
@@ -1777,25 +1794,7 @@ def run_file(path: Path, args, extra: list[Segment]) -> dict | None:
         print(f"frontmatter를 읽지 못했습니다: {path}", file=sys.stderr)
         return None
     post = pipe.Post(slug=path.stem, path=path, fm=fm, body=pipe.norm(body))
-    figures, body_text = collect_post_figures(post)
-    corpus, failures = post_corpus(
-        post, extra, not args.no_collected, not args.no_factcheck,
-        fetch=getattr(args, "fetch_sources", False), fetch_limit=getattr(args, "fetch_limit", 12),
-    )
-    report = run_document(
-        document={
-            "id": path.stem,
-            "kind": "draft",
-            "path": str(path),
-            "title": post.title,
-        },
-        figures=figures,
-        text=body_text,
-        corpus=corpus,
-        known=load_known(),
-    )
-    report["document"]["fetchFailures"] = failures
-    return report
+    return run_post_object(post, args, extra, kind="draft")
 
 
 def run_threads(path: Path, args, extra: list[Segment]) -> dict:

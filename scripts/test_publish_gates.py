@@ -276,12 +276,122 @@ class VisualGateTest(unittest.TestCase):
         self.assertEqual([f for f in pipe.check_visual_gate(CFG, "draft") if f.level == "error"], [])
 
 
+class NumberChecksGateTest(unittest.TestCase):
+    """2026-12-02 필수 게이트 — 새 글·고친 글은 수치 정합성 90점 이상·논리 불일치 0건이어야 통과한다.
+
+    검산 리포트는 넘겨서 판정한다(네트워크를 타지 않는다). 게이트가 보는 것은 점수·논리 불일치·대상 판정이다.
+    """
+
+    def setUp(self) -> None:
+        self.tmp = pathlib.Path(tempfile.mkdtemp(prefix="gate-nc-"))
+        self._old_runner = pipe.run_number_check
+
+    def tearDown(self) -> None:
+        pipe.run_number_check = self._old_runner
+
+    @staticmethod
+    def report(score: int, codes=(), failures=()) -> dict:
+        return {
+            "summary": {
+                "score": score,
+                "grade": "통과" if score >= 90 else "주의",
+                "counts": {"unlinked": 2, "matched": 8},
+                "material": 10,
+                "unlinkedRatio": 0.2,
+            },
+            "findings": [
+                {"level": "warn", "code": c, "message": f"{c} 문장", "where": "L3"} for c in codes
+            ],
+            "document": {"fetchFailures": [{"url": u, "error": "timeout"} for u in failures]},
+        }
+
+    def post(self, **fm_extra) -> pipe.Post:
+        return make_post(self.tmp, **fm_extra)
+
+    def test_규칙에_필수_기준이_있다(self) -> None:
+        g = pipe.number_gate_cfg(CFG)
+        self.assertTrue(g["enabled"])
+        self.assertEqual(g["date_from"], "2026-12-02")
+        self.assertEqual(g["min_score"], 90)
+        self.assertEqual(g["level"], "error")
+        self.assertEqual(pipe.iso(pipe.number_gate_cutoff(CFG)), "2026-12-02")
+
+    def test_신규_날짜_글은_게이트_대상이다(self) -> None:
+        post = self.post(publishedAt="2026-12-02", baseDate="2026-12-02")
+        self.assertTrue(pipe.in_number_gate_scope(post, CFG, set()))
+
+    def test_기준일만_오늘인_글도_대상이다(self) -> None:
+        post = self.post(publishedAt="2026-11-30", baseDate="2026-12-02")
+        self.assertTrue(pipe.in_number_gate_scope(post, CFG, set()))
+
+    def test_이전_아카이브_글은_대상이_아니다(self) -> None:
+        post = self.post(publishedAt="2026-11-30", baseDate="2026-11-30")
+        self.assertFalse(pipe.in_number_gate_scope(post, CFG, set()))
+        res = pipe.check_number_checks(post, CFG, set(), report=self.report(50))
+        self.assertFalse(res["inScope"])
+        self.assertEqual(res["findings"], [])
+
+    def test_origin_main_대비_바뀐_글은_날짜와_무관하게_대상이다(self) -> None:
+        post = self.post(publishedAt="2026-11-20", baseDate="2026-11-20")
+        self.assertTrue(pipe.in_number_gate_scope(post, CFG, {post.slug}))
+
+    def test_90점_미만이면_오류로_차단(self) -> None:
+        post = self.post(publishedAt="2026-12-02")
+        res = pipe.check_number_checks(post, CFG, set(), report=self.report(82))
+        self.assertEqual(res["score"], 82)
+        self.assertEqual([f.level for f in res["findings"] if f.code == "number-score"], ["error"])
+        self.assertTrue(pipe.has_error(res["findings"]))
+
+    def test_90점_이상이고_논리_불일치가_없으면_통과(self) -> None:
+        post = self.post(publishedAt="2026-12-02")
+        res = pipe.check_number_checks(post, CFG, set(), report=self.report(90))
+        self.assertFalse(pipe.has_error(res["findings"]))
+        self.assertEqual(res["logic"], 0)
+
+    def test_앞뒤_숫자_불일치는_점수와_무관하게_오류(self) -> None:
+        post = self.post(publishedAt="2026-12-02")
+        res = pipe.check_number_checks(post, CFG, set(), report=self.report(97, codes=["figure-inconsistent"]))
+        self.assertEqual(res["logic"], 1)
+        self.assertEqual(res["findings"][0].code, "number-figure-inconsistent")
+        self.assertEqual(res["findings"][0].level, "error")
+
+    def test_비율_비약도_오류(self) -> None:
+        post = self.post(publishedAt="2026-12-02")
+        res = pipe.check_number_checks(post, CFG, set(), report=self.report(95, codes=["ratio-leap"]))
+        self.assertEqual(res["findings"][0].level, "error")
+
+    def test_출처를_못_받은_사실은_정보로_남긴다(self) -> None:
+        post = self.post(publishedAt="2026-12-02")
+        res = pipe.check_number_checks(post, CFG, set(), report=self.report(92, failures=["https://www.law.go.kr/x"]))
+        self.assertEqual([f.level for f in res["findings"] if f.code == "number-fetch-fail"], ["info"])
+        self.assertFalse(pipe.has_error(res["findings"]))
+
+    def test_검산기가_죽으면_통과시키지_않는다(self) -> None:
+        post = self.post(publishedAt="2026-12-02")
+
+        def boom(*_a, **_k):
+            raise RuntimeError("검산기 없음")
+
+        pipe.run_number_check = boom
+        res = pipe.check_number_checks(post, CFG, set())
+        self.assertIn("number-check-failed", codes(res["findings"]))
+        self.assertTrue(pipe.has_error(res["findings"]))
+
+    def test_게이트를_끄면_판정하지_않는다(self) -> None:
+        cfg = json.loads(json.dumps(CFG))
+        cfg["gates"]["number_checks"]["enabled"] = False
+        post = self.post(publishedAt="2026-12-02")
+        res = pipe.check_number_checks(post, cfg, set(), report=self.report(40))
+        self.assertFalse(res["enabled"])
+        self.assertEqual(res["findings"], [])
+
+
 class RuleCoherenceTest(unittest.TestCase):
     def test_규칙_파일에_gates와_루브릭이_있다(self) -> None:
         self.assertIn("gates", CFG)
         self.assertEqual(CFG["rubric"]["block_below"], 90)
         self.assertEqual(sum(CFG["rubric"][k] for k in ("content", "evidence", "search", "ai", "tech")), 100)
-        for name in ("answer_first", "information_gain", "review", "visual", "links"):
+        for name in ("answer_first", "information_gain", "review", "visual", "links", "number_checks"):
             self.assertIn(name, CFG["gates"])
 
     def test_게이트를_끄면_아무것도_보고하지_않는다(self) -> None:

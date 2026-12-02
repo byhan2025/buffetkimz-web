@@ -1486,6 +1486,9 @@ def cmd_ingest(args) -> int:
 
     prepared: list[tuple[Post, list[Finding]]] = []
     any_error = False
+    gate_results: dict[str, dict] = {}
+    gate_on = bool(number_gate_cfg(cfg).get("enabled"))
+    gate_changed = changed_post_slugs(cfg) if gate_on else set()
     print(f"\n■ 초안 검증 {len(drafts)}건{' (DRY-RUN)' if args.dry_run else ''}")
     print("─" * 62)
     for path in drafts:
@@ -1497,6 +1500,12 @@ def cmd_ingest(args) -> int:
         # 같은 실행에서 여러 편을 넣을 때 서로도 중복으로 본다
         other_archive = archive + [p for p, _ in prepared if p.slug != post.slug]
         findings += validate_post(post, cfg, other_archive, mode="draft")
+        # 2026-12-02 필수 게이트 — 새 초안은 날짜 조건으로 반드시 대상이다(90점 이상·논리 불일치 0).
+        if gate_on:
+            res = check_number_checks(post, cfg, gate_changed)
+            if res["inScope"]:
+                gate_results[post.slug] = res
+                findings += res["findings"]
         target = POSTS_DIR / f"{post.slug}.md"
         if target.exists() and not args.force:
             findings.append(
@@ -1515,6 +1524,7 @@ def cmd_ingest(args) -> int:
         print_findings("화면 게이트(390 계측)", visual)
         if has_error(visual):
             any_error = True
+    print_number_gate(gate_results)
     print("─" * 62)
 
     if any_error:
@@ -2221,16 +2231,200 @@ def cmd_bundle(args) -> int:
 # ────────────────────────────── validate / ratio ──────────────────────────────
 
 
+# ────────────────────────── 수치 정합성 게이트 (2026-12-02) ──────────────────────────
+#  2026-12-02 대표님 동의("네.의견에 따를게")로 잠근 필수 게이트.
+#   · 대상 — `publishedAt`(또는 `baseDate`)이 `date_from`(2026-12-02) 이후인 글, 그리고 `origin/main`
+#     대비 새로 들어왔거나 고친 글(커밋·작업트리 모두).
+#   · 조건 — `audit_number_checks.py` 수치 정합성 90점 이상 + 내부 논리 불일치(앞뒤 숫자 불일치·비율
+#     비약) 0건. `validate`·`ingest`가 플래그 없이 자동으로 돌리고, 미달·불일치는 ERROR로 발행을 세운다.
+#   · 이전 아카이브 글은 이 게이트의 차단 대상이 아니다 — `--check-numbers` 계열 선택 실행에서 경고·정보로만 본다.
+#   · 게이트 조정은 코드가 아니라 `publish_rules.json`의 `gates.number_checks`에서 한다.
+
+NUMBER_LOGIC_CODES = ("figure-inconsistent", "ratio-leap", "ratio-mismatch")
+NUMBER_DEFAULT_CUTOFF = "2026-12-02"
+
+
+def number_gate_cfg(cfg) -> dict:
+    return (cfg.get("gates") or {}).get("number_checks") or {}
+
+
+def number_gate_cutoff(cfg) -> date:
+    raw = str(number_gate_cfg(cfg).get("date_from") or NUMBER_DEFAULT_CUTOFF).strip()
+    return as_date(raw) or as_date(NUMBER_DEFAULT_CUTOFF)
+
+
+def _git_lines(*args: str) -> list[str]:
+    try:
+        proc = subprocess.run(
+            ["git", "-C", str(ROOT), *args], capture_output=True, text=True, timeout=60
+        )
+    except (OSError, subprocess.SubprocessError):
+        return []
+    if proc.returncode != 0:
+        return []
+    return [line.strip() for line in proc.stdout.splitlines() if line.strip()]
+
+
+def changed_post_slugs(cfg=None) -> set[str]:
+    """기준 브랜치(기본 `origin/main`) 대비 새로 들어왔거나 고친 글의 슬러그.
+
+    커밋된 변경(merge-base...HEAD), 아직 커밋하지 않은 변경(HEAD 대비), 새 파일(untracked)을 모두 본다.
+    git을 부를 수 없으면 빈 집합을 돌려준다 — 그러면 날짜 조건만으로 대상을 정한다.
+    """
+    base = str((number_gate_cfg(cfg or {}).get("change_base") or "origin/main")).strip() or "origin/main"
+    rel = str(POSTS_DIR.relative_to(ROOT))
+    slugs: set[str] = set()
+    for args in (
+        ("diff", "--name-only", f"{base}...HEAD", "--", rel),
+        ("diff", "--name-only", "HEAD", "--", rel),
+        ("ls-files", "--others", "--exclude-standard", "--", rel),
+    ):
+        for line in _git_lines(*args):
+            if line.endswith(".md"):
+                slugs.add(Path(line).stem)
+    return slugs
+
+
+def in_number_gate_scope(post: Post, cfg, changed: set[str] | None = None) -> bool:
+    changed = changed_post_slugs(cfg) if changed is None else changed
+    if post.slug in changed:
+        return True
+    dates = [as_date(v) for v in (post.fm.get("publishedAt"), post.fm.get("baseDate"))]
+    dates = [d for d in dates if d]
+    return bool(dates) and max(dates) >= number_gate_cutoff(cfg)
+
+
+def run_number_check(post: Post, cfg) -> dict:
+    """`audit_number_checks`를 글 객체에 그대로 돌린다(초안 포함)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import audit_number_checks as nc  # noqa: PLC0415 — 순환 import를 피한다
+
+    class _Args:
+        no_collected = False
+        no_factcheck = False
+        fetch_sources = bool(number_gate_cfg(cfg).get("fetch_sources", True))
+        fetch_limit = int(number_gate_cfg(cfg).get("fetch_limit", 8))
+
+    return nc.run_post_object(post, _Args(), [])
+
+
+def check_number_checks(post: Post, cfg, changed: set[str] | None = None, report: dict | None = None) -> dict:
+    """수치 정합성 게이트 — 한 글의 판정과 근거를 돌려준다.
+
+    report를 넘기면 그 리포트로 판정한다(테스트·재검수용 — 네트워크를 타지 않는다).
+    반환: {slug, enabled, inScope, score, grade, findings, logic, fetchFailures}
+    """
+    g = number_gate_cfg(cfg)
+    result: dict = {
+        "slug": post.slug,
+        "enabled": bool(g.get("enabled")),
+        "inScope": False,
+        "score": None,
+        "grade": "",
+        "findings": [],
+        "logic": 0,
+        "fetchFailures": [],
+    }
+    if not result["enabled"]:
+        return result
+    result["inScope"] = in_number_gate_scope(post, cfg, changed)
+    if not result["inScope"]:
+        return result
+
+    level = str(g.get("level", "error"))
+    min_score = int(g.get("min_score", 90))
+    findings: list[Finding] = []
+
+    if report is None:
+        try:
+            report = run_number_check(post, cfg)
+        except Exception as exc:  # noqa: BLE001 — 검산을 못 했으면 통과시키지 않는다
+            findings.append(
+                Finding(
+                    level,
+                    "number-check-failed",
+                    f"수치 검산을 실행하지 못했습니다 — 고친 뒤 다시 돌리세요: {type(exc).__name__}: {exc}",
+                )
+            )
+            result["findings"] = findings
+            return result
+
+    summary = report.get("summary") or {}
+    score = summary.get("score")
+    counts = summary.get("counts") or {}
+    result["score"] = int(score) if isinstance(score, (int, float)) else None
+    result["grade"] = str(summary.get("grade", ""))
+    result["fetchFailures"] = [f.get("url", "") for f in report.get("document", {}).get("fetchFailures") or []]
+
+    if result["score"] is None:
+        findings.append(Finding(level, "number-check-failed", "수치 검산 리포트에 점수가 없습니다 — 검산기를 확인하세요."))
+    elif result["score"] < min_score:
+        unlinked = counts.get("unlinked", 0)
+        material = summary.get("material", 0)
+        findings.append(
+            Finding(
+                level,
+                "number-score",
+                f"수치 정합성 {result['score']}/100 — 기준 {min_score}점 미달입니다(미확인 {unlinked}/{material}개). "
+                "`sources` 라벨에 그 수치를 적거나 1차 원문을 받아 대조한 뒤 다시 돌리세요.",
+            )
+        )
+
+    logic = []
+    for item in report.get("findings") or []:
+        code = str(item.get("code", ""))
+        if code in NUMBER_LOGIC_CODES:
+            logic.append(item)
+            findings.append(
+                Finding(
+                    level,
+                    f"number-{code}",
+                    str(item.get("message", "수치 논리 불일치")),
+                    where=str(item.get("where", "")),
+                )
+            )
+    result["logic"] = len(logic)
+
+    if result["fetchFailures"]:
+        hosts = ", ".join(sorted({u.split("/")[2] for u in result["fetchFailures"] if "//" in u})[:4])
+        findings.append(
+            Finding(
+                "info",
+                "number-fetch-fail",
+                f"출처 원문을 받지 못한 곳 {len(result['fetchFailures'])}건({hosts}) — 미확인 수치가 늘어 점수가 내려갈 수 있습니다.",
+            )
+        )
+
+    result["findings"] = findings
+    return result
+
+
+def print_number_gate(results: dict[str, dict], out=sys.stdout) -> None:
+    """수치 정합성 게이트 요약 — 통과/차단을 한 줄씩."""
+    if not results:
+        return
+    print("\n■ 수치 정합성 게이트 — 2026-12-02 이후·변경 글 (90점 이상·논리 불일치 0)", file=out)
+    print("─" * 62, file=out)
+    for slug, res in results.items():
+        blocked = has_error(res["findings"])
+        score = f"{res['score']}/100" if res["score"] is not None else "점수 없음"
+        note = "" if not res["logic"] else f" · 논리 불일치 {res['logic']}건"
+        print(f"  {'✗ 차단' if blocked else '✓ 통과'} {slug}  {score}{note}", file=out)
+        for f in res["findings"]:
+            print(f"       [{LEVEL_LABEL[f.level]}] {f.message}", file=out)
+
+
 def number_check_findings(archive: list[Post], limit: int = 5, everything: bool = False,
                           min_digits: int = 20, min_score: int = 90,
-                          unlinked_warn: float = 0.30) -> dict[str, list[Finding]]:
+                          unlinked_warn: float = 0.30, skip: set[str] | None = None) -> dict[str, list[Finding]]:
     """수치-출처 대조 검산(`audit_number_checks.py`) 결과를 경고·정보로 옮긴다.
 
-    게이트를 세우지 않는다 — 미확인 수치는 '틀림'이 아니라 '원문 대조가 안 됨'이므로
-    경고·정보로만 남기고 통과 여부는 건드리지 않는다(기존 validate 호환).
+    2026-12-02 필수 게이트가 생긴 뒤로 이 함수는 **이전 아카이브 글**의 선택 점검만 맡는다.
+    (게이트 대상 글은 `check_number_checks`가 ERROR로 판정한다 — `skip`으로 겹치지 않게 뺀다.)
     """
     out: dict[str, list[Finding]] = {}
-    targets = [p for p in archive if len(re.findall(r"\d", p.body)) >= min_digits]
+    skip = skip or set()
+    targets = [p for p in archive if p.slug not in skip and len(re.findall(r"\d", p.body)) >= min_digits]
     if not everything:
         targets = targets[:limit]
     if not targets:
@@ -2317,12 +2511,27 @@ def cmd_validate(args) -> int:
         others = [p for p in archive if p.slug != post.slug]
         all_findings[post.slug] = validate_post(post, cfg, others, mode="archive")
 
+    # 2026-12-02 필수 게이트 — 플래그 없이 자동 실행. 대상 글의 미달·논리 불일치는 ERROR다.
+    gate_results: dict[str, dict] = {}
+    gate_changed: list[str] = []
+    if number_gate_cfg(cfg).get("enabled"):
+        changed = changed_post_slugs(cfg)
+        gate_changed = sorted(changed)
+        for post in archive:
+            res = check_number_checks(post, cfg, changed)
+            if not res["inScope"]:
+                continue
+            gate_results[post.slug] = res
+            all_findings[post.slug].extend(res["findings"])
+
     number_notes: dict[str, list[Finding]] = {}
-    if getattr(args, "check_numbers", False):
+    # `--check-numbers-all`만 줘도 돌게 한다(둘은 한 쌍이다 — 하나만 주면 조용히 아무 일도 안 하던 구멍).
+    if getattr(args, "check_numbers", False) or getattr(args, "check_numbers_all", False):
         number_notes = number_check_findings(
             archive,
             limit=getattr(args, "check_numbers_limit", 5),
             everything=getattr(args, "check_numbers_all", False),
+            skip=set(gate_results),
         )
         for slug, fs in number_notes.items():
             all_findings.setdefault(slug, []).extend(fs)
@@ -2340,6 +2549,22 @@ def cmd_validate(args) -> int:
             "posts": {slug: [f.as_dict() for f in fs] for slug, fs in all_findings.items()},
             "archiveFindings": [f.as_dict() for f in ratio_bad],
             "numberChecks": {slug: [f.as_dict() for f in fs] for slug, fs in number_notes.items()},
+            "numberGate": {
+                "cutoff": iso(number_gate_cutoff(cfg)),
+                "minScore": int(number_gate_cfg(cfg).get("min_score", 90)),
+                "changed": gate_changed,
+                "posts": {
+                    slug: {
+                        "score": res["score"],
+                        "grade": res["grade"],
+                        "logic": res["logic"],
+                        "blocked": has_error(res["findings"]),
+                        "fetchFailures": res["fetchFailures"],
+                        "findings": [f.as_dict() for f in res["findings"]],
+                    }
+                    for slug, res in gate_results.items()
+                },
+            },
         }
         print(json.dumps(payload, ensure_ascii=False, indent=2))
         return 1 if total["error"] else 0
@@ -2354,6 +2579,7 @@ def cmd_validate(args) -> int:
         print("\n아카이브 비중 판정:")
         for f in ratio_bad:
             print(f"  [{LEVEL_LABEL[f.level]}] {f.message}")
+    print_number_gate(gate_results)
     if number_notes:
         checked = len([k for k in number_notes if not k.startswith("_")])
         print(f"\n수치 검산: {checked}편 확인 — 수치 검산 항목은 경고·정보로만 남기고 게이트 판정에는 넣지 않습니다.")
