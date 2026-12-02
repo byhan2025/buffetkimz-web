@@ -1,16 +1,21 @@
 [
   {
-    "slug": "finance-personal-deduction-2026",
-    "out": "public/thumbs/finance-personal-deduction-2026.webp",
-    "bytes": 60206,
+    "slug": "savings-500k-4pct-12month-interest",
+    "out": "public/thumbs/savings-500k-4pct-12month-interest.webp",
+    "bytes": 65858,
     "lines": [
       {
-        "text": "부양가족 1명당",
+        "text": "연 4% 적금",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "150만 원의 조건",
+        "text": "이자 13만 원",
+        "size": 64,
+        "overflow": false
+      },
+      {
+        "text": "예금은 24만 원",
         "size": 64,
         "overflow": false
       }

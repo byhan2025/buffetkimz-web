@@ -98,6 +98,8 @@ ROUTES = [
     ("post-new-credit-score", "/posts/credit-score-check-and-management-2026/"),
     # 2026-11-28 06:15 — 신용카드 소득공제 25% 문턱(표 3개·비교 카드·출처 5건)
     ("post-new-card-deduction", "/posts/year-end-credit-card-deduction-2026/"),
+    # 2026-12-02 19:15 — 적금 12개월 이자 계산(표 2개·비교 카드·출처 5건)
+    ("post-new-savings-interest", "/posts/savings-500k-4pct-12month-interest/"),
     # v9.2.0 — 데일리 브리프 게시판(분류 필터 알약·회차 배지·출처 링크가 한 화면에 모인 곳)
     ("board", "/board/"),
 ]

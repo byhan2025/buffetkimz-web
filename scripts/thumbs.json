@@ -1198,6 +1198,25 @@
    "sub": "소득 100만 원 기준과 추가공제 4가지",
    "date": "2026.12.02",
    "alt": "어두운 원목 책상 위에 펼친 가족관계 기록장과 돋보기, 끈으로 묶은 신고 서류 — 부양가족 공제 요건 확인"
+  },
+  {
+   "slug": "savings-500k-4pct-12month-interest",
+   "out": "public/thumbs/savings-500k-4pct-12month-interest.webp",
+   "art": "downloads/thumbs-raw/savings-500k-4pct-12month-interest.png",
+   "badge": [
+    "금융 · 적금",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "연 4% 적금",
+    "이자 13만 원",
+    "예금은 24만 원"
+   ],
+   "accentLine": 1,
+   "sub": "600만 원을 12번에 나눠 넣으면 달라집니다",
+   "date": "2026.12.02",
+   "alt": "어두운 책상 위에 12칸으로 나눈 저축표와 동전, 계산기 — 월 50만 원씩 12개월 적금의 이자를 계산하는 자리"
   }
  ]
 }
