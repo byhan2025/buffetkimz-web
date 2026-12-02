@@ -10,16 +10,27 @@
     "market-2026-12-01-03.png"
    ],
    "dir": "/workspace/reports/buffetkimz-web/market-cards"
+  },
+  "2026-12-02|10:00 장초반": {
+   "date": "2026-12-02",
+   "label": "10:00 장초반",
+   "renderedAt": "2026-12-02T01:17:37.021Z",
+   "files": [
+    "market-2026-12-02-01.png",
+    "market-2026-12-02-02.png",
+    "market-2026-12-02-03.png"
+   ],
+   "dir": "/workspace/reports/buffetkimz-web/market-cards"
   }
  },
  "latest": {
-  "date": "2026-12-01",
-  "label": "장마감",
-  "renderedAt": "2026-12-01T12:45:25.910Z",
+  "date": "2026-12-02",
+  "label": "10:00 장초반",
+  "renderedAt": "2026-12-02T01:17:37.021Z",
   "files": [
-   "market-2026-12-01-01.png",
-   "market-2026-12-01-02.png",
-   "market-2026-12-01-03.png"
+   "market-2026-12-02-01.png",
+   "market-2026-12-02-02.png",
+   "market-2026-12-02-03.png"
   ],
   "dir": "/workspace/reports/buffetkimz-web/market-cards"
  }
