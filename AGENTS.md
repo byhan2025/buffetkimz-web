@@ -31,6 +31,35 @@
   잔존 점검은 `python3 scripts/audit_ui_quotes.py`(보고용, 0쌍이면 정상). 예외는 두 곳뿐이다 — `src/data/board.ts`의 스토리 대사·기사 제목 인용(인용부호가 읽기를 돕는다)과 `src/data/year-end-tax.ts`의 보도자료 원제.
   새 문구를 넣을 때 인용이 필요하면 `-라고`·`-다는`·`-인지`로 붙이거나 `…라는 제목`·`…라는 표기`로 이름을 밝힌다.
 
+## 수치 — 출처 대조 검산 (2026-12-02)
+
+글과 아침 원고의 숫자를 **하나씩 원문에 붙여 보는** 검산기다. loupist 의 `Number checks` 방식을
+우리 발행 흐름에 옮겼다(`scripts/audit_number_checks.py`, 단위 테스트 `scripts/test_number_checks.py`).
+
+- **언제**: 새 글을 적재하기 전, 아침 스레드를 넘기기 전, 수치가 많이 바뀐 글을 고친 뒤.
+- **실행**
+  ```bash
+  python3 scripts/audit_number_checks.py --slug <글슬러그>            # 글 한 편
+  python3 scripts/audit_number_checks.py --file drafts/<초안>.md       # 초안
+  python3 scripts/audit_number_checks.py --threads /workspace/tmp/morning-threads-draft.json
+  python3 scripts/audit_number_checks.py --slug <글> --fetch-sources   # sources URL 본문을 받아 대조(7일 캐시)
+  python3 scripts/audit_number_checks.py --all-numeric                 # 수치 20개 이상 글 전부
+  python3 scripts/publish_pipeline.py numbers --slug <글>              # 같은 일을 파이프라인에서
+  python3 scripts/publish_pipeline.py validate --check-numbers         # 최근 5편 검산 요약을 경고·정보로 붙임
+  ```
+- **결과 보는 법**: 리포트는 `reports/buffetkimz-web/number-checks/<글>.md`(사람용)와 `.json`(기계용).
+  · `일치` 원문에 그대로 · `반올림` 자릿수/단위만 다름 · `계산근거` 글 안 계산으로 설명됨 · `근거기록` 법령 상수·계산 근거를 적어 둠 ·
+    `문서 내 산수` 우연히 맞는 단순 계산(참고) · `전제` 가정값 · **`미확인` 어디에도 근거 없음**.
+  · 점수 90 이상 통과 · 80~89 주의 · 80 미만 원문 대조 필요. **미확인은 '틀렸다'가 아니라 '대조가 안 됐다'** 이므로
+    `--fetch-sources` 로 원문을 붙이거나 `sources` 라벨에 그 수치를 적으면 다음 검산부터 '일치'가 된다.
+  · `[경고] figure-inconsistent` 는 같은 항목을 앞뒤에서 다르게 적은 경우(3.860% vs 3.85%),
+    `[경고] ratio-leap` 은 전체 규모의 비율을 가구·사람 수로 바꿔 단정한 경우다. 문장을 고친다.
+- **법령·제도 상수**(15.4%·16.5%·13.2%·9.9%·5.5%·4.4%·3.3%·22%·250만 원·1,500만 원·55세)는
+  `scripts/number_checks_constants.json` 에 근거 조문과 함께 한 번만 적는다. 법이 바뀌면 이 파일을 고친다.
+  글 하나에서만 쓰는 계산 근거는 `scripts/number_checks_known.json` 에 `document` 슬러그와 함께 적는다.
+- 게이트를 세우지 않는다(`validate --check-numbers` 는 경고·정보만). 수치 검산으로 발행을 막아야 할지는
+  대표님이 정한다.
+
 ## 검증
 
 ```bash

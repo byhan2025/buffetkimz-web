@@ -2221,6 +2221,94 @@ def cmd_bundle(args) -> int:
 # ────────────────────────────── validate / ratio ──────────────────────────────
 
 
+def number_check_findings(archive: list[Post], limit: int = 5, everything: bool = False,
+                          min_digits: int = 20, min_score: int = 90,
+                          unlinked_warn: float = 0.30) -> dict[str, list[Finding]]:
+    """수치-출처 대조 검산(`audit_number_checks.py`) 결과를 경고·정보로 옮긴다.
+
+    게이트를 세우지 않는다 — 미확인 수치는 '틀림'이 아니라 '원문 대조가 안 됨'이므로
+    경고·정보로만 남기고 통과 여부는 건드리지 않는다(기존 validate 호환).
+    """
+    out: dict[str, list[Finding]] = {}
+    targets = [p for p in archive if len(re.findall(r"\d", p.body)) >= min_digits]
+    if not everything:
+        targets = targets[:limit]
+    if not targets:
+        return out
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    try:
+        import audit_number_checks as nc
+    except Exception as exc:  # noqa: BLE001 — 검산기가 없어도 발행 게이트는 돈다
+        return {"_number-checks": [Finding("info", "number-checks-skip", f"수치 검산기를 불러오지 못했습니다: {exc}")]}
+
+    class _Args:
+        no_collected = False
+        no_factcheck = False
+        fetch_sources = False
+        fetch_limit = 0
+
+    for post in targets:
+        try:
+            report = nc.run_post(post.slug, _Args(), [])
+        except Exception as exc:  # noqa: BLE001
+            out[post.slug] = [Finding("info", "number-checks-skip", f"수치 검산 실패: {exc}")]
+            continue
+        if report is None:
+            continue
+        summary = report["summary"]
+        found: list[Finding] = []
+        counts = summary["counts"]
+        if summary["score"] < min_score:
+            found.append(Finding(
+                "warn", "number-score",
+                f"수치 정합성 {summary['score']}/100 — 미확인 {counts['unlinked']}/{summary['material']}개 "
+                f"({summary['unlinkedRatio'] * 100:.0f}%). `--fetch-sources`로 출처 원문을 붙이거나 sources 라벨에 수치를 적으세요.",
+            ))
+        elif summary["unlinkedRatio"] > unlinked_warn:
+            found.append(Finding(
+                "info", "number-unlinked",
+                f"미확인 수치 {counts['unlinked']}개({summary['unlinkedRatio'] * 100:.0f}%) — 원문 대조 대상입니다.",
+            ))
+        for item in report["findings"]:
+            found.append(Finding(
+                "warn" if item["level"] == "warn" else "info",
+                f"number-{item['code']}",
+                item["message"],
+                where=item.get("where", ""),
+            ))
+        if found:
+            out[post.slug] = found
+    return out
+
+
+def cmd_numbers(args) -> int:
+    """`numbers` 하위 명령 — 수치 검산기를 그대로 부른다."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import audit_number_checks as nc  # noqa: PLC0415
+
+    argv: list[str] = []
+    for slug in args.slug or []:
+        argv += ["--slug", slug]
+    if args.all_numeric:
+        argv.append("--all-numeric")
+    if args.threads:
+        argv += ["--threads", args.threads]
+    for raw in args.source_text or []:
+        argv += ["--source-text", raw]
+    if args.fetch_sources:
+        argv.append("--fetch-sources")
+    if args.json:
+        argv.append("--json")
+    if args.quiet:
+        argv.append("--quiet")
+    if args.min_score is not None:
+        argv += ["--min-score", str(args.min_score)]
+    if not argv or not any(a in ("--slug", "--all-numeric", "--threads") for a in argv):
+        print("--slug·--all-numeric·--threads 중 하나가 필요합니다.", file=sys.stderr)
+        return 2
+    return nc.main(argv)
+
+
 def cmd_validate(args) -> int:
     cfg = load_rules()
     archive = load_posts()
@@ -2228,6 +2316,16 @@ def cmd_validate(args) -> int:
     for post in archive:
         others = [p for p in archive if p.slug != post.slug]
         all_findings[post.slug] = validate_post(post, cfg, others, mode="archive")
+
+    number_notes: dict[str, list[Finding]] = {}
+    if getattr(args, "check_numbers", False):
+        number_notes = number_check_findings(
+            archive,
+            limit=getattr(args, "check_numbers_limit", 5),
+            everything=getattr(args, "check_numbers_all", False),
+        )
+        for slug, fs in number_notes.items():
+            all_findings.setdefault(slug, []).extend(fs)
 
     rep = ratio_report(archive, cfg)
     ratio_bad = ratio_findings(rep, cfg)
@@ -2241,6 +2339,7 @@ def cmd_validate(args) -> int:
             "ratio": rep,
             "posts": {slug: [f.as_dict() for f in fs] for slug, fs in all_findings.items()},
             "archiveFindings": [f.as_dict() for f in ratio_bad],
+            "numberChecks": {slug: [f.as_dict() for f in fs] for slug, fs in number_notes.items()},
         }
         print(json.dumps(payload, ensure_ascii=False, indent=2))
         return 1 if total["error"] else 0
@@ -2255,6 +2354,9 @@ def cmd_validate(args) -> int:
         print("\n아카이브 비중 판정:")
         for f in ratio_bad:
             print(f"  [{LEVEL_LABEL[f.level]}] {f.message}")
+    if number_notes:
+        checked = len([k for k in number_notes if not k.startswith("_")])
+        print(f"\n수치 검산: {checked}편 확인 — 수치 검산 항목은 경고·정보로만 남기고 게이트 판정에는 넣지 않습니다.")
     print(f"\n합계: 오류 {total['error']} · 경고 {total['warn']} · 정보 {total['info']}")
     if total["error"]:
         print("결과: 게이트 실패")
@@ -2288,7 +2390,24 @@ def main(argv: list[str] | None = None) -> int:
 
     p_val = sub.add_parser("validate", help="아카이브 전체 검증 + 80:20 리포트")
     p_val.add_argument("--json", action="store_true", help="기계용 JSON 출력")
+    p_val.add_argument("--check-numbers", dest="check_numbers", action="store_true",
+                       help="최근 글의 수치-출처 대조 검산도 함께 돌려 경고·정보로 붙인다")
+    p_val.add_argument("--check-numbers-limit", dest="check_numbers_limit", type=int, default=5,
+                       help="--check-numbers로 검산할 최근 글 수(기본 5)")
+    p_val.add_argument("--check-numbers-all", dest="check_numbers_all", action="store_true",
+                       help="--check-numbers로 수치 많은 글 전부 검산")
     p_val.set_defaults(func=cmd_validate)
+
+    p_num = sub.add_parser("numbers", help="수치-출처 대조 검산 (audit_number_checks)")
+    p_num.add_argument("--slug", action="append", help="글 슬러그(여러 번 지정 가능)")
+    p_num.add_argument("--all-numeric", action="store_true", help="수치 20개 이상인 글 전부")
+    p_num.add_argument("--threads", help="아침 스레드 원고 JSON")
+    p_num.add_argument("--source-text", action="append", help="1차 원문 텍스트")
+    p_num.add_argument("--fetch-sources", action="store_true", help="sources URL 본문을 받아 대조")
+    p_num.add_argument("--json", action="store_true")
+    p_num.add_argument("--quiet", action="store_true")
+    p_num.add_argument("--min-score", type=int, default=None, help="통과 기준 점수(기본 90)")
+    p_num.set_defaults(func=cmd_numbers)
 
     p_ratio = sub.add_parser("ratio", help="80:20 비중만 계산")
     p_ratio.add_argument("--json", action="store_true")
