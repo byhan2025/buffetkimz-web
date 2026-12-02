@@ -292,6 +292,29 @@ const menuCountText = (item: (typeof nav)[number], menu: { live: NavChild[] }) =
 
 <script>
   /**
+   * 2026-12-02 StyleGallery 터치 — 스크롤이 시작되면 헤더에 `data-scrolled`를 붙인다.
+   *  · 맨 위에서는 오늘과 똑같이 괘선 하나만 남기고, 본문이 헤더 아래로 지나가기 시작하면
+   *    CSS(07-stylegallery-touch.css)가 얇은 그림자 한 겹을 더해 '떠 있는 층'으로 읽히게 한다.
+   *  · 스크롤마다 레이아웃을 읽지 않도록 rAF로 한 프레임에 한 번만 상태를 맞춘다.
+   *  · JS가 없거나 스크립트가 실패하면 이 상태는 붙지 않으므로 화면은 지금 그대로다.
+   */
+  const siteHeader = document.querySelector<HTMLElement>("header.site-header");
+  if (siteHeader) {
+    let frame = 0;
+    const syncHeader = () => {
+      frame = 0;
+      const scrolled = window.scrollY > 8;
+      const next = scrolled ? "true" : "false";
+      if (siteHeader.dataset.scrolled !== next) siteHeader.dataset.scrolled = next;
+    };
+    const onScroll = () => {
+      if (!frame) frame = window.requestAnimationFrame(syncHeader);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    syncHeader();
+  }
+
+  /**
    * v7.4 — 모바일 드롭다운 메뉴판이 열린 동안 `? 가이드` 플로팅 버튼이 카드의 '준비중' 칩을
    * 가리지 않게 잠시 숨긴다. 열림/닫힘을 각 핸들러에서 직접 부르고, 혹시 빠진 경로가 있어도
    * 잡히도록 패널·드롭다운의 hidden/class 변화를 MutationObserver로 함께 살핀다.
