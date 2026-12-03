@@ -1289,6 +1289,23 @@
    "sub": "총급여 5,500만원 초과자가 중도해지하면 29만 7,000원 손해",
    "date": "2026.12.04",
    "alt": "어두운 남색 격자 배경 위에 노란 세로 막대와 연금저축·IRP 900만원 세액공제율 13.2%와 중도해지 기타소득세 16.5% 비교 문구"
+  },
+  {
+   "slug": "jeonse-deposit-return-guarantee-3-thresholds",
+   "out": "public/thumbs/jeonse-deposit-return-guarantee-3-thresholds.webp",
+   "badge": [
+    "주거 · 전세보증",
+    "2026.12"
+   ],
+   "accent": "#9ED4FF",
+   "headline": [
+    "전세보증금 반환보증,",
+    "계약 뒤 확인할 3문턱"
+   ],
+   "accentLine": 1,
+   "sub": "신청기한·환산보증금 6.5%·선순위채권 한도까지",
+   "date": "2026.12.04",
+   "alt": "어두운 남색 격자 배경 위에 푸른 강조선과 전세보증금 반환보증 신청기한·환산보증금 6.5%·선순위채권 한도 문구"
   }
  ]
 }
