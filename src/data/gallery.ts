@@ -106,23 +106,23 @@ export const galleryItems: GalleryItem[] = [
   /* quant-screening-daily:BEGIN — render_quant_cards.mjs --gallery가 매일 이 블록만 새로 씁니다 */
   {
     id: "quant-screening-daily",
-    title: "4대 시장 퀀트 스크리닝 (12/03)",
+    title: "4대 시장 퀀트 스크리닝 (12/04)",
     tagline: "골든 시그널로 본 4종목",
     summary:
-      "12월 3일 목요일 개장 전 08:20 퀀트 스크리닝에서 미국 주식 암젠(100점)·미국 ETF XLU(100점)·국내 주식 삼성전기(100점)·국내 ETF TIGER 2차전지TOP10(100점)이 시장별 1위입니다. 직전 거래일 코스피는 5,348.86(+1.22%)으로 5거래일 연속 올랐고, 미국장은 다우 51,257.32(+0.63%)·S&P500 7,401.26(-0.04%)·나스닥 24,689.01(-0.45%)로 혼조 마감했습니다.",
+      "12월 4일 금요일 개장 전 08:20 퀀트 스크리닝에서 미국 주식 시스코 시스템즈(100점)·미국 ETF SOXX(100점)·국내 주식 두산에너빌리티(100점)·국내 ETF KODEX 코스닥150레버리지(100점)가 시장별 1위입니다. 직전 거래일 코스피는 5,518.27(+3.17%)로 6거래일 연속 올랐고, 미국장은 반도체지수가 10,002.26(+3.90%)으로 1만 선을 넘겼습니다.",
     category: "cardnews",
-    createdAt: "2026-12-03",
+    createdAt: "2026-12-04",
     tags: ["퀀트 스크리닝", "골든 시그널", "미국 주식", "국내 주식", "ETF"],
     slides: [
-      { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 암젠·미국 ETF XLU·국내 주식 삼성전기·국내 ETF TIGER 2차전지", caption: "표지 — 골든 시그널로 본 4종목" },
-      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 / 제공 스크리닝 1위 — 암젠 $482.40 (+3.38%), 거래량 약 355.9만 주, RSI / 제공 56.9, 골든 시그널 / 제공 100점", caption: "미국 주식 1위 — 암젠 $482.40 (+3.38%)" },
-      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — 미국 유틸리티 섹터 $44.50 (+1.39%), 거래량 약 2,387.7만 주, RSI / 제공 58.2, 골든 시그널 / 제공 100점", caption: "미국 ETF 1위 — 미국 유틸리티 섹터 $44.50 (+1.39%)" },
-      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — 삼성전기 995,000원 (+5.74%), 거래량 약 103.7만 주, RSI / 제공 56.8, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — 삼성전기 995,000원 (+5.74%)" },
-      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — TIGER 2차전지TOP10 27,755원 (+2.19%), 거래량 약 1,019.5만 주, RSI / 제공 49.8, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — TIGER 2차전지TOP10 27,755원 (+2.19%)" },
-      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 다우 51,257.32 (+0.63%) / 나스닥 24,689.01 (-0.45%), 국내 수급 코스피 5,348.86 (+1.22%) / 코스닥 732.20 (+0.07%), 환율·제도 원/달러 1,326.2원 (+0.1원)", caption: "마무리 — 개장 전 체크포인트 3" },
+      { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 시스코·미국 ETF SOXX·국내 주식 두산에너빌리티·국내 ETF 코스닥150레버리지", caption: "표지 — 골든 시그널로 본 4종목" },
+      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 / 제공 스크리닝 1위 — 시스코 시스템즈 $109.06 (+7.51%), 거래량 약 3,247.0만 주, RSI / 제공 58.6, 골든 시그널 / 제공 100점", caption: "미국 주식 1위 — 시스코 시스템즈 $109.06 (+7.51%)" },
+      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — 미국 반도체 ETF $147.30 (+4.35%), 거래량 약 3,470.8만 주, RSI / 제공 45.7, 골든 시그널 / 제공 100점", caption: "미국 ETF 1위 — 미국 반도체 ETF $147.30 (+4.35%)" },
+      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — 두산에너빌리티 54,700원 (+12.32%), 거래량 약 481.6만 주, RSI / 제공 63.0, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — 두산에너빌리티 54,700원 (+12.32%)" },
+      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — KODEX 코스닥150레버리지 5,035원 (+6.79%), 거래량 약 1억 3,085.1만 주, RSI / 제공 58.7, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — KODEX 코스닥150레버리지 5,035원 (+6.79%)" },
+      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 S&P500 7,405.98 (+0.06%) / 나스닥 24,773.02 (+0.34%), 국내 수급 코스피 5,518.27 (+3.17%) / 코스닥 756.13 (+3.27%), 환율·일정 원/달러 1,321.3원 (-4.9원)", caption: "마무리 — 개장 전 체크포인트 3" },
     ],
     basis:
-      "기준 2026. 12. 03 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
+      "기준 2026. 12. 04 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
     related: [{ label: "오늘의 시장 확인 — 데일리 브리프", href: "/board/" }],
   },
   /* quant-screening-daily:END */
