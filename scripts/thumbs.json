@@ -1254,6 +1254,24 @@
    "sub": "12월 31일 무주택과 계약서 주소가 먼저입니다",
    "date": "2026.12.03",
    "alt": "어두운 책상 위에 나란히 놓은 임대차계약서와 주민등록등본, 계좌 이체 내역서와 계산기, 옆에 둔 형광펜"
+  },
+  {
+   "slug": "gold-investment-krx-bank-etf-cost-tax",
+   "out": "public/thumbs/gold-investment-krx-bank-etf-cost-tax.webp",
+   "art": "downloads/thumbs-raw/gold-investment-krx-bank-etf-cost-tax.png",
+   "badge": [
+    "금융 · 금투자",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "금값 10% 올라도",
+    "손에 남은 건 9.3%"
+   ],
+   "accentLine": 1,
+   "sub": "KRX 금시장과 골드뱅킹, 100g으로 계산",
+   "date": "2026.12.03",
+   "alt": "어두운 나무 책상 위에 놓인 작은 금괴와 두 칸으로 나눈 가계부, 옆에 둔 스마트폰의 차트 화면, 왼쪽에서 드는 따뜻한 램프 빛"
   }
  ]
 }
