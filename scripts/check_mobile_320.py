@@ -106,6 +106,8 @@ ROUTES = [
     ("post-new-gold-investment", "/posts/gold-investment-krx-bank-etf-cost-tax/"),
     # 2026-12-04 13:15 — 의료비 세액공제 총급여 3% 문턱(표 3개·비교 카드·출처 6건)
     ("post-new-medical-credit", "/posts/medical-expense-tax-credit-3-percent-checklist/"),
+    # 2026-12-04 19:15 — 교육비 세액공제 학령별 한도·2026년 개정(표 3개·비교 카드·출처 6건)
+    ("post-new-education-credit", "/posts/education-expense-tax-credit-2026-limits/"),
     # v9.2.0 — 데일리 브리프 게시판(분류 필터 알약·회차 배지·출처 링크가 한 화면에 모인 곳)
     ("board", "/board/"),
 ]

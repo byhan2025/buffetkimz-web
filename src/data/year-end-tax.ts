@@ -148,6 +148,8 @@ export const CHECKLIST: ChecklistItem[] = [
     match: { childrenMin: 1 },
     body: "자녀가 있으면 세액공제와 교육비 공제 대상 여부가 함께 달라집니다. 취학 전 아동과 대학생은 교육비 한도가 다릅니다.",
     source: "소득세법 제59조의2·제59조의4 제3항",
+    href: "/posts/education-expense-tax-credit-2026-limits",
+    hrefLabel: "학령별 한도와 2026년 변경 보기",
   },
   {
     id: "birth",
