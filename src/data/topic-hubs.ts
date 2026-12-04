@@ -219,6 +219,7 @@ export const topicHubs: TopicHub[] = [
     ],
     tools: [
       { app: "silson-compare" },
+      { app: "hidden-claim" },
       { app: "coverage-check" },
       { app: "disclosure-check" },
       { app: "bojang-summary" },

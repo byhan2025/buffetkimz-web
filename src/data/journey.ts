@@ -205,6 +205,11 @@ const toolTrack: Record<string, ToolNext> = {
     name: "보장 점검 시뮬레이터",
     why: "병원비 비교 다음은 담보 공백 — 5대 담보를 기준점과 나란히 봅니다",
   },
+  "hidden-claim": {
+    href: "/apps/silson-compare",
+    name: "세대별 실손 계산기",
+    why: "청구할 병원비가 나왔다면, 그 병원비에서 세대별로 얼마를 받는지 계산합니다",
+  },
   "coverage-check": {
     href: "/apps/disclosure-check",
     name: "고지 항목 자가체크",

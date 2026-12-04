@@ -10,7 +10,7 @@ import { UTILS_D_ICONS } from "@/data/utils-d.ts";
 import { UTILS_E_ICONS } from "@/data/utils-e.ts";
 
 interface Props {
-  name: "pension" | "credit-card" | "pension-draw" | "retirement" | "compound" | "accounts" | "coverage" | "disclosure" | "silson" | "bojang" | "guide" | "timemachine" | "calendar" | "gallery" | "chart" | "shield" | "grid" | "exif" | "url" | "pdf" | "compress" | "qr" | "resize" | "watermark" | "text-counter" | "privacy-masker" | "json-csv-formatter" | "diff-checker" | "color-extractor" | "text-to-card" | "unit-date-calc" | "age" | "salary" | "loan" | "vat" | "rent" | "severance" | "dividend" | "hourly" | "u-upscale" | "u-shorten" | "u-pdf-split" | "u-clock" | "svg-logo" | "brokerage-fee" | "acquisition-tax" | "subscription-score" | "moving-dday" | "health-premium" | "annual-leave" | "unemployment" | "freelancer-tax" | "overseas-tax" | "deposit-compare" | "money-ring" | "consent" | "ledger" | "card-studio";
+  name: "pension" | "credit-card" | "pension-draw" | "retirement" | "compound" | "accounts" | "coverage" | "disclosure" | "silson" | "bojang" | "guide" | "timemachine" | "calendar" | "gallery" | "chart" | "shield" | "grid" | "exif" | "url" | "pdf" | "compress" | "qr" | "resize" | "watermark" | "text-counter" | "privacy-masker" | "json-csv-formatter" | "diff-checker" | "color-extractor" | "text-to-card" | "unit-date-calc" | "age" | "salary" | "loan" | "vat" | "rent" | "severance" | "dividend" | "hourly" | "u-upscale" | "u-shorten" | "u-pdf-split" | "u-clock" | "svg-logo" | "brokerage-fee" | "acquisition-tax" | "subscription-score" | "moving-dday" | "health-premium" | "annual-leave" | "unemployment" | "freelancer-tax" | "overseas-tax" | "deposit-compare" | "money-ring" | "consent" | "ledger" | "card-studio" | "hidden-claim";
   size?: number;
   class?: string;
 }
@@ -72,6 +72,8 @@ const paths: Record<string, string> = {
   ledger: "M6 3.4h12v17l-2.4-1.6-2.4 1.6-2.4-1.6-2.4 1.6L6 20.4ZM9.2 8.2h5.6M9.2 12h5.6M9.2 15.8h3.2",
   /* 명함 한 장 + 이름 줄 — 무료 명함 스튜디오 */
   "card-studio": "M7.4 3.4h9.2a1.4 1.4 0 0 1 1.4 1.4v14.4a1.4 1.4 0 0 1-1.4 1.4H7.4A1.4 1.4 0 0 1 6 19.2V4.8a1.4 1.4 0 0 1 1.4-1.4ZM9.2 8.2h5.6M9.2 11.2h3.6M6 15.6h12",
+  /* 서류 + 돋보기 — 숨은 보험금 3개년 */
+  "hidden-claim": "M13.8 2.8H7.2a1.9 1.9 0 0 0-1.9 1.9v14.6a1.9 1.9 0 0 0 1.9 1.9h4.6M13.6 2.9v4.4h4.4M9 8.6h3.4M9 12h3.4M9 15.4h2.2M17 12a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8M19.5 17.9l2 2",
 };
 ---
 

@@ -43,6 +43,7 @@ import AnnualLeaveCalc from "./utils/AnnualLeaveCalc";
 import UnemploymentCalc from "./utils/UnemploymentCalc";
 import OverseasStockTaxCalc from "./utils/OverseasStockTaxCalc";
 import MoneyRing from "./MoneyRing";
+import HiddenClaim from "./HiddenClaim";
 import CardStudio from "../useful/CardStudio";
 
 /**
@@ -95,6 +96,7 @@ const MAP: Record<string, (props: { compact?: boolean }) => React.ReactElement> 
   "unemployment-benefit": UnemploymentCalc,
   "overseas-stock-tax": OverseasStockTaxCalc,
   "money-ring": MoneyRing,
+  "hidden-claim": HiddenClaim,
   "card-studio": CardStudio,
 };
 

@@ -70,7 +70,9 @@ export type StoreIcon =
   /* 2026-11-26 돈의 나이테 */
   | "money-ring"
   /* 2026-12-04 무료 명함 스튜디오 */
-  | "card-studio";
+  | "card-studio"
+  /* 2026-12-04 숨은 보험금 3개년 */
+  | "hidden-claim";
 
 export type StoreItem = {
   id: string;
@@ -154,6 +156,7 @@ const artToIcon: Record<App["art"], StoreIcon> = {
   "deposit-compare": "deposit-compare",
   "money-ring": "money-ring",
   "card-studio": "card-studio",
+  "hidden-claim": "hidden-claim",
 };
 
 /** 카드 아래 메타 한 줄 — 앱마다 다른 값을 쓰는 새 앱만 여기에 적는다. */
@@ -193,6 +196,7 @@ const metaBySlug: Record<string, string> = {
   "disclosure-consent": "동의서 · 서버 미전송",
   "credit-card-deduction": "25% 문턱 · 서버 미전송",
   "card-studio": "명함 · 서버 미전송",
+  "hidden-claim": "미청구 실손 · 서버 미전송",
 };
 
 /** 홈 진열 순서 — 금융·연금 계산이 먼저, 앱이 뒤, 보험이 마지막. */
@@ -206,6 +210,7 @@ const orderBySlug: Record<string, number> = {
   "trade-timemachine": 50,
   "coverage-check": 10,
   "silson-compare": 20,
+  "hidden-claim": 22,
   "disclosure-check": 30,
   "simpyeong-disclosure": 25,
   "disclosure-consent": 24,
