@@ -9,8 +9,24 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 04 Dec 2026 08:30:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:37:40 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>미국 실업률 4.0%, 노동시장을 떠난 17만 8,000명의 산수</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-us-jobs-178k-labor-force-exit/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-us-jobs-178k-labor-force-exit/</guid>
+      <category>경제</category>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>미국 11월 일자리는 6,000개 줄었는데 실업률은 4.1%에서 4.0%로 내려갔습니다. 실업자 감소 20만 명 가운데 17만 8,000명이 노동시장 밖으로 나간 결과이고, 0.25%p가 1억 원 예금 반년에 만드는 세후 금액은 10만 5,750원입니다.</description>
+    </item>
+    <item>
+      <title>2026 교육비 세액공제, 학원비 전부가 아니라 학령과 한도부터 봅니다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/education-expense-tax-credit-2026-limits/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/education-expense-tax-credit-2026-limits/</guid>
+      <category>금융</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>교육비 세액공제는 낸 교육비의 15%를 산출세액에서 뺍니다. 취학 전 아동과 초중고생은 1명당 연 300만 원, 대학생은 900만 원까지 인정되어 최대 45만 원과 135만 원이 됩니다. 교복 50만 원과 현장체험학습비 30만 원은 이 300만 원 안에 포함되는 항목 한도이고, 2026년 1월 1일 이후 지급분부터는 자녀 소득요건이 폐지되고 초등 2학년 이하 예능학원·체육시설 수강료도 대상에 들어옵니다.</description>
+    </item>
     <item>
       <title>COPD: 1초율 70% 미만과 J44, 나이 탓으로 넘기면 놓치는 폐 손상</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-copd-airflow-limitation/</link>
@@ -234,22 +250,6 @@
       <category>금융</category>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description>본인이 신용점수를 조회해도 점수는 떨어지지 않습니다. 금감원이 안내하는 무료 조회 두 곳과 NICE평가정보의 평가요소 비중(상환이력 28.4%)·기록 보존 기간(최장 5년)을 보며 실제로 점수를 움직이는 정보를 점검하는 5단계를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>폐암: 비흡연자에게도 생기는 이유와 담보가 갈리는 코드</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-lung-cancer-never-smoker/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-lung-cancer-never-smoker/</guid>
-      <category>보험</category>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2023년 국내 폐암은 32,953건으로 전체 암의 11.4%, 5년 생존율 42.5%입니다. 국가 폐암 검진은 54~74세 30갑년 흡연자에게 2년마다 저선량 CT로 열리고, 비흡연자는 대상이 아닙니다. C34·D02.2·D38.1이 약관에서 갈리는 지점까지 정리했습니다.</description>
-    </item>
-    <item>
-      <title>2026 해외주식 양도세 계산법: 손익통산·250만 원 공제·환율</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/overseas-stock-capital-gains-tax-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/overseas-stock-capital-gains-tax-2026/</guid>
-      <category>금융</category>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>해외주식 양도세는 매도 손익을 원화로 바꿔 과세대상 국내주식과 통산하고 연 250만 원을 공제한 뒤 20%와 지방소득세 2%로 계산합니다. 환율 기준과 신고 시점까지 확인하세요.</description>
     </item>
   </channel>
 </rss>
