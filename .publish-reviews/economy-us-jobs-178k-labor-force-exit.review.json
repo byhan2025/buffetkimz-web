@@ -1,0 +1,137 @@
+{
+  "slug": "economy-us-jobs-178k-labor-force-exit",
+  "reviewedDraftHash": "sha256:f0612bf72d7a4723a4b1977d1325ed53f5c7c36bf1fb4a230128cd4d4e32a241",
+  "hashAlgo": "sha256",
+  "hashSource": "draft-file",
+  "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/economy-us-jobs-178k-labor-force-exit.md",
+  "scores": {
+    "content": 28,
+    "evidence": 23,
+    "search": 18,
+    "ai": 14,
+    "tech": 10
+  },
+  "total": 93,
+  "p0": [],
+  "blocking": false,
+  "reviewer": "보반과장 + 뮤즈대리",
+  "reviewedAt": "2026-12-05T05:54:19+09:00",
+  "rubric": {
+    "content": 30,
+    "evidence": 25,
+    "search": 20,
+    "ai": 15,
+    "tech": 10
+  },
+  "minTotal": 90,
+  "merge": "per-category-min",
+  "keys": [
+    {
+      "reviewer": "보반과장",
+      "key": 1,
+      "role": "수치·법령·1차 출처·수치 게이트 (1-Key)",
+      "scope": [
+        "BLS Employment Situation 2026-11 요약문·가계조사 표 A 직접 대조",
+        "BEA Personal Income and Outlays 2026-10(PCE 3.8%) 대조",
+        "연준 FOMC 2026 일정(12월 8~9일)·CNBC 국채·CME 페드워치 인용값 대조",
+        "한국은행 기준금리 추이(3.25%) 대조",
+        "소득세법 제129조 원천징수 14%·지방소득세 1.4% = 15.4% 계산",
+        "audit_number_checks 게이트(점수 100·논리 불일치 0)·verify:tax 26/26"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 24,
+        "search": 19,
+        "ai": 14,
+        "tech": 10
+      },
+      "total": 95,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "BLS 표 A에서 노동력 170,683→170,505천 명, 취업자 163,615→163,637천 명, 실업자 7,068→6,868천 명을 한 줄씩 대조했고, -178 = +22 - 200 항등식이 표와 맞습니다",
+        "수정치 9월 60,000→3,000, 10월 165,000→144,000과 12개월 월평균 67,000은 요약문 개정 항목과 일치합니다",
+        "실업률 대체 계산 4.13%는 7,046/170,683으로 검산해 4.128%가 나오는 것을 확인했습니다",
+        "2년물 4.792% - 정책금리 상단 4.00% = 0.792%p를 0.79%p로 적었습니다",
+        "소득세법 조문 본문은 스크립트 렌더 페이지라 14% 조문을 직접 열지 못했고, 시행일 2026.7.1.과 지방소득세 10% 가산 구조만 확인해 법령 항목에서 1점을 감했습니다",
+        "390·1280 실측(빌드 후 캡처): 가로 넘침 0, 본문 17px·행간 28.9px, 표 2개가 모바일에서 행별 카드로 접힘, 깨진 이미지 0, 콘솔 오류 0",
+        "scripts/verify_pipeline_v2.py 원본은 이 런타임의 /dev/shm 64MB에서 chromium Target crashed가 반복돼, 같은 코드에 launch 인자 --disable-dev-shm-usage만 더한 사본으로 실행해 PASS(콘솔 0·alt 186/186)를 확인했습니다"
+      ],
+      "reviewedAt": "2026-12-05T05:52:00+09:00"
+    },
+    {
+      "reviewer": "뮤즈대리",
+      "key": 2,
+      "role": "시각·문체·강조기호·모바일 가독성 (2-Key)",
+      "scope": [
+        "제목·요약·gain·compare·본문 강조기호(\", ', **, 둥근따옴표) 0건 확인",
+        "12~18자 호흡 줄바꿈과 6개 소제목·2개 표 가독성",
+        "1200×630 WebP 썸네일 육안 검수(글자 겹침·잘림·대비 11.3:1)",
+        "외부 링크 0건·내부 계산기 링크 1건·면책 문단 미중복"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 23,
+        "search": 18,
+        "ai": 14,
+        "tech": 10
+      },
+      "total": 93,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "본문·노출 문구 강조기호 0건(publish_pipeline find_emphasis_marks 빈 결과), 줄표 0건",
+        "표 1은 4열 7행(항목·10월·11월·변화), 표 2는 3열 4행으로 390px에서 카드로 접히는 구조입니다",
+        "썸네일 어두운 남색 책상 위 조사표·돋보기·통장 아트에 두 줄 헤드라인과 금색 강조 한 줄, 글자 겹침·잘림 없음, 최소 대비 11.3:1",
+        "첫 문단이 숫자와 결론을 먼저 놓아 스크롤 없이 답이 보입니다",
+        "390px 실측 캡처 확인: 제목 2줄·결론 박스·표 카드 접힘·비교 카드 모두 넘침 없이 읽힘(리포트 reports/buffetkimz-web/s5-20261205/m390-post.png)"
+      ],
+      "reviewedAt": "2026-12-05T05:52:00+09:00"
+    }
+  ],
+  "keyTotals": {
+    "보반과장": 95,
+    "뮤즈대리": 93
+  },
+  "gate95": {
+    "reviewers": [
+      "보반과장",
+      "뮤즈대리"
+    ],
+    "scores": {
+      "numbers": 25,
+      "law": 19,
+      "sources": 15,
+      "osmu": 12,
+      "style": 15,
+      "mobile": 10
+    },
+    "total": 96,
+    "zeroItems": [],
+    "minTotal": 95,
+    "notes": [
+      "수치 25/25: BLS 11개 지표·수정치·임금·PCE·국채 금리·기준금리를 원문과 대조했고, audit_number_checks 게이트 100점·논리 불일치 0건",
+      "법령 19/20: 소득세법 제129조 14%와 지방소득세 1.4% 가산으로 15.4%를 계산했으나 조문 본문을 직접 열지 못해 1점 감",
+      "1차출처 15/15: BLS 2건·BEA·연준·한국은행·국가법령정보센터 6건 1차 + CNBC 1건 보조, 모든 수치에 URL",
+      "4연동 12/15: 글은 새로 썼고 기존 /apps/deposit-compare/run에 연결했으나, 세율·한도 변경이 없어 계산기 변수와 일정·자료앨범은 해당 없음으로 3점 감",
+      "문체 15/15: 강조기호·줄표 0건, 원제목 노출 없음, 과장·보장 표현 없음",
+      "모바일 10/10: 390px 실측(넘침 0·본문 17px·행간 1.7·표 카드 접힘·콘솔 0)과 썸네일 대비 11.3:1 확인"
+    ],
+    "reviewedAt": "2026-12-05T05:52:00+09:00"
+  },
+  "reruns": 1,
+  "maxReruns": 3,
+  "gate": {
+    "minTotal": 90,
+    "requireHashBinding": true
+  },
+  "generator": "scripts/generate_review_json.py",
+  "generatedAt": "2026-12-05T05:54:19+09:00",
+  "warnings": [],
+  "draft": {
+    "title": "미국 실업률 4.0%, 노동시장을 떠난 17만 8,000명의 산수",
+    "category": "economy",
+    "publishedAt": "2026-12-05",
+    "baseDate": "2026-12-05"
+  }
+}

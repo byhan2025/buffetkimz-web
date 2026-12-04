@@ -46,6 +46,168 @@
    "formula": "1.003 / 0.997 * 100 - 100",
    "basis": "KRX 금시장 증권사 온라인 수수료 0.3%를 매수·매도에 각각 적용하면, 매도가가 매입가에 닿으려면 금값이 1.003÷0.997인 1.00602배, 곧 0.60% 올라야 한다",
    "source": "한국거래소 KRX금시장 안내(증권사 온라인 수수료 0.3% 내외)로 직접 계산"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "17만 8,000명",
+   "value": 178000,
+   "family": "count",
+   "formula": "(170683 - 170505) * 1000",
+   "basis": "BLS 가계조사 표 A의 노동력 10월 170,683천 명에서 11월 170,505천 명을 뺀 값",
+   "source": "BLS Employment Situation 2026-11 표 A"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "78,000개",
+   "value": 78000,
+   "family": "count",
+   "formula": "(60000 - 3000) + (165000 - 144000)",
+   "basis": "9월 증가폭 60,000개에서 3,000개로 57,000개, 10월 165,000개에서 144,000개로 21,000개가 각각 하향 수정되어 합계 78,000개",
+   "source": "BLS Employment Situation 2026-11 요약문 개정 항목"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "170,683천 명",
+   "value": 170683000,
+   "family": "count",
+   "formula": "170683 * 1000",
+   "basis": "표 A의 단위가 천 명이라 사람 수로 환산한 값",
+   "source": "BLS Employment Situation 2026-11 표 A"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "4.13%",
+   "value": 4.13,
+   "family": "pct",
+   "formula": "7046 / 170683 * 100",
+   "basis": "11월 취업자 163,637천 명을 그대로 두고 노동력이 10월의 170,683천 명이라면 실업자는 7,046천 명이므로 그 비율",
+   "source": "BLS Employment Situation 2026-11 표 A로 직접 계산"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "1,921천 명",
+   "value": 1921000,
+   "family": "count",
+   "formula": "1921 * 1000",
+   "basis": "27주 이상 장기실업자 1.9백만 명을 천 명 단위로 적은 값",
+   "source": "BLS Employment Situation 2026-11 요약문"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "253,000명",
+   "value": 253000,
+   "family": "count",
+   "formula": "253 * 1000",
+   "basis": "5주 미만 실업자 감소 253,000명",
+   "source": "BLS Employment Situation 2026-11 요약문"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "384,000명",
+   "value": 384000,
+   "family": "count",
+   "formula": "384 * 1000",
+   "basis": "경제적 이유로 시간제로 일하는 사람 4,840천 명에서 4,456천 명으로 감소한 384,000명",
+   "source": "BLS Employment Situation 2026-11 표 A"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "129,000개",
+   "value": 129000,
+   "family": "count",
+   "formula": "129 * 1000",
+   "basis": "금융업 취업자가 2025년 5월 고점 대비 129,000개 감소",
+   "source": "BLS Employment Situation 2026-11 요약문"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "0.79%p",
+   "value": 0.79,
+   "family": "pp",
+   "formula": "4.792 - 4.00",
+   "basis": "2년물 금리 4.792%에서 연준 목표금리 상단 4.00%를 뺀 값",
+   "source": "CNBC 2026-12-04 국채 금리 보도"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "3.60%",
+   "value": 3.6,
+   "family": "pct",
+   "formula": "3.60",
+   "basis": "예금 만기 분할을 설명하려고 둔 예시 금리. 실제 상품 금리는 가입 시점과 은행에 따라 다르다",
+   "source": "계산 전제(예시 금리)"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "3.85%",
+   "value": 3.85,
+   "family": "pct",
+   "formula": "3.60 + 0.25",
+   "basis": "예시 금리 3.60%에서 0.25%p 오른 반년 뒤 금리 가정",
+   "source": "계산 전제(시나리오)"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "3.35%",
+   "value": 3.35,
+   "family": "pct",
+   "formula": "3.60 - 0.25",
+   "basis": "예시 금리 3.60%에서 0.25%p 내린 반년 뒤 금리 가정",
+   "source": "계산 전제(시나리오)"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "10만 5,750원",
+   "value": 105750,
+   "family": "krw",
+   "formula": "100000000 * 0.0025 * 0.5 * 0.846",
+   "basis": "1억 원에 0.25%p를 반년 적용한 세전 12만 5,000원에서 이자소득세 15.4%를 뺀 값",
+   "source": "소득세법 제129조 세율로 직접 계산"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "315만 1,350원",
+   "value": 3151350,
+   "family": "krw",
+   "formula": "100000000 * 0.036 * 0.5 * 0.846 + 100000000 * 0.0385 * 0.5 * 0.846",
+   "basis": "6개월 3.60% 세후 152만 2,800원과 6개월 3.85% 세후 162만 8,550원의 합",
+   "source": "소득세법 제129조 세율로 직접 계산"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "293만 9,850원",
+   "value": 2939850,
+   "family": "krw",
+   "formula": "100000000 * 0.036 * 0.5 * 0.846 + 100000000 * 0.0335 * 0.5 * 0.846",
+   "basis": "6개월 3.60% 세후 152만 2,800원과 6개월 3.35% 세후 141만 7,050원의 합",
+   "source": "소득세법 제129조 세율로 직접 계산"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "304만 5,600원",
+   "value": 3045600,
+   "family": "krw",
+   "formula": "100000000 * 0.036 * 0.846",
+   "basis": "1억 원 1년 3.60%의 세전 360만 원에서 이자소득세 15.4%를 뺀 값",
+   "source": "소득세법 제129조 세율로 직접 계산"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "141,000개",
+   "value": 141000,
+   "family": "count",
+   "formula": "3000 + 144000 - 6000",
+   "basis": "9월 3,000개, 10월 144,000개, 11월 -6,000개의 합",
+   "source": "BLS Employment Situation 2026-11 요약문으로 직접 계산"
+  },
+  {
+   "document": "economy-us-jobs-178k-labor-force-exit",
+   "text": "47,000개",
+   "value": 47000,
+   "family": "count",
+   "formula": "141000 / 3",
+   "basis": "석 달 141,000개를 3으로 나눈 월평균",
+   "source": "BLS 수치로 직접 계산"
   }
  ]
 }

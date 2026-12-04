@@ -1,16 +1,16 @@
 [
   {
-    "slug": "education-expense-tax-credit-2026-limits",
-    "out": "public/thumbs/education-expense-tax-credit-2026-limits.webp",
-    "bytes": 60076,
+    "slug": "economy-us-jobs-178k-labor-force-exit",
+    "out": "public/thumbs/economy-us-jobs-178k-labor-force-exit.webp",
+    "bytes": 49916,
     "lines": [
       {
-        "text": "교육비 300만 원,",
+        "text": "일자리 6,000개 줄고",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "공제는 45만 원",
+        "text": "실업률은 4.0%",
         "size": 64,
         "overflow": false
       }
