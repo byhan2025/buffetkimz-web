@@ -4,14 +4,14 @@
 
 운영: buffetkimz(개인 금융 콘텐츠 기록). 편집 원칙: ① 금융위·금감원·국세청·공단·법령 원문을 먼저 확인하고 기준일을 남깁니다. ② 자동화 초안은 사람이 다시 읽습니다. ③ 계산은 방문자 브라우저 안에서만 하고 입력값을 서버로 보내지 않습니다. ④ 특정 상품·운용사를 권하지 않습니다.
 
-이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 12. 04.입니다. 글 71편 · 계산기 33종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
+이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 12. 04.입니다. 글 73편 · 계산기 34종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
 
 인용하실 때: 숫자와 조건에는 그 글의 기준일을 함께 밝혀 주세요. 제도·약관·금리는 기준일 이후 바뀔 수 있어, 기준일 없는 인용은 독자에게 오해를 만듭니다. 1차 출처 URL은 각 글 하단 "기준과 출처"에 있습니다.
 
 ## 핵심 구역
 
-- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 71편, 8개 분야
-- [앱스토어](https://byhan2025.github.io/buffetkimz-web/apps/): 가입 없이 쓰는 계산기 33종
+- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 73편, 8개 분야
+- [앱스토어](https://byhan2025.github.io/buffetkimz-web/apps/): 가입 없이 쓰는 계산기 34종
 - [자료앨범](https://byhan2025.github.io/buffetkimz-web/gallery/): 카드뉴스·인포그래픽 22세트
 - [금융생활학교(아카데미)](https://byhan2025.github.io/buffetkimz-web/academy/): 6 STEP 41강 중 17강 공개 · 초등·청소년·첫 월급·가계·자산형성·은퇴 6트랙
 - [골든타임](https://byhan2025.github.io/buffetkimz-web/calendar/): 1~12월 보험·연금·건강보험·절세 기한
@@ -21,10 +21,10 @@
 
 ## 자산리포트 — 분야
 
-- [금융](https://byhan2025.github.io/buffetkimz-web/posts/finance/): 금리와 대출, 환율과 통장. 뉴스의 첫 문장과 내 계좌 사이에 놓인 몇 단계를 풀어 씁니다. (26편)
+- [금융](https://byhan2025.github.io/buffetkimz-web/posts/finance/): 금리와 대출, 환율과 통장. 뉴스의 첫 문장과 내 계좌 사이에 놓인 몇 단계를 풀어 씁니다. (27편)
 - [투자](https://byhan2025.github.io/buffetkimz-web/posts/invest/): 수익률 이야기보다 먼저, 얼마를 잃고도 버틸 수 있는 구조를 적습니다. (4편)
 - [경제](https://byhan2025.github.io/buffetkimz-web/posts/economy/): 지표 하나가 내 살림에 닿기까지의 경로를 따라갑니다. 환율, 물가, 금리, 성장. (8편)
-- [보험](https://byhan2025.github.io/buffetkimz-web/posts/insurance/): 약관과 증권을 읽는 기준. 지급되는 조건과 지급되지 않는 조건을 함께 보고, 담보의 빈 칸을 순서대로 확인합니다. (14편)
+- [보험](https://byhan2025.github.io/buffetkimz-web/posts/insurance/): 약관과 증권을 읽는 기준. 지급되는 조건과 지급되지 않는 조건을 함께 보고, 담보의 빈 칸을 순서대로 확인합니다. (15편)
 - [노후준비](https://byhan2025.github.io/buffetkimz-web/posts/retire/): 은퇴 후 30년을 버티게 하는 것은 목돈보다 매달 나가는 돈의 구조입니다. (4편)
 - [연금](https://byhan2025.github.io/buffetkimz-web/posts/pension/): 연금은 상품이 아니라 시간표입니다. 언제 넣고, 언제 멈추고, 언제부터 받는지. (12편)
 - [AI](https://byhan2025.github.io/buffetkimz-web/posts/ai/): 써 보지 않은 사용 후기는 쓰지 않습니다. 실제 업무에 붙여 보고 남은 기록만 올립니다. (2편)
@@ -32,10 +32,10 @@
 
 ## 주제 허브 — 분야별 공식 기관과 계산기
 
-- [금융 허브](https://byhan2025.github.io/buffetkimz-web/topics/finance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 4종, 기록 26편
+- [금융 허브](https://byhan2025.github.io/buffetkimz-web/topics/finance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 4종, 기록 27편
 - [투자 허브](https://byhan2025.github.io/buffetkimz-web/topics/invest/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 4종, 기록 4편
 - [경제 허브](https://byhan2025.github.io/buffetkimz-web/topics/economy/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 8편
-- [보험 허브](https://byhan2025.github.io/buffetkimz-web/topics/insurance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 4종, 기록 14편
+- [보험 허브](https://byhan2025.github.io/buffetkimz-web/topics/insurance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 4종, 기록 15편
 - [노후준비 허브](https://byhan2025.github.io/buffetkimz-web/topics/retire/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 4편
 - [연금 허브](https://byhan2025.github.io/buffetkimz-web/topics/pension/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 4종, 기록 12편
 - [AI 허브](https://byhan2025.github.io/buffetkimz-web/topics/ai/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 2편
@@ -43,7 +43,9 @@
 
 ## 자산리포트 — 글 (최신순)
 
+- [COPD: 1초율 70% 미만과 J44, 나이 탓으로 넘기면 놓치는 폐 손상](https://byhan2025.github.io/buffetkimz-web/posts/insurance-copd-airflow-limitation/): 보험 · 기준일 2026. 12. 04. · COPD는 폐포와 소기도가 손상돼 공기를 내보내기 어려워지는 병입니다. 기관지확장제 후 1초율이 70% 미…
 - [전세보증금 반환보증, 계약 끝나기 전에 확인할 3개의 문턱](https://byhan2025.github.io/buffetkimz-web/posts/jeonse-deposit-return-guarantee-3-thresholds/): 금융 · 기준일 2026. 12. 04. · HUG 전세보증금 반환보증은 신청기한·지역별 보증금 상한·선순위채권을 뺀 보증한도 세 가지를 함께 봐야 합…
+- [의료비 세액공제, 병원비 전부가 아니라 총급여 3% 문턱부터 봅니다](https://byhan2025.github.io/buffetkimz-web/posts/medical-expense-tax-credit-3-percent-checklist/): 금융 · 기준일 2026. 12. 04. · 의료비 세액공제는 총급여의 3%를 넘는 금액에만 15%가 붙습니다. 총급여 5,000만 원에 의료비 250…
 - [연금저축·IRP 900만원, 13.2% 공제받고 16.5% 토해내는 조건](https://byhan2025.github.io/buffetkimz-web/posts/pension-900-limit-tax-break-even/): 연금 · 기준일 2026. 12. 04. · 연말정산 마감 전 연금저축과 IRP 900만원을 채우면 최대 148만 5,000원을 돌려받지만, 총급여 5…
 - [0~2세 보육료 6% 인상, 0세반 월 3만 5,040원은 어린이집으로](https://byhan2025.github.io/buffetkimz-web/posts/economy-daycare-fee-6pct-where-it-goes/): 경제 · 기준일 2026. 12. 03. · 2027년 예산안이 12월 2일 국회를 통과하며 0~2세 보육료 지원단가가 6% 오릅니다. 2026년 단가…
 - [금 투자 3가지 비교: KRX 금시장, 골드뱅킹, 금 ETF의 비용과 세금](https://byhan2025.github.io/buffetkimz-web/posts/gold-investment-krx-bank-etf-cost-tax/): 금융 · 기준일 2026. 12. 03. · 금값이 10% 오를 때 100g 기준으로 KRX 금시장은 112만 4,400원(9.3%), 골드뱅킹은 80…
@@ -134,6 +136,7 @@
 - [이미지 정리함](https://byhan2025.github.io/buffetkimz-web/apps/image-compress/): 이미지 · 최적화 · 사진 한 장을 넣고 압축·비율 리사이즈·해상도 확대·워터마크·촬영 정보(EXIF) 제거까지 한 화면에서 처…
 - [QR 코드 생성기](https://byhan2025.github.io/buffetkimz-web/apps/qr-generator/): QR · 링크 · 링크·텍스트·전화번호·메일 주소를 QR 코드로 만들고 색·여백·오류 복원 수준을 조정해 PNG와 SVG로…
 - [돈의 나이테 진단기](https://byhan2025.github.io/buffetkimz-web/apps/money-ring/): 자산 구조 진단 · 월 필수 지출과 예금·외화·금·주식·연금·부동산을 넣으면, 내 자산을 진짜 돈·일하는 돈·잠자는 돈 세 층…
+- [무료 명함 스튜디오](https://byhan2025.github.io/buffetkimz-web/apps/card-studio/): 명함 · 공유 · 이름과 연락처를 넣고 스무 가지 배치 가운데 하나를 고르면, 링크·연락처 파일·이미지로 바로 내보내는 모바…
 - [글자수·스레드 분할](https://byhan2025.github.io/buffetkimz-web/apps/text-counter/): 텍스트 · 공백 포함·제외 글자수, UTF-8 바이트, 200자 원고지 매수를 세고, 스레드 500자를 넘으면 문장…
 - [개인정보 가리기](https://byhan2025.github.io/buffetkimz-web/apps/privacy-masker/): 보안 · 글 안의 전화번호·주민등록번호·계좌번호·이메일·카드번호를 찾아 앞뒤 몇 자리만 남기고 *로 가린 사본을 만…
 - [날짜 계산·단위 변환](https://byhan2025.github.io/buffetkimz-web/apps/unit-date-calc/): 생활 계산 · 두 날짜 사이 일수와 D-Day, 주말을 뺀 영업일을 세고, 평↔㎡·인치↔cm·MB↔GB를 즉시 바꿉니다.
