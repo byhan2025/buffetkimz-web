@@ -12,6 +12,7 @@ import {
   SAMPLE,
   TEMPLATES,
   formatPhone,
+  linkName,
   normalizeUrl,
   parseTags,
   tagsToText,
@@ -36,6 +37,21 @@ import {
 } from "@/lib/card-studio/share";
 
 const cap = (value: string, max: number) => value.slice(0, max);
+
+/** 캔버스 대신 읽어 줄 한 문단 — 화면 낭독기와 검색 미리보기가 카드 내용을 알 수 있게. */
+function cardSummary(data: CardData): string {
+  const parts: string[] = [];
+  const who = [data.name, data.role, data.org].filter(Boolean).join(", ");
+  if (who) parts.push(who);
+  if (data.intro) parts.push(data.intro);
+  if (data.tags.length) parts.push(`전문 분야 ${data.tags.join(", ")}`);
+  if (data.phone) parts.push(`전화 ${data.phone}`);
+  if (data.email) parts.push(`이메일 ${data.email}`);
+  if (data.area) parts.push(`지역 ${data.area}`);
+  const link = linkName(data);
+  if (link) parts.push(`링크 ${link}`);
+  return parts.join(". ");
+}
 
 function Section({
   title,
@@ -392,6 +408,7 @@ export default function CardStudio({ compact = false }: { compact?: boolean }) {
             aria-label={`${active.name}의 모바일 명함`}
             className="block w-full rounded-xl border border-line bg-white shadow-[0_18px_40px_-30px_rgba(11,27,41,0.6)]"
           />
+          <p className="sr-only">{cardSummary(active)}</p>
         </div>
 
         <div className="mx-auto mt-4 grid max-w-[440px] grid-cols-2 gap-2 sm:grid-cols-4">
