@@ -350,7 +350,7 @@ export default function CardStudio({ compact = false }: { compact?: boolean }) {
   };
 
   const linkLength = shareUrl.length;
-  const longLink = linkLength > 6000;
+  const longLink = linkLength > 1200;
 
   const contactActions = (() => {
     const rows: { label: string; href: string }[] = [];
@@ -743,8 +743,8 @@ export default function CardStudio({ compact = false }: { compact?: boolean }) {
           </p>
           {longLink && (
             <p className="mt-1.5 text-[11.5px] leading-relaxed text-clay">
-              사진 때문에 링크가 깁니다. 문자나 카카오톡에서는 링크가 잘릴 수 있으니, 사진을 빼거나 명함
-              이미지를 함께 보내 주세요.
+              링크가 깁니다({linkLength.toLocaleString("ko-KR")}자). 문자나 카카오톡에서는 잘릴 수 있으니, 링크에
+              사진 넣기를 끄거나 명함 이미지를 함께 보내 주세요.
             </p>
           )}
           <label className="mt-3 flex min-h-[44px] cursor-pointer items-center gap-2 text-[13px] text-ink-soft">
