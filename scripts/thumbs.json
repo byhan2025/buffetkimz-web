@@ -1306,6 +1306,24 @@
    "sub": "신청기한·환산보증금 6.5%·선순위채권 한도까지",
    "date": "2026.12.04",
    "alt": "어두운 남색 격자 배경 위에 푸른 강조선과 전세보증금 반환보증 신청기한·환산보증금 6.5%·선순위채권 한도 문구"
+  },
+  {
+   "slug": "medical-expense-tax-credit-3-percent-checklist",
+   "out": "public/thumbs/medical-expense-tax-credit-3-percent-checklist.webp",
+   "art": "downloads/thumbs-raw/medical-expense-tax-credit-3-percent-checklist.png",
+   "badge": [
+    "금융 · 세액공제",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "병원비 250만 원,",
+    "공제는 15만 원"
+   ],
+   "accentLine": 1,
+   "sub": "총급여 3% 문턱부터 빼고 15% 공제",
+   "date": "2026.12.04",
+   "alt": "어두운 남색 격자 배경 위에 따뜻한 강조선과 병원비 250만 원·공제 15만 원, 총급여 3% 문턱 문구"
   }
  ]
 }

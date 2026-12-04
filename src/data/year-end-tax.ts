@@ -138,6 +138,8 @@ export const CHECKLIST: ChecklistItem[] = [
     amount: "총급여 3%를 넘긴 금액 · 15%(난임 30%)",
     body: "병원비·약값·안경·보청기·산후조리원비가 대상입니다. 실손보험에서 돌려받은 금액은 빼고 계산합니다.",
     source: "소득세법 제59조의4 제2항",
+    href: "/posts/medical-expense-tax-credit-3-percent-checklist",
+    hrefLabel: "3% 문턱 계산 순서 보기",
   },
   {
     id: "child",
