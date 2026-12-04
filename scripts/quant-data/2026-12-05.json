@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-05",
+  "headerDate": "2026.12.05",
+  "basis": "2026-12-05 08:20 퀀트 스크리닝 결과 (토요일 주말 휴장 · 국내 12-04 종가 / 미국 12-04 정규장 마감)",
+  "summary": "12월 5일 토요일 08:20 퀀트 스크리닝에서 미국 주식 암젠(100점)·미국 ETF XLRE(100점)·국내 주식 고려아연(100점)·국내 ETF KBSTAR KIS국고채30년Enhanced(90점)가 시장별 1위에 올랐습니다. 간밤 미국장은 반도체(-6.40%)와 나스닥(-2.37%) 하락 속 VIX가 21.87(+18.47%)로 뛰며 바이오·리츠·필수소비재·국고채 등 방어 자산이 상위권을 차지했습니다.",
+  "cover": {
+    "eyebrow": "버핏킴즈의 생각",
+    "titleA": "4대 시장",
+    "titleB": "퀀트 스크리닝",
+    "lead": "골든 시그널로 본 4종목",
+    "note": "12월 5일 주말 점검 · 미국 반도체 급락 속 방어주·채권 강세",
+    "boxes": [
+      { "label": "미국 주식", "value": "암젠" },
+      { "label": "미국 ETF", "value": "XLRE" },
+      { "label": "국내 주식", "value": "고려아연" },
+      { "label": "국내 ETF", "value": "국고채30년" }
+    ],
+    "footerLeft": "12월 4일 미국·한국 종가 / 12월 5일 아침 브리핑",
+    "bg": "bg-01-wallstreet-bull.webp"
+  },
+  "screens": [
+    {
+      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "ticker": "NASDAQ / AMGN",
+      "name": "암젠",
+      "sub": "바이오 · 글로벌 제약",
+      "priceLabel": "12월 4일 종가",
+      "price": "$485.35",
+      "changeLabel": "전일 대비",
+      "change": "+1.64%",
+      "tone": "up",
+      "metrics": [
+        { "label": "거래량", "value": "약 229.1만 주" },
+        { "label": "RSI / 제공", "value": "58.6" },
+        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+      ],
+      "note": "이동평균선 정배열 / 맥도날드(MCD) +1.30%도 100점 동률",
+      "headline": "기술주 하락 속 바이오 방어주로 미국 1위",
+      "body": [
+        "12월 4일 미국장은 S&P500 -1.47%, 나스닥 -2.37%로 하락 마감했다.",
+        "암젠은 +1.64% 오른 485.35달러에 마감하며 미국 주식 1위(100점)에 올랐다."
+      ],
+      "source": "시세 Yahoo Finance / 업종 바이오",
+      "bg": "bg-02-media-streaming.webp"
+    },
+    {
+      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "ticker": "NYSE ARCA / XLRE",
+      "name": "미국 부동산·리츠 ETF",
+      "sub": "Real Estate Select Sector SPDR",
+      "priceLabel": "12월 4일 종가",
+      "price": "$44.36",
+      "changeLabel": "전일 대비",
+      "change": "+1.07%",
+      "tone": "up",
+      "metrics": [
+        { "label": "거래량", "value": "약 525.3만 주" },
+        { "label": "RSI / 제공", "value": "49.9" },
+        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+      ],
+      "note": "이동평균선 정배열 / 필수소비재 XLP +1.00%도 100점 동률",
+      "headline": "변동성 확대 속 리츠·필수소비재 ETF 강세",
+      "body": [
+        "XLRE는 +1.07% 오른 44.36달러에 마감하며 미국 ETF 1위(100점)를 차지했다.",
+        "반도체지수가 -6.40% 급락한 날 리츠와 필수소비재(XLP +1.00%)가 정배열 상위를 지켰다."
+      ],
+      "source": "시세 Yahoo Finance / 상품 State Street",
+      "bg": "bg-03-treasury-vault.webp"
+    },
+    {
+      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "ticker": "KRX / 010130",
+      "name": "고려아연",
+      "sub": "비철금속 · 제련 · 신소재",
+      "priceLabel": "12월 4일 종가",
+      "price": "895,000원",
+      "changeLabel": "전일 대비",
+      "change": "+2.87%",
+      "tone": "up",
+      "metrics": [
+        { "label": "거래량", "value": "약 3.4만 주" },
+        { "label": "RSI / 제공", "value": "56.1" },
+        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+      ],
+      "note": "이동평균선 정배열 / 5일·20일선 상승 추세 유지",
+      "headline": "코스피 급락 속 비철금속 대표주 홀로 선방",
+      "body": [
+        "12월 4일 코스피가 5,241.55(-5.01%)로 내려앉은 날 고려아연은 +2.87% 올랐다.",
+        "895,000원 종가로 정배열과 모멘텀을 지켜 국내 주식 1위(100점)에 올랐다."
+      ],
+      "source": "시세 Yahoo Finance·KRX / 업종 비철금속",
+      "bg": "bg-04-telecom-5g.webp"
+    },
+    {
+      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "ticker": "KRX / 385560",
+      "name": "KBSTAR KIS국고채30년Enhanced",
+      "sub": "국고채 30년 초장기 채권 ETF",
+      "priceLabel": "12월 4일 종가",
+      "price": "57,730원",
+      "changeLabel": "전일 대비",
+      "change": "+1.40%",
+      "tone": "up",
+      "metrics": [
+        { "label": "거래량", "value": "약 7.5만 주" },
+        { "label": "RSI / 제공", "value": "54.9" },
+        { "label": "골든 시그널 / 제공", "value": "90점", "emphasis": true }
+      ],
+      "note": "이동평균선 정배열 / 하락장 속 안전자산 채권 강세",
+      "headline": "주식 변동성 커지자 초장기 국고채 ETF 1위",
+      "body": [
+        "국고채 30년 ETF는 +1.40% 오른 57,730원에 마감하며 국내 ETF 1위(90점)에 올랐다.",
+        "주식시장이 흔들린 날 초장기 채권으로 안전자산 선호 흐름이 유입됐다."
+      ],
+      "source": "시세 Yahoo Finance·KRX / 상품 KB자산운용",
+      "bg": "bg-05-bear-chart.webp"
+    }
+  ],
+  "closing": {
+    "badge": "12.05 / 토요일 주말 휴장",
+    "titleA": "주말 점검,",
+    "titleB": "세 가지 체크포인트",
+    "items": [
+      {
+        "no": "01",
+        "title": "미국장",
+        "main": "S&P500 7,297.07 (-1.47%) / 나스닥 24,186.78 (-2.37%)",
+        "sub": "다우 50,729.82(-0.87%)·반도체 9,362.48(-6.40%), VIX 21.87(+18.47%)."
+      },
+      {
+        "no": "02",
+        "title": "방어주 순환",
+        "main": "미국 바이오·리츠·필수소비재 / 국내 비철·국고채",
+        "sub": "기술주 변동성이 커지며 한·미 모두 방어주와 채권 ETF로 상위 시그널이 이동."
+      },
+      {
+        "no": "03",
+        "title": "환율·금리",
+        "main": "원/달러 1,316.7원 (12.05 06시 기준)",
+        "sub": "미 국채 10년물 5.02%. 월요일(12.07) 개장 전 미국 반도체 조정 여진 확인."
+      }
+    ],
+    "footerLeft": "지수 KRX·Nasdaq / 시세 Yahoo Finance / 12.05 08:20 기준",
+    "bg": "bg-06-yeouido-dawn.webp"
+  }
+}
