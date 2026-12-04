@@ -60,7 +60,8 @@ interface Props {
     | "unemployment"
     | "freelancer-tax"
     | "overseas-tax"
-    | "deposit-compare";
+    | "deposit-compare"
+    | "card-studio";
   compact?: boolean;
 }
 const { art, compact = false } = Astro.props;
@@ -573,6 +574,41 @@ const utilSteps = utilArtRows[art];
           <rect x="17" y="64" width="9" height="9" fill="var(--color-ink)" />
         </svg>
         <p class="mono mt-2 text-[11px] text-ink-faint">PNG · SVG · 외부 API 없음</p>
+      </div>
+    )
+  }
+
+  {
+    art === "card-studio" && (
+      <div class="relative">
+        <div class="flex items-baseline justify-between">
+          <p class="text-[12px] font-semibold tracking-[0.01em] text-ink-faint">명함 한 장</p>
+          <p class="mono text-[11px] text-ink-faint">20종</p>
+        </div>
+        <div class="relative mt-3 h-[128px]">
+          <div class="absolute left-0 top-0 h-[104px] w-[74px] rotate-[-6deg] rounded-[6px] border border-line bg-[linear-gradient(160deg,#12233a,#1b3550)] p-2">
+            <span class="block h-[14px] w-[14px] rounded-full bg-white/30"></span>
+            <span class="mt-2 block h-[4px] w-[80%] rounded-sm bg-white/80"></span>
+            <span class="mt-1 block h-[3px] w-[56%] rounded-sm bg-white/40"></span>
+            <span class="mt-4 block h-[2px] w-full bg-white/20"></span>
+            <span class="mt-1.5 block h-[3px] w-[64%] rounded-sm bg-white/50"></span>
+          </div>
+          <div class="absolute left-[52px] top-[18px] h-[104px] w-[74px] rotate-[4deg] rounded-[6px] border border-line bg-[linear-gradient(160deg,#faf6ee,#f0e7d6)] p-2 shadow-[0_6px_16px_-10px_rgba(11,27,41,0.6)]">
+            <span class="block h-[2px] w-[16px] bg-[var(--color-clay)]"></span>
+            <span class="mt-3 block h-[5px] w-[78%] rounded-sm bg-ink/80"></span>
+            <span class="mt-1 block h-[3px] w-[52%] rounded-sm bg-ink/40"></span>
+            <span class="mt-4 block h-[2px] w-full bg-line"></span>
+            <span class="mt-1.5 block h-[3px] w-[68%] rounded-sm bg-ink/45"></span>
+          </div>
+          <div class="absolute right-0 top-6 grid h-[38px] w-[38px] grid-cols-5 grid-rows-5 gap-[2px] rounded-[3px] border border-line bg-white p-[3px]">
+            {Array.from({ length: 25 }, (_, i) => (
+              <span class={[0, 1, 2, 4, 6, 8, 10, 12, 13, 14, 16, 18, 20, 21, 22, 24].includes(i) ? "bg-ink" : "bg-transparent"} />
+            ))}
+          </div>
+        </div>
+        <p class="mt-2 border-t border-line-soft pt-2 text-[12px] leading-relaxed text-ink-faint">
+          링크·연락처 파일·이미지로 바로 내보냅니다
+        </p>
       </div>
     )
   }

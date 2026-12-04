@@ -43,6 +43,7 @@ import AnnualLeaveCalc from "./utils/AnnualLeaveCalc";
 import UnemploymentCalc from "./utils/UnemploymentCalc";
 import OverseasStockTaxCalc from "./utils/OverseasStockTaxCalc";
 import MoneyRing from "./MoneyRing";
+import CardStudio from "../useful/CardStudio";
 
 /**
  * 실행 화면이 있는 도구 → 컴포넌트.
@@ -94,6 +95,7 @@ const MAP: Record<string, (props: { compact?: boolean }) => React.ReactElement> 
   "unemployment-benefit": UnemploymentCalc,
   "overseas-stock-tax": OverseasStockTaxCalc,
   "money-ring": MoneyRing,
+  "card-studio": CardStudio,
 };
 
 export default function ToolRunner({ slug, compact = false }: { slug: string; compact?: boolean }) {

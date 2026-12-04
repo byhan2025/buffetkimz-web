@@ -68,7 +68,9 @@ export type StoreIcon =
   | "overseas-tax"
   | "deposit-compare"
   /* 2026-11-26 돈의 나이테 */
-  | "money-ring";
+  | "money-ring"
+  /* 2026-12-04 무료 명함 스튜디오 */
+  | "card-studio";
 
 export type StoreItem = {
   id: string;
@@ -151,6 +153,7 @@ const artToIcon: Record<App["art"], StoreIcon> = {
   "overseas-tax": "overseas-tax",
   "deposit-compare": "deposit-compare",
   "money-ring": "money-ring",
+  "card-studio": "card-studio",
 };
 
 /** 카드 아래 메타 한 줄 — 앱마다 다른 값을 쓰는 새 앱만 여기에 적는다. */
@@ -189,6 +192,7 @@ const metaBySlug: Record<string, string> = {
   "simpyeong-disclosure": "진료자료 · 서버 미전송",
   "disclosure-consent": "동의서 · 서버 미전송",
   "credit-card-deduction": "25% 문턱 · 서버 미전송",
+  "card-studio": "명함 · 서버 미전송",
 };
 
 /** 홈 진열 순서 — 금융·연금 계산이 먼저, 앱이 뒤, 보험이 마지막. */
@@ -246,6 +250,8 @@ const orderBySlug: Record<string, number> = {
   "freelancer-tax": 380,
   "overseas-stock-tax": 390,
   "deposit-savings": 400,
+  /* 2026-12-04 무료 명함 스튜디오 */
+  "card-studio": 60,
 };
 
 /**
