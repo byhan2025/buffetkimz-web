@@ -1,5 +1,5 @@
 {
-  "default": "2026-12-03",
+  "default": "2026-12-04",
   "paths": {
     "/posts/ai-coverage-tool": "2026-11-21",
     "/posts/ai-work-order": "2026-11-21",
@@ -33,6 +33,7 @@
     "/posts/insurance-atherosclerosis-plaque": "2026-11-26",
     "/posts/insurance-breast-screening-biopsy": "2026-11-26",
     "/posts/insurance-colon-polyp-pathology": "2026-11-25",
+    "/posts/insurance-copd-airflow-limitation": "2026-12-04",
     "/posts/insurance-coverage-conditions": "2026-11-21",
     "/posts/insurance-hypertension-target-organ": "2026-11-29",
     "/posts/insurance-ltc-premium-worth": "2026-11-24",
@@ -47,8 +48,12 @@
     "/posts/invest-fx-hedge-cost": "2026-11-22",
     "/posts/isa-before-you-open-checklist": "2026-11-25",
     "/posts/isa-pension-300": "2026-11-21",
+    "/posts/jeonse-deposit-return-guarantee-3-thresholds": "2026-12-04",
+    "/posts/medical-expense-tax-credit-3-percent-checklist": "2026-12-04",
     "/posts/monthly-rent-tax-credit-2026-checklist": "2026-12-03",
     "/posts/overseas-stock-capital-gains-tax-2026": "2026-11-27",
+    "/posts/parking-cma-mmf-withdrawal-order": "2026-12-03",
+    "/posts/pension-900-limit-tax-break-even": "2026-12-04",
     "/posts/pension-account-government-bond-20y-compound": "2026-12-02",
     "/posts/pension-after-60-continue-breakeven": "2026-11-27",
     "/posts/pension-early-withdrawal-165": "2026-11-22",
@@ -69,7 +74,7 @@
     "/posts/silson-switch-2026": "2026-11-21",
     "/posts/year-end-credit-card-deduction-2026": "2026-11-28",
     "/posts/year-end-credit-info-15min-check": "2026-12-01",
-    "/gallery/quant-screening-daily": "2026-12-03",
+    "/gallery/quant-screening-daily": "2026-12-04",
     "/gallery/asset-rebalance-hand": "2026-11-22",
     "/gallery/retire-drawdown-hand": "2026-11-22",
     "/gallery/household-budget-hand": "2026-11-22",
@@ -91,7 +96,7 @@
     "/gallery/pension-accounts": "2026-11-22",
     "/gallery/pension-draw-order": "2026-11-22",
     "/gallery/pension-retire-checklist": "2026-11-22",
-    "/board": "2026-12-03",
+    "/board": "2026-12-04",
     "/letters/2026-11-21": "2026-11-21"
   }
 }

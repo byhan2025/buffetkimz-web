@@ -1324,6 +1324,24 @@
    "sub": "총급여 3% 문턱부터 빼고 15% 공제",
    "date": "2026.12.04",
    "alt": "어두운 남색 격자 배경 위에 따뜻한 강조선과 병원비 250만 원·공제 15만 원, 총급여 3% 문턱 문구"
+  },
+  {
+   "slug": "insurance-copd-airflow-limitation",
+   "out": "public/thumbs/insurance-copd-airflow-limitation.webp",
+   "art": "downloads/thumbs-raw/insurance-copd-airflow-limitation.png",
+   "badge": [
+    "보험 · 호흡기",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "계단에서 숨이 찰 때",
+    "1초율 70%가 가른다"
+   ],
+   "accentLine": 1,
+   "sub": "J44와 산소치료 88%, 남은 폐기능의 기준",
+   "date": "2026.12.04",
+   "alt": "어두운 책상 위의 폐기능 측정기와 유량용적 곡선이 그려진 결과지, 흡입기와 산소 튜브, 청진기 — 숨참을 1초율과 산소치료 기준으로 읽는 장면"
   }
  ]
 }
