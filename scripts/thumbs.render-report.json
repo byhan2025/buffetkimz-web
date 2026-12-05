@@ -1,16 +1,16 @@
 [
   {
-    "slug": "economy-us-jobs-178k-labor-force-exit",
-    "out": "public/thumbs/economy-us-jobs-178k-labor-force-exit.webp",
-    "bytes": 49916,
+    "slug": "sme-hire-income-tax-reduction-2026",
+    "out": "public/thumbs/sme-hire-income-tax-reduction-2026.webp",
+    "bytes": 38680,
     "lines": [
       {
-        "text": "일자리 6,000개 줄고",
+        "text": "중소기업 청년",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "실업률은 4.0%",
+        "text": "소득세 90%·5년",
         "size": 64,
         "overflow": false
       }

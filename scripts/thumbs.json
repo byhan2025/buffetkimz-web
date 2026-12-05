@@ -1378,6 +1378,24 @@
       "sub": "노동력 17만 8,000명이 만든 숫자",
       "date": "2026.12.05",
       "alt": "어두운 남색 책상 위에 나란히 놓인 두 장의 통계 조사표와 돋보기, 만기 도장이 찍힌 예금 통장, 황동 스탠드 조명 — 사업체조사와 가계조사가 다른 값을 내는 자리"
+    },
+    {
+      "slug": "sme-hire-income-tax-reduction-2026",
+      "out": "public/thumbs/sme-hire-income-tax-reduction-2026.webp",
+      "art": "downloads/thumbs-raw/sme-hire-income-tax-reduction-2026.png",
+      "badge": [
+        "금융 · 세제",
+        "2026.12"
+      ],
+      "accent": "#A8D2FF",
+      "headline": [
+        "중소기업 청년",
+        "소득세 90%·5년"
+      ],
+      "accentLine": 1,
+      "sub": "2026년 취업분까지, 신청은 다음 달 말일까지",
+      "date": "2026.12.05",
+      "alt": "어두운 남색 격자 배경 위에 푸른 강조선과 중소기업 청년 소득세 90%·5년, 2026년 취업분까지 신청 기한 문구"
     }
   ]
 }

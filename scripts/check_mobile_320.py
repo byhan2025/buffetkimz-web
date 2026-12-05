@@ -73,6 +73,7 @@ ROUTES = [
     # 2026-11-23 P0 빈틈 2편 — 경제-C·노후-B(숫자 배지·4열 표가 있는 새 글)
     ("post-new-economy", "/posts/economy-fixed-cost-check/"),
     ("post-new-retire", "/posts/retire-pension-timing/"),
+    ("post-sme-hire-tax", "/posts/sme-hire-income-tax-reduction-2026/"),
     # 2026-11-25 키링대리 글 — 비상금 3~6개월(비교 카드·표·출처 5건이 한 화면에)
     ("post-new-emergency", "/posts/finance-emergency-fund-3-6/"),
     # 2026-11-25 13:15 — 연금저축·IRP 900만 원(표 4행·비교 카드·출처 6건)
