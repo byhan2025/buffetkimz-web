@@ -1,8 +1,8 @@
 {
  "generated_at": null,
  "dist": "/workspace/apps/buffetkimz-web/dist",
- "pages_total": 429,
- "pages_indexable": 186,
+ "pages_total": 433,
+ "pages_indexable": 188,
  "health_score": 99.8,
  "categories": {
   "technical": 100,
@@ -49,8 +49,8 @@
   },
   "llms": {
    "present": true,
-   "bytes": 44905,
-   "links": 179,
+   "bytes": 49183,
+   "links": 181,
    "has_h1": true,
    "has_summary": true,
    "missing_key_paths": []
@@ -916,7 +916,7 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4554,
+   "text_len": 4560,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 139,
@@ -953,7 +953,7 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 5235,
+   "text_len": 5237,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 140,
@@ -1265,7 +1265,7 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 6065,
+   "text_len": 6067,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 139,
@@ -1538,7 +1538,7 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 11649,
+   "text_len": 11629,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 292,
@@ -2669,9 +2669,11 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 31410,
+   "text_len": 32436,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 135,
@@ -3392,7 +3394,7 @@
     "ImageObject",
     "WebSite"
    ],
-   "text_len": 17750,
+   "text_len": 18042,
    "images": 10,
    "img_no_alt": 0,
    "internal_links": 261,
@@ -3417,7 +3419,7 @@
    "text_len": 5590,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 135,
+   "internal_links": 139,
    "canonical": true,
    "og_image": true
   },
@@ -3568,7 +3570,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6296,
+   "text_len": 6294,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -3602,7 +3604,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10914,
+   "text_len": 10916,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -3636,7 +3638,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9501,
+   "text_len": 9503,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -3670,7 +3672,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8007,
+   "text_len": 8009,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 157,
@@ -3704,7 +3706,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10038,
+   "text_len": 10040,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -4041,7 +4043,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10148,
+   "text_len": 10147,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -4075,7 +4077,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11168,
+   "text_len": 11164,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -4117,10 +4119,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 9854,
-   "images": 31,
+   "text_len": 10017,
+   "images": 32,
    "img_no_alt": 0,
-   "internal_links": 225,
+   "internal_links": 228,
    "canonical": true,
    "og_image": true
   },
@@ -4151,7 +4153,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7993,
+   "text_len": 7995,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4185,7 +4187,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9010,
+   "text_len": 9012,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4219,7 +4221,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7363,
+   "text_len": 7365,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4253,7 +4255,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6861,
+   "text_len": 6863,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4287,7 +4289,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7215,
+   "text_len": 7217,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4321,7 +4323,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6886,
+   "text_len": 6888,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4355,7 +4357,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10406,
+   "text_len": 10408,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -4389,7 +4391,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8891,
+   "text_len": 8893,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -4423,7 +4425,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6574,
+   "text_len": 6576,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4457,7 +4459,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7779,
+   "text_len": 7781,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 157,
@@ -4491,7 +4493,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9111,
+   "text_len": 9113,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4525,7 +4527,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 13092,
+   "text_len": 13094,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4559,7 +4561,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11703,
+   "text_len": 11705,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4600,10 +4602,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 22681,
-   "images": 77,
+   "text_len": 23216,
+   "images": 79,
    "img_no_alt": 0,
-   "internal_links": 366,
+   "internal_links": 372,
    "canonical": true,
    "og_image": true
   },
@@ -4635,12 +4637,13 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 6616,
-   "images": 18,
+   "text_len": 6875,
+   "images": 19,
    "img_no_alt": 0,
-   "internal_links": 186,
+   "internal_links": 189,
    "canonical": true,
    "og_image": true
   },
@@ -4671,7 +4674,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 12117,
+   "text_len": 12129,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -4705,7 +4708,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11721,
+   "text_len": 11733,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -4739,7 +4742,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11478,
+   "text_len": 11490,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -4773,7 +4776,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 12136,
+   "text_len": 12148,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -4807,7 +4810,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11626,
+   "text_len": 11638,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -4841,7 +4844,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 13636,
+   "text_len": 13678,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -4875,7 +4878,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7223,
+   "text_len": 7235,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 162,
@@ -4909,7 +4912,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7978,
+   "text_len": 7990,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -4943,7 +4946,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9008,
+   "text_len": 9020,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4977,7 +4980,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 13556,
+   "text_len": 13568,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -5011,7 +5014,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 12463,
+   "text_len": 12475,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 163,
@@ -5045,7 +5048,41 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7567,
+   "text_len": 7579,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 160,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/insurance-sleep-apnea-ahi-cpap/": {
+   "noindex": false,
+   "title": "폐쇄성 수면무호흡증: 기도 폐쇄와 AHI 15·G47.3·양압기 기준 · buffetkimz",
+   "title_len": 51,
+   "description_len": 120,
+   "h1": 1,
+   "h2": 15,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 11105,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -5079,7 +5116,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8276,
+   "text_len": 8288,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -5113,7 +5150,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8335,
+   "text_len": 8347,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -5309,7 +5346,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9282,
+   "text_len": 9284,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -5377,7 +5414,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8538,
+   "text_len": 8532,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -5411,7 +5448,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11468,
+   "text_len": 11462,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -5445,7 +5482,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11356,
+   "text_len": 11358,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -5479,7 +5516,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9732,
+   "text_len": 9734,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -5513,7 +5550,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8528,
+   "text_len": 8530,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -5978,7 +6015,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6152,
+   "text_len": 6142,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 156,
@@ -6012,7 +6049,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10284,
+   "text_len": 10286,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -6208,7 +6245,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10141,
+   "text_len": 10143,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -6242,10 +6279,44 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8093,
+   "text_len": 8105,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 161,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/sme-hire-income-tax-reduction-2026/": {
+   "noindex": false,
+   "title": "중소기업 취업자 소득세 감면, 2026년 취업분까지 청년 90%·5년 · buffetkimz",
+   "title_len": 51,
+   "description_len": 131,
+   "h1": 1,
+   "h2": 16,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 10768,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 157,
    "canonical": true,
    "og_image": true
   },
@@ -6276,7 +6347,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10622,
+   "text_len": 10624,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -6310,7 +6381,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9766,
+   "text_len": 9768,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -8357,7 +8428,7 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 5234,
+   "text_len": 5235,
    "images": 8,
    "img_no_alt": 0,
    "internal_links": 157,
@@ -8484,6 +8555,21 @@
    "canonical": true,
    "og_image": false
   },
+  "/topics/finance/sme-hire-income-tax-reduction-2026/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
   "/topics/finance/year-end-credit-card-deduction-2026/": {
    "noindex": true,
    "title": "글로 이동",
@@ -8571,9 +8657,10 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 5261,
+   "text_len": 5267,
    "images": 8,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -8746,6 +8833,21 @@
    "og_image": false
   },
   "/topics/insurance/insurance-silson-5th/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/insurance/insurance-sleep-apnea-ahi-cpap/": {
    "noindex": true,
    "title": "글로 이동",
    "title_len": 5,
