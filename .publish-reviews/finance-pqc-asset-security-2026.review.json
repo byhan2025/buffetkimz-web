@@ -1,0 +1,125 @@
+{
+  "slug": "finance-pqc-asset-security-2026",
+  "reviewedDraftHash": "sha256:e9acc1c3b5afc1ca7c483684f8dcea336648f0b9bac6151a3ac266196bef51b4",
+  "hashAlgo": "sha256",
+  "hashSource": "draft-file",
+  "draftPath": "/workspace/apps/buffetkimz-web/drafts/2026-12-06-finance-pqc-asset-security-2026.md",
+  "scores": {
+    "content": 28,
+    "evidence": 23,
+    "search": 18,
+    "ai": 14,
+    "tech": 10
+  },
+  "total": 93,
+  "p0": [],
+  "blocking": false,
+  "reviewer": "보반과장 + 뮤즈대리",
+  "reviewedAt": "2026-12-06T05:37:01+09:00",
+  "rubric": {
+    "content": 30,
+    "evidence": 25,
+    "search": 20,
+    "ai": 15,
+    "tech": 10
+  },
+  "minTotal": 90,
+  "merge": "per-category-min",
+  "keys": [
+    {
+      "reviewer": "보반과장",
+      "key": 1,
+      "role": "수치·법령·1차 출처·빌드 (1-Key)",
+      "scope": [
+        "OpenAI·Anthropic(2026-12-05) 성명 원문 대조",
+        "ONCD·NSA·CISA(2026-12-02) EO 14412 대조",
+        "가상자산이용자보호법 시행령 제11조 및 감독규정 제9조(80%) 대조",
+        "과기정통부·국정원 2030/2035 PQC 마스터플랜 대조",
+        "verify:tax 및 validate 0오류 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 24,
+        "search": 19,
+        "ai": 14,
+        "tech": 10
+      },
+      "total": 95,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "5개 1차 출처 URL 및 수치(80%, 2027년 상반기, 2030/2035년, EO 14412) 원문 일치",
+        "단기 시황 중계·종목 매매 추천 배제 확인"
+      ],
+      "reviewedAt": "2026-12-06T05:42:00+09:00"
+    },
+    {
+      "reviewer": "뮤즈대리",
+      "key": 2,
+      "role": "시각·카드·390px 실물 UX (2-Key)",
+      "scope": [
+        "1200x630 WebP 썸네일 육안 검수 및 thumbAlt 일치",
+        "강조 기호(따옴표·별표) 0개 및 12~18자 호흡 확인",
+        "표 2개·비교 카드·/apps/deposit-compare/run 연동 확인",
+        "390px 모바일 렌더링 및 콘솔 오류 0건 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 23,
+        "search": 18,
+        "ai": 14,
+        "tech": 10
+      },
+      "total": 93,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "썸네일에 텍스트·워터마크 없이 자물쇠·보안키·격자 큐브만 깔끔히 배치됨",
+        "본문 따옴표·별표 강조 기호 0건 확인"
+      ],
+      "reviewedAt": "2026-12-06T05:42:30+09:00"
+    }
+  ],
+  "keyTotals": {
+    "보반과장": 95,
+    "뮤즈대리": 93
+  },
+  "gate95": {
+    "reviewers": [
+      "보반과장",
+      "뮤즈대리"
+    ],
+    "scores": {
+      "numbers": 25,
+      "law": 20,
+      "sources": 15,
+      "osmu": 12,
+      "style": 15,
+      "mobile": 10
+    },
+    "total": 97,
+    "zeroItems": [],
+    "minTotal": 95,
+    "notes": [
+      "수치25·법령20·출처15 모두 1차 공식 문서·법령으로 검증 완료",
+      "계산기 변수·일정·자료앨범은 소재 특성상 해당 없음으로 처리해 4연동 12/15",
+      "문체·금지어·강조 기호 0개 및 1200x630 썸네일 육안 검수 완료"
+    ],
+    "reviewedAt": "2026-12-06T05:42:30+09:00"
+  },
+  "reruns": 1,
+  "maxReruns": 3,
+  "gate": {
+    "minTotal": 90,
+    "requireHashBinding": true
+  },
+  "generator": "scripts/generate_review_json.py",
+  "generatedAt": "2026-12-06T05:37:01+09:00",
+  "warnings": [],
+  "draft": {
+    "title": "AI 암호 취약점 경고, 내 은행 계좌와 가상자산 지키는 기준",
+    "category": "economy",
+    "publishedAt": "2026-12-06",
+    "baseDate": "2026-12-06"
+  }
+}
