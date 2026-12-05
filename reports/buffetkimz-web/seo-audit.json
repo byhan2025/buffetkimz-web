@@ -1,13 +1,13 @@
 {
  "generated_at": null,
  "dist": "/workspace/apps/buffetkimz-web/dist",
- "pages_total": 395,
- "pages_indexable": 171,
- "health_score": 100.0,
+ "pages_total": 429,
+ "pages_indexable": 186,
+ "health_score": 99.8,
  "categories": {
   "technical": 100,
   "content": 100,
-  "onpage": 100,
+  "onpage": 99,
   "schema": 100,
   "ai": 100,
   "images": 100
@@ -24,7 +24,7 @@
   "critical": 0,
   "high": 0,
   "medium": 0,
-  "low": 0
+  "low": 1
  },
  "site": {
   "robots": {
@@ -49,8 +49,8 @@
   },
   "llms": {
    "present": true,
-   "bytes": 43489,
-   "links": 164,
+   "bytes": 44905,
+   "links": 179,
    "has_h1": true,
    "has_summary": true,
    "missing_key_paths": []
@@ -58,7 +58,15 @@
   "sitemap_index": true,
   "not_found": true
  },
- "findings": [],
+ "findings": [
+  {
+   "severity": "low",
+   "category": "onpage",
+   "code": "description-length",
+   "path": "/posts/education-expense-tax-credit-2026-limits/",
+   "detail": "description 227자 — 50~160자를 권장."
+  }
+ ],
  "pages": {
   "/404.html": {
    "noindex": true,
@@ -68,10 +76,10 @@
    "h1": 1,
    "h2": 2,
    "jsonld": [],
-   "text_len": 3073,
+   "text_len": 3129,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 170,
+   "internal_links": 174,
    "canonical": true,
    "og_image": true
   },
@@ -89,10 +97,10 @@
     "ImageObject",
     "AboutPage"
    ],
-   "text_len": 5692,
+   "text_len": 5722,
    "images": 4,
    "img_no_alt": 0,
-   "internal_links": 149,
+   "internal_links": 151,
    "canonical": true,
    "og_image": true
   },
@@ -126,10 +134,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 11031,
+   "text_len": 11061,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 178,
+   "internal_links": 180,
    "canonical": true,
    "og_image": true
   },
@@ -148,10 +156,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8340,
+   "text_len": 8370,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -170,10 +178,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8521,
+   "text_len": 8551,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -192,10 +200,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8743,
+   "text_len": 8773,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -214,10 +222,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8422,
+   "text_len": 8452,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -236,10 +244,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8518,
+   "text_len": 8548,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 139,
+   "internal_links": 141,
    "canonical": true,
    "og_image": true
   },
@@ -258,10 +266,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8693,
+   "text_len": 8723,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -280,10 +288,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8530,
+   "text_len": 8560,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -302,10 +310,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8090,
+   "text_len": 8120,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 140,
+   "internal_links": 142,
    "canonical": true,
    "og_image": true
   },
@@ -324,10 +332,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8427,
+   "text_len": 8457,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 145,
+   "internal_links": 147,
    "canonical": true,
    "og_image": true
   },
@@ -346,10 +354,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8735,
+   "text_len": 8765,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 148,
+   "internal_links": 150,
    "canonical": true,
    "og_image": true
   },
@@ -368,10 +376,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8015,
+   "text_len": 8045,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 142,
+   "internal_links": 144,
    "canonical": true,
    "og_image": true
   },
@@ -390,10 +398,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8630,
+   "text_len": 8660,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 145,
+   "internal_links": 147,
    "canonical": true,
    "og_image": true
   },
@@ -412,10 +420,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8064,
+   "text_len": 8094,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 142,
+   "internal_links": 144,
    "canonical": true,
    "og_image": true
   },
@@ -434,10 +442,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8088,
+   "text_len": 8118,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 140,
+   "internal_links": 142,
    "canonical": true,
    "og_image": true
   },
@@ -456,10 +464,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 9059,
+   "text_len": 9089,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 146,
+   "internal_links": 148,
    "canonical": true,
    "og_image": true
   },
@@ -478,10 +486,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8167,
+   "text_len": 8197,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 142,
+   "internal_links": 144,
    "canonical": true,
    "og_image": true
   },
@@ -500,10 +508,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 8178,
+   "text_len": 8208,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 139,
+   "internal_links": 141,
    "canonical": true,
    "og_image": true
   },
@@ -522,10 +530,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 4540,
+   "text_len": 4570,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 147,
+   "internal_links": 149,
    "canonical": true,
    "og_image": true
   },
@@ -544,10 +552,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 4782,
+   "text_len": 4812,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 152,
+   "internal_links": 154,
    "canonical": true,
    "og_image": true
   },
@@ -566,10 +574,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 4790,
+   "text_len": 4820,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 153,
+   "internal_links": 155,
    "canonical": true,
    "og_image": true
   },
@@ -590,10 +598,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 3409,
+   "text_len": 3439,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 135,
+   "internal_links": 137,
    "canonical": true,
    "og_image": true
   },
@@ -612,10 +620,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 6962,
+   "text_len": 6992,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 139,
    "canonical": true,
    "og_image": true
   },
@@ -627,10 +635,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 6919,
+   "text_len": 6949,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 139,
    "canonical": true,
    "og_image": true
   },
@@ -649,10 +657,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4670,
+   "text_len": 4700,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 135,
+   "internal_links": 137,
    "canonical": true,
    "og_image": true
   },
@@ -664,10 +672,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4072,
+   "text_len": 4102,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -686,10 +694,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4708,
+   "text_len": 4738,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -701,10 +709,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4164,
+   "text_len": 4194,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -723,10 +731,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 8294,
+   "text_len": 8324,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 136,
+   "internal_links": 138,
    "canonical": true,
    "og_image": true
   },
@@ -738,10 +746,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 7670,
+   "text_len": 7700,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -760,10 +768,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4928,
+   "text_len": 4958,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -775,10 +783,47 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4139,
+   "text_len": 4169,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
+   "canonical": true,
+   "og_image": true
+  },
+  "/apps/card-studio/": {
+   "noindex": false,
+   "title": "무료 명함 스튜디오 — 20종 템플릿으로 만드는 모바일 명함 · buffetkimz",
+   "title_len": 46,
+   "description_len": 90,
+   "h1": 1,
+   "h2": 4,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "SoftwareApplication",
+    "Offer"
+   ],
+   "text_len": 3871,
+   "images": 2,
+   "img_no_alt": 0,
+   "internal_links": 136,
+   "canonical": true,
+   "og_image": true
+  },
+  "/apps/card-studio/run/": {
+   "noindex": true,
+   "title": "무료 명함 스튜디오 실행 · buffetkimz",
+   "title_len": 26,
+   "description_len": 68,
+   "h1": 1,
+   "h2": 1,
+   "jsonld": [],
+   "text_len": 3360,
+   "images": 2,
+   "img_no_alt": 0,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -797,10 +842,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 3752,
+   "text_len": 3782,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -812,10 +857,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3274,
+   "text_len": 3304,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -834,10 +879,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 6524,
+   "text_len": 6564,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 139,
    "canonical": true,
    "og_image": true
   },
@@ -849,10 +894,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 6207,
+   "text_len": 6237,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -871,10 +916,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4515,
+   "text_len": 4554,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 139,
    "canonical": true,
    "og_image": true
   },
@@ -886,10 +931,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4990,
+   "text_len": 5020,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -908,10 +953,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 5213,
+   "text_len": 5235,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -923,10 +968,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4885,
+   "text_len": 4915,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 133,
+   "internal_links": 135,
    "canonical": true,
    "og_image": true
   },
@@ -975,10 +1020,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4441,
+   "text_len": 4471,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -990,10 +1035,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3963,
+   "text_len": 3993,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -1012,10 +1057,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4660,
+   "text_len": 4690,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -1027,10 +1072,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4145,
+   "text_len": 4175,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 133,
+   "internal_links": 135,
    "canonical": true,
    "og_image": true
   },
@@ -1049,10 +1094,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4885,
+   "text_len": 4921,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -1064,10 +1109,10 @@
    "h1": 1,
    "h2": 4,
    "jsonld": [],
-   "text_len": 4419,
+   "text_len": 4449,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 130,
+   "internal_links": 132,
    "canonical": true,
    "og_image": true
   },
@@ -1086,10 +1131,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 5191,
+   "text_len": 5221,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 135,
+   "internal_links": 137,
    "canonical": true,
    "og_image": true
   },
@@ -1101,10 +1146,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 5032,
+   "text_len": 5062,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -1183,10 +1228,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 6648,
+   "text_len": 6678,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 139,
    "canonical": true,
    "og_image": true
   },
@@ -1198,10 +1243,47 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 5957,
+   "text_len": 5987,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
+   "canonical": true,
+   "og_image": true
+  },
+  "/apps/hidden-claim/": {
+   "noindex": false,
+   "title": "숨은 보험금 3개년 계산기 — 연말정산 의료비로 미청구 실손 찾기 · buffetkimz",
+   "title_len": 49,
+   "description_len": 120,
+   "h1": 1,
+   "h2": 5,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "SoftwareApplication",
+    "Offer"
+   ],
+   "text_len": 6065,
+   "images": 2,
+   "img_no_alt": 0,
+   "internal_links": 139,
+   "canonical": true,
+   "og_image": true
+  },
+  "/apps/hidden-claim/run/": {
+   "noindex": true,
+   "title": "숨은 보험금 3개년 계산기 실행 · buffetkimz",
+   "title_len": 30,
+   "description_len": 72,
+   "h1": 1,
+   "h2": 1,
+   "jsonld": [],
+   "text_len": 6146,
+   "images": 2,
+   "img_no_alt": 0,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -1250,10 +1332,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4202,
+   "text_len": 4232,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -1265,10 +1347,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3823,
+   "text_len": 3853,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -1334,7 +1416,7 @@
   },
   "/apps/": {
    "noindex": false,
-   "title": "앱스토어 — 금융·보험·생활 도구 33종을 바탕화면에서 · buffetkimz",
+   "title": "앱스토어 — 금융·보험·생활 도구 35종을 바탕화면에서 · buffetkimz",
    "title_len": 43,
    "description_len": 128,
    "h1": 1,
@@ -1448,12 +1530,18 @@
     "Offer",
     "ListItem",
     "SoftwareApplication",
+    "Offer",
+    "ListItem",
+    "SoftwareApplication",
+    "Offer",
+    "ListItem",
+    "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 11077,
+   "text_len": 11649,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 282,
+   "internal_links": 292,
    "canonical": true,
    "og_image": true
   },
@@ -1472,10 +1560,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4385,
+   "text_len": 4415,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -1487,10 +1575,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3895,
+   "text_len": 3925,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -1539,10 +1627,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 5588,
+   "text_len": 5618,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 139,
    "canonical": true,
    "og_image": true
   },
@@ -1554,10 +1642,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 5360,
+   "text_len": 5390,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -1576,10 +1664,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 3927,
+   "text_len": 3957,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -1591,10 +1679,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3284,
+   "text_len": 3314,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -1613,10 +1701,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4741,
+   "text_len": 4771,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 139,
+   "internal_links": 141,
    "canonical": true,
    "og_image": true
   },
@@ -1628,10 +1716,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4279,
+   "text_len": 4309,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 136,
+   "internal_links": 138,
    "canonical": true,
    "og_image": true
   },
@@ -1680,10 +1768,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4766,
+   "text_len": 4796,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 136,
+   "internal_links": 138,
    "canonical": true,
    "og_image": true
   },
@@ -1695,10 +1783,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4126,
+   "text_len": 4156,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -1717,10 +1805,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4016,
+   "text_len": 4046,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -1732,10 +1820,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3663,
+   "text_len": 3693,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -1784,10 +1872,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 5197,
+   "text_len": 5227,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -1799,10 +1887,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 5448,
+   "text_len": 5478,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 139,
+   "internal_links": 141,
    "canonical": true,
    "og_image": true
   },
@@ -1821,10 +1909,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4522,
+   "text_len": 4565,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -1836,10 +1924,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4406,
+   "text_len": 4436,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 135,
+   "internal_links": 137,
    "canonical": true,
    "og_image": true
   },
@@ -1858,10 +1946,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4555,
+   "text_len": 4585,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -1873,10 +1961,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4070,
+   "text_len": 4100,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -1895,10 +1983,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 3937,
+   "text_len": 3967,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -1910,10 +1998,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3591,
+   "text_len": 3621,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -1932,10 +2020,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4934,
+   "text_len": 5015,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 135,
+   "internal_links": 138,
    "canonical": true,
    "og_image": true
   },
@@ -1947,10 +2035,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4806,
+   "text_len": 4836,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -1969,10 +2057,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 6548,
+   "text_len": 6578,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 139,
+   "internal_links": 141,
    "canonical": true,
    "og_image": true
   },
@@ -1984,10 +2072,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 5975,
+   "text_len": 6005,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -2006,10 +2094,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 5526,
+   "text_len": 5556,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -2021,10 +2109,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 5392,
+   "text_len": 5422,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2043,10 +2131,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4899,
+   "text_len": 4929,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 135,
+   "internal_links": 137,
    "canonical": true,
    "og_image": true
   },
@@ -2058,10 +2146,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4616,
+   "text_len": 4646,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2080,10 +2168,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 8768,
+   "text_len": 8798,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 136,
+   "internal_links": 138,
    "canonical": true,
    "og_image": true
   },
@@ -2095,10 +2183,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 8229,
+   "text_len": 8259,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2117,10 +2205,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 5619,
+   "text_len": 5649,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 139,
    "canonical": true,
    "og_image": true
   },
@@ -2132,10 +2220,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 5124,
+   "text_len": 5154,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -2154,10 +2242,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 5280,
+   "text_len": 5310,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 136,
+   "internal_links": 138,
    "canonical": true,
    "og_image": true
   },
@@ -2169,10 +2257,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4542,
+   "text_len": 4572,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2191,10 +2279,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4463,
+   "text_len": 4493,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -2206,10 +2294,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3767,
+   "text_len": 3797,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2228,10 +2316,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4446,
+   "text_len": 4476,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -2243,10 +2331,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3932,
+   "text_len": 3962,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2265,10 +2353,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 3932,
+   "text_len": 3962,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -2280,10 +2368,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3445,
+   "text_len": 3475,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2302,10 +2390,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 3776,
+   "text_len": 3806,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2324,10 +2412,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4850,
+   "text_len": 4880,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -2339,10 +2427,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4302,
+   "text_len": 4332,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2361,10 +2449,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4090,
+   "text_len": 4120,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -2376,10 +2464,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3628,
+   "text_len": 3658,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2398,10 +2486,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 5249,
+   "text_len": 5279,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -2413,10 +2501,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4726,
+   "text_len": 4756,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2435,10 +2523,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4308,
+   "text_len": 4338,
    "images": 3,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -2450,10 +2538,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 3686,
+   "text_len": 3716,
    "images": 3,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2472,10 +2560,10 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4439,
+   "text_len": 4469,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 136,
    "canonical": true,
    "og_image": true
   },
@@ -2487,10 +2575,10 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4144,
+   "text_len": 4174,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 132,
+   "internal_links": 134,
    "canonical": true,
    "og_image": true
   },
@@ -2530,7 +2618,7 @@
    "title_len": 57,
    "description_len": 106,
    "h1": 1,
-   "h2": 8,
+   "h2": 11,
    "jsonld": [
     "BreadcrumbList",
     "ListItem",
@@ -2564,12 +2652,29 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 20067,
+   "text_len": 31410,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 133,
+   "internal_links": 135,
    "canonical": true,
    "og_image": true
   },
@@ -2598,10 +2703,10 @@
     "Question",
     "Answer"
    ],
-   "text_len": 4209,
+   "text_len": 4239,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 129,
+   "internal_links": 131,
    "canonical": true,
    "og_image": true
   },
@@ -2627,10 +2732,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4349,
+   "text_len": 4379,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 142,
+   "internal_links": 144,
    "canonical": true,
    "og_image": true
   },
@@ -2656,10 +2761,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3748,
+   "text_len": 3778,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 136,
+   "internal_links": 138,
    "canonical": true,
    "og_image": true
   },
@@ -2685,10 +2790,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4063,
+   "text_len": 4093,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -2714,10 +2819,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4170,
+   "text_len": 4200,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 141,
+   "internal_links": 143,
    "canonical": true,
    "og_image": true
   },
@@ -2743,10 +2848,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3912,
+   "text_len": 3942,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -2772,10 +2877,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4045,
+   "text_len": 4075,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 140,
+   "internal_links": 142,
    "canonical": true,
    "og_image": true
   },
@@ -2801,10 +2906,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4219,
+   "text_len": 4249,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -2830,10 +2935,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3766,
+   "text_len": 3796,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 136,
+   "internal_links": 138,
    "canonical": true,
    "og_image": true
   },
@@ -2859,10 +2964,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3808,
+   "text_len": 3838,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 139,
    "canonical": true,
    "og_image": true
   },
@@ -2902,10 +3007,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 7648,
+   "text_len": 7689,
    "images": 24,
    "img_no_alt": 0,
-   "internal_links": 150,
+   "internal_links": 152,
    "canonical": true,
    "og_image": true
   },
@@ -2931,10 +3036,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3829,
+   "text_len": 3906,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 140,
+   "internal_links": 143,
    "canonical": true,
    "og_image": true
   },
@@ -2960,10 +3065,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4292,
+   "text_len": 4322,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 143,
+   "internal_links": 145,
    "canonical": true,
    "og_image": true
   },
@@ -2989,10 +3094,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4142,
+   "text_len": 4172,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 142,
+   "internal_links": 144,
    "canonical": true,
    "og_image": true
   },
@@ -3016,10 +3121,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3920,
+   "text_len": 3950,
    "images": 11,
    "img_no_alt": 0,
-   "internal_links": 140,
+   "internal_links": 142,
    "canonical": true,
    "og_image": true
   },
@@ -3040,10 +3145,10 @@
     "Article",
     "ImageObject"
    ],
-   "text_len": 3561,
+   "text_len": 3591,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 139,
    "canonical": true,
    "og_image": true
   },
@@ -3064,16 +3169,16 @@
     "Article",
     "ImageObject"
    ],
-   "text_len": 3459,
+   "text_len": 3489,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 135,
+   "internal_links": 137,
    "canonical": true,
    "og_image": true
   },
   "/gallery/quant-screening-daily/": {
    "noindex": false,
-   "title": "4대 시장 퀀트 스크리닝 (12/01) — 카드뉴스 6장 · buffetkimz",
+   "title": "4대 시장 퀀트 스크리닝 (12/05) — 카드뉴스 6장 · buffetkimz",
    "title_len": 44,
    "description_len": 155,
    "h1": 1,
@@ -3093,10 +3198,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3859,
+   "text_len": 3945,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 136,
+   "internal_links": 138,
    "canonical": true,
    "og_image": true
   },
@@ -3122,10 +3227,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4251,
+   "text_len": 4281,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -3151,10 +3256,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3996,
+   "text_len": 4026,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 139,
    "canonical": true,
    "og_image": true
   },
@@ -3180,10 +3285,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3984,
+   "text_len": 4014,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 141,
+   "internal_links": 143,
    "canonical": true,
    "og_image": true
   },
@@ -3209,10 +3314,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3905,
+   "text_len": 3935,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 138,
+   "internal_links": 140,
    "canonical": true,
    "og_image": true
   },
@@ -3238,10 +3343,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3845,
+   "text_len": 3875,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 136,
+   "internal_links": 138,
    "canonical": true,
    "og_image": true
   },
@@ -3267,10 +3372,10 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3897,
+   "text_len": 3927,
    "images": 15,
    "img_no_alt": 0,
-   "internal_links": 140,
+   "internal_links": 142,
    "canonical": true,
    "og_image": true
   },
@@ -3287,10 +3392,10 @@
     "ImageObject",
     "WebSite"
    ],
-   "text_len": 18135,
+   "text_len": 17750,
    "images": 10,
    "img_no_alt": 0,
-   "internal_links": 259,
+   "internal_links": 261,
    "canonical": true,
    "og_image": true
   },
@@ -3309,10 +3414,10 @@
     "Article",
     "WebPage"
    ],
-   "text_len": 5560,
+   "text_len": 5590,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 135,
    "canonical": true,
    "og_image": true
   },
@@ -3331,16 +3436,16 @@
     "ItemList",
     "ListItem"
    ],
-   "text_len": 3376,
+   "text_len": 3406,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 136,
+   "internal_links": 138,
    "canonical": true,
    "og_image": true
   },
   "/market-map/": {
    "noindex": false,
-   "title": "오늘의 시장 지도 — 12월 1일 (화) 주도 섹터와 거래대금 · buffetkimz",
+   "title": "오늘의 시장 지도 — 12월 4일 (금) 주도 섹터와 거래대금 · buffetkimz",
    "title_len": 47,
    "description_len": 105,
    "h1": 1,
@@ -3351,10 +3456,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 4341,
+   "text_len": 4303,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 127,
+   "internal_links": 129,
    "canonical": true,
    "og_image": true
   },
@@ -3371,10 +3476,10 @@
     "ListItem",
     "WebPage"
    ],
-   "text_len": 6066,
+   "text_len": 6111,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 155,
+   "internal_links": 157,
    "canonical": true,
    "og_image": true
   },
@@ -3395,10 +3500,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 3768,
+   "text_len": 3798,
    "images": 7,
    "img_no_alt": 0,
-   "internal_links": 152,
+   "internal_links": 154,
    "canonical": true,
    "og_image": true
   },
@@ -3429,10 +3534,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6931,
+   "text_len": 6939,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -3463,10 +3568,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6274,
+   "text_len": 6296,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -3497,10 +3602,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10894,
+   "text_len": 10914,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 156,
+   "internal_links": 158,
    "canonical": true,
    "og_image": true
   },
@@ -3531,10 +3636,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9481,
+   "text_len": 9501,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -3565,10 +3670,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7987,
+   "text_len": 8007,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 155,
+   "internal_links": 157,
    "canonical": true,
    "og_image": true
   },
@@ -3599,10 +3704,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10018,
+   "text_len": 10038,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 156,
+   "internal_links": 158,
    "canonical": true,
    "og_image": true
   },
@@ -3626,12 +3731,48 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 4381,
-   "images": 10,
+   "text_len": 4923,
+   "images": 12,
    "img_no_alt": 0,
-   "internal_links": 160,
+   "internal_links": 168,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/economy-daycare-fee-6pct-where-it-goes/": {
+   "noindex": false,
+   "title": "0~2세 보육료 6% 인상, 0세반 월 3만 5,040원은 어린이집으로 · buffetkimz",
+   "title_len": 52,
+   "description_len": 150,
+   "h1": 1,
+   "h2": 13,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 9020,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 158,
    "canonical": true,
    "og_image": true
   },
@@ -3662,10 +3803,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10316,
+   "text_len": 10342,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 160,
+   "internal_links": 162,
    "canonical": true,
    "og_image": true
   },
@@ -3696,10 +3837,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6377,
+   "text_len": 6439,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -3730,10 +3871,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9093,
+   "text_len": 9125,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -3764,10 +3905,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7546,
+   "text_len": 7608,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -3798,10 +3939,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6050,
+   "text_len": 6112,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -3832,10 +3973,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9875,
+   "text_len": 9901,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -3866,10 +4007,78 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7123,
+   "text_len": 7185,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/economy-us-jobs-178k-labor-force-exit/": {
+   "noindex": false,
+   "title": "미국 실업률 4.0%, 노동시장을 떠난 17만 8,000명의 산수 · buffetkimz",
+   "title_len": 49,
+   "description_len": 142,
+   "h1": 1,
+   "h2": 15,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 10148,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 158,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/education-expense-tax-credit-2026-limits/": {
+   "noindex": false,
+   "title": "2026 교육비 세액공제, 학원비 전부가 아니라 학령과 한도부터 봅니다 · buffetkimz",
+   "title_len": 52,
+   "description_len": 227,
+   "h1": 1,
+   "h2": 14,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 11168,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -3908,10 +4117,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 7992,
-   "images": 24,
+   "text_len": 9854,
+   "images": 31,
    "img_no_alt": 0,
-   "internal_links": 202,
+   "internal_links": 225,
    "canonical": true,
    "og_image": true
   },
@@ -3942,10 +4151,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7973,
+   "text_len": 7993,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -3976,10 +4185,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8990,
+   "text_len": 9010,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4010,10 +4219,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7343,
+   "text_len": 7363,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4044,10 +4253,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6841,
+   "text_len": 6861,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4078,10 +4287,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7195,
+   "text_len": 7215,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4112,10 +4321,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6866,
+   "text_len": 6886,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4146,10 +4355,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10386,
+   "text_len": 10406,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -4180,10 +4389,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8804,
+   "text_len": 8891,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -4214,10 +4423,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6554,
+   "text_len": 6574,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4248,10 +4457,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7759,
+   "text_len": 7779,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 155,
+   "internal_links": 157,
    "canonical": true,
    "og_image": true
   },
@@ -4282,10 +4491,44 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9091,
+   "text_len": 9111,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/gold-investment-krx-bank-etf-cost-tax/": {
+   "noindex": false,
+   "title": "금 투자 3가지 비교: KRX 금시장, 골드뱅킹, 금 ETF의 비용과 세금 · buffetkimz",
+   "title_len": 54,
+   "description_len": 141,
+   "h1": 1,
+   "h2": 16,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 13092,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4316,10 +4559,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11675,
+   "text_len": 11703,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4357,10 +4600,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 19044,
-   "images": 64,
+   "text_len": 22681,
+   "images": 77,
    "img_no_alt": 0,
-   "internal_links": 325,
+   "internal_links": 366,
    "canonical": true,
    "og_image": true
   },
@@ -4389,12 +4632,15 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 5802,
-   "images": 15,
+   "text_len": 6616,
+   "images": 18,
    "img_no_alt": 0,
-   "internal_links": 175,
+   "internal_links": 186,
    "canonical": true,
    "og_image": true
   },
@@ -4425,10 +4671,44 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 12061,
+   "text_len": 12117,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 159,
+   "internal_links": 161,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/insurance-asthma-airway-inflammation/": {
+   "noindex": false,
+   "title": "천식: 증상이 잠잠해도 흡입기를 끊기 어려운 이유와 J45·J82.12 기준 · buffetkimz",
+   "title_len": 55,
+   "description_len": 138,
+   "h1": 1,
+   "h2": 15,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 11721,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -4459,10 +4739,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11426,
+   "text_len": 11478,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 159,
+   "internal_links": 161,
    "canonical": true,
    "og_image": true
   },
@@ -4493,10 +4773,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 12084,
+   "text_len": 12136,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 159,
+   "internal_links": 161,
    "canonical": true,
    "og_image": true
   },
@@ -4527,10 +4807,44 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11574,
+   "text_len": 11626,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 159,
+   "internal_links": 161,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/insurance-copd-airflow-limitation/": {
+   "noindex": false,
+   "title": "COPD: 1초율 70% 미만과 J44, 나이 탓으로 넘기면 놓치는 폐 손상 · buffetkimz",
+   "title_len": 55,
+   "description_len": 136,
+   "h1": 1,
+   "h2": 17,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 13636,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -4561,10 +4875,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7171,
+   "text_len": 7223,
    "images": 6,
    "img_no_alt": 0,
-   "internal_links": 160,
+   "internal_links": 162,
    "canonical": true,
    "og_image": true
   },
@@ -4595,10 +4909,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7950,
+   "text_len": 7978,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -4629,10 +4943,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8956,
+   "text_len": 9008,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4663,10 +4977,44 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 13504,
+   "text_len": 13556,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 159,
+   "internal_links": 161,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/insurance-parkinson-dopamine-g20/": {
+   "noindex": false,
+   "title": "파킨슨병: 도파민이 줄면 몸이 느려지는 이유와 G20 기준 · buffetkimz",
+   "title_len": 45,
+   "description_len": 118,
+   "h1": 1,
+   "h2": 16,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 12463,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 163,
    "canonical": true,
    "og_image": true
   },
@@ -4697,10 +5045,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7515,
+   "text_len": 7567,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -4731,10 +5079,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8224,
+   "text_len": 8276,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -4765,10 +5113,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8281,
+   "text_len": 8335,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -4791,10 +5139,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 3652,
+   "text_len": 3682,
    "images": 7,
    "img_no_alt": 0,
-   "internal_links": 151,
+   "internal_links": 153,
    "canonical": true,
    "og_image": true
   },
@@ -4825,10 +5173,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6840,
+   "text_len": 6870,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4859,10 +5207,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6653,
+   "text_len": 6683,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -4893,10 +5241,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6261,
+   "text_len": 6291,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4927,10 +5275,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6788,
+   "text_len": 6818,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4961,10 +5309,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9262,
+   "text_len": 9282,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4995,10 +5343,112 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8030,
+   "text_len": 8066,
    "images": 6,
    "img_no_alt": 0,
-   "internal_links": 163,
+   "internal_links": 165,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/jeonse-deposit-return-guarantee-3-thresholds/": {
+   "noindex": false,
+   "title": "전세보증금 반환보증, 계약 끝나기 전에 확인할 3개의 문턱 · buffetkimz",
+   "title_len": 45,
+   "description_len": 119,
+   "h1": 1,
+   "h2": 13,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 8538,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 158,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/medical-expense-tax-credit-3-percent-checklist/": {
+   "noindex": false,
+   "title": "의료비 세액공제, 병원비 전부가 아니라 총급여 3% 문턱부터 봅니다 · buffetkimz",
+   "title_len": 50,
+   "description_len": 168,
+   "h1": 1,
+   "h2": 16,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 11468,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 160,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/monthly-rent-tax-credit-2026-checklist/": {
+   "noindex": false,
+   "title": "월세 세액공제, 연말 전에 확인할 5가지: 주소·무주택·증빙 체크 · buffetkimz",
+   "title_len": 49,
+   "description_len": 156,
+   "h1": 1,
+   "h2": 17,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 11356,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 158,
    "canonical": true,
    "og_image": true
   },
@@ -5029,10 +5479,44 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9712,
+   "text_len": 9732,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 156,
+   "internal_links": 158,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/parking-cma-mmf-withdrawal-order/": {
+   "noindex": false,
+   "title": "파킹통장·CMA·MMF, 비상금은 금리보다 출금 순서로 고르세요 · buffetkimz",
+   "title_len": 48,
+   "description_len": 121,
+   "h1": 1,
+   "h2": 12,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 8528,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -5060,12 +5544,47 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 6146,
-   "images": 14,
+   "text_len": 6389,
+   "images": 15,
    "img_no_alt": 0,
-   "internal_links": 178,
+   "internal_links": 183,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/pension-900-limit-tax-break-even/": {
+   "noindex": false,
+   "title": "연금저축·IRP 900만원, 13.2% 공제받고 16.5% 토해내는 조건 · buffetkimz",
+   "title_len": 53,
+   "description_len": 91,
+   "h1": 1,
+   "h2": 13,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 8630,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -5096,10 +5615,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10208,
+   "text_len": 10217,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -5130,10 +5649,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9043,
+   "text_len": 9067,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -5164,10 +5683,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7261,
+   "text_len": 7285,
    "images": 6,
    "img_no_alt": 0,
-   "internal_links": 162,
+   "internal_links": 164,
    "canonical": true,
    "og_image": true
   },
@@ -5198,10 +5717,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8593,
+   "text_len": 8617,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -5232,10 +5751,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8717,
+   "text_len": 8741,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 162,
+   "internal_links": 164,
    "canonical": true,
    "og_image": true
   },
@@ -5266,10 +5785,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9446,
+   "text_len": 9470,
    "images": 6,
    "img_no_alt": 0,
-   "internal_links": 164,
+   "internal_links": 166,
    "canonical": true,
    "og_image": true
   },
@@ -5300,10 +5819,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8707,
+   "text_len": 8731,
    "images": 7,
    "img_no_alt": 0,
-   "internal_links": 165,
+   "internal_links": 167,
    "canonical": true,
    "og_image": true
   },
@@ -5334,10 +5853,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8163,
+   "text_len": 8187,
    "images": 6,
    "img_no_alt": 0,
-   "internal_links": 164,
+   "internal_links": 166,
    "canonical": true,
    "og_image": true
   },
@@ -5368,10 +5887,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8976,
+   "text_len": 9000,
    "images": 7,
    "img_no_alt": 0,
-   "internal_links": 165,
+   "internal_links": 167,
    "canonical": true,
    "og_image": true
   },
@@ -5402,10 +5921,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9110,
+   "text_len": 9134,
    "images": 6,
    "img_no_alt": 0,
-   "internal_links": 164,
+   "internal_links": 166,
    "canonical": true,
    "og_image": true
   },
@@ -5425,10 +5944,10 @@
     "ItemList",
     "ListItem"
    ],
-   "text_len": 3566,
+   "text_len": 3596,
    "images": 6,
    "img_no_alt": 0,
-   "internal_links": 149,
+   "internal_links": 151,
    "canonical": true,
    "og_image": true
   },
@@ -5459,10 +5978,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6138,
+   "text_len": 6152,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 154,
+   "internal_links": 156,
    "canonical": true,
    "og_image": true
   },
@@ -5493,10 +6012,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10264,
+   "text_len": 10284,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 157,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -5519,10 +6038,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 3738,
+   "text_len": 3768,
    "images": 7,
    "img_no_alt": 0,
-   "internal_links": 151,
+   "internal_links": 153,
    "canonical": true,
    "og_image": true
   },
@@ -5553,10 +6072,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7769,
+   "text_len": 7799,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 162,
+   "internal_links": 164,
    "canonical": true,
    "og_image": true
   },
@@ -5587,10 +6106,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9711,
+   "text_len": 9741,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -5621,10 +6140,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10095,
+   "text_len": 10125,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 159,
+   "internal_links": 161,
    "canonical": true,
    "og_image": true
   },
@@ -5655,10 +6174,44 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7304,
+   "text_len": 7334,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 161,
+   "internal_links": 163,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/savings-500k-4pct-12month-interest/": {
+   "noindex": false,
+   "title": "월 50만 원 적금, 연 4%면 이자는 얼마? 12개월 납입액 직접 계산 · buffetkimz",
+   "title_len": 53,
+   "description_len": 132,
+   "h1": 1,
+   "h2": 16,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 10141,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 158,
    "canonical": true,
    "og_image": true
   },
@@ -5689,10 +6242,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8041,
+   "text_len": 8093,
    "images": 6,
    "img_no_alt": 0,
-   "internal_links": 159,
+   "internal_links": 161,
    "canonical": true,
    "og_image": true
   },
@@ -5723,10 +6276,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10602,
+   "text_len": 10622,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 156,
+   "internal_links": 158,
    "canonical": true,
    "og_image": true
   },
@@ -5757,10 +6310,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9752,
+   "text_len": 9766,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -5777,10 +6330,10 @@
     "ListItem",
     "WebPage"
    ],
-   "text_len": 4008,
+   "text_len": 4038,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 131,
+   "internal_links": 133,
    "canonical": true,
    "og_image": true
   },
@@ -5797,10 +6350,10 @@
     "ImageObject",
     "WebPage"
    ],
-   "text_len": 4405,
+   "text_len": 4435,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 130,
+   "internal_links": 132,
    "canonical": true,
    "og_image": true
   },
@@ -5812,10 +6365,10 @@
    "h1": 1,
    "h2": 0,
    "jsonld": [],
-   "text_len": 2927,
+   "text_len": 2957,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 128,
+   "internal_links": 130,
    "canonical": true,
    "og_image": true
   },
@@ -5832,10 +6385,10 @@
     "ImageObject",
     "WebPage"
    ],
-   "text_len": 3458,
+   "text_len": 3488,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 129,
+   "internal_links": 131,
    "canonical": true,
    "og_image": true
   },
@@ -5975,6 +6528,36 @@
    "og_image": false
   },
   "/tools/brokerage-fee/run/": {
+   "noindex": true,
+   "title": "앱 실행 화면으로 이동",
+   "title_len": 12,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/tools/card-studio/": {
+   "noindex": true,
+   "title": "앱으로 이동",
+   "title_len": 6,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/tools/card-studio/run/": {
    "noindex": true,
    "title": "앱 실행 화면으로 이동",
    "title_len": 12,
@@ -6290,6 +6873,36 @@
    "og_image": false
   },
   "/tools/health-insurance-compare/run/": {
+   "noindex": true,
+   "title": "앱 실행 화면으로 이동",
+   "title_len": 12,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/tools/hidden-claim/": {
+   "noindex": true,
+   "title": "앱으로 이동",
+   "title_len": 6,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/tools/hidden-claim/run/": {
    "noindex": true,
    "title": "앱 실행 화면으로 이동",
    "title_len": 12,
@@ -7266,12 +7879,27 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 4213,
+   "text_len": 4243,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 148,
+   "internal_links": 150,
    "canonical": true,
    "og_image": true
+  },
+  "/topics/economy/economy-daycare-fee-6pct-where-it-goes/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
   },
   "/topics/economy/economy-fixed-cost-check/": {
    "noindex": true,
@@ -7378,6 +8006,21 @@
    "canonical": true,
    "og_image": false
   },
+  "/topics/economy/economy-us-jobs-178k-labor-force-exit/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
   "/topics/economy/": {
    "noindex": false,
    "title": "경제 허브 — 먼저 볼 세 가지와 공식 기관, 계산기 · buffetkimz",
@@ -7398,12 +8041,14 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 4706,
+   "text_len": 4739,
    "images": 7,
    "img_no_alt": 0,
-   "internal_links": 153,
+   "internal_links": 155,
    "canonical": true,
    "og_image": true
   },
@@ -7453,6 +8098,21 @@
    "og_image": false
   },
   "/topics/finance/deposit-protection-limit-100-million-check/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/finance/education-expense-tax-credit-2026-limits/": {
    "noindex": true,
    "title": "글로 이동",
    "title_len": 5,
@@ -7632,6 +8292,21 @@
    "canonical": true,
    "og_image": false
   },
+  "/topics/finance/gold-investment-krx-bank-etf-cost-tax/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
   "/topics/finance/hidden-financial-assets-3-places-check/": {
    "noindex": true,
    "title": "글로 이동",
@@ -7682,14 +8357,59 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 5210,
+   "text_len": 5234,
    "images": 8,
    "img_no_alt": 0,
-   "internal_links": 155,
+   "internal_links": 157,
    "canonical": true,
    "og_image": true
   },
   "/topics/finance/isa-before-you-open-checklist/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/finance/jeonse-deposit-return-guarantee-3-thresholds/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/finance/medical-expense-tax-credit-3-percent-checklist/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/finance/monthly-rent-tax-credit-2026-checklist/": {
    "noindex": true,
    "title": "글로 이동",
    "title_len": 5,
@@ -7719,7 +8439,37 @@
    "canonical": true,
    "og_image": false
   },
+  "/topics/finance/parking-cma-mmf-withdrawal-order/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
   "/topics/finance/rate-cut-request-2026-checklist/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/finance/savings-500k-4pct-12month-interest/": {
    "noindex": true,
    "title": "글로 이동",
    "title_len": 5,
@@ -7786,10 +8536,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 3738,
+   "text_len": 3768,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 140,
+   "internal_links": 142,
    "canonical": true,
    "og_image": true
   },
@@ -7818,16 +8568,34 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 5078,
+   "text_len": 5261,
    "images": 8,
    "img_no_alt": 0,
-   "internal_links": 155,
+   "internal_links": 158,
    "canonical": true,
    "og_image": true
   },
   "/topics/insurance/insurance-alzheimer-dementia-cdr/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/insurance/insurance-asthma-airway-inflammation/": {
    "noindex": true,
    "title": "글로 이동",
    "title_len": 5,
@@ -7873,6 +8641,21 @@
    "og_image": false
   },
   "/topics/insurance/insurance-colon-polyp-pathology/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/insurance/insurance-copd-airflow-limitation/": {
    "noindex": true,
    "title": "글로 이동",
    "title_len": 5,
@@ -7933,6 +8716,21 @@
    "og_image": false
   },
   "/topics/insurance/insurance-lung-cancer-never-smoker/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/insurance/insurance-parkinson-dopamine-g20/": {
    "noindex": true,
    "title": "글로 이동",
    "title_len": 5,
@@ -8026,10 +8824,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 4871,
+   "text_len": 4902,
    "images": 9,
    "img_no_alt": 0,
-   "internal_links": 154,
+   "internal_links": 156,
    "canonical": true,
    "og_image": true
   },
@@ -8117,16 +8915,32 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 5099,
+   "text_len": 5126,
    "images": 9,
    "img_no_alt": 0,
-   "internal_links": 156,
+   "internal_links": 158,
    "canonical": true,
    "og_image": true
   },
   "/topics/pension/isa-pension-300/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/pension/pension-900-limit-tax-break-even/": {
    "noindex": true,
    "title": "글로 이동",
    "title_len": 5,
@@ -8307,10 +9121,10 @@
     "ItemList",
     "ListItem"
    ],
-   "text_len": 3943,
+   "text_len": 3974,
    "images": 4,
    "img_no_alt": 0,
-   "internal_links": 147,
+   "internal_links": 149,
    "canonical": true,
    "og_image": true
   },
@@ -8348,10 +9162,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 4862,
+   "text_len": 4892,
    "images": 9,
    "img_no_alt": 0,
-   "internal_links": 153,
+   "internal_links": 155,
    "canonical": true,
    "og_image": true
   },
@@ -8428,10 +9242,10 @@
     "ListItem",
     "WebPage"
    ],
-   "text_len": 7008,
+   "text_len": 7053,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 141,
+   "internal_links": 144,
    "canonical": true,
    "og_image": true
   }

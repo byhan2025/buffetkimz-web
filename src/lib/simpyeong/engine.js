@@ -61,6 +61,21 @@ export function ago(iso, baseISO) {
   return `${Math.floor(d / 365)}년 전`;
 }
 
+/**
+ * 연·월·일을 **실제 달력에 있는 날짜**로 검증해 ISO(YYYY-MM-DD)로 만든다.
+ * v3.4.0 — 예전에는 `d <= 31` 만 봐서 2025-02-30·2025-04-31 같은 없는 날짜가 그대로 통과했다.
+ *   심평원 표에서 오탈자·다른 숫자가 날짜 칸에 들어오면 기간 판정(3개월·1년·2년·5년)이 조용히 틀어진다.
+ *   없는 날짜는 빈 문자열로 돌려주고, 부르는 쪽은 '날짜 불명'으로 처리한다.
+ */
+function isoFromParts(y, mo, d) {
+  if (!Number.isInteger(y) || !Number.isInteger(mo) || !Number.isInteger(d)) return "";
+  if (y < 1900 || y > 2100 || mo < 1 || mo > 12 || d < 1 || d > 31) return "";
+  const t = new Date(Date.UTC(y, mo - 1, d));
+  if (t.getUTCFullYear() !== y || t.getUTCMonth() !== mo - 1 || t.getUTCDate() !== d) return "";
+  const p = (n) => String(n).padStart(2, "0");
+  return `${y}-${p(mo)}-${p(d)}`;
+}
+
 export function normalizeDate(value) {
   if (value == null || value === "") return "";
   if (value instanceof Date && !Number.isNaN(value.getTime())) {
@@ -79,23 +94,18 @@ export function normalizeDate(value) {
   }
   let m = /^(\d{4})[-./년\s]*(\d{1,2})[-./월\s]*(\d{1,2})/.exec(s);
   if (m) {
-    const y = +m[1];
-    const mo = +m[2];
-    const d = +m[3];
-    if (y >= 1900 && mo >= 1 && mo <= 12 && d >= 1 && d <= 31) {
-      const p = (n) => String(n).padStart(2, "0");
-      return `${y}-${p(mo)}-${p(d)}`;
-    }
+    const iso = isoFromParts(+m[1], +m[2], +m[3]);
+    if (iso) return iso;
   }
   m = /^(\d{2})[-./](\d{1,2})[-./](\d{1,2})$/.exec(s);
   if (m) {
-    const p = (n) => String(n).padStart(2, "0");
-    return `20${m[1]}-${p(+m[2])}-${p(+m[3])}`;
+    const iso = isoFromParts(2000 + (+m[1]), +m[2], +m[3]);
+    if (iso) return iso;
   }
   m = /^(\d{4})년?(\d{1,2})월?(\d{1,2})일?$/.exec(s.replace(/\s/g, ""));
   if (m) {
-    const p = (n) => String(n).padStart(2, "0");
-    return `${m[1]}-${p(+m[2])}-${p(+m[3])}`;
+    const iso = isoFromParts(+m[1], +m[2], +m[3]);
+    if (iso) return iso;
   }
   return "";
 }

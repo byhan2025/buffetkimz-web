@@ -1,5 +1,5 @@
 {
-  "default": "2026-12-04",
+  "default": "2026-12-05",
   "paths": {
     "/posts/ai-coverage-tool": "2026-11-21",
     "/posts/ai-work-order": "2026-11-21",
@@ -15,6 +15,8 @@
     "/posts/economy-service-prices": "2026-11-21",
     "/posts/economy-stabilization-fund-mortgage-capacity": "2026-12-01",
     "/posts/economy-subscription-25": "2026-11-22",
+    "/posts/economy-us-jobs-178k-labor-force-exit": "2026-12-05",
+    "/posts/education-expense-tax-credit-2026-limits": "2026-12-04",
     "/posts/finance-buy-vs-jeonse-breakeven": "2026-11-25",
     "/posts/finance-emergency-fund-3-6": "2026-11-25",
     "/posts/finance-financial-income-2000": "2026-11-22",
@@ -40,6 +42,7 @@
     "/posts/insurance-lung-cancer-never-smoker": "2026-11-27",
     "/posts/insurance-parkinson-dopamine-g20": "2026-12-02",
     "/posts/insurance-silson-5th": "2026-11-21",
+    "/posts/insurance-sleep-apnea-ahi-cpap": "2026-12-05",
     "/posts/insurance-stroke-infarction-hemorrhage": "2026-11-29",
     "/posts/insurance-tia-transient-ischemic-attack": "2026-11-30",
     "/posts/invest-bond-duration": "2026-11-22",
@@ -72,9 +75,10 @@
     "/posts/retire-severance-db-dc": "2026-11-22",
     "/posts/savings-500k-4pct-12month-interest": "2026-12-02",
     "/posts/silson-switch-2026": "2026-11-21",
+    "/posts/sme-hire-income-tax-reduction-2026": "2026-12-05",
     "/posts/year-end-credit-card-deduction-2026": "2026-11-28",
     "/posts/year-end-credit-info-15min-check": "2026-12-01",
-    "/gallery/quant-screening-daily": "2026-12-04",
+    "/gallery/quant-screening-daily": "2026-12-05",
     "/gallery/asset-rebalance-hand": "2026-11-22",
     "/gallery/retire-drawdown-hand": "2026-11-22",
     "/gallery/household-budget-hand": "2026-11-22",
@@ -96,7 +100,7 @@
     "/gallery/pension-accounts": "2026-11-22",
     "/gallery/pension-draw-order": "2026-11-22",
     "/gallery/pension-retire-checklist": "2026-11-22",
-    "/board": "2026-12-04",
+    "/board": "2026-12-05",
     "/letters/2026-11-21": "2026-11-21"
   }
 }
