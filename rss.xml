@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sat, 05 Dec 2026 08:17:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:37:56 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 암호 취약점 경고, 내 은행 계좌와 가상자산 지키는 기준</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-pqc-asset-security-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-pqc-asset-security-2026/</guid>
+      <category>경제</category>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026년 12월 OpenAI와 Anthropic이 기존 인터넷 암호의 수학적 취약점을 미 정부에 보고하고 2027년 상반기 양자내성암호 전환을 앞당겼습니다. 은행과 국내 거래소 콜드월렛 80% 의무화, 개인 지갑의 안전 경계를 정리했습니다.</description>
+    </item>
     <item>
       <title>미국 실업률 4.0%, 노동시장을 떠난 17만 8,000명의 산수</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-us-jobs-178k-labor-force-exit/</link>
@@ -242,14 +250,6 @@
       <category>연금</category>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>국민연금 기금적립금이 3개월 만에 1,865.6조 원에서 1,663.7조 원으로 10.8% 줄었습니다. 이 손실을 메우려면 12.1%가 필요하고, 연 8.04% 수익이면 1년 6개월입니다. 내가 받는 연금액이 왜 기금 성적표로 정해지지 않는지, 같은 산수를 3,000만 원 계좌에 넣어 계산했습니다.</description>
-    </item>
-    <item>
-      <title>2026 신용카드 소득공제 계산법: 총급여 25% 문턱과 12월 체크리스트</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/year-end-credit-card-deduction-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/year-end-credit-card-deduction-2026/</guid>
-      <category>금융</category>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026년 귀속 신용카드 소득공제는 총급여 25%를 넘긴 금액부터 계산합니다. 총급여 6,000만 원이면 기준선 1,500만 원이고, 같은 2,000만 원을 써도 결제 구성에 따라 공제는 75만 원과 150만 원으로 갈립니다. 공제율·한도·12월 점검 순서를 정리했습니다.</description>
     </item>
   </channel>
 </rss>
