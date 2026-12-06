@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sat, 05 Dec 2026 23:52:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:08:09 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>신용카드 결제일, 월급날보다 먼저 볼 것은 청구기간입니다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/credit-card-payment-date-billing-cycle-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/credit-card-payment-date-billing-cycle-2026/</guid>
+      <category>금융</category>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>신용카드 결제일을 월급날 직후로 맞추기 전에 결제일별 이용기간(청구기간)과 명세서 작성기준일을 먼저 확인해야 합니다. KB국민카드 기준 14일 결제일은 전월 1일~말일 이용분이 청구됩니다.</description>
+    </item>
     <item>
       <title>AI 암호 취약점 경고, 내 은행 계좌와 가상자산 지키는 기준</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-pqc-asset-security-2026/</link>
@@ -18,6 +26,22 @@
       <category>경제</category>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>2026년 12월 OpenAI와 Anthropic이 기존 인터넷 암호의 수학적 취약점을 미 정부에 보고하고 2027년 상반기 양자내성암호 전환을 앞당겼습니다. 은행과 국내 거래소 콜드월렛 80% 의무화, 개인 지갑의 안전 경계를 정리했습니다.</description>
+    </item>
+    <item>
+      <title>폐렴: 폐포 염증과 산소 교환, J12~J18 코드와 담보 구분</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-pneumonia-alveoli-j18/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-pneumonia-alveoli-j18/</guid>
+      <category>보험</category>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>폐렴은 세균이나 바이러스가 폐포에 염증을 일으켜 산소 교환을 방해하는 급성 감염 질환입니다. 고령자의 비전형 증상, 지역사회와 병원 감염의 차이, KCD J12~J18 코드와 65세 국가예방접종·보험 확인 기준을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>대출금리만 보면 놓칩니다: 1억 원·연 3%·5년, 상환방식별 월 부담과 총이자</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/loan-repayment-methods-100m-5yr-comparison/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/loan-repayment-methods-100m-5yr-comparison/</guid>
+      <category>금융</category>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>대출원금 1억 원, 고정금리 연 3%, 60개월 조건으로 원금균등·원리금균등·만기일시상환의 월 납입액과 총이자를 직접 계산해 비교합니다.</description>
     </item>
     <item>
       <title>미국 실업률 4.0%, 노동시장을 떠난 17만 8,000명의 산수</title>
@@ -226,30 +250,6 @@
       <category>보험</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>뇌혈관이 막히는 허혈성 뇌경색(I63)과 터지는 출혈성 뇌출혈(I60·I61)은 초기 대응과 영상 진단이 다릅니다. 일과성 허혈 발작(G45)의 90일 내 재발 위험과 뇌출혈·뇌졸중·뇌혈관질환 담보의 코드 경계를 함께 정리했습니다.</description>
-    </item>
-    <item>
-      <title>정기예금 깨기 전, 예금담보대출과 중도해지 손익 계산법</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/deposit-loan-vs-early-withdrawal/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/deposit-loan-vs-early-withdrawal/</guid>
-      <category>금융</category>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>정기예금을 중도해지할지 예금담보대출을 받을지 고민된다면, 포기하는 이자와 남은 기간 대출이자를 같은 기준으로 계산해 보세요. 3,000만 원 예치 후 125일 남았을 때 가정 계산으로 약 46만 4,877원 차이를 비교했습니다.</description>
-    </item>
-    <item>
-      <title>고향사랑기부 20만원, 돌려받는 세금은 14만 3,999원</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/gohyang-love-donation-200k-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/gohyang-love-donation-200k-2026/</guid>
-      <category>금융</category>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>고향사랑기부 20만원을 내면 소득세 13만 909원과 지방소득세 1만 3,090원, 합쳐 14만 3,999원이 줄어듭니다. 40% 공제는 10만원 초과 20만원 이하 구간에만 붙고, 20만원을 넘으면 15%로 내려갑니다. 한도·이월·답례품 규칙까지 정리했습니다.</description>
-    </item>
-    <item>
-      <title>국민연금 3개월 202조 감소, 회복은 12.1%, 내 연금액은 그대로</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/pension-fund-loss-recovery-math/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/pension-fund-loss-recovery-math/</guid>
-      <category>연금</category>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>국민연금 기금적립금이 3개월 만에 1,865.6조 원에서 1,663.7조 원으로 10.8% 줄었습니다. 이 손실을 메우려면 12.1%가 필요하고, 연 8.04% 수익이면 1년 6개월입니다. 내가 받는 연금액이 왜 기금 성적표로 정해지지 않는지, 같은 산수를 3,000만 원 계좌에 넣어 계산했습니다.</description>
     </item>
   </channel>
 </rss>
