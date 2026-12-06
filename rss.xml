@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 06 Dec 2026 08:08:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:38:42 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>미국 주식 낮 11시 개장, 왕복 호가 비용은 정규장의 4배에서 11배</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/invest-us-23h-trading-korea-hours-cost/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/invest-us-23h-trading-korea-hours-cost/</guid>
+      <category>투자</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>나스닥과 NYSE 아르카가 2026년 12월 7일 한국시간 오전 11시부터 하루 23시간 거래를 시작했습니다. 세션을 한국시간 표로 다시 그리고, 블랙록이 측정한 야간 호가 스프레드를 1,000만 원 주문의 원화 비용으로 환산했습니다.</description>
+    </item>
     <item>
       <title>신용카드 결제일, 월급날보다 먼저 볼 것은 청구기간입니다</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/credit-card-payment-date-billing-cycle-2026/</link>
@@ -242,14 +250,6 @@
       <category>보험</category>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>혈압약을 복용해 수치가 정상 범위로 내려왔다면 약의 효과일 뿐 혈관 관리가 끝났다는 뜻이 아닙니다. 수축기 140·이완기 90 mmHg 기준과 가정혈압의 의미, 좌심실 비대·고혈압성 콩팥병(투석 원인 22.2%) 기전 및 I10~I13 코드 차이를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>뇌졸중: 뇌경색과 뇌출혈, 응급 1분과 약관 코드 I60·I63·I69의 경계</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-stroke-infarction-hemorrhage/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-stroke-infarction-hemorrhage/</guid>
-      <category>보험</category>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>뇌혈관이 막히는 허혈성 뇌경색(I63)과 터지는 출혈성 뇌출혈(I60·I61)은 초기 대응과 영상 진단이 다릅니다. 일과성 허혈 발작(G45)의 90일 내 재발 위험과 뇌출혈·뇌졸중·뇌혈관질환 담보의 코드 경계를 함께 정리했습니다.</description>
     </item>
   </channel>
 </rss>

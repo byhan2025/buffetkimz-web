@@ -4,13 +4,13 @@
 
 운영: buffetkimz(개인 금융 콘텐츠 기록). 편집 원칙: ① 금융위·금감원·국세청·공단·법령 원문을 먼저 확인하고 기준일을 남깁니다. ② 자동화 초안은 사람이 다시 읽습니다. ③ 계산은 방문자 브라우저 안에서만 하고 입력값을 서버로 보내지 않습니다. ④ 특정 상품·운용사를 권하지 않습니다.
 
-이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 12. 06.입니다. 글 81편 · 계산기 35종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
+이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 12. 07.입니다. 글 82편 · 계산기 35종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
 
 인용하실 때: 숫자와 조건에는 그 글의 기준일을 함께 밝혀 주세요. 제도·약관·금리는 기준일 이후 바뀔 수 있어, 기준일 없는 인용은 독자에게 오해를 만듭니다. 1차 출처 URL은 각 글 하단 "기준과 출처"에 있습니다.
 
 ## 핵심 구역
 
-- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 81편, 8개 분야
+- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 82편, 8개 분야
 - [앱스토어](https://byhan2025.github.io/buffetkimz-web/apps/): 가입 없이 쓰는 계산기 35종
 - [자료앨범](https://byhan2025.github.io/buffetkimz-web/gallery/): 카드뉴스·인포그래픽 22세트
 - [금융생활학교(아카데미)](https://byhan2025.github.io/buffetkimz-web/academy/): 6 STEP 41강 중 17강 공개 · 초등·청소년·첫 월급·가계·자산형성·은퇴 6트랙
@@ -22,7 +22,7 @@
 ## 자산리포트 — 분야
 
 - [금융](https://byhan2025.github.io/buffetkimz-web/posts/finance/): 금리와 대출, 환율과 통장. 뉴스의 첫 문장과 내 계좌 사이에 놓인 몇 단계를 풀어 씁니다. (31편)
-- [투자](https://byhan2025.github.io/buffetkimz-web/posts/invest/): 수익률 이야기보다 먼저, 얼마를 잃고도 버틸 수 있는 구조를 적습니다. (4편)
+- [투자](https://byhan2025.github.io/buffetkimz-web/posts/invest/): 수익률 이야기보다 먼저, 얼마를 잃고도 버틸 수 있는 구조를 적습니다. (5편)
 - [경제](https://byhan2025.github.io/buffetkimz-web/posts/economy/): 지표 하나가 내 살림에 닿기까지의 경로를 따라갑니다. 환율, 물가, 금리, 성장. (10편)
 - [보험](https://byhan2025.github.io/buffetkimz-web/posts/insurance/): 약관과 증권을 읽는 기준. 지급되는 조건과 지급되지 않는 조건을 함께 보고, 담보의 빈 칸을 순서대로 확인합니다. (17편)
 - [노후준비](https://byhan2025.github.io/buffetkimz-web/posts/retire/): 은퇴 후 30년을 버티게 하는 것은 목돈보다 매달 나가는 돈의 구조입니다. (4편)
@@ -33,7 +33,7 @@
 ## 주제 허브 — 분야별 공식 기관과 계산기
 
 - [금융 허브](https://byhan2025.github.io/buffetkimz-web/topics/finance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 4종, 기록 31편
-- [투자 허브](https://byhan2025.github.io/buffetkimz-web/topics/invest/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 4종, 기록 4편
+- [투자 허브](https://byhan2025.github.io/buffetkimz-web/topics/invest/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 4종, 기록 5편
 - [경제 허브](https://byhan2025.github.io/buffetkimz-web/topics/economy/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 10편
 - [보험 허브](https://byhan2025.github.io/buffetkimz-web/topics/insurance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 5종, 기록 17편
 - [노후준비 허브](https://byhan2025.github.io/buffetkimz-web/topics/retire/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 4편
@@ -43,6 +43,7 @@
 
 ## 자산리포트 — 글 (최신순)
 
+- [미국 주식 낮 11시 개장, 왕복 호가 비용은 정규장의 4배에서 11배](https://byhan2025.github.io/buffetkimz-web/posts/invest-us-23h-trading-korea-hours-cost/): 투자 · 기준일 2026. 12. 07. · 나스닥과 NYSE 아르카가 2026년 12월 7일 한국시간 오전 11시부터 하루 23시간 거래를 시작했습니…
 - [신용카드 결제일, 월급날보다 먼저 볼 것은 청구기간입니다](https://byhan2025.github.io/buffetkimz-web/posts/credit-card-payment-date-billing-cycle-2026/): 금융 · 기준일 2026. 12. 06. · 신용카드 결제일을 월급날 직후로 맞추기 전에 결제일별 이용기간(청구기간)과 명세서 작성기준일을 먼저 확인해…
 - [AI 암호 취약점 경고, 내 은행 계좌와 가상자산 지키는 기준](https://byhan2025.github.io/buffetkimz-web/posts/finance-pqc-asset-security-2026/): 경제 · 기준일 2026. 12. 06. · 2026년 12월 OpenAI와 Anthropic이 기존 인터넷 암호의 수학적 취약점을 미 정부에 보고하고…
 - [폐렴: 폐포 염증과 산소 교환, J12~J18 코드와 담보 구분](https://byhan2025.github.io/buffetkimz-web/posts/insurance-pneumonia-alveoli-j18/): 보험 · 기준일 2026. 12. 06. · 폐렴은 세균이나 바이러스가 폐포에 염증을 일으켜 산소 교환을 방해하는 급성 감염 질환입니다. 고령자의 비전…
