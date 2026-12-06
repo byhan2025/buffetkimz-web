@@ -1396,6 +1396,24 @@
       "sub": "2026년 취업분까지, 신청은 다음 달 말일까지",
       "date": "2026.12.05",
       "alt": "어두운 남색 격자 배경 위에 푸른 강조선과 중소기업 청년 소득세 90%·5년, 2026년 취업분까지 신청 기한 문구"
+    },
+    {
+      "slug": "invest-us-23h-trading-korea-hours-cost",
+      "out": "public/thumbs/invest-us-23h-trading-korea-hours-cost.webp",
+      "art": "downloads/thumbs-raw/invest-us-23h-trading-korea-hours-cost.png",
+      "badge": [
+        "투자 · 미국장",
+        "2026.12"
+      ],
+      "accent": "#A8D2FF",
+      "headline": [
+        "낮 11시 미국장",
+        "호가 비용은 4~11배"
+      ],
+      "accentLine": 1,
+      "sub": "23시간 거래 첫날, 시간표와 원화 비용",
+      "date": "2026.12.07",
+      "alt": "어두운 남색 책상 위에 겹쳐 놓은 네 장의 시간표와 24시간 시계, 부채꼴로 놓인 지폐와 만년필, 황동 스탠드 조명 — 미국장 네 세션과 시간대별 호가 비용"
     }
   ]
 }

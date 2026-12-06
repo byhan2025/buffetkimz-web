@@ -208,6 +208,150 @@
    "formula": "141000 / 3",
    "basis": "석 달 141,000개를 3으로 나눈 월평균",
    "source": "BLS 수치로 직접 계산"
+  },
+  {
+   "document": "invest-us-23h-trading-korea-hours-cost",
+   "text": "2만 2,000원",
+   "value": 22000,
+   "family": "krw",
+   "formula": "10000000 * 22 / 10000",
+   "basis": "1,000만 원어치를 사고팔 때 스프레드 폭 전체를 왕복 비용으로 보면, SOXX 야간 22bp(0.22%)는 1,000만 원의 0.22%인 2만 2,000원",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — SOXX 야간 22bp(2025-03-31 기준 20거래일 평균)"
+  },
+  {
+   "document": "invest-us-23h-trading-korea-hours-cost",
+   "text": "2,000원",
+   "value": 2000,
+   "family": "krw",
+   "formula": "10000000 * 2 / 10000",
+   "basis": "같은 1,000만 원에서 SOXX 정규장 2bp(0.02%)를 적용한 왕복 비용",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — SOXX 정규장 2bp"
+  },
+  {
+   "document": "invest-us-23h-trading-korea-hours-cost",
+   "text": "3,000원",
+   "value": 3000,
+   "family": "krw",
+   "formula": "10000000 * (4 - 1) / 10000",
+   "basis": "IVV 정규장 1bp에서 야간 4bp로 벌어진 3bp를 1,000만 원에 적용한 차액",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — IVV 1bp→4bp"
+  },
+  {
+   "document": "invest-us-23h-trading-korea-hours-cost",
+   "text": "1만 7,000원",
+   "value": 17000,
+   "family": "krw",
+   "formula": "10000000 * (18 - 1) / 10000",
+   "basis": "IEF 정규장 1bp에서 야간 18bp로 벌어진 17bp를 1,000만 원에 적용한 차액",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — IEF 1bp→18bp"
+  },
+  {
+   "document": "invest-us-23h-trading-korea-hours-cost",
+   "text": "4배",
+   "value": 4,
+   "family": "multiple",
+   "formula": "4 / 1",
+   "basis": "IVV 호가 스프레드가 정규장 1bp에서 야간 4bp로 네 배가 됨",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — IVV 1bp→4bp"
+  },
+  {
+   "document": "invest-us-23h-trading-korea-hours-cost",
+   "text": "11배",
+   "value": 11,
+   "family": "multiple",
+   "formula": "22 / 2",
+   "basis": "SOXX 호가 스프레드가 정규장 2bp에서 야간 22bp로 열한 배가 됨",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — SOXX 2bp→22bp"
+  },
+  {
+   "document": "invest-us-23h-trading-korea-hours-cost",
+   "text": "30만 원",
+   "value": 300000,
+   "family": "krw",
+   "formula": "10 * 30000",
+   "basis": "IVV 1억 원 왕복 차액 3만 원으로 열 번 사고팔면 30만 원",
+   "source": "BlackRock 스프레드(IVV 1bp→4bp)로 직접 계산"
+  },
+  {
+   "document": "invest-us-23h-trading-korea-hours-cost",
+   "text": "200만 원",
+   "value": 2000000,
+   "family": "krw",
+   "formula": "10 * 200000",
+   "basis": "SOXX 1억 원 왕복 차액 20만 원으로 열 번 사고팔면 200만 원",
+   "source": "BlackRock 스프레드(SOXX 2bp→22bp)로 직접 계산"
+  },
+  {
+   "document": "2026-12-07-invest-us-23h-trading-korea-hours-cost",
+   "text": "2만 2,000원",
+   "value": 22000,
+   "family": "krw",
+   "formula": "10000000 * 22 / 10000",
+   "basis": "1,000만 원어치를 사고팔 때 스프레드 폭 전체를 왕복 비용으로 보면, SOXX 야간 22bp(0.22%)는 1,000만 원의 0.22%인 2만 2,000원",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — SOXX 야간 22bp(2025-03-31 기준 20거래일 평균)"
+  },
+  {
+   "document": "2026-12-07-invest-us-23h-trading-korea-hours-cost",
+   "text": "2,000원",
+   "value": 2000,
+   "family": "krw",
+   "formula": "10000000 * 2 / 10000",
+   "basis": "같은 1,000만 원에서 SOXX 정규장 2bp(0.02%)를 적용한 왕복 비용",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — SOXX 정규장 2bp"
+  },
+  {
+   "document": "2026-12-07-invest-us-23h-trading-korea-hours-cost",
+   "text": "3,000원",
+   "value": 3000,
+   "family": "krw",
+   "formula": "10000000 * (4 - 1) / 10000",
+   "basis": "IVV 정규장 1bp에서 야간 4bp로 벌어진 3bp를 1,000만 원에 적용한 차액",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — IVV 1bp→4bp"
+  },
+  {
+   "document": "2026-12-07-invest-us-23h-trading-korea-hours-cost",
+   "text": "1만 7,000원",
+   "value": 17000,
+   "family": "krw",
+   "formula": "10000000 * (18 - 1) / 10000",
+   "basis": "IEF 정규장 1bp에서 야간 18bp로 벌어진 17bp를 1,000만 원에 적용한 차액",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — IEF 1bp→18bp"
+  },
+  {
+   "document": "2026-12-07-invest-us-23h-trading-korea-hours-cost",
+   "text": "4배",
+   "value": 4,
+   "family": "multiple",
+   "formula": "4 / 1",
+   "basis": "IVV 호가 스프레드가 정규장 1bp에서 야간 4bp로 네 배가 됨",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — IVV 1bp→4bp"
+  },
+  {
+   "document": "2026-12-07-invest-us-23h-trading-korea-hours-cost",
+   "text": "11배",
+   "value": 11,
+   "family": "multiple",
+   "formula": "22 / 2",
+   "basis": "SOXX 호가 스프레드가 정규장 2bp에서 야간 22bp로 열한 배가 됨",
+   "source": "BlackRock Market Spotlight: 24 Hour Trading — SOXX 2bp→22bp"
+  },
+  {
+   "document": "2026-12-07-invest-us-23h-trading-korea-hours-cost",
+   "text": "30만 원",
+   "value": 300000,
+   "family": "krw",
+   "formula": "10 * 30000",
+   "basis": "IVV 1억 원 왕복 차액 3만 원으로 열 번 사고팔면 30만 원",
+   "source": "BlackRock 스프레드(IVV 1bp→4bp)로 직접 계산"
+  },
+  {
+   "document": "2026-12-07-invest-us-23h-trading-korea-hours-cost",
+   "text": "200만 원",
+   "value": 2000000,
+   "family": "krw",
+   "formula": "10 * 200000",
+   "basis": "SOXX 1억 원 왕복 차액 20만 원으로 열 번 사고팔면 200만 원",
+   "source": "BlackRock 스프레드(SOXX 2bp→22bp)로 직접 계산"
   }
  ]
 }
