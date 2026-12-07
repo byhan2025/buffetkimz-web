@@ -1,16 +1,16 @@
 [
   {
-    "slug": "mistaken-transfer-return-support-2026",
-    "out": "public/thumbs/mistaken-transfer-return-support-2026.webp",
-    "bytes": 52560,
+    "slug": "etf-overlap-portfolio-exposure-2026",
+    "out": "public/thumbs/etf-overlap-portfolio-exposure-2026.webp",
+    "bytes": 43636,
     "lines": [
       {
-        "text": "잘못 보낸 돈",
+        "text": "ETF 세 개",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "은행 먼저, 예보 다음",
+        "text": "한 종목에 30%",
         "size": 64,
         "overflow": false
       }

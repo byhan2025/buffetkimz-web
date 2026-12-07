@@ -1450,6 +1450,24 @@
       "sub": "5만~1억 원, 송금일부터 1년 이내",
       "date": "2026.12.07",
       "alt": "어두운 남색 책상 위에 놓인 이체확인증과 은행 앱 화면, 계좌번호 위에 얹은 돋보기, 봉투와 만년필, 황동 스탠드 조명 — 착오송금 반환지원 신청 순서"
+    },
+    {
+      "slug": "etf-overlap-portfolio-exposure-2026",
+      "out": "public/thumbs/etf-overlap-portfolio-exposure-2026.webp",
+      "art": "downloads/thumbs-raw/etf-overlap-portfolio-exposure-2026.png",
+      "badge": [
+        "투자 · ETF",
+        "2026.12"
+      ],
+      "accent": "#A8D2FF",
+      "headline": [
+        "ETF 세 개",
+        "한 종목에 30%"
+      ],
+      "accentLine": 1,
+      "sub": "계좌 비중 × 종목 비중, 겹친 종목부터",
+      "date": "2026.12.07",
+      "alt": "어두운 남색 책상 위에 겹쳐 놓은 반투명 원 그래프 세 장과 종목 목록, 그 위를 가리키는 황동 자와 만년필, 황동 스탠드 조명 — ETF 세 개의 겹친 노출을 계산하는 장면"
     }
   ]
 }

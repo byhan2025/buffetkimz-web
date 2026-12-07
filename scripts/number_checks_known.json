@@ -352,6 +352,33 @@
    "formula": "10 * 200000",
    "basis": "SOXX 1억 원 왕복 차액 20만 원으로 열 번 사고팔면 200만 원",
    "source": "BlackRock 스프레드(SOXX 2bp→22bp)로 직접 계산"
+  },
+  {
+   "document": "etf-overlap-portfolio-exposure-2026",
+   "text": "4.2%",
+   "value": 4.2,
+   "family": "pct",
+   "formula": "60 * 7 / 100",
+   "basis": "글 안 가상 예시: 내 계좌 비중 60%인 전체 시장 ETF 안에서 A회사 편입 비중 7%를 곱한 A회사 노출(60%×7%=4.2%)",
+   "source": "본문 가상 예시 계산(실제 상품 비중 아님)"
+  },
+  {
+   "document": "etf-overlap-portfolio-exposure-2026",
+   "text": "8.2%",
+   "value": 8.2,
+   "family": "pct",
+   "formula": "60 * 7 / 100 + 40 * 10 / 100",
+   "basis": "글 안 가상 예시: 60%×7%=4.2%와 40%×10%=4.0%를 더한 A회사 전체 계좌 노출(4.2+4.0=8.2)",
+   "source": "본문 가상 예시 계산(실제 상품 비중 아님)"
+  },
+  {
+   "document": "etf-overlap-portfolio-exposure-2026",
+   "text": "3.6%",
+   "value": 3.6,
+   "family": "pct",
+   "formula": "30 * 12 / 100",
+   "basis": "글 안 가상 예시 표: 업종 ETF 계좌 비중 30%×A회사 12%=3.6%, 테마 ETF 20%×18%도 3.6%로 같은 값",
+   "source": "본문 가상 예시 계산(실제 상품 비중 아님)"
   }
  ]
 }
