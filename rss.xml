@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 07 Dec 2026 08:25:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:31:04 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 곡 차트 1위, 작곡 저작권료 0원과 사람이 쓴 가사에 남는 권리</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-ai-music-copyright-registration-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-ai-music-copyright-registration-2026/</guid>
+      <category>경제</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AI로 작곡하고 가창한 노래가 국내 가요 차트 정상에 올랐지만 제작팀은 작사·작곡 저작권료를 받지 못한다고 밝혔습니다. 가사는 사람이 썼습니다. 한 곡 안에서 작곡·가사·가창·음반의 권리가 어떻게 갈리는지와 등록 2만 3,600원이 여는 법정손해배상 1,000만 원을 정리했습니다.</description>
+    </item>
     <item>
       <title>카드포인트 계좌입금, 1점부터 되지만 누르면 되돌릴 수 없습니다</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/card-point-account-deposit-2026/</link>
@@ -18,6 +26,14 @@
       <category>금융</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>카드포인트 통합조회로 모아 보면 현금이 되는 포인트와 제휴처에서만 쓰는 포인트가 섞여 있습니다. 계좌입금은 카드사별 대표 포인트만 1포인트=1원, 본인 명의 계좌로 하루 한 번, 신청 뒤에는 취소나 정정이 되지 않습니다.</description>
+    </item>
+    <item>
+      <title>지수형 ETF 세 개를 담아도 한 종목에 30%가 몰릴 수 있습니다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/etf-overlap-portfolio-exposure-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/etf-overlap-portfolio-exposure-2026/</guid>
+      <category>투자</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ETF를 여러 개 사도 같은 종목이 겹치면 노출은 한 회사에 몰립니다. 계좌 비중과 종목 비중을 곱해 더하는 8.2% 예시, 지수형 ETF의 30% 한도, 단일종목 상품의 100% 예외까지 숫자로 계산합니다.</description>
     </item>
     <item>
       <title>헬리코박터 파일로리: 위염과 위궤양을 가르는 깊이, K29·K25·K26 코드</title>
@@ -234,22 +250,6 @@
       <category>금융</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description>금융위원회가 2025년 6월 말 기준으로 집계한 숨은 금융자산은 18조 4,482억 원입니다. 계좌 통합조회, 서민금융진흥원 휴면예금, 내보험 찾아줌은 보여 주는 범위가 달라 세 곳을 차례로 확인해야 합니다. 창구별 조회 범위와 남은 잔액, 사칭 주의사항을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>알츠하이머병: 기억이 지워지는 순서와 치매보험 CDR 기준</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-alzheimer-dementia-cdr/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-alzheimer-dementia-cdr/</guid>
-      <category>보험</category>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>알츠하이머병은 베타아밀로이드 플라크와 타우 엉킴으로 시냅스가 줄면서 기억 회로부터 손상되는 병입니다. 건망증과 치매를 가르는 일상기능 기준, CDR 점수와 90일 지속 조건, 중증치매 담보가 실제로 닿는 환자가 3% 남짓이라는 점을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>신용점수보다 먼저 볼 것: 연말 15분 신용정보 점검법</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/year-end-credit-info-15min-check/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/year-end-credit-info-15min-check/</guid>
-      <category>금융</category>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>신용점수만 보고 끝내면 놓치는 것이 있습니다. 15분이면 NICE·KCB 점수와 1년 3회 무료 조회 조건, Credit4U에 등록된 대출·연체·보증·보험 기록, 낯선 기록에 이의를 제기하는 순서까지 확인할 수 있습니다. 금융감독원과 한국신용정보원 안내로 정리했습니다.</description>
     </item>
   </channel>
 </rss>

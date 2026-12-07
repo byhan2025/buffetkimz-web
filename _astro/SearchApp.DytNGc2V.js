@@ -1,1 +1,0 @@
-export{t as default}from"./SearchApp.dpYAVYp5.js";
