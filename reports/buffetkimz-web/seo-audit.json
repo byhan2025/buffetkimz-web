@@ -1,8 +1,8 @@
 {
  "generated_at": null,
  "dist": "/workspace/apps/buffetkimz-web/dist",
- "pages_total": 443,
- "pages_indexable": 193,
+ "pages_total": 449,
+ "pages_indexable": 196,
  "health_score": 99.8,
  "categories": {
   "technical": 100,
@@ -49,8 +49,8 @@
   },
   "llms": {
    "present": true,
-   "bytes": 50953,
-   "links": 186,
+   "bytes": 52044,
+   "links": 189,
    "has_h1": true,
    "has_summary": true,
    "missing_key_paths": []
@@ -916,7 +916,7 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 4555,
+   "text_len": 4556,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 139,
@@ -3010,7 +3010,7 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 7728,
+   "text_len": 7682,
    "images": 24,
    "img_no_alt": 0,
    "internal_links": 152,
@@ -3181,7 +3181,7 @@
   },
   "/gallery/quant-screening-daily/": {
    "noindex": false,
-   "title": "4대 시장 퀀트 스크리닝 (12/06) — 카드뉴스 6장 · buffetkimz",
+   "title": "4대 시장 퀀트 스크리닝 (12/07) — 카드뉴스 6장 · buffetkimz",
    "title_len": 44,
    "description_len": 155,
    "h1": 1,
@@ -3201,7 +3201,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 3984,
+   "text_len": 3938,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 138,
@@ -3395,7 +3395,7 @@
     "ImageObject",
     "WebSite"
    ],
-   "text_len": 17784,
+   "text_len": 17890,
    "images": 10,
    "img_no_alt": 0,
    "internal_links": 261,
@@ -3448,7 +3448,7 @@
   },
   "/market-map/": {
    "noindex": false,
-   "title": "오늘의 시장 지도 — 12월 4일 (금) 주도 섹터와 거래대금 · buffetkimz",
+   "title": "오늘의 시장 지도 — 12월 7일 (월) 주도 섹터와 거래대금 · buffetkimz",
    "title_len": 47,
    "description_len": 105,
    "h1": 1,
@@ -3459,7 +3459,7 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 4305,
+   "text_len": 4358,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 129,
@@ -3537,7 +3537,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6949,
+   "text_len": 6941,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -3571,10 +3571,44 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6288,
+   "text_len": 6306,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/card-point-account-deposit-2026/": {
+   "noindex": false,
+   "title": "카드포인트 계좌입금, 1점부터 되지만 누르면 되돌릴 수 없습니다 · buffetkimz",
+   "title_len": 48,
+   "description_len": 123,
+   "h1": 1,
+   "h2": 17,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 10068,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 157,
    "canonical": true,
    "og_image": true
   },
@@ -3605,7 +3639,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7220,
+   "text_len": 7199,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 157,
@@ -3639,7 +3673,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10922,
+   "text_len": 10898,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -3673,7 +3707,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9509,
+   "text_len": 9485,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -3707,7 +3741,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8015,
+   "text_len": 7991,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 157,
@@ -3741,7 +3775,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10046,
+   "text_len": 10022,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -4113,7 +4147,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11174,
+   "text_len": 11150,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -4155,10 +4189,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 10502,
-   "images": 34,
+   "text_len": 11026,
+   "images": 36,
    "img_no_alt": 0,
-   "internal_links": 234,
+   "internal_links": 240,
    "canonical": true,
    "og_image": true
   },
@@ -4189,7 +4223,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8001,
+   "text_len": 7977,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4223,7 +4257,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9018,
+   "text_len": 8994,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4257,7 +4291,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7371,
+   "text_len": 7347,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4291,7 +4325,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6869,
+   "text_len": 6845,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4325,7 +4359,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7223,
+   "text_len": 7199,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4359,7 +4393,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6894,
+   "text_len": 6870,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4393,7 +4427,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10414,
+   "text_len": 10390,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -4427,7 +4461,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8899,
+   "text_len": 8875,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -4495,7 +4529,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6582,
+   "text_len": 6558,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4529,7 +4563,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7787,
+   "text_len": 7763,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 157,
@@ -4563,7 +4597,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9119,
+   "text_len": 9095,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4597,7 +4631,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 13100,
+   "text_len": 13076,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4631,7 +4665,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11711,
+   "text_len": 11687,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -4672,10 +4706,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 24390,
-   "images": 84,
+   "text_len": 25082,
+   "images": 87,
    "img_no_alt": 0,
-   "internal_links": 387,
+   "internal_links": 396,
    "canonical": true,
    "og_image": true
   },
@@ -4709,12 +4743,13 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 7156,
-   "images": 20,
+   "text_len": 7458,
+   "images": 21,
    "img_no_alt": 0,
-   "internal_links": 192,
+   "internal_links": 195,
    "canonical": true,
    "og_image": true
   },
@@ -4745,7 +4780,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 12117,
+   "text_len": 12119,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -4779,7 +4814,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11741,
+   "text_len": 11743,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -4813,7 +4848,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11478,
+   "text_len": 11480,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -4847,7 +4882,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 12136,
+   "text_len": 12138,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -4881,7 +4916,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11626,
+   "text_len": 11628,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -4915,7 +4950,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 13686,
+   "text_len": 13688,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -4949,10 +4984,44 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7223,
+   "text_len": 7225,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 162,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/insurance-hpylori-gastritis-ulcer/": {
+   "noindex": false,
+   "title": "헬리코박터 파일로리: 위염과 위궤양을 가르는 깊이, K29·K25·K26 코드 · buffetkimz",
+   "title_len": 56,
+   "description_len": 135,
+   "h1": 1,
+   "h2": 18,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 12953,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 160,
    "canonical": true,
    "og_image": true
   },
@@ -4983,7 +5052,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7978,
+   "text_len": 7980,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -5017,7 +5086,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9008,
+   "text_len": 9010,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -5051,7 +5120,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 13556,
+   "text_len": 13558,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -5085,7 +5154,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 12463,
+   "text_len": 12465,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 163,
@@ -5119,7 +5188,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10502,
+   "text_len": 10539,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -5153,7 +5222,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7567,
+   "text_len": 7569,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -5187,7 +5256,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11140,
+   "text_len": 11142,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -5221,7 +5290,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8276,
+   "text_len": 8278,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -5255,7 +5324,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8335,
+   "text_len": 8337,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -5452,10 +5521,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10551,
+   "text_len": 10603,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -5486,7 +5555,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9290,
+   "text_len": 9266,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -5554,7 +5623,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8528,
+   "text_len": 8504,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -5588,7 +5657,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7469,
+   "text_len": 7453,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 157,
@@ -5622,10 +5691,44 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11468,
+   "text_len": 11444,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/mistaken-transfer-return-support-2026/": {
+   "noindex": false,
+   "title": "잘못 보낸 돈, 예금보험공사보다 은행에 먼저 알려야 하는 이유 · buffetkimz",
+   "title_len": 47,
+   "description_len": 126,
+   "h1": 1,
+   "h2": 17,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 10313,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 158,
    "canonical": true,
    "og_image": true
   },
@@ -5656,7 +5759,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11364,
+   "text_len": 11340,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -5690,7 +5793,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9740,
+   "text_len": 9716,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -5724,7 +5827,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8536,
+   "text_len": 8512,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -6189,7 +6292,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6126,
+   "text_len": 6156,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 156,
@@ -6223,7 +6326,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10292,
+   "text_len": 10268,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -6419,7 +6522,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10149,
+   "text_len": 10125,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -6453,7 +6556,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8093,
+   "text_len": 8095,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -6487,7 +6590,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10778,
+   "text_len": 10752,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 157,
@@ -6521,7 +6624,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10630,
+   "text_len": 10606,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -6555,7 +6658,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9774,
+   "text_len": 9750,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -8313,6 +8416,21 @@
    "canonical": true,
    "og_image": true
   },
+  "/topics/finance/card-point-account-deposit-2026/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
   "/topics/finance/credit-card-payment-date-billing-cycle-2026/": {
    "noindex": true,
    "title": "글로 이동",
@@ -8633,7 +8751,7 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 5241,
+   "text_len": 5228,
    "images": 8,
    "img_no_alt": 0,
    "internal_links": 157,
@@ -8686,6 +8804,21 @@
    "og_image": false
   },
   "/topics/finance/medical-expense-tax-credit-3-percent-checklist/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/finance/mistaken-transfer-return-support-2026/": {
    "noindex": true,
    "title": "글로 이동",
    "title_len": 5,
@@ -8879,9 +9012,10 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 5262,
+   "text_len": 5263,
    "images": 8,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -8979,6 +9113,21 @@
    "og_image": false
   },
   "/topics/insurance/insurance-coverage-conditions/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/insurance/insurance-hpylori-gastritis-ulcer/": {
    "noindex": true,
    "title": "글로 이동",
    "title_len": 5,
