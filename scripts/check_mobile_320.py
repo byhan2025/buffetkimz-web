@@ -52,6 +52,8 @@ ROUTES = [
     ("posts", "/posts/"),
     ("posts-finance", "/posts/finance/"),
     ("post-detail", "/posts/pension-master-01-four-accounts/"),
+    ("post-card-point", "/posts/card-point-account-deposit-2026/"),
+    ("post-mistaken-transfer", "/posts/mistaken-transfer-return-support-2026/"),
     ("academy", "/academy/"),
     ("academy-elementary", "/academy/school-elementary-allowance/"),
     ("apps", "/apps/"),

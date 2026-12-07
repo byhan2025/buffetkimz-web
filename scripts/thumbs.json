@@ -1414,6 +1414,42 @@
       "sub": "23시간 거래 첫날, 시간표와 원화 비용",
       "date": "2026.12.07",
       "alt": "어두운 남색 책상 위에 겹쳐 놓은 네 장의 시간표와 24시간 시계, 부채꼴로 놓인 지폐와 만년필, 황동 스탠드 조명 — 미국장 네 세션과 시간대별 호가 비용"
+    },
+    {
+      "slug": "card-point-account-deposit-2026",
+      "out": "public/thumbs/card-point-account-deposit-2026.webp",
+      "art": "downloads/thumbs-raw/card-point-account-deposit-2026.png",
+      "badge": [
+        "금융 · 생활",
+        "2026.12"
+      ],
+      "accent": "#A8D2FF",
+      "headline": [
+        "카드포인트 1만 점",
+        "현금은 1만 원"
+      ],
+      "accentLine": 1,
+      "sub": "단, 대표 포인트만. 신청은 되돌릴 수 없습니다",
+      "date": "2026.12.07",
+      "alt": "어두운 남색 책상 위에 부채꼴로 놓인 여러 장의 카드와 잔액 화면이 뜬 스마트폰, 동전과 영수증, 황동 스탠드 조명 — 카드포인트 계좌입금의 조건"
+    },
+    {
+      "slug": "mistaken-transfer-return-support-2026",
+      "out": "public/thumbs/mistaken-transfer-return-support-2026.webp",
+      "art": "downloads/thumbs-raw/mistaken-transfer-return-support-2026.png",
+      "badge": [
+        "금융 · 생활",
+        "2026.12"
+      ],
+      "accent": "#A8D2FF",
+      "headline": [
+        "잘못 보낸 돈",
+        "은행 먼저, 예보 다음"
+      ],
+      "accentLine": 1,
+      "sub": "5만~1억 원, 송금일부터 1년 이내",
+      "date": "2026.12.07",
+      "alt": "어두운 남색 책상 위에 놓인 이체확인증과 은행 앱 화면, 계좌번호 위에 얹은 돋보기, 봉투와 만년필, 황동 스탠드 조명 — 착오송금 반환지원 신청 순서"
     }
   ]
 }
