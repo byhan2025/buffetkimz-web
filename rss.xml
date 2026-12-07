@@ -9,8 +9,24 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 06 Dec 2026 23:48:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:19:00 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>카드포인트 계좌입금, 1점부터 되지만 누르면 되돌릴 수 없습니다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/card-point-account-deposit-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/card-point-account-deposit-2026/</guid>
+      <category>금융</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>카드포인트 통합조회로 모아 보면 현금이 되는 포인트와 제휴처에서만 쓰는 포인트가 섞여 있습니다. 계좌입금은 카드사별 대표 포인트만 1포인트=1원, 본인 명의 계좌로 하루 한 번, 신청 뒤에는 취소나 정정이 되지 않습니다.</description>
+    </item>
+    <item>
+      <title>헬리코박터 파일로리: 위염과 위궤양을 가르는 깊이, K29·K25·K26 코드</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-hpylori-gastritis-ulcer/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-hpylori-gastritis-ulcer/</guid>
+      <category>보험</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>헬리코박터 파일로리는 위 점막에 만성 염증을 일으켜 위염과 소화성궤양의 공통 원인이 됩니다. 40대 이상 감염률은 아직 40%대이며, 점막근육판을 넘는지로 갈리는 미란과 궤양, K29·K25·K26 코드, 제균치료 급여 적응증을 정리했습니다.</description>
+    </item>
     <item>
       <title>미국 주식 낮 11시 개장, 왕복 호가 비용은 정규장의 4배에서 11배</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/invest-us-23h-trading-korea-hours-cost/</link>
@@ -18,6 +34,14 @@
       <category>투자</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>나스닥과 NYSE 아르카가 2026년 12월 7일 한국시간 오전 11시부터 하루 23시간 거래를 시작했습니다. 세션을 한국시간 표로 다시 그리고, 블랙록이 측정한 야간 호가 스프레드를 1,000만 원 주문의 원화 비용으로 환산했습니다.</description>
+    </item>
+    <item>
+      <title>잘못 보낸 돈, 예금보험공사보다 은행에 먼저 알려야 하는 이유</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/mistaken-transfer-return-support-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/mistaken-transfer-return-support-2026/</guid>
+      <category>금융</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>착오송금 반환지원은 건당 5만 원 이상 1억 원 이하, 송금일부터 1년 이내에 신청합니다. 예금보험공사에 바로 접수하는 것이 아니라 이체에 쓴 금융회사나 간편송금업체에 먼저 반환을 요청해야 하고, 회수액에서는 비용이 빠집니다.</description>
     </item>
     <item>
       <title>신용카드 결제일, 월급날보다 먼저 볼 것은 청구기간입니다</title>
@@ -226,30 +250,6 @@
       <category>금융</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description>신용점수만 보고 끝내면 놓치는 것이 있습니다. 15분이면 NICE·KCB 점수와 1년 3회 무료 조회 조건, Credit4U에 등록된 대출·연체·보증·보험 기록, 낯선 기록에 이의를 제기하는 순서까지 확인할 수 있습니다. 금융감독원과 한국신용정보원 안내로 정리했습니다.</description>
-    </item>
-    <item>
-      <title>내 명의 대출·통장·오픈뱅킹을 미리 막는 안심차단 3종 사용법</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/financial-safety-block-3-types-guide/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/financial-safety-block-3-types-guide/</guid>
-      <category>금융</category>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>여신거래·비대면 계좌개설·오픈뱅킹 안심차단은 무엇을 막을까? 신청 경로와 해제 방법, 오픈뱅킹 이용 중단 주의사항까지 금융위원회 최신 안내를 바탕으로 정리했습니다.</description>
-    </item>
-    <item>
-      <title>일과성 허혈발작(TIA): 잠깐 사라져도 응급 신호인 이유와 G45·I63 경계</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-tia-transient-ischemic-attack/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-tia-transient-ischemic-attack/</guid>
-      <category>보험</category>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>말이 꼬이거나 한쪽 힘이 빠졌다가 몇 분 만에 돌아오는 일과성 허혈발작(TIA)은 뇌혈관 협착이나 혈전 원인이 남아 있다는 경고입니다. CT가 정상이더라도 확산강조 MRI 확인이 필요한 이유와 G45·I63 약관 코드 차이를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>고혈압: 수치가 내려가도 혈관과 심장·콩팥이 남기는 기록</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-hypertension-target-organ/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-hypertension-target-organ/</guid>
-      <category>보험</category>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>혈압약을 복용해 수치가 정상 범위로 내려왔다면 약의 효과일 뿐 혈관 관리가 끝났다는 뜻이 아닙니다. 수축기 140·이완기 90 mmHg 기준과 가정혈압의 의미, 좌심실 비대·고혈압성 콩팥병(투석 원인 22.2%) 기전 및 I10~I13 코드 차이를 정리했습니다.</description>
     </item>
   </channel>
 </rss>
