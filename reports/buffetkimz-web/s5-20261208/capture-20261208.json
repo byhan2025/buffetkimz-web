@@ -1,0 +1,42 @@
+{
+  "url": "http://127.0.0.1:8361/posts/economy-ai-music-copyright-registration-2026/",
+  "viewports": {
+    "390": {
+      "overflow": 0,
+      "tableCount": 3,
+      "firstTableRows": 5,
+      "firstTableCols": 4,
+      "firstTableDisplay": "block",
+      "firstTableWrapDisplay": "block",
+      "tableScrollWidth": 350,
+      "bodyFontSize": "13px",
+      "lineHeight": "20.8px",
+      "h1": "AI 곡 차트 1위, 작곡 저작권료 0원과 사람이 쓴 가사에 남는 권리",
+      "cmp": true,
+      "thumb": true,
+      "extLinks": 15,
+      "emphasis": 0,
+      "status": 200,
+      "consoleErrors": []
+    },
+    "1280": {
+      "overflow": 0,
+      "tableCount": 3,
+      "firstTableRows": 5,
+      "firstTableCols": 4,
+      "firstTableDisplay": "table",
+      "firstTableWrapDisplay": "block",
+      "tableScrollWidth": 658,
+      "bodyFontSize": "13px",
+      "lineHeight": "20.8px",
+      "h1": "AI 곡 차트 1위, 작곡 저작권료 0원과 사람이 쓴 가사에 남는 권리",
+      "cmp": true,
+      "thumb": true,
+      "extLinks": 15,
+      "emphasis": 0,
+      "status": 200,
+      "consoleErrors": []
+    }
+  },
+  "pass": true
+}
