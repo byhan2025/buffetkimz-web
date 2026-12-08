@@ -106,23 +106,23 @@ export const galleryItems: GalleryItem[] = [
   /* quant-screening-daily:BEGIN — render_quant_cards.mjs --gallery가 매일 이 블록만 새로 씁니다 */
   {
     id: "quant-screening-daily",
-    title: "4대 시장 퀀트 스크리닝 (12/08)",
+    title: "4대 시장 퀀트 스크리닝 (12/09)",
     tagline: "골든 시그널로 본 4종목",
     summary:
-      "12월 8일 화요일 08:20 퀀트 스크리닝에서 미국 주식 메타(100점)·미국 ETF XLC(100점)·국내 주식 HD한국조선해양(100점)·국내 ETF TIGER 코스피고배당(100점)이 시장별 1위에 올랐습니다. 간밤 미국 반도체(-3.96%)와 빅테크가 밀린 가운데 메타(+3.98%)·통신서비스(XLC)가 강세를 보였고, 국내는 조선·지주·철강과 고배당 ETF가 상위권을 지켰습니다.",
+      "12월 9일 수요일 08:20 퀀트 스크리닝에서 미국 주식 메타(100점)·미국 ETF XLC(100점)·국내 주식 에코프로비엠(100점)·국내 ETF KODEX 2차전지산업(100점)이 시장별 1위에 올랐습니다. 간밤 미국은 소프트웨어·통신이 강했고(CMCSA +8.55%, IBM +6.76%, CSCO +5.76%) 반도체는 약보합(SOX -0.65%)이었으며, 국내는 2차전지·철강·화학이 코스피 +2.00%·코스닥 +3.15% 상승을 이끌었습니다.",
     category: "cardnews",
-    createdAt: "2026-12-08",
+    createdAt: "2026-12-09",
     tags: ["퀀트 스크리닝", "골든 시그널", "미국 주식", "국내 주식", "ETF"],
     slides: [
-      { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 메타·미국 ETF XLC·국내 주식 HD한국조선해양·국내 ETF 코스피고배당", caption: "표지 — 골든 시그널로 본 4종목" },
-      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 / 제공 스크리닝 1위 — 메타 $650.60 (+3.98%), 거래량 약 1,572.0만 주, RSI / 제공 55.6, 골든 시그널 / 제공 100점", caption: "미국 주식 1위 — 메타 $650.60 (+3.98%)" },
-      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — 미국 통신서비스 ETF $109.91 (+1.74%), 거래량 약 767.6만 주, RSI / 제공 56.7, 골든 시그널 / 제공 100점", caption: "미국 ETF 1위 — 미국 통신서비스 ETF $109.91 (+1.74%)" },
-      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — HD한국조선해양 252,000원 (+3.92%), 거래량 약 18.6만 주, RSI / 제공 60.6, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — HD한국조선해양 252,000원 (+3.92%)" },
-      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — TIGER 코스피고배당 21,165원 (+1.90%), 거래량 9,321주, RSI / 제공 53.3, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — TIGER 코스피고배당 21,165원 (+1.90%)" },
-      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 마감 S&P500 7,222.54 (-1.02%) / 나스닥 23,826.04 (-1.49%), 개장 전 시그널 미국 메타·통신(XLC) / 국내 조선·지주·고배당, 환율·제도 원/달러 1,314.4원 (-8.3원 · 2년 2개월 만 최저)", caption: "마무리 — 개장 전 체크포인트 3" },
+      { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 메타·미국 ETF XLC·국내 주식 에코프로비엠·국내 ETF 2차전지산업", caption: "표지 — 골든 시그널로 본 4종목" },
+      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 / 제공 스크리닝 1위 — 메타 $660.62 (+1.54%), 거래량 약 1,680.1만 주, RSI / 제공 59.6, 골든 시그널 / 제공 100점", caption: "미국 주식 1위 — 메타 $660.62 (+1.54%)" },
+      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — 미국 통신서비스 ETF $111.77 (+1.69%), 거래량 약 739.7만 주, RSI / 제공 64.0, 골든 시그널 / 제공 100점", caption: "미국 ETF 1위 — 미국 통신서비스 ETF $111.77 (+1.69%)" },
+      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — 에코프로비엠 97,400원 (+11.83%), 거래량 약 53.7만 주, RSI / 제공 59.2, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — 에코프로비엠 97,400원 (+11.83%)" },
+      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — KODEX 2차전지산업 13,090원 (+8.18%), 거래량 약 424.4만 주, RSI / 제공 58.8, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — KODEX 2차전지산업 13,090원 (+8.18%)" },
+      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 마감 S&P500 7,257.08 (+0.48%) / 나스닥 24,026.10 (+0.84%), 개장 전 시그널 미국 메타·통신(XLC) / 국내 2차전지·철강·화학, 환율·제도 원/달러 역외 1,318.03원 (-2.2원)", caption: "마무리 — 개장 전 체크포인트 3" },
     ],
     basis:
-      "기준 2026. 12. 08 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
+      "기준 2026. 12. 09 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
     related: [{ label: "오늘의 시장 확인 — 데일리 브리프", href: "/board/" }],
   },
   /* quant-screening-daily:END */
