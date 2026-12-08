@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 08 Dec 2026 08:11:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:43:13 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>물가가 3.8%인데 금리를 더 올린다, 대출과 예금 중 먼저 정리할 쪽</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-inflation-peak-repay-vs-deposit/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-inflation-peak-repay-vs-deposit/</guid>
+      <category>경제</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>미국 물가지수(PCE)는 2026년 10월에도 1년 전보다 3.8% 올랐고 연준은 12월 8~9일 회의를 남겨뒀습니다. 방향을 맞히는 대신 같은 0.25%포인트가 3억 원 대출에서 연 75만 원, 1,000만 원 예금에서 연 2만 5,000원이 되는 잔액 기준으로 대출과 예금의 순서를 정리했습니다.</description>
+    </item>
     <item>
       <title>AI 곡 차트 1위, 작곡 저작권료 0원과 사람이 쓴 가사에 남는 권리</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-ai-music-copyright-registration-2026/</link>
@@ -242,14 +250,6 @@
       <category>금융</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description>월 50만 원씩 12개월, 연 4% 정기적금의 세전 이자는 13만 원입니다. 600만 원의 4%인 24만 원과 다른 이유를 납입 순서로 계산했고, 원천징수 15.4%를 빼면 10만 9,980원, 만기 수령액은 610만 9,980원입니다.</description>
-    </item>
-    <item>
-      <title>증안펀드 20조 가정 시 주담대 여력 최대 100조 원, 위험가중치 산수</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-stabilization-fund-mortgage-capacity/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-stabilization-fund-mortgage-capacity/</guid>
-      <category>경제</category>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>증안펀드 20조 원 확대와 위험가중치 100% 유지, 은행 위험가중자산 한도 고정을 가정하면 신규 주담대 여력은 최대 100조 원입니다. 확정 수치가 아닌 시나리오와 대출 1억~5억 원의 금리 영향 계산입니다.</description>
     </item>
   </channel>
 </rss>
