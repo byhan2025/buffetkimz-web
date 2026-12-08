@@ -9,7 +9,7 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 07 Dec 2026 23:51:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:11:08 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>AI 곡 차트 1위, 작곡 저작권료 0원과 사람이 쓴 가사에 남는 권리</title>
@@ -18,6 +18,14 @@
       <category>경제</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>AI로 작곡하고 가창한 노래가 국내 가요 차트 정상에 올랐지만 제작팀은 작사·작곡 저작권료를 받지 못한다고 밝혔습니다. 가사는 사람이 썼습니다. 한 곡 안에서 작곡·가사·가창·음반의 권리가 어떻게 갈리는지와 등록 2만 3,600원이 여는 법정손해배상 1,000만 원을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>가슴 쓰림의 두 갈래: 역류성 식도염 K21과 심장 흉통</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-gerd-reflux-esophagitis-k21/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-gerd-reflux-esophagitis-k21/</guid>
+      <category>보험</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>가슴이 쓰리면 역류성 식도염이라 단정하기 쉽습니다. 내시경에서 식도염이 보이지 않는 경우가 절반을 넘는다는 점, K21.0과 K21.9의 구분, 수면내시경 급여 기준과 실손 비중증 비급여 자기부담률 50%까지 확인할 지점을 정리했습니다.</description>
     </item>
     <item>
       <title>카드포인트 계좌입금, 1점부터 되지만 누르면 되돌릴 수 없습니다</title>
@@ -242,14 +250,6 @@
       <category>경제</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <description>증안펀드 20조 원 확대와 위험가중치 100% 유지, 은행 위험가중자산 한도 고정을 가정하면 신규 주담대 여력은 최대 100조 원입니다. 확정 수치가 아닌 시나리오와 대출 1억~5억 원의 금리 영향 계산입니다.</description>
-    </item>
-    <item>
-      <title>숨은 금융자산 18조 4,482억 원, 세 창구를 차례로 여는 이유</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/hidden-financial-assets-3-places-check/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/hidden-financial-assets-3-places-check/</guid>
-      <category>금융</category>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>금융위원회가 2025년 6월 말 기준으로 집계한 숨은 금융자산은 18조 4,482억 원입니다. 계좌 통합조회, 서민금융진흥원 휴면예금, 내보험 찾아줌은 보여 주는 범위가 달라 세 곳을 차례로 확인해야 합니다. 창구별 조회 범위와 남은 잔액, 사칭 주의사항을 정리했습니다.</description>
     </item>
   </channel>
 </rss>

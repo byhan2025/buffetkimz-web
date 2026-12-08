@@ -4,13 +4,13 @@
 
 운영: buffetkimz(개인 금융 콘텐츠 기록). 편집 원칙: ① 금융위·금감원·국세청·공단·법령 원문을 먼저 확인하고 기준일을 남깁니다. ② 자동화 초안은 사람이 다시 읽습니다. ③ 계산은 방문자 브라우저 안에서만 하고 입력값을 서버로 보내지 않습니다. ④ 특정 상품·운용사를 권하지 않습니다.
 
-이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 12. 08.입니다. 글 87편 · 계산기 35종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
+이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 12. 08.입니다. 글 88편 · 계산기 35종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
 
 인용하실 때: 숫자와 조건에는 그 글의 기준일을 함께 밝혀 주세요. 제도·약관·금리는 기준일 이후 바뀔 수 있어, 기준일 없는 인용은 독자에게 오해를 만듭니다. 1차 출처 URL은 각 글 하단 "기준과 출처"에 있습니다.
 
 ## 핵심 구역
 
-- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 87편, 8개 분야
+- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 88편, 8개 분야
 - [앱스토어](https://byhan2025.github.io/buffetkimz-web/apps/): 가입 없이 쓰는 계산기 35종
 - [자료앨범](https://byhan2025.github.io/buffetkimz-web/gallery/): 카드뉴스·인포그래픽 22세트
 - [금융생활학교(아카데미)](https://byhan2025.github.io/buffetkimz-web/academy/): 6 STEP 41강 중 17강 공개 · 초등·청소년·첫 월급·가계·자산형성·은퇴 6트랙
@@ -24,7 +24,7 @@
 - [금융](https://byhan2025.github.io/buffetkimz-web/posts/finance/): 금리와 대출, 환율과 통장. 뉴스의 첫 문장과 내 계좌 사이에 놓인 몇 단계를 풀어 씁니다. (33편)
 - [투자](https://byhan2025.github.io/buffetkimz-web/posts/invest/): 수익률 이야기보다 먼저, 얼마를 잃고도 버틸 수 있는 구조를 적습니다. (6편)
 - [경제](https://byhan2025.github.io/buffetkimz-web/posts/economy/): 지표 하나가 내 살림에 닿기까지의 경로를 따라갑니다. 환율, 물가, 금리, 성장. (11편)
-- [보험](https://byhan2025.github.io/buffetkimz-web/posts/insurance/): 약관과 증권을 읽는 기준. 지급되는 조건과 지급되지 않는 조건을 함께 보고, 담보의 빈 칸을 순서대로 확인합니다. (18편)
+- [보험](https://byhan2025.github.io/buffetkimz-web/posts/insurance/): 약관과 증권을 읽는 기준. 지급되는 조건과 지급되지 않는 조건을 함께 보고, 담보의 빈 칸을 순서대로 확인합니다. (19편)
 - [노후준비](https://byhan2025.github.io/buffetkimz-web/posts/retire/): 은퇴 후 30년을 버티게 하는 것은 목돈보다 매달 나가는 돈의 구조입니다. (4편)
 - [연금](https://byhan2025.github.io/buffetkimz-web/posts/pension/): 연금은 상품이 아니라 시간표입니다. 언제 넣고, 언제 멈추고, 언제부터 받는지. (12편)
 - [AI](https://byhan2025.github.io/buffetkimz-web/posts/ai/): 써 보지 않은 사용 후기는 쓰지 않습니다. 실제 업무에 붙여 보고 남은 기록만 올립니다. (2편)
@@ -35,7 +35,7 @@
 - [금융 허브](https://byhan2025.github.io/buffetkimz-web/topics/finance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 4종, 기록 33편
 - [투자 허브](https://byhan2025.github.io/buffetkimz-web/topics/invest/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 4종, 기록 6편
 - [경제 허브](https://byhan2025.github.io/buffetkimz-web/topics/economy/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 11편
-- [보험 허브](https://byhan2025.github.io/buffetkimz-web/topics/insurance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 5종, 기록 18편
+- [보험 허브](https://byhan2025.github.io/buffetkimz-web/topics/insurance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 5종, 기록 19편
 - [노후준비 허브](https://byhan2025.github.io/buffetkimz-web/topics/retire/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 4편
 - [연금 허브](https://byhan2025.github.io/buffetkimz-web/topics/pension/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 4종, 기록 12편
 - [AI 허브](https://byhan2025.github.io/buffetkimz-web/topics/ai/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 2편
@@ -44,6 +44,7 @@
 ## 자산리포트 — 글 (최신순)
 
 - [AI 곡 차트 1위, 작곡 저작권료 0원과 사람이 쓴 가사에 남는 권리](https://byhan2025.github.io/buffetkimz-web/posts/economy-ai-music-copyright-registration-2026/): 경제 · 기준일 2026. 12. 08. · AI로 작곡하고 가창한 노래가 국내 가요 차트 정상에 올랐지만 제작팀은 작사·작곡 저작권료를 받지 못한다고…
+- [가슴 쓰림의 두 갈래: 역류성 식도염 K21과 심장 흉통](https://byhan2025.github.io/buffetkimz-web/posts/insurance-gerd-reflux-esophagitis-k21/): 보험 · 기준일 2026. 12. 08. · 가슴이 쓰리면 역류성 식도염이라 단정하기 쉽습니다. 내시경에서 식도염이 보이지 않는 경우가 절반을 넘는다는…
 - [카드포인트 계좌입금, 1점부터 되지만 누르면 되돌릴 수 없습니다](https://byhan2025.github.io/buffetkimz-web/posts/card-point-account-deposit-2026/): 금융 · 기준일 2026. 12. 07. · 카드포인트 통합조회로 모아 보면 현금이 되는 포인트와 제휴처에서만 쓰는 포인트가 섞여 있습니다. 계좌입금은…
 - [지수형 ETF 세 개를 담아도 한 종목에 30%가 몰릴 수 있습니다](https://byhan2025.github.io/buffetkimz-web/posts/etf-overlap-portfolio-exposure-2026/): 투자 · 기준일 2026. 12. 07. · ETF를 여러 개 사도 같은 종목이 겹치면 노출은 한 회사에 몰립니다. 계좌 비중과 종목 비중을 곱해 더하…
 - [헬리코박터 파일로리: 위염과 위궤양을 가르는 깊이, K29·K25·K26 코드](https://byhan2025.github.io/buffetkimz-web/posts/insurance-hpylori-gastritis-ulcer/): 보험 · 기준일 2026. 12. 07. · 헬리코박터 파일로리는 위 점막에 만성 염증을 일으켜 위염과 소화성궤양의 공통 원인이 됩니다. 40대 이상…
