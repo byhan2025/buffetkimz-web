@@ -317,29 +317,43 @@ const jsonLd = graph([
   imageWidth={thumbDim.width}
   imageHeight={thumbDim.height}
 >
-  <article>
-    <header class="border-b border-line">
-      <div class="wrap py-8 md:py-12">
+  <article class="post-article" data-post-magazine>
+    <header class="post-head">
+      <div class="wrap post-crumb-row">
         <HomePill />
-        <nav class="flex flex-wrap items-center gap-2 text-[12px] text-ink-faint" aria-label="위치">
-          <a href={withBase("/")} class="inline-flex min-h-[44px] items-center hover:text-ink md:min-h-[24px]">홈</a>
-          <span aria-hidden="true">/</span>
-          <a href={withBase("/posts")} class="inline-flex min-h-[44px] items-center hover:text-ink md:min-h-[24px]">자산리포트</a>
-          <span aria-hidden="true">/</span>
-          <a href={withBase(`/posts/${category.slug}`)} class="inline-flex min-h-[44px] items-center hover:text-ink md:min-h-[24px]">
-            {category.name}
-          </a>
+        <nav class="post-crumb" aria-label="위치">
+          <ol>
+            <li><a href={withBase("/")}>홈</a></li>
+            <li class="post-crumb__sep" aria-hidden="true">/</li>
+            <li><a href={withBase("/posts")}>자산리포트</a></li>
+            <li class="post-crumb__sep" aria-hidden="true">/</li>
+            <li><a href={withBase(`/posts/${category.slug}`)}>{category.name}</a></li>
+            <li class="post-crumb__sep" aria-hidden="true">/</li>
+            <li class="post-crumb__here" aria-current="page">{post.data.title}</li>
+          </ol>
         </nav>
+      </div>
 
-        <div class="mt-6 max-w-[66ch]">
-          <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[12.5px]">
-            <a
-              href={withBase(`/posts/${category.slug}`)}
-              class="inline-flex min-h-[44px] items-center font-semibold md:min-h-[24px]"
-              style={`color:${category.tone}`}
-            >
-              {category.name}
-            </a>
+      {/*
+        매거진 히어로 — 대표이미지 위에 제목·메타를 얹는다.
+        썸네일이 있는 글은 그 그림이 그대로 커버가 되고, 없으면 분야 기본 이미지가 온다(lib/thumbs).
+        이미지가 늦게 와도 바탕이 밤색이라 흰 글자는 처음부터 읽힌다.
+      */}
+      <div class="post-hero" data-post-hero>
+        <img
+          class="post-hero__img"
+          src={withBase(thumb)}
+          alt={`${thumbAlt} — ${post.data.title}`}
+          width={thumbDim.width}
+          height={thumbDim.height}
+          fetchpriority="high"
+          decoding="async"
+        />
+        <span class="post-hero__scrim" aria-hidden="true"></span>
+
+        <div class="wrap post-hero__body">
+          <p class="post-hero__meta">
+            <a class="post-hero__cat" href={withBase(`/posts/${category.slug}`)}>{category.name}</a>
             {post.data.series && (
               <span class="series-chip" data-series={post.data.series.name}>
                 시리즈 {post.data.series.name}
@@ -350,23 +364,29 @@ const jsonLd = graph([
                 </span>
               </span>
             )}
-            <time class="dateline text-[12.5px]" datetime={published}>{formatDate(post.data.publishedAt)}</time>
-            <span class="text-ink-faint">{post.data.readingMinutes}분 읽기</span>
-          </div>
+            <span class="post-hero__sep" aria-hidden="true" />
+            <span class="post-hero__when">
+              <time class="dateline" datetime={published}>{formatDate(post.data.publishedAt)}</time>
+              <span class="post-hero__sep" aria-hidden="true" />
+              <span>{post.data.readingMinutes}분 읽기</span>
+            </span>
+          </p>
 
-          <h1 class="mt-3 text-[28px] font-bold leading-[1.3] tracking-[-0.042em] text-ink md:text-[38px]">
-            {post.data.title}
-          </h1>
+          <h1 class="post-hero__title">{post.data.title}</h1>
 
           {/* 이 글이 답하는 질문 — 제목·결론과 같은 문장으로 FAQPage에도 들어간다 */}
           {headlineQuestion && (
-            <p class="mt-2.5 text-[13px] font-semibold leading-[1.6] text-brand-deep" data-post-question>
-              Q. {headlineQuestion}
+            <p class="post-hero__question" data-post-question>
+              <span aria-hidden="true">Q.</span>{headlineQuestion}
             </p>
           )}
+        </div>
+      </div>
 
+      <div class="wrap pb-6 md:pb-8">
+        <div class="max-w-[66ch]">
           {/* 제목 아래 고정 자리 — 기준일과 1차 출처를 본문과 분리해 둔다 */}
-          <dl class="mt-4 space-y-1 border-l-2 border-brand/35 pl-3 text-[12.5px] leading-[1.65] text-ink-muted" data-post-basis>
+          <dl class="mt-6 space-y-1 border-l-2 border-brand/35 pl-3 text-[12.5px] leading-[1.65] text-ink-muted" data-post-basis>
             <div class="flex flex-wrap items-baseline gap-x-2">
               <dt class="sr-only">기준일</dt>
               <dd class="mono">기준일 <time datetime={basisIso}>{basisDots}</time></dd>
@@ -385,18 +405,12 @@ const jsonLd = graph([
             </div>
           </dl>
 
-          {/* 결론 앵커 — ① 핵심 팩트 두괄식 ② 내 계약·재무와 대조할 지점 */}
-          <section
-            class="mt-5 max-w-[66ch] rounded-r-xl border-l-2 border-brand bg-paper-deep/55 px-4 py-3.5"
-            aria-label="결론"
-            data-post-conclusion
-          >
-            <p class="text-[11px] font-bold tracking-[0.16em] text-brand-deep">결론</p>
-            <p class="mt-1.5 text-[15.5px] font-semibold leading-[1.68] tracking-[-0.012em] text-ink">
-              {summaryOf(post)}
-            </p>
-            <p class="mt-2 border-t border-line/70 pt-2 text-[13px] leading-[1.7] text-ink-muted">
-              <span class="block font-semibold text-ink-soft">{balance.label}</span>
+          {/* 오프닝 박스 — 요약(summary)과 '내 계약·재무와 대조할 지점'을 둥근 크림 상자에 담는다 */}
+          <section class="post-open" aria-label="결론" data-post-conclusion>
+            <p class="post-open__label">결론</p>
+            <p class="post-open__summary">{summaryOf(post)}</p>
+            <p class="post-open__balance">
+              <span class="post-open__balance-label">{balance.label}</span>
               {balance.line}
             </p>
           </section>
@@ -428,48 +442,31 @@ const jsonLd = graph([
               {affiliateDisclosure}
             </p>
           )}
+
+          {post.data.gain && (
+            <div class="mt-4 rounded-xl border border-line bg-paper-deep/60 px-4 py-3" data-post-gain>
+              <p class="text-[11px] font-bold tracking-[0.14em] text-ink-faint">이 글에서 달라지는 것 · {gainLabel}</p>
+              <p class="mt-1.5 text-[12.5px] leading-[1.7] text-ink-soft">{post.data.gain}</p>
+            </div>
+          )}
+
+          {/* A vs B 2칸 비교 — 우열 판정 없이 조건만 나란히 (frontmatter.compare) */}
+          {post.data.compare && (
+            <div>
+              <CompareCard
+                data={{
+                  title: post.data.compare.title,
+                  asOfLabel: post.data.compare.asOfLabel,
+                  sides: [post.data.compare.a, post.data.compare.b],
+                  note: post.data.compare.note,
+                  toolHref: post.data.compare.toolHref,
+                  toolLabel: post.data.compare.toolLabel,
+                  sources: post.data.compare.sources,
+                }}
+              />
+            </div>
+          )}
         </div>
-
-        <figure class="mt-7 max-w-[66ch]">
-          <div class="post-thumb post-thumb--wide">
-            <img
-              src={withBase(thumb)}
-              alt={`${thumbAlt} — ${post.data.title}`}
-              width={thumbDim.width}
-              height={thumbDim.height}
-              fetchpriority="high"
-            />
-          </div>
-          <figcaption class="mt-2 flex flex-wrap items-center gap-x-2 text-[12px] text-ink-faint">
-            <span>{category.name} 기록</span>
-            <span aria-hidden="true">·</span>
-            <span>{post.data.sources.length}곳에서 확인</span>
-          </figcaption>
-        </figure>
-
-        {post.data.gain && (
-          <div class="mx-auto mt-4 max-w-[66ch] rounded-xl border border-line bg-paper-deep/60 px-4 py-3" data-post-gain>
-            <p class="text-[11px] font-bold tracking-[0.14em] text-ink-faint">이 글에서 달라지는 것 · {gainLabel}</p>
-            <p class="mt-1.5 text-[12.5px] leading-[1.7] text-ink-soft">{post.data.gain}</p>
-          </div>
-        )}
-
-        {/* A vs B 2칸 비교 — 우열 판정 없이 조건만 나란히 (frontmatter.compare) */}
-        {post.data.compare && (
-          <div class="mx-auto max-w-[66ch]">
-            <CompareCard
-              data={{
-                title: post.data.compare.title,
-                asOfLabel: post.data.compare.asOfLabel,
-                sides: [post.data.compare.a, post.data.compare.b],
-                note: post.data.compare.note,
-                toolHref: post.data.compare.toolHref,
-                toolLabel: post.data.compare.toolLabel,
-                sources: post.data.compare.sources,
-              }}
-            />
-          </div>
-        )}
       </div>
     </header>
 
@@ -555,19 +552,59 @@ const jsonLd = graph([
             <a href={withBase("/principles")} class="link font-semibold text-ink-soft">편집 원칙</a>
           </p>
 
-          {
-            post.data.tags.length > 0 && (
-              <ul class="mt-6 flex flex-wrap gap-x-3 gap-y-1" data-post-tags>
-                {post.data.tags.map((tag) => (
-                  <li>
-                    <a href={withBase("/search")} data-search-query={tag} class="text-[12.5px] text-ink-muted link">
-                      {tag}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            )
-          }
+          {/*
+            말미 ③ 태그 칩과 저장·공유 — 태그는 지금처럼 검색을 열고,
+            저장은 브라우저(localStorage)에만 남긴다(서버로 보내지 않는다).
+          */}
+          <section
+            class="post-tools max-w-[66ch]"
+            aria-label="태그와 저장, 공유"
+            data-post-tools
+            data-slug={post.id}
+            data-title={post.data.title}
+            data-date={published}
+            data-category={category.name}
+          >
+            <div class="post-tools__row">
+              {
+                post.data.tags.length > 0 && (
+                  <>
+                    <p class="post-tools__label">태그</p>
+                    <ul class="post-tags" data-post-tags>
+                      {post.data.tags.map((tag) => (
+                        <li>
+                          <a href={withBase("/search")} data-search-query={tag} class="post-tag">
+                            {tag}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )
+              }
+
+              <div class="post-tools__actions">
+                <button type="button" class="post-act" data-post-save aria-pressed="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6 4.5h12a.5.5 0 0 1 .5.5v15L12 15.6 5.5 20V5a.5.5 0 0 1 .5-.5Z" />
+                  </svg>
+                  <span data-post-save-label>저장하기</span>
+                </button>
+                <button type="button" class="post-act" data-post-share>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 15.5V4" />
+                    <path d="M8 7.5 12 3.5l4 4" />
+                    <path d="M5.5 13.5v5a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-5" />
+                  </svg>
+                  <span>공유하기</span>
+                </button>
+                <p class="post-toast" data-post-toast role="status" aria-live="polite" hidden>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5 9.5 17.5 19.5 6.5" /></svg>
+                  <span data-post-toast-text></span>
+                </p>
+              </div>
+            </div>
+          </section>
 
           <div data-ad-region="article-bottom">
             <AdSlot id={`post-${post.id}-bottom`} size="leaderboard" region="article-bottom" />
@@ -743,4 +780,149 @@ const jsonLd = graph([
 
   <!-- v6.1 읽기 여정 바 — 다음 글/도구로 이어 주고, '필요 없어요'로 접는다 -->
   <Guide mode="post" journey={readingJourney} />
+
+  {/*
+    저장하기 · 공유하기 (2026-12-08)
+    · 저장은 이 브라우저(localStorage, 키 bk_saved_posts_v1)에만 남긴다 — 서버로 보내지 않는다.
+      같은 주소를 다시 열면 버튼이 '저장됨'으로 그려지고, 다시 누르면 뺄다.
+    · 공유는 모바일 navigator.share 를 먼저 쓰고, 없으면 주소를 클립보드로 복사한다.
+    · 피드백은 role="status" 토스트 한 줄 — 화면 낭독기도 같은 문장을 읽는다.
+  */}
+  <script>
+    type SavedPost = {
+      slug: string;
+      title: string;
+      date: string;
+      category: string;
+      path: string;
+      savedAt: string;
+    };
+
+    const STORE_KEY = "bk_saved_posts_v1";
+    const tools = document.querySelector<HTMLElement>("[data-post-tools]");
+
+    if (tools) {
+      const slug = tools.dataset.slug ?? "";
+      const title = tools.dataset.title ?? document.title;
+      const date = tools.dataset.date ?? "";
+      const category = tools.dataset.category ?? "";
+      const saveBtn = tools.querySelector<HTMLButtonElement>("[data-post-save]");
+      const saveLabel = tools.querySelector<HTMLElement>("[data-post-save-label]");
+      const shareBtn = tools.querySelector<HTMLButtonElement>("[data-post-share]");
+      const toast = tools.querySelector<HTMLElement>("[data-post-toast]");
+      const toastText = tools.querySelector<HTMLElement>("[data-post-toast-text]");
+
+      const readSaved = (): SavedPost[] => {
+        try {
+          const raw = window.localStorage.getItem(STORE_KEY);
+          const list: unknown = raw ? JSON.parse(raw) : [];
+          if (!Array.isArray(list)) return [];
+          return list.filter(
+            (item): item is SavedPost => !!item && typeof item === "object" && typeof (item as SavedPost).slug === "string"
+          );
+        } catch {
+          return [];
+        }
+      };
+
+      const writeSaved = (list: SavedPost[]): boolean => {
+        try {
+          window.localStorage.setItem(STORE_KEY, JSON.stringify(list));
+          return true;
+        } catch {
+          return false;
+        }
+      };
+
+      const isSaved = () => readSaved().some((item) => item.slug === slug);
+
+      const paint = () => {
+        if (!saveBtn) return;
+        const on = isSaved();
+        saveBtn.setAttribute("aria-pressed", on ? "true" : "false");
+        if (saveLabel) saveLabel.textContent = on ? "저장됨" : "저장하기";
+      };
+
+      let toastTimer: number | undefined;
+      const say = (message: string) => {
+        if (!toast || !toastText) return;
+        window.clearTimeout(toastTimer);
+        /* 화면 낭독기가 읽도록, 살아 있는 영역을 먼저 열고 그 안의 글자를 바꾼다 */
+        toast.hidden = false;
+        toastText.textContent = message;
+        toastTimer = window.setTimeout(() => {
+          toast.hidden = true;
+          toastText.textContent = "";
+        }, 2600);
+      };
+
+      paint();
+
+      saveBtn?.addEventListener("click", () => {
+        const list = readSaved().filter((item) => item.slug !== slug);
+        if (isSaved()) {
+          if (!writeSaved(list)) {
+            say("이 브라우저에서는 저장 목록을 바꿀 수 없습니다");
+            return;
+          }
+          paint();
+          say("저장 목록에서 뺐습니다");
+          return;
+        }
+
+        list.unshift({
+          slug,
+          title,
+          date,
+          category,
+          path: window.location.pathname,
+          savedAt: new Date().toISOString(),
+        });
+        if (!writeSaved(list)) {
+          say("이 브라우저에서는 저장할 수 없습니다");
+          return;
+        }
+        paint();
+        say("저장했습니다. 이 브라우저에 남습니다");
+      });
+
+      shareBtn?.addEventListener("click", async () => {
+        const url = window.location.href;
+
+        if (typeof navigator.share === "function") {
+          try {
+            await navigator.share({ title, url });
+            return;
+          } catch (error) {
+            /* 사용자가 공유 시트를 닫은 경우 — 안내 없이 끝낸다 */
+            if (error instanceof DOMException && error.name === "AbortError") return;
+          }
+        }
+
+        try {
+          await navigator.clipboard.writeText(url);
+          say("링크를 복사했습니다");
+          return;
+        } catch {
+          /* 클립보드 권한이 없는 브라우저 — 예전 방식으로 한 번 더 */
+        }
+
+        const field = document.createElement("textarea");
+        field.value = url;
+        field.setAttribute("readonly", "");
+        field.style.position = "fixed";
+        field.style.top = "-1000px";
+        document.body.appendChild(field);
+        field.select();
+        let copied = false;
+        try {
+          copied = document.execCommand("copy");
+        } catch {
+          copied = false;
+        }
+        field.remove();
+        say(copied ? "링크를 복사했습니다" : "주소창의 주소를 복사해 주세요");
+      });
+    }
+  </script>
 </Base>
