@@ -1504,6 +1504,24 @@
    "sub": "K21 코드와 내시경 급여, 수술비 약관의 갈림길",
    "date": "2026.12.08",
    "alt": "어두운 책상 위의 내시경 관과 식도·위 모형, 옆에 놓인 심장 모형과 검사 결과지 — 가슴 쓰림의 원인 감별과 진단 코드"
+  },
+  {
+   "slug": "insurance-liver-fibrosis-cirrhosis-k74",
+   "out": "public/thumbs/insurance-liver-fibrosis-cirrhosis-k74.webp",
+   "art": "downloads/thumbs-raw/insurance-liver-fibrosis-cirrhosis-k74.png",
+   "badge": [
+    "보험 · 간담췌",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "간 수치 정상이어도",
+    "남는 흉터와 K74"
+   ],
+   "accentLine": 1,
+   "sub": "간 섬유화검사 노-829와 말기간경화 약관 기준",
+   "date": "2026.12.09",
+   "alt": "차분한 데스크 위에 놓인 간 모형과 초음파 탐촉자, 혈액검사 결과표와 약관 체크리스트를 담은 안내 이미지"
   }
  ]
 }
