@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 08 Dec 2026 23:55:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:19:33 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>현금을 모으는 사람이 늘 초라해 보이는 이유</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-01-cash-safety-and-assets-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-01-cash-safety-and-assets-2026/</guid>
+      <category>투자</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>통화량이 물가보다 빨리 불어나는 구간에서 현금의 안전함은 곧 조용한 손실입니다. M2·물가·S&amp;P500 7년 수치와 통장 3개 분리 순서를 정리합니다.</description>
+    </item>
     <item>
       <title>물가가 3.8%인데 금리를 더 올린다, 대출과 예금 중 먼저 정리할 쪽</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-inflation-peak-repay-vs-deposit/</link>
@@ -18,6 +26,14 @@
       <category>경제</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>미국 물가지수(PCE)는 2026년 10월에도 1년 전보다 3.8% 올랐고 연준은 12월 8~9일 회의를 남겨뒀습니다. 방향을 맞히는 대신 같은 0.25%포인트가 3억 원 대출에서 연 75만 원, 1,000만 원 예금에서 연 2만 5,000원이 되는 잔액 기준으로 대출과 예금의 순서를 정리했습니다.</description>
+    </item>
+    <item>
+      <title>간 수치가 정상이어도 남는 흉터: 간 섬유화와 간경변 K74</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-liver-fibrosis-cirrhosis-k74/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-liver-fibrosis-cirrhosis-k74/</guid>
+      <category>보험</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>혈액검사 간 수치 AST와 ALT가 정상 범위인 40 IU/L 이하라도 간의 섬유화와 간경변증은 진행될 수 있습니다. 간 탄성도검사 노-829와 M2BPGi 누-198의 급여 차이, K74 코드와 말기간경화 진단비 약관 요건까지 정리했습니다.</description>
     </item>
     <item>
       <title>AI 곡 차트 1위, 작곡 저작권료 0원과 사람이 쓴 가사에 남는 권리</title>
@@ -234,22 +250,6 @@
       <category>연금</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description>11월 개인투자용 국채 20년물은 표면 4.155%에 가산 0.79%를 더한 4.945%입니다. 만기까지 두면 1억 원이 2억 6,256만 원이 되고, 전용계좌는 15.4%를 떼어 2억 3,753만 원, IRP는 4.4%를 떼어 2억 5,101만 원입니다.</description>
-    </item>
-    <item>
-      <title>주택연금 초기보증료 1.0% — 4억 원이면 400만 원, 월 133만 8,000원</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/retire-housing-pension-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/retire-housing-pension-2026/</guid>
-      <category>노후준비</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026년 3월 1일 이후 신규 신청부터 주택연금 초기보증료가 주택가격의 1.0%로 내려갔습니다. 4억 원 집이면 600만 원이 400만 원이 되고, 72세 4억 원 기준 월지급금은 129만 7,000원에서 133만 8,000원으로 올랐습니다.</description>
-    </item>
-    <item>
-      <title>월 50만 원 적금, 연 4%면 이자는 얼마? 12개월 납입액 직접 계산</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/savings-500k-4pct-12month-interest/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/savings-500k-4pct-12month-interest/</guid>
-      <category>금융</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>월 50만 원씩 12개월, 연 4% 정기적금의 세전 이자는 13만 원입니다. 600만 원의 4%인 24만 원과 다른 이유를 납입 순서로 계산했고, 원천징수 15.4%를 빼면 10만 9,980원, 만기 수령액은 610만 9,980원입니다.</description>
     </item>
   </channel>
 </rss>
