@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 09 Dec 2026 08:19:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:37:49 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>연준 기준금리 4.25% 인상 재개, 정기예금 한 통에 묶기 전에 확인할 만기 사다리</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/fed-rate-hike-deposit-ladder/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/fed-rate-hike-deposit-ladder/</guid>
+      <category>경제</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>미 연준이 2026년 12월 9일 기준금리를 4.00~4.25%로 0.25%포인트 올리고 2027년 말 전망 중간값을 4.6%로 높였습니다. 3,000만 원 정기예금 1년 한 통(세후 76만 1,400원)과 3·6·12개월 사다리(세후 80만 8,988원) 차이를 계산했습니다.</description>
+    </item>
     <item>
       <title>현금을 모으는 사람이 늘 초라해 보이는 이유</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-01-cash-safety-and-assets-2026/</link>
@@ -242,14 +250,6 @@
       <category>보험</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description>파킨슨병은 중뇌 흑색질의 도파민 신경세포가 50~70% 소실되며 운동완만과 경축이 나타나는 병입니다. 떨림 없이 시작되는 경우, 산정특례 V124의 등록 조건, 장기요양 등급과 후유장해 평가 기준을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>연금계좌 국채 20년 4.945%, 2.63배로 남는 조건</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/pension-account-government-bond-20y-compound/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/pension-account-government-bond-20y-compound/</guid>
-      <category>연금</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>11월 개인투자용 국채 20년물은 표면 4.155%에 가산 0.79%를 더한 4.945%입니다. 만기까지 두면 1억 원이 2억 6,256만 원이 되고, 전용계좌는 15.4%를 떼어 2억 3,753만 원, IRP는 4.4%를 떼어 2억 5,101만 원입니다.</description>
     </item>
   </channel>
 </rss>
