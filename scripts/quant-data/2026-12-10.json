@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-10",
+  "headerDate": "2026.12.10",
+  "basis": "2026-12-10 08:20 퀀트 스크리닝 결과 (목요일 국장 개장 전 · 국내 12-09 종가 / 미국 12-09 정규장 마감)",
+  "summary": "12월 10일 목요일 08:20 퀀트 스크리닝에서 미국 주식 GE 에어로스페이스(100점)·미국 ETF GLD(100점)·국내 주식 현대모비스(100점)·국내 ETF KODEX 자동차(100점)가 시장별 1위에 올랐습니다. 간밤 미국은 FOMC 0.25%p 인상 직후 반도체(SOX +3.29%)와 금·산업재가 강했고 소프트웨어는 약세였으며, 국내는 자동차·바이오·정유가 강세를 보였습니다.",
+  "cover": {
+    "eyebrow": "버핏킴즈의 생각",
+    "titleA": "4대 시장",
+    "titleB": "퀀트 스크리닝",
+    "lead": "골든 시그널로 본 4종목",
+    "note": "12월 10일 목요일 개장 전 · 미국 GE·금 / 국내 자동차 1위",
+    "boxes": [
+      { "label": "미국 주식", "value": "GE" },
+      { "label": "미국 ETF", "value": "GLD" },
+      { "label": "국내 주식", "value": "현대모비스" },
+      { "label": "국내 ETF", "value": "KODEX 자동차" }
+    ],
+    "footerLeft": "12월 9일 미국·한국 종가 / 12월 10일 아침 브리핑",
+    "bg": "bg-01-wallstreet-bull.webp"
+  },
+  "screens": [
+    {
+      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "ticker": "NYSE / GE",
+      "name": "GE 에어로스페이스",
+      "sub": "항공우주 · 엔진 · 산업재",
+      "priceLabel": "12월 9일 종가",
+      "price": "$346.12",
+      "changeLabel": "전일 대비",
+      "change": "+3.41%",
+      "tone": "up",
+      "metrics": [
+        { "label": "거래량", "value": "약 402.8만 주" },
+        { "label": "RSI / 제공", "value": "61.6" },
+        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+      ],
+      "note": "이동평균선 정배열 / 2위 CMCSA($27.17)·3위 META($651.17) 95점",
+      "headline": "금리 인상일, 산업재·반도체 반등 속 GE 1위",
+      "body": [
+        "간밤 미국장은 S&P500 +0.01%, 나스닥 +0.16%, 반도체(SOX) +3.29%로 마감했다.",
+        "GE 에어로스페이스는 +3.41% 오른 346.12달러로 미국 주식 1위(100점)에 올랐다."
+      ],
+      "source": "시세 Yahoo Finance / 업종 항공우주·엔진",
+      "bg": "bg-02-media-streaming.webp"
+    },
+    {
+      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "ticker": "NYSE ARCA / GLD",
+      "name": "SPDR 골드 셰어즈",
+      "sub": "SPDR Gold Shares · 실물 금 ETF",
+      "priceLabel": "12월 9일 종가",
+      "price": "$352.71",
+      "changeLabel": "전일 대비",
+      "change": "+2.35%",
+      "tone": "up",
+      "metrics": [
+        { "label": "거래량", "value": "약 1,355.2만 주" },
+        { "label": "RSI / 제공", "value": "57.6" },
+        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+      ],
+      "note": "이동평균선 정배열 / IEMG($72.11)·VXUS($80.69)도 100점 동률",
+      "headline": "미 국채 10년물 4.94% 하락 속 금 ETF 100점",
+      "body": [
+        "GLD는 +2.35% 오른 352.71달러로 미국 ETF 1위(100점)를 기록했다.",
+        "반도체 ETF(SOXX +3.51%) 강세 속에서도 금·신흥국 지수가 추세 점수를 지켰다."
+      ],
+      "source": "시세 Yahoo Finance / 상품 State Street",
+      "bg": "bg-03-treasury-vault.webp"
+    },
+    {
+      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "ticker": "KOSPI / 012330",
+      "name": "현대모비스",
+      "sub": "자동차부품 · 전장 · 모듈",
+      "priceLabel": "12월 9일 종가",
+      "price": "376,500원",
+      "changeLabel": "전일 대비",
+      "change": "+9.13%",
+      "tone": "up",
+      "metrics": [
+        { "label": "거래량", "value": "약 72.4만 주" },
+        { "label": "RSI / 제공", "value": "58.1" },
+        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+      ],
+      "note": "이동평균선 정배열 / S-Oil(+2.78%)·LG에너지솔루션(+1.99%)도 100점",
+      "headline": "자동차·정유 강세 속 현대모비스 +9.13% 1위",
+      "body": [
+        "직전 거래일 코스피 5,260.88(-1.27%), 코스닥 724.63(-0.67%)로 숨을 골랐다.",
+        "현대모비스는 +9.13% 오른 376,500원으로 국내 주식 1위(100점)에 올랐다."
+      ],
+      "source": "시세 Yahoo Finance·KRX / 업종 자동차부품",
+      "bg": "bg-04-telecom-5g.webp"
+    },
+    {
+      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "ticker": "KRX / 091180",
+      "name": "KODEX 자동차",
+      "sub": "국내 자동차 산업 ETF",
+      "priceLabel": "12월 9일 종가",
+      "price": "23,285원",
+      "changeLabel": "전일 대비",
+      "change": "+3.05%",
+      "tone": "up",
+      "metrics": [
+        { "label": "거래량", "value": "약 17.1만 주" },
+        { "label": "RSI / 제공", "value": "59.6" },
+        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+      ],
+      "note": "이동평균선 정배열 / 2위 TIGER 은행(+1.19%)·3위 TIGER 현대차그룹+펀더멘털(+0.80%)",
+      "headline": "완성차·부품 동반 강세, 자동차 ETF 100점 1위",
+      "body": [
+        "23,285원(+3.05%)으로 국내 ETF 1위(100점)에 올랐다.",
+        "반면 미국필라델피아반도체(-4.80%)·코스닥150레버리지(-3.32%)는 하락했다."
+      ],
+      "source": "시세 Yahoo Finance·KRX / 상품 삼성자산운용",
+      "bg": "bg-05-bear-chart.webp"
+    }
+  ],
+  "closing": {
+    "badge": "12.10 / KRX 정규장 09:00-15:30",
+    "titleA": "개장 전,",
+    "titleB": "세 가지 체크포인트",
+    "items": [
+      {
+        "no": "01",
+        "title": "미국장 마감",
+        "main": "S&P500 7,258.07 (+0.01%) / 나스닥 24,063.38 (+0.16%)",
+        "sub": "다우 50,735.17(-0.01%), 반도체(SOX) 9,228.15(+3.29%). VIX 20.73(-5.04%)."
+      },
+      {
+        "no": "02",
+        "title": "개장 전 시그널",
+        "main": "미국 GE·금(GLD) / 국내 자동차·바이오·정유",
+        "sub": "간밤 미국 반도체 급반등(+3.29%) 온기가 국내 반도체·자동차 수급으로 이어지는지 확인."
+      },
+      {
+        "no": "03",
+        "title": "환율·일정",
+        "main": "원/달러 역외 1,317.71원 / 미 11월 CPI 밤 10시 30분",
+        "sub": "FOMC 4.00~4.25% 인상 직후 미 국채 10년물 4.94%(-6.8bp). 오늘부터 16일 개인투자용 국채 중도환매."
+      }
+    ],
+    "footerLeft": "지수 S&P·Nasdaq / 시세 Yahoo Finance·KRX / 12.10 08:20 기준",
+    "bg": "bg-06-yeouido-dawn.webp"
+  }
+}

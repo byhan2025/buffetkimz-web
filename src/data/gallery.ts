@@ -106,23 +106,23 @@ export const galleryItems: GalleryItem[] = [
   /* quant-screening-daily:BEGIN — render_quant_cards.mjs --gallery가 매일 이 블록만 새로 씁니다 */
   {
     id: "quant-screening-daily",
-    title: "4대 시장 퀀트 스크리닝 (12/09)",
+    title: "4대 시장 퀀트 스크리닝 (12/10)",
     tagline: "골든 시그널로 본 4종목",
     summary:
-      "12월 9일 수요일 08:20 퀀트 스크리닝에서 미국 주식 메타(100점)·미국 ETF XLC(100점)·국내 주식 에코프로비엠(100점)·국내 ETF KODEX 2차전지산업(100점)이 시장별 1위에 올랐습니다. 간밤 미국은 소프트웨어·통신이 강했고(CMCSA +8.55%, IBM +6.76%, CSCO +5.76%) 반도체는 약보합(SOX -0.65%)이었으며, 국내는 2차전지·철강·화학이 코스피 +2.00%·코스닥 +3.15% 상승을 이끌었습니다.",
+      "12월 10일 목요일 08:20 퀀트 스크리닝에서 미국 주식 GE 에어로스페이스(100점)·미국 ETF GLD(100점)·국내 주식 현대모비스(100점)·국내 ETF KODEX 자동차(100점)가 시장별 1위에 올랐습니다. 간밤 미국은 FOMC 0.25%p 인상 직후 반도체(SOX +3.29%)와 금·산업재가 강했고 소프트웨어는 약세였으며, 국내는 자동차·바이오·정유가 강세를 보였습니다.",
     category: "cardnews",
-    createdAt: "2026-12-09",
+    createdAt: "2026-12-10",
     tags: ["퀀트 스크리닝", "골든 시그널", "미국 주식", "국내 주식", "ETF"],
     slides: [
-      { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 메타·미국 ETF XLC·국내 주식 에코프로비엠·국내 ETF 2차전지산업", caption: "표지 — 골든 시그널로 본 4종목" },
-      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 / 제공 스크리닝 1위 — 메타 $660.62 (+1.54%), 거래량 약 1,680.1만 주, RSI / 제공 59.6, 골든 시그널 / 제공 100점", caption: "미국 주식 1위 — 메타 $660.62 (+1.54%)" },
-      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — 미국 통신서비스 ETF $111.77 (+1.69%), 거래량 약 739.7만 주, RSI / 제공 64.0, 골든 시그널 / 제공 100점", caption: "미국 ETF 1위 — 미국 통신서비스 ETF $111.77 (+1.69%)" },
-      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — 에코프로비엠 97,400원 (+11.83%), 거래량 약 53.7만 주, RSI / 제공 59.2, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — 에코프로비엠 97,400원 (+11.83%)" },
-      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — KODEX 2차전지산업 13,090원 (+8.18%), 거래량 약 424.4만 주, RSI / 제공 58.8, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — KODEX 2차전지산업 13,090원 (+8.18%)" },
-      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 마감 S&P500 7,257.08 (+0.48%) / 나스닥 24,026.10 (+0.84%), 개장 전 시그널 미국 메타·통신(XLC) / 국내 2차전지·철강·화학, 환율·제도 원/달러 역외 1,318.03원 (-2.2원)", caption: "마무리 — 개장 전 체크포인트 3" },
+      { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 GE·미국 ETF GLD·국내 주식 현대모비스·국내 ETF KODEX 자동차", caption: "표지 — 골든 시그널로 본 4종목" },
+      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 / 제공 스크리닝 1위 — GE 에어로스페이스 $346.12 (+3.41%), 거래량 약 402.8만 주, RSI / 제공 61.6, 골든 시그널 / 제공 100점", caption: "미국 주식 1위 — GE 에어로스페이스 $346.12 (+3.41%)" },
+      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — SPDR 골드 셰어즈 $352.71 (+2.35%), 거래량 약 1,355.2만 주, RSI / 제공 57.6, 골든 시그널 / 제공 100점", caption: "미국 ETF 1위 — SPDR 골드 셰어즈 $352.71 (+2.35%)" },
+      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — 현대모비스 376,500원 (+9.13%), 거래량 약 72.4만 주, RSI / 제공 58.1, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — 현대모비스 376,500원 (+9.13%)" },
+      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — KODEX 자동차 23,285원 (+3.05%), 거래량 약 17.1만 주, RSI / 제공 59.6, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — KODEX 자동차 23,285원 (+3.05%)" },
+      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 마감 S&P500 7,258.07 (+0.01%) / 나스닥 24,063.38 (+0.16%), 개장 전 시그널 미국 GE·금(GLD) / 국내 자동차·바이오·정유, 환율·일정 원/달러 역외 1,317.71원 / 미 11월 CPI 밤 10시 30분", caption: "마무리 — 개장 전 체크포인트 3" },
     ],
     basis:
-      "기준 2026. 12. 09 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
+      "기준 2026. 12. 10 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
     related: [{ label: "오늘의 시장 확인 — 데일리 브리프", href: "/board/" }],
   },
   /* quant-screening-daily:END */
