@@ -4,13 +4,13 @@
 
 운영: buffetkimz(개인 금융 콘텐츠 기록). 편집 원칙: ① 금융위·금감원·국세청·공단·법령 원문을 먼저 확인하고 기준일을 남깁니다. ② 자동화 초안은 사람이 다시 읽습니다. ③ 계산은 방문자 브라우저 안에서만 하고 입력값을 서버로 보내지 않습니다. ④ 특정 상품·운용사를 권하지 않습니다.
 
-이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 12. 10.입니다. 글 92편 · 계산기 35종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
+이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 12. 10.입니다. 글 93편 · 계산기 35종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
 
 인용하실 때: 숫자와 조건에는 그 글의 기준일을 함께 밝혀 주세요. 제도·약관·금리는 기준일 이후 바뀔 수 있어, 기준일 없는 인용은 독자에게 오해를 만듭니다. 1차 출처 URL은 각 글 하단 "기준과 출처"에 있습니다.
 
 ## 핵심 구역
 
-- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 92편, 8개 분야
+- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 93편, 8개 분야
 - [앱스토어](https://byhan2025.github.io/buffetkimz-web/apps/): 가입 없이 쓰는 계산기 35종
 - [자료앨범](https://byhan2025.github.io/buffetkimz-web/gallery/): 카드뉴스·인포그래픽 22세트
 - [금융생활학교(아카데미)](https://byhan2025.github.io/buffetkimz-web/academy/): 6 STEP 41강 중 17강 공개 · 초등·청소년·첫 월급·가계·자산형성·은퇴 6트랙
@@ -21,7 +21,7 @@
 
 ## 자산리포트 — 분야
 
-- [금융](https://byhan2025.github.io/buffetkimz-web/posts/finance/): 금리와 대출, 환율과 통장. 뉴스의 첫 문장과 내 계좌 사이에 놓인 몇 단계를 풀어 씁니다. (33편)
+- [금융](https://byhan2025.github.io/buffetkimz-web/posts/finance/): 금리와 대출, 환율과 통장. 뉴스의 첫 문장과 내 계좌 사이에 놓인 몇 단계를 풀어 씁니다. (34편)
 - [투자](https://byhan2025.github.io/buffetkimz-web/posts/invest/): 수익률 이야기보다 먼저, 얼마를 잃고도 버틸 수 있는 구조를 적습니다. (7편)
 - [경제](https://byhan2025.github.io/buffetkimz-web/posts/economy/): 지표 하나가 내 살림에 닿기까지의 경로를 따라갑니다. 환율, 물가, 금리, 성장. (13편)
 - [보험](https://byhan2025.github.io/buffetkimz-web/posts/insurance/): 약관과 증권을 읽는 기준. 지급되는 조건과 지급되지 않는 조건을 함께 보고, 담보의 빈 칸을 순서대로 확인합니다. (20편)
@@ -32,7 +32,7 @@
 
 ## 주제 허브 — 분야별 공식 기관과 계산기
 
-- [금융 허브](https://byhan2025.github.io/buffetkimz-web/topics/finance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 4종, 기록 33편
+- [금융 허브](https://byhan2025.github.io/buffetkimz-web/topics/finance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 4종, 기록 34편
 - [투자 허브](https://byhan2025.github.io/buffetkimz-web/topics/invest/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 4종, 기록 7편
 - [경제 허브](https://byhan2025.github.io/buffetkimz-web/topics/economy/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 13편
 - [보험 허브](https://byhan2025.github.io/buffetkimz-web/topics/insurance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 5종, 기록 20편
@@ -43,6 +43,7 @@
 
 ## 자산리포트 — 글 (최신순)
 
+- [대출 4.64%와 예금 3.62%, 그 1퍼센트포인트를 먼저 갚는 이유](https://byhan2025.github.io/buffetkimz-web/posts/column-02-deposit-vs-loan-spread-2026/): 금융 · 기준일 2026. 12. 10. · 2026년 10월 예금은행 신규취급액 기준 대출금리는 연 4.64%, 저축성수신금리는 3.62%로 차이는…
 - [연준 기준금리 4.25% 인상 재개, 정기예금 한 통에 묶기 전에 확인할 만기 사다리](https://byhan2025.github.io/buffetkimz-web/posts/fed-rate-hike-deposit-ladder/): 경제 · 기준일 2026. 12. 10. · 미 연준이 2026년 12월 9일 기준금리를 4.00~4.25%로 0.25%포인트 올리고 2027년 말 전…
 - [현금을 모으는 사람이 늘 초라해 보이는 이유](https://byhan2025.github.io/buffetkimz-web/posts/column-01-cash-safety-and-assets-2026/): 투자 · 기준일 2026. 12. 09. · 통화량이 물가보다 빨리 불어나는 구간에서 현금의 안전함은 곧 조용한 손실입니다. M2·물가·S&P500 7…
 - [물가가 3.8%인데 금리를 더 올린다, 대출과 예금 중 먼저 정리할 쪽](https://byhan2025.github.io/buffetkimz-web/posts/economy-inflation-peak-repay-vs-deposit/): 경제 · 기준일 2026. 12. 09. · 미국 물가지수(PCE)는 2026년 10월에도 1년 전보다 3.8% 올랐고 연준은 12월 8~9일 회의를…

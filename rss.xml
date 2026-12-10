@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 09 Dec 2026 23:46:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:14:27 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>대출 4.64%와 예금 3.62%, 그 1퍼센트포인트를 먼저 갚는 이유</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-02-deposit-vs-loan-spread-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-02-deposit-vs-loan-spread-2026/</guid>
+      <category>금융</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026년 10월 예금은행 신규취급액 기준 대출금리는 연 4.64%, 저축성수신금리는 3.62%로 차이는 1.02퍼센트포인트입니다. 3억 원을 빌리면 1년 이자가 1,392만 원이고, 같은 돈을 예금에 두면 세후 919만 원이 남습니다.</description>
+    </item>
     <item>
       <title>연준 기준금리 4.25% 인상 재개, 정기예금 한 통에 묶기 전에 확인할 만기 사다리</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/fed-rate-hike-deposit-ladder/</link>
@@ -242,14 +250,6 @@
       <category>금융</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description>기본공제는 부양가족 1명당 연 150만 원입니다. 부모는 60세 이상, 자녀는 20세 이하, 형제자매는 20세 이하이거나 60세 이상이면서 연 소득금액 100만 원 이하여야 합니다. 70세 이상은 100만 원, 장애인은 200만 원이 더 붙고, 대상 여부는 12월 31일 기준으로 판정합니다.</description>
-    </item>
-    <item>
-      <title>파킨슨병: 도파민이 줄면 몸이 느려지는 이유와 G20 기준</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-parkinson-dopamine-g20/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-parkinson-dopamine-g20/</guid>
-      <category>보험</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>파킨슨병은 중뇌 흑색질의 도파민 신경세포가 50~70% 소실되며 운동완만과 경축이 나타나는 병입니다. 떨림 없이 시작되는 경우, 산정특례 V124의 등록 조건, 장기요양 등급과 후유장해 평가 기준을 정리했습니다.</description>
     </item>
   </channel>
 </rss>
