@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 10 Dec 2026 08:14:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:39:26 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>국고채 3년·10년 금리차 0.167%p, 1억 세후 차이는 월 1만 1,774원</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/bond-yield-curve-167bp-gap-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/bond-yield-curve-167bp-gap-2026/</guid>
+      <category>투자</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>기준금리 인상에도 장기 국고채 금리가 내리면서 3년물과 10년물 금리차가 0.167%p로 좁혀졌습니다. 1억원 기준 세후 이자와 미국 물가·재정적자 변수를 계산했습니다.</description>
+    </item>
     <item>
       <title>대출 4.64%와 예금 3.62%, 그 1퍼센트포인트를 먼저 갚는 이유</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-02-deposit-vs-loan-spread-2026/</link>
@@ -26,6 +34,14 @@
       <category>경제</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>미 연준이 2026년 12월 9일 기준금리를 4.00~4.25%로 0.25%포인트 올리고 2027년 말 전망 중간값을 4.6%로 높였습니다. 3,000만 원 정기예금 1년 한 통(세후 76만 1,400원)과 3·6·12개월 사다리(세후 80만 8,988원) 차이를 계산했습니다.</description>
+    </item>
+    <item>
+      <title>상속공제 5억 원, 8년 전 증여가 다시 붙는 순간</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/inheritance-deduction-and-prior-gift-10yr-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/inheritance-deduction-and-prior-gift-10yr-2026/</guid>
+      <category>금융</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>상속공제 5억 원은 상속세가 없다는 뜻이 아닙니다. 10년 안에 준 재산은 과세가액에 다시 붙고, 증여세액공제에는 비율 한도가 있습니다. 배우자와 자녀가 10억 원을 상속하고 8년 전 3억 원을 증여받았다면 상속세 1,000만 원과 증여세 4,000만 원이 남습니다.</description>
     </item>
     <item>
       <title>현금을 모으는 사람이 늘 초라해 보이는 이유</title>
@@ -234,22 +250,6 @@
       <category>금융</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <description>2026년에 낸 월세는 연 1,000만 원까지 세액공제 대상입니다. 총급여 5,500만 원 이하이면서 종합소득금액 4,500만 원 이하라면 17%, 그 밖에 총급여 8,000만 원 이하라면 15%입니다. 월 70만 원을 냈다면 142만 8,000원 또는 126만 원이 줄어듭니다.</description>
-    </item>
-    <item>
-      <title>파킹통장·CMA·MMF, 비상금은 금리보다 출금 순서로 고르세요</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/parking-cma-mmf-withdrawal-order/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/parking-cma-mmf-withdrawal-order/</guid>
-      <category>금융</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>파킹통장·MMDA·증권사 CMA·MMF는 모두 수시입출금처럼 보이지만 예금자보호 1억 원 적용 여부와 출금 시점이 다릅니다. 600만 원 비상금을 세 칸으로 나눌 때 상품별 보호 여부와 세후 이자 차이를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>부양가족 1명당 150만 원, 연말정산 인적공제 — 12월 31일 기준으로 보는 순서</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-personal-deduction-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-personal-deduction-2026/</guid>
-      <category>금융</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>기본공제는 부양가족 1명당 연 150만 원입니다. 부모는 60세 이상, 자녀는 20세 이하, 형제자매는 20세 이하이거나 60세 이상이면서 연 소득금액 100만 원 이하여야 합니다. 70세 이상은 100만 원, 장애인은 200만 원이 더 붙고, 대상 여부는 12월 31일 기준으로 판정합니다.</description>
     </item>
   </channel>
 </rss>

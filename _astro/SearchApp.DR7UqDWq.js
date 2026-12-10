@@ -1,0 +1,1 @@
+export{t as default}from"./SearchApp.BcwNB8j4.js";
