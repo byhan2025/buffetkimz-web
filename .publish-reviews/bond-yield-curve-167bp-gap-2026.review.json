@@ -1,6 +1,6 @@
 {
   "slug": "bond-yield-curve-167bp-gap-2026",
-  "reviewedDraftHash": "sha256:b809d616799c8ab6d1f2da304a9214bfe31a260abddaa53d2caf1830b03c6292",
+  "reviewedDraftHash": "sha256:2c24d8d8c5191e47bfe15c2b3e3b95ebfa9b66e4cc0fdf0075b71ee85e3870d6",
   "hashAlgo": "sha256",
   "hashSource": "draft-file",
   "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/bond-yield-curve-167bp-gap-2026.md",
@@ -15,7 +15,7 @@
   "p0": [],
   "blocking": false,
   "reviewer": "보반과장 + 뮤즈대리",
-  "reviewedAt": "2026-12-11T05:44:15+09:00",
+  "reviewedAt": "2026-12-11T06:20:27+09:00",
   "rubric": {
     "content": 30,
     "evidence": 25,
@@ -110,14 +110,14 @@
     ],
     "reviewedAt": "2026-12-11T05:50:00+09:00"
   },
-  "reruns": 1,
+  "reruns": 0,
   "maxReruns": 3,
   "gate": {
     "minTotal": 90,
     "requireHashBinding": true
   },
   "generator": "scripts/generate_review_json.py",
-  "generatedAt": "2026-12-11T05:44:15+09:00",
+  "generatedAt": "2026-12-11T06:20:27+09:00",
   "warnings": [],
   "draft": {
     "title": "국고채 3년·10년 금리차 0.167%p, 1억 세후 차이는 월 1만 1,774원",
