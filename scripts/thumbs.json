@@ -1540,6 +1540,25 @@
    "sub": "통화량·물가 격차와 통장 3개 분리 원칙",
    "date": "2026.12.09",
    "alt": "어두운 남색 책상 위에 놓인 세 개의 통장과 지폐, 금빛 지수 차트 모형이 균형을 이루는 황동 저울 — 현금 안전판과 투자 자산의 분리"
+  },
+  {
+   "slug": "column-02-deposit-vs-loan-spread-2026",
+   "out": "public/thumbs/column-02-deposit-vs-loan-spread-2026.webp",
+   "art": "downloads/thumbs-raw/column-02-deposit-vs-loan-spread-2026.png",
+   "badge": [
+    "금융 · 칼럼",
+    "2026.12"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "대출 4.64%",
+    "예금 3.62%",
+    "그 1%p를 먼저 갚는다"
+   ],
+   "accentLine": 2,
+   "sub": "세금을 떼지 않는 상환 수익과 여윳돈의 순서",
+   "date": "2026.12.10",
+   "alt": "어두운 남색 책상 위에 놓인 대출 약정서와 통장, 그 사이를 가르는 황동 자와 겹쳐 놓은 동전 더미 — 대출금리와 예금금리 사이 1퍼센트포인트를 재는 자리"
   }
  ]
 }

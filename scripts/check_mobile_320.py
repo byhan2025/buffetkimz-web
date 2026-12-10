@@ -55,6 +55,7 @@ ROUTES = [
     ("post-card-point", "/posts/card-point-account-deposit-2026/"),
     ("post-mistaken-transfer", "/posts/mistaken-transfer-return-support-2026/"),
     ("post-etf-overlap", "/posts/etf-overlap-portfolio-exposure-2026/"),
+    ("post-column-02", "/posts/column-02-deposit-vs-loan-spread-2026/"),
     ("academy", "/academy/"),
     ("academy-elementary", "/academy/school-elementary-allowance/"),
     ("apps", "/apps/"),
