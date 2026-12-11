@@ -1069,8 +1069,10 @@ function pickWindow(result, pick, days, baseISO) {
   };
   if (pick === "visits3m") {
     for (const r of result.recent3mAll || []) {
+      /* 약국 줄(조제)은 진찰이 아니다 — 이름 그대로 '조제'로 적는다 */
+      const pharm = /약국/.test(String(r.hospital || ""));
       push(r.date, {
-        kind: r.isRx ? "투약" : r.isSurgery ? "수술" : r.inpatient ? "입원" : "진찰·검사",
+        kind: r.isRx ? "투약" : pharm ? "조제" : r.isSurgery ? "수술" : r.inpatient ? "입원" : "진찰·검사",
         hospital: r.hospital || "",
         code: r.code || "",
         name: r.name || r.drug || "",

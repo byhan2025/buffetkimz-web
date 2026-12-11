@@ -561,6 +561,23 @@ function SimpyeongPane({ compact = false }: { compact?: boolean }) {
         <div className="mt-4 space-y-4">
           <ResultLists result={result} />
 
+          {/* 정리한 표를 들고 이어서 할 일 — 보장 리모델링 · 청구서 작성 · 상담 (2026-12-11) */}
+          <div className="mt-3 rounded-xl border border-line-soft bg-[#fbfbf8] px-3.5 py-3 text-[12.5px] leading-relaxed text-ink-soft">
+            고지 정리 다음에 이어지는 자리 —{" "}
+            <a href={withBase("/tools/bojang-summary/run")} className="font-semibold text-brand-deep link">
+              보장 리모델링 전후 비교
+            </a>
+            ,{" "}
+            <a href="https://claim-helper-dxz.pages.dev" target="_blank" rel="noopener" className="font-semibold text-brand-deep link">
+              보험금 청구서 자동 작성(청구한장)
+            </a>
+            ,{" "}
+            <a href="https://pf.kakao.com/_UxkVxnn/chat" target="_blank" rel="noopener" className="font-semibold text-brand-deep link">
+              1:1 상담문의
+            </a>
+            .
+          </div>
+
           <Panel>
             <PanelTitle right={<span className="text-[11.5px] text-ink-faint">필요한 항목만 골라 복사</span>}>
               심사용 요약문
