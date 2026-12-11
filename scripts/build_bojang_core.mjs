@@ -81,6 +81,13 @@ ${body}
     contractKeyOf,
     groupContracts,
     buildMessage,
+    REMODEL_STATUS,
+    REMODEL_STATUS_BY_KEY,
+    REMODEL_CORE_IDS,
+    remodelRowKey,
+    remodel,
+    remodelMessage,
+    remodelSheet,
   };
 })();
 `;

@@ -108,3 +108,46 @@ export function ago(iso: string, baseISO: string): string;
 export function normalizeDate(value: unknown): string;
 export function drugGroup(name: string): { key: string; label: string; short: string } | null;
 export const SECTIONS: { key: string; label: string }[];
+
+/* ── v3.14.0 — 원클릭 고지 필터 프리셋 · 청약일 D-Day ── */
+export type SimpyeongPresetWindow = { id: string; label: string; days: number; pick: string };
+export type SimpyeongPreset = {
+  key: string;
+  side: "health" | "easy";
+  sideLabel: string;
+  label: string;
+  short: string;
+  windows: SimpyeongPresetWindow[];
+};
+export type DdayRow = {
+  date: string;
+  kind: string;
+  hospital: string;
+  code: string;
+  name: string;
+  detail: string;
+  windowId: string;
+  windowLabel: string;
+  untilISO: string;
+  daysLeft: number;
+  status: "target" | "passed" | "unknown";
+  label: string;
+};
+export type DdayModel = {
+  format: string;
+  baseDate: string;
+  presetKey: string;
+  presetLabel: string;
+  presetShort: string;
+  side: "health" | "easy";
+  sideLabel: string;
+  windows: { id: string; label: string; days: number; target: number; passed: number; rows: DdayRow[] }[];
+  targetCount: number;
+  passedCount: number;
+  nextExpiring: { date: string; untilISO: string; daysLeft: number; label: string } | null;
+  note: string;
+};
+export const FILTER_PRESETS: SimpyeongPreset[];
+export const PRESET_BY_KEY: Record<string, SimpyeongPreset>;
+export function dday(result: SimpyeongResult, options?: { baseDate?: string; presetKey?: string }): DdayModel;
+export function ddayText(model: DdayModel, options?: { customer?: string }): string;

@@ -14,6 +14,9 @@ import {
   isoDate,
   parseAmount,
   readDocument,
+  remodel,
+  remodelMessage,
+  remodelSheet,
   summarize,
   type Coverage,
   type GroupId,
@@ -409,6 +412,45 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
   const pil = summary.pillars;
   const ct = summary.contractTable;
   const cpil = cmp?.pillars ?? null;
+
+  /* 2026-12-11 — 리모델링(유지·감액·해지·배서) 전후. 엔진 한 벌을 InsureCRM 과 같이 쓴다. */
+  const [rmStatus, setRmStatus] = useState<Record<string, "keep" | "reduce" | "cancel" | "endorse">>({});
+  const [rmPremium, setRmPremium] = useState<Record<string, string>>({});
+  const [rmNote, setRmNote] = useState<Record<string, string>>({});
+  const rmModel = useMemo(() => {
+    if (!sides.before.rows.length) return null;
+    return remodel(sides.before.rows, {
+      status: rmStatus,
+      reducePremium: Object.fromEntries(
+        Object.entries(rmPremium).map(([k, v]) => [k, Number(String(v).replace(/[^\d]/g, "")) || 0]),
+      ),
+      endorseNote: rmNote,
+      proposal: sides.after.rows,
+      proposalPremium: sides.after.premium,
+      beforePremium: sides.before.premium,
+    });
+  }, [sides.before.rows, sides.before.premium, sides.after.rows, sides.after.premium, rmStatus, rmPremium, rmNote]);
+  const [rmCopied, setRmCopied] = useState(false);
+  const copyRemodel = async () => {
+    if (!rmModel) return;
+    try {
+      await navigator.clipboard.writeText(remodelMessage(rmModel, { name: name.trim() }));
+      setRmCopied(true);
+      window.setTimeout(() => setRmCopied(false), 2400);
+    } catch {
+      setErr("복사가 막힌 브라우저입니다. 표를 직접 선택해 복사해 주세요.");
+    }
+  };
+  const saveRemodelXlsx = async () => {
+    if (!rmModel) return;
+    const XLSX = await import("xlsx");
+    const aoa = remodelSheet(rmModel, { name: name.trim(), date: baseDate });
+    const ws = XLSX.utils.aoa_to_sheet(aoa);
+    ws["!cols"] = [{ wch: 28 }, { wch: 20 }, { wch: 26 }, { wch: 12 }, { wch: 10 }, { wch: 16 }, { wch: 16 }];
+    const wb = XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(wb, ws, "전후 비교");
+    XLSX.writeFile(wb, `보장리모델링-${name.trim() || "고객"}-${baseDate.replace(/-/g, "")}.xlsx`);
+  };
 
   const setSideState = (s: Side, patch: Partial<SideState>) =>
     setSides((prev) => ({ ...prev, [s]: { ...prev[s], ...patch } }));
@@ -1339,6 +1381,173 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
           <p className="mt-2 text-[12px] leading-relaxed text-ink-faint">
             같은 이름의 담보를 짝지어 비교합니다. 이름이 다르면 새 담보·빠진 담보로 보이니, 표에서 이름을 맞춰 주세요.
           </p>
+        </div>
+      )}
+
+      {/* ④-2 리모델링 — 유지·감액·해지·배서 + 신규 제안 */}
+      {rmModel && (
+        <div id="remodel" data-remodel className="mt-5 rounded-xl border border-line bg-white p-4">
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <p className="text-[13px] font-semibold text-ink">
+              리모델링 전후 <span className="font-normal text-ink-faint">계약마다 유지·감액·해지·배서</span>
+            </p>
+            <p className="text-[12px] text-ink-muted">
+              월 보험료{" "}
+              <b className="tabular-nums text-ink">{won(rmModel.premium.before)}</b> →{" "}
+              <b className="tabular-nums text-ink">{won(rmModel.premium.after)}</b>
+              {rmModel.premium.delta != null && (
+                <b className={rmModel.premium.delta > 0 ? " text-[#a8455c]" : rmModel.premium.delta < 0 ? " text-jade" : " text-ink-faint"}>
+                  {" "}
+                  ({rmModel.premium.delta > 0 ? "+" : "−"}
+                  {Math.abs(rmModel.premium.delta).toLocaleString("ko-KR")}원)
+                </b>
+              )}
+            </p>
+          </div>
+
+          <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
+            {[
+              { t: "지금 월 보험료", v: won(rmModel.premium.before), s: `계약 ${rmModel.contracts.length}건` },
+              { t: "정리 후 월 보험료", v: won(rmModel.premium.after), s: `제안 ${sides.after.rows.length}건 포함` },
+              {
+                t: "월 증감",
+                v: rmModel.premium.delta == null ? "—" : `${rmModel.premium.delta > 0 ? "+" : rmModel.premium.delta < 0 ? "−" : ""}${Math.abs(rmModel.premium.delta).toLocaleString("ko-KR")}원`,
+                s: rmModel.premium.delta == null ? "보험료 확인 필요" : rmModel.premium.delta === 0 ? "변동 없음" : rmModel.premium.delta > 0 ? "늘어남" : "줄어듦",
+                tone: rmModel.premium.delta == null ? "" : rmModel.premium.delta > 0 ? "text-[#a8455c]" : rmModel.premium.delta < 0 ? "text-jade" : "text-ink-faint",
+              },
+              { t: "총납입(추정)", v: rmModel.paidTotal.after == null ? "확인 필요" : formatMan(rmModel.paidTotal.after), s: `지금 ${rmModel.paidTotal.before == null ? "확인 필요" : formatMan(rmModel.paidTotal.before)}` },
+            ].map((x) => (
+              <div key={x.t} className="rounded-lg border border-line-soft bg-[#fbfbf8] px-2.5 py-2">
+                <span className="block text-[11.5px] text-ink-faint">{x.t}</span>
+                <b className={"mt-0.5 block text-[16px] tabular-nums " + (x.tone || "text-ink")}>{x.v}</b>
+                <span className="mt-0.5 block text-[11px] text-ink-faint">{x.s}</span>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-3 space-y-1.5">
+            {rmModel.core.map((g) => {
+              const maxV = Math.max(1, Number(g.before.value) || 0, Number(g.after.value) || 0, Number(g.before.target) || 0);
+              const txt = (v: { has: boolean; value: number | null }) =>
+                g.measure === "presence" ? (v.has ? "가입" : "미보유") : !v.value ? "표에 없음" : `${g.measure === "daily" ? "일 " : ""}${formatMan(v.value)}`;
+              const d = g.measure === "presence" ? (g.before.has === g.after.has ? "동일" : g.after.has ? "새로 가입" : "빠짐") : !g.delta ? "동일" : `${g.delta > 0 ? "+" : "−"}${formatMan(Math.abs(g.delta))}`;
+              return (
+                <div key={g.id} className="rounded-lg border border-line px-2.5 py-2">
+                  <div className="flex flex-wrap items-baseline gap-2 text-[12px]">
+                    <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: g.tone }} />
+                    <span className="min-w-0 flex-1 font-semibold text-ink">{g.label}</span>
+                    <span className="tabular-nums text-ink-soft">
+                      {txt(g.before)} → <b className="text-ink">{txt(g.after)}</b>
+                    </span>
+                    <span className={"shrink-0 rounded px-1.5 py-0.5 text-[11px] font-semibold " + (g.delta > 0 ? "bg-jade-soft text-jade" : g.delta < 0 ? "bg-[#f6e7ea] text-[#a8455c]" : "bg-paper-deep text-ink-faint")}>{d}</span>
+                  </div>
+                  {g.measure !== "presence" && (
+                    <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-paper-deep">
+                      <div className="h-full rounded-full bg-brand/40" style={{ width: `${Math.min(100, ((Number(g.before.value) || 0) / maxV) * 100)}%` }} />
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="mt-3 space-y-2">
+            {rmModel.contracts.map((k) => (
+              <div key={k.key} className="rounded-lg border border-line bg-[#fbfbf8] px-3 py-2.5">
+                <div className="flex flex-wrap items-baseline gap-x-2">
+                  <span className="text-[12.5px] font-semibold text-ink">{k.unnamed ? "계약 구분 없음" : k.insurer || "보험사 미기재"}</span>
+                  {k.product && <span className="text-[12px] text-ink-soft">{k.product}</span>}
+                  <span className="text-[11.5px] tabular-nums text-ink-faint">
+                    {k.startDate || "-"} · 담보 {k.count}건 · 월 {k.beforePremium == null ? "확인 필요" : won(k.beforePremium)}
+                  </span>
+                </div>
+                <div className="mt-1.5 flex flex-wrap gap-1">
+                  {(
+                    [
+                      { v: "keep", t: "유지" },
+                      { v: "reduce", t: "감액" },
+                      { v: "cancel", t: "해지" },
+                      { v: "endorse", t: "배서" },
+                    ] as const
+                  ).map((o) => (
+                    <button
+                      key={o.v}
+                      type="button"
+                      aria-pressed={(rmStatus[k.key] || "keep") === o.v}
+                      onClick={() => {
+                        setRmStatus((prev) => ({ ...prev, [k.key]: o.v }));
+                        /* 감액을 고르면 지금 보험료의 70%를 제안값으로 채운다(그대로 저장되는 숫자) */
+                        if (o.v === "reduce" && k.beforePremium && !rmPremium[k.key]) {
+                          setRmPremium((prev) => ({ ...prev, [k.key]: String(Math.round((k.beforePremium! * 0.7) / 100) * 100) }));
+                        }
+                      }}
+                      className={
+                        "min-h-[32px] rounded-lg border px-2.5 text-[12px] font-semibold " +
+                        ((rmStatus[k.key] || "keep") === o.v
+                          ? o.v === "cancel"
+                            ? "border-[#a8455c] bg-[#a8455c] text-white"
+                            : o.v === "reduce"
+                              ? "border-[#b4761f] bg-[#b4761f] text-white"
+                              : "border-ink bg-ink text-white"
+                          : "border-line bg-white text-ink-soft hover:border-ink")
+                      }
+                    >
+                      {o.t}
+                    </button>
+                  ))}
+                </div>
+                {(rmStatus[k.key] || "keep") === "reduce" && (
+                  <label className="mt-1.5 flex flex-wrap items-center gap-1.5 text-[12px] text-ink-soft">
+                    감액 후 월 보험료
+                    <input
+                      value={rmPremium[k.key] ?? ""}
+                      onChange={(e) => setRmPremium((prev) => ({ ...prev, [k.key]: e.target.value }))}
+                      inputMode="numeric"
+                      placeholder={k.beforePremium ? String(Math.round((k.beforePremium * 0.7) / 100) * 100) : "예: 12000"}
+                      className="w-[110px] rounded-lg border border-line bg-white px-2 py-1 text-[12px] tabular-nums text-ink focus:border-brand focus:outline-none"
+                    />
+                    원
+                  </label>
+                )}
+                {(rmStatus[k.key] || "keep") === "endorse" && (
+                  <label className="mt-1.5 flex flex-wrap items-center gap-1.5 text-[12px] text-ink-soft">
+                    배서 내용
+                    <input
+                      value={rmNote[k.key] ?? ""}
+                      onChange={(e) => setRmNote((prev) => ({ ...prev, [k.key]: e.target.value }))}
+                      placeholder="예: 갑상선 부담보 · 2년"
+                      className="min-w-[180px] flex-1 rounded-lg border border-line bg-white px-2 py-1 text-[12px] text-ink focus:border-brand focus:outline-none"
+                    />
+                  </label>
+                )}
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-3 flex flex-wrap gap-2">
+            <button type="button" onClick={copyRemodel} className="rounded-lg border border-ink bg-ink px-3 py-1.5 text-[12.5px] font-semibold text-white hover:bg-ink-soft">
+              {rmCopied ? "복사했습니다" : "카톡 1장 복사"}
+            </button>
+            <button type="button" onClick={saveRemodelXlsx} className="rounded-lg border border-line bg-white px-3 py-1.5 text-[12.5px] font-semibold text-ink hover:border-ink">
+              엑셀(.xlsx) 저장
+            </button>
+          </div>
+          <p className="mt-2 text-[12px] leading-relaxed text-ink-faint">{rmModel.note}</p>
+          <div className="mt-3 rounded-lg border border-line-soft bg-[#fbfbf8] px-3 py-2.5 text-[12px] leading-relaxed text-ink-soft">
+            정리한 표를 들고 상담에서 확인할 것 —{" "}
+            <a href="/apps/simpyeong-disclosure/run" className="font-semibold text-brand-deep link">
+              심평원 고지 정리
+            </a>
+            ,{" "}
+            <a href="https://claim-helper-dxz.pages.dev" target="_blank" rel="noopener" className="font-semibold text-brand-deep link">
+              보험금 청구서 자동 작성(청구한장)
+            </a>
+            ,{" "}
+            <a href="https://pf.kakao.com/_UxkVxnn/chat" target="_blank" rel="noopener" className="font-semibold text-brand-deep link">
+              1:1 상담문의
+            </a>
+            .
+          </div>
         </div>
       )}
 

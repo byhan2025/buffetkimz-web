@@ -56,6 +56,10 @@ ${body}
     normalizeDate,
     drugGroup,
     SECTIONS,
+    FILTER_PRESETS,
+    PRESET_BY_KEY,
+    dday,
+    ddayText,
   };
 })();
 `;

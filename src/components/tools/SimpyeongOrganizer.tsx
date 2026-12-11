@@ -29,10 +29,13 @@ import DisclosureCheck from "./DisclosureCheck";
 import { withBase } from "@/config/site";
 import {
   EXAMPLE_TABLES,
+  FILTER_PRESETS,
   analyze,
   buildCustomerMessage,
   buildReportHTML,
   buildSummary,
+  dday,
+  ddayText,
   dotDate,
   todayISO,
 } from "../../lib/simpyeong/engine.js";
@@ -202,6 +205,17 @@ function SimpyeongPane({ compact = false }: { compact?: boolean }) {
 
   const summary = result ? buildSummary(result, sections) : "";
   const message = result ? buildCustomerMessage(result, {}) : "";
+
+  /* 2026-12-11 — 청약 예정일 기준 D-Day. 청약일을 옮기면 어느 이력이 문항에서 빠지는지 바로 보인다. */
+  const [presetKey, setPresetKey] = useState("easy325");
+  const dd = useMemo(() => (result && result.records.length ? dday(result, { baseDate, presetKey }) : null), [result, baseDate, presetKey]);
+  const ddCopy = async () => {
+    if (!dd) return;
+    const ok = await copyText(ddayText(dd, { customer }));
+    setCopied(ok ? "summary" : "");
+    if (!ok) setError("복사가 막힌 브라우저입니다. 글상자에서 직접 선택해 복사해 주세요.");
+    window.setTimeout(() => setCopied(""), 2200);
+  };
 
   const doCopy = async (kind: "summary" | "message") => {
     const ok = await copyText(kind === "summary" ? summary : message);
@@ -386,6 +400,102 @@ function SimpyeongPane({ compact = false }: { compact?: boolean }) {
               </p>
             )}
           </Panel>
+
+          {result && result.records.length > 0 && dd && (
+            <Panel>
+              <PanelTitle
+                right={
+                  <Btn tone="ghost" small onClick={ddCopy}>
+                    고지 정리 문구 복사
+                  </Btn>
+                }
+              >
+                청약일 기준 고지 판정
+              </PanelTitle>
+              <div className="space-y-1.5">
+                {(["health", "easy"] as const).map((side) => (
+                  <div key={side} className="flex flex-wrap items-center gap-1.5">
+                    <span className="w-[86px] shrink-0 text-[11px] font-bold text-ink-faint">
+                      {side === "health" ? "건강체" : "유병자"}
+                    </span>
+                    {FILTER_PRESETS.filter((p) => p.side === side).map((p) => (
+                      <button
+                        key={p.key}
+                        type="button"
+                        onClick={() => setPresetKey(p.key)}
+                        aria-pressed={presetKey === p.key}
+                        className={
+                          "min-h-[30px] rounded-full border px-2.5 text-[12px] font-semibold transition-colors " +
+                          (presetKey === p.key
+                            ? "border-[#1233b8] bg-[#1233b8] text-white"
+                            : "border-line-soft bg-white text-ink-soft hover:border-[#a9b6d8]")
+                        }
+                        title={p.label}
+                      >
+                        {p.short}
+                      </button>
+                    ))}
+                  </div>
+                ))}
+              </div>
+              <div className="mt-2.5 flex flex-wrap items-baseline gap-x-2 gap-y-1 text-[12px]">
+                <span className={"rounded-full px-2 py-0.5 text-[11.5px] font-bold " + (dd.targetCount ? "bg-[#fbf4f5] text-[#a8455c]" : "bg-[#f4f9f6] text-jade")}>
+                  고지 대상 {dd.targetCount}건
+                </span>
+                <span className="rounded-full bg-[#f7f6f1] px-2 py-0.5 text-[11.5px] font-semibold text-ink-muted">기간 경과 {dd.passedCount}건</span>
+                <span className="text-[11.5px] text-ink-faint">
+                  {dotDate(dd.baseDate)} 기준 · {dd.presetLabel}
+                </span>
+              </div>
+              <div className="mt-2 space-y-1.5">
+                {dd.windows.map((w) => (
+                  <details key={w.id} open={w.target > 0} className="rounded-xl border border-line bg-white px-3 py-2">
+                    <summary className="flex cursor-pointer flex-wrap items-baseline gap-x-2 gap-y-1">
+                      <span className="min-w-0 flex-1 text-[12.5px] font-semibold text-ink">{w.label}</span>
+                      <span className="text-[11px] text-ink-faint">{w.days >= 365 ? `${Math.round(w.days / 365)}년` : `${w.days}일`}</span>
+                      <span className={"rounded-full px-2 py-0.5 text-[11px] font-bold " + (w.target ? "bg-[#a8455c] text-white" : "bg-jade text-white")}>
+                        해당 {w.target}
+                      </span>
+                      {w.passed > 0 && <span className="rounded-full bg-[#f4f9f6] px-2 py-0.5 text-[11px] font-semibold text-jade">경과 {w.passed}</span>}
+                    </summary>
+                    {w.rows.length === 0 ? (
+                      <p className="mt-1.5 text-[11.5px] text-ink-faint">이 기간에 걸리는 이력이 없습니다.</p>
+                    ) : (
+                      <ul className="mt-1.5 space-y-1 border-t border-line-soft pt-1.5">
+                        {w.rows.slice(0, 30).map((r, i) => (
+                          <li key={`${r.date}-${i}`} className="flex flex-wrap items-baseline gap-x-2 text-[11.5px] leading-relaxed text-ink-soft">
+                            <span className="tabular-nums text-ink-muted">{dotDate(r.date) || "일자 없음"}</span>
+                            {r.hospital && <span className="font-semibold text-ink">{r.hospital}</span>}
+                            {r.name && <span>{r.name}</span>}
+                            <span className="text-ink-faint">{[r.kind, r.detail].filter(Boolean).join(" · ")}</span>
+                            <span
+                              className={
+                                "ml-auto shrink-0 rounded-full px-2 py-0.5 text-[11px] font-bold tabular-nums " +
+                                (r.status === "target" ? "bg-[#fbf4f5] text-[#a8455c]" : "bg-[#f4f9f6] text-jade")
+                              }
+                            >
+                              {r.label}
+                            </span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </details>
+                ))}
+              </div>
+              {dd.nextExpiring && (
+                <p className="mt-2 rounded-lg bg-[#f7f6f1] px-3 py-2 text-[12px] leading-relaxed text-ink-soft">
+                  가장 먼저 빠지는 항목 — {dd.nextExpiring.label} · {dotDate(dd.nextExpiring.untilISO)}까지{" "}
+                  <b className="tabular-nums text-brand-deep">D-{dd.nextExpiring.daysLeft}</b>
+                  <br />
+                  <span className="text-ink-faint">
+                    청약일을 {dd.nextExpiring.daysLeft + 1}일 뒤로 잡으면 이 항목은 이 문항에서 빠집니다.
+                  </span>
+                </p>
+              )}
+              <p className="mt-2 text-[11.5px] leading-relaxed text-ink-faint">{dd.note}</p>
+            </Panel>
+          )}
 
           {result && result.records.length > 0 && (
             <Panel>

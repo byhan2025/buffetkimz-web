@@ -1685,6 +1685,293 @@ export function buildMessage(summary, opts = {}) {
   return lines.join("\n");
 }
 
+/* ────────────────────── 리모델링(유지·감액·해지·배서) 전후 비교 ────────────────────── */
+
+/** 계약에 붙는 상태 — 화면 버튼 순서도 이 순서다. */
+export const REMODEL_STATUS = [
+  { key: "keep", label: "유지", note: "그대로 둡니다" },
+  { key: "reduce", label: "감액", note: "가입금액·보험료를 줄입니다" },
+  { key: "cancel", label: "해지", note: "해지해 보장에서 뺍니다" },
+  { key: "endorse", label: "배서", note: "부담보·조건을 붙입니다" },
+];
+export const REMODEL_STATUS_BY_KEY = Object.fromEntries(REMODEL_STATUS.map((s) => [s.key, s]));
+
+/** 전후 비교에서 늘 보는 5대 핵심담보 — 암·뇌심·수술·실손·입원·간병 */
+export const REMODEL_CORE_IDS = ["silson", "cancer", "brain", "surgery", "hospital"];
+
+/** 담보 한 줄의 열쇠 — 원본 배열에서의 자리로 잡는다(같은 이름 담보가 여럿일 수 있다) */
+export function remodelRowKey(row, index) {
+  return `${contractKeyOf(row)}#${index}`;
+}
+
+function coreOf(sum, id) {
+  const g = sum.groups.find((x) => x.id === id);
+  if (!g) return null;
+  if (id === "silson") {
+    return {
+      id,
+      label: g.label,
+      tone: g.tone,
+      measure: "presence",
+      before: { count: g.count, has: g.has, value: null },
+      after: null,
+    };
+  }
+  if (g.kind === "daily") {
+    const max = (list) => Math.max(0, ...list.map((d) => Number(d.amount) || 0));
+    return { id, label: g.label, tone: g.tone, measure: "daily", before: { count: g.count, has: g.has, value: max(g.daily) }, after: null };
+  }
+  return {
+    id,
+    label: g.label,
+    tone: g.tone,
+    measure: "lump",
+    before: { count: g.count, has: g.has, value: g.lump, target: g.target, ratio: g.ratio, level: g.level, levelLabel: g.levelLabel },
+    after: null,
+  };
+}
+
+/**
+ * 기존 계약을 유지·감액·해지·배서로 바꾸고 새 제안을 더했을 때의 전후를 한 번에 낸다.
+ *
+ * opts
+ *   contracts       계약 원장([{insurer, product, startDate, premium, payTerm, coverTerm}]) — InsureCRM
+ *   status          { [계약열쇠]: 'keep'|'reduce'|'cancel'|'endorse' }
+ *   reducePremium   { [계약열쇠]: 원 }       감액 후 월 보험료
+ *   reduceAmounts   { [담보열쇠]: 원 }       감액 시 담보별 조정 가입금액
+ *   excluded        { [담보열쇠]: true }     배서 부담보(또는 해지 계약 안에서 뺄 담보)
+ *   endorseNote     { [계약열쇠]: '부담보 …' } 배서 메모
+ *   proposal        [담보 rows]              신규 제안(기존 유지분에 더한다)
+ *   proposalPremium 원                       신규 제안 월 보험료 합계
+ *   beforePremium   원                       보유 쪽 월 보험료(원장 합계가 우선)
+ *
+ * 원칙
+ *   · 숫자를 지어내지 않는다. 보험료를 모르는 계약은 null 로 두고 화면이 '확인 필요'로 말한다.
+ *   · 정액 담보끼리만 합산한다(실손 한도·일당은 세지 않는다).
+ *   · 판정은 '표에서 이렇게 바뀐다'까지만 한다. 인수·지급 판단은 하지 않는다.
+ */
+export function remodel(coverages, opts = {}) {
+  const list = Array.isArray(coverages) ? coverages : [];
+  const statusMap = opts.status || {};
+  const reducePremium = opts.reducePremium || {};
+  const reduceAmounts = opts.reduceAmounts || {};
+  const excluded = opts.excluded || {};
+  const endorseNote = opts.endorseNote || {};
+  const proposal = Array.isArray(opts.proposal) ? opts.proposal : [];
+  const ct = groupContracts(list, { contracts: opts.contracts });
+
+  const afterRows = [];
+  let afterPremium = 0;
+  let premiumUnknown = 0;
+  let afterPaid = 0;
+  let paidUnknown = 0;
+  const contracts = ct.groups.map((g) => {
+    const st = REMODEL_STATUS_BY_KEY[statusMap[g.key]] ? statusMap[g.key] : "keep";
+    const rows = [];
+    for (const c of g.items) {
+      const i = list.indexOf(c);
+      const key = remodelRowKey(c, i < 0 ? 0 : i);
+      if (st === "cancel") continue;
+      if (excluded[key]) continue;
+      const amount = reduceAmounts[key];
+      const row = amount != null && Number.isFinite(Number(amount)) ? { ...c, amount: Number(amount) } : { ...c };
+      rows.push(row);
+      afterRows.push(row);
+    }
+    let premium = null;
+    if (st !== "cancel") {
+      if (st === "reduce") premium = reducePremium[g.key] != null ? Number(reducePremium[g.key]) || 0 : null;
+      else premium = g.premiumKnown ? g.premium : null;
+      if (premium == null) premiumUnknown += 1;
+      else afterPremium += premium;
+    }
+    let paid = 0;
+    if (st === "cancel") paid = 0;
+    else if (premium != null) paid = estimatePaidTotal(premium, g.payTerm) || 0;
+    else paidUnknown += 1;
+    afterPaid += paid;
+    return {
+      key: g.key,
+      insurer: g.insurer,
+      product: g.product,
+      startDate: g.startDate,
+      payTerm: g.payTerm,
+      status: st,
+      statusLabel: REMODEL_STATUS_BY_KEY[st].label,
+      unnamed: !!g.unnamed,
+      beforePremium: g.premiumKnown ? g.premium : null,
+      afterPremium: st === "cancel" ? 0 : premium,
+      beforePaid: g.paidTotal || null,
+      afterPaid: st === "cancel" ? 0 : paid || null,
+      count: g.items.length,
+      kept: rows.length,
+      note: endorseNote[g.key] || "",
+      rows,
+    };
+  });
+
+  const proposalPremium = opts.proposalPremium == null ? proposal.reduce((a, c) => a + (Number(c.premium) || 0), 0) : Number(opts.proposalPremium) || 0;
+  const proposalPaid = proposal.reduce((a, c) => a + (estimatePaidTotal(c.premium, c.payTerm) || 0), 0);
+  afterPremium += proposalPremium;
+  afterPaid += proposalPaid;
+
+  const beforePremium = opts.beforePremium != null ? Number(opts.beforePremium) || 0 : ct.premium;
+  const afterPremiumOut = premiumUnknown && !afterPremium ? null : afterPremium;
+  /* 신규 제안도 '후'의 담보로 함께 센다 — 기존 유지분 + 신규 제안이 리모델링 후 보장이다. */
+  const afterAll = [...afterRows, ...proposal];
+  const beforeSum = summarize(list, { label: "보유", premium: beforePremium, contracts: ct.count });
+  const afterSum = summarize(afterAll, { label: "리모델링 후", premium: afterPremiumOut, contracts: null });
+  const cmp = compare(list, afterAll);
+  const delta = beforePremium != null && afterPremiumOut != null ? afterPremiumOut - beforePremium : null;
+
+  const core = REMODEL_CORE_IDS.map((id) => {
+    const g = coreOf(beforeSum, id);
+    if (!g) return null;
+    const a = coreOf(afterSum, id);
+    g.after = a ? a.before : { count: 0, has: false, value: null };
+    g.delta = g.measure === "presence" ? (g.after.has ? 0 : -1) : (g.after.value || 0) - (g.before.value || 0);
+    return g;
+  }).filter(Boolean);
+
+  const changed = contracts.filter((c) => c.status !== "keep");
+  const lines = [];
+  if (delta != null) {
+    lines.push(`월 보험료 ${beforePremium.toLocaleString("ko-KR")}원 → ${afterPremiumOut.toLocaleString("ko-KR")}원 (${delta === 0 ? "변동 없음" : `${delta > 0 ? "+" : "−"}${Math.abs(delta).toLocaleString("ko-KR")}원/월 · 연 ${formatMan(Math.abs(delta) * 12)}`})`);
+  } else {
+    lines.push("월 보험료 중 확인하지 못한 계약이 있어 증감을 확정하지 않았습니다.");
+  }
+  const paidBefore = opts.beforePaid != null ? Number(opts.beforePaid) || 0 : ct.paidTotal;
+  const paidAfter = paidBefore != null ? afterPaid : null;
+  if (paidBefore != null && paidAfter != null && paidUnknown === 0) {
+    lines.push(`총납입(추정) ${formatMan(paidBefore)} → ${formatMan(paidAfter)} (${paidAfter === paidBefore ? "동일" : `${paidAfter < paidBefore ? "−" : "+"}${formatMan(Math.abs(paidAfter - paidBefore))}`})`);
+  }
+  for (const c of changed) {
+    const who = c.unnamed ? "(계약 구분 없음)" : `${c.insurer || ""} ${c.product || ""}`.trim();
+    lines.push(`${who} — ${c.statusLabel}${c.status === "cancel" ? "" : c.afterPremium != null ? ` · 월 ${c.afterPremium.toLocaleString("ko-KR")}원` : " · 보험료 확인 필요"}${c.note ? ` (${c.note})` : ""}`);
+  }
+  if (proposal.length) lines.push(`신규 제안 ${proposal.length}건 · 월 ${proposalPremium.toLocaleString("ko-KR")}원`);
+  const weak = core.filter((g) => g.measure !== "presence" && g.delta < 0);
+  if (weak.length) lines.push(`줄어드는 5대 담보 — ${weak.map((g) => g.label).join(", ")}`);
+
+  return {
+    format: "bojang-remodel/1",
+    at: opts.at || "",
+    name: opts.name || "",
+    label: "리모델링 전후 비교",
+    contracts,
+    changedCount: changed.length,
+    statusCounts: REMODEL_STATUS.reduce((a, s) => ((a[s.key] = contracts.filter((c) => c.status === s.key).length), a), {}),
+    beforeRows: list,
+    afterRows: afterAll,
+    proposal,
+    before: beforeSum,
+    after: afterSum,
+    cmp,
+    core,
+    premium: {
+      before: beforePremium,
+      after: afterPremiumOut,
+      delta,
+      rate: beforePremium && delta != null ? delta / beforePremium : null,
+      unknown: premiumUnknown,
+    },
+    paidTotal: { before: paidBefore ?? null, after: paidAfter ?? null, delta: paidBefore != null && paidAfter != null ? paidAfter - paidBefore : null, unknown: paidUnknown },
+    lines,
+    note: "보험료와 총납입은 입력한 값으로 계산한 참고 금액입니다. 실제 감액·배서·해지는 보험사 심사와 약관, 해지환급금에 따라 달라집니다. 가입·인수 여부는 판정하지 않습니다.",
+  };
+}
+
+/** 카톡에 붙여넣는 한 장 — 고객이 읽는 말로만 적는다(강조 기호·질문형 첫 줄 없음) */
+export function remodelMessage(model, opts = {}) {
+  if (!model) return "";
+  const name = opts.name ? `${opts.name}님 ` : "";
+  const won = (n) => (n == null ? "확인 필요" : `${Number(n).toLocaleString("ko-KR")}원`);
+  const man = (n) => (n == null ? "확인 필요" : formatMan(n));
+  const p = model.premium;
+  const lines = [`${name}보험 정리 전후 비교`, ""];
+  lines.push(`지금 월 보험료 ${won(p.before)}`);
+  lines.push(`정리 후 월 보험료 ${won(p.after)}`);
+  if (p.delta != null) {
+    lines.push(p.delta === 0 ? "월 보험료 변동 없음" : `한 달에 ${won(Math.abs(p.delta))} ${p.delta < 0 ? "줄어듭니다" : "늘어납니다"} (연 ${man(Math.abs(p.delta) * 12)})`);
+    if (p.rate != null) {
+      const r = Math.abs(p.rate);
+      lines.push(r >= 2 ? `지금의 약 ${(1 + r).toFixed(1)}배 금액입니다` : `지금보다 ${(r * 100).toFixed(1)}% ${p.rate < 0 ? "적은" : "많은"} 금액입니다`);
+    }
+  }
+  const changed = model.contracts.filter((c) => c.status !== "keep");
+  if (changed.length) {
+    lines.push("", "계약별 정리");
+    for (const c of changed) {
+      const who = c.unnamed ? "계약 구분 없음" : `${c.insurer || "보험사"} ${c.product || ""}`.trim();
+      const tail = c.status === "cancel" ? "해지" : `${c.statusLabel} · 월 ${won(c.afterPremium)}`;
+      lines.push(`· ${who} — ${tail}${c.note ? ` (${c.note})` : ""}`);
+    }
+  }
+  const kept = model.contracts.filter((c) => c.status === "keep" && c.count);
+  if (kept.length) {
+    lines.push("", "그대로 두는 계약");
+    for (const c of kept) lines.push(`· ${c.unnamed ? "계약 구분 없음" : `${c.insurer || "보험사"} ${c.product || ""}`.trim()} · 월 ${won(c.afterPremium)}`);
+  }
+  if (model.proposal.length) {
+    lines.push("", "새로 제안하는 담보");
+    for (const r of model.proposal.slice(0, 8)) {
+      const v = r.kind === "daily" ? `일 ${formatMan(r.amount)}` : r.kind === "rate" ? `${r.rate || ""} 비율` : formatMan(r.amount);
+      lines.push(`· ${r.name} ${v}${r.premium ? ` · 월 ${won(r.premium)}` : ""}`);
+    }
+  }
+  lines.push("", "5대 핵심담보");
+  for (const g of model.core) {
+    const v = (x) => (g.measure === "presence" ? (x.has ? "가입" : "미보유") : x.value == null || (!x.has && !x.value) ? "표에 없음" : `${g.measure === "daily" ? "일 " : ""}${formatMan(x.value)}`);
+    lines.push(`· ${g.label} ${v(g.before)} → ${v(g.after)}`);
+  }
+  if (model.paidTotal.before != null && model.paidTotal.after != null) lines.push("", `총납입(추정) ${man(model.paidTotal.before)} → ${man(model.paidTotal.after)}`);
+  lines.push("", "정리한 내용은 참고용입니다. 실제 감액·배서·해지 조건과 해지환급금은 보험사 약관과 심사에 따릅니다.");
+  if (opts.agent) lines.push(`${opts.agent.org || ""} ${opts.agent.name || ""}`.trim());
+  return lines.join("\n");
+}
+
+/** 엑셀(.xlsx)용 표 — 화면이 XLSX.utils.aoa_to_sheet 로 그대로 받는다 */
+export function remodelSheet(model, opts = {}) {
+  if (!model) return [];
+  const won = (n) => (n == null ? "" : Number(n));
+  const man = (n) => (n == null ? "" : Math.round(Number(n) / 10000));
+  const aoa = [];
+  aoa.push([`${opts.name || model.name || "고객"} 보장 리모델링 전후 비교`]);
+  aoa.push([`작성일 ${opts.date || model.at || ""}`, `담당 ${(opts.agent && opts.agent.name) || ""}`]);
+  aoa.push([]);
+  aoa.push(["월 보험료", "전", "후", "증감"]);
+  aoa.push(["월 보험료(원)", won(model.premium.before), won(model.premium.after), won(model.premium.delta)]);
+  aoa.push(["총납입 추정(원)", won(model.paidTotal.before), won(model.paidTotal.after), won(model.paidTotal.delta)]);
+  aoa.push([]);
+  aoa.push(["계약별 정리", "보험사", "상품명", "계약일", "상태", "전 월보험료(원)", "후 월보험료(원)", "담보 수", "남긴 담보", "메모"]);
+  for (const c of model.contracts) {
+    aoa.push(["", c.insurer || "", c.product || "", c.startDate || "", c.statusLabel, won(c.beforePremium), won(c.afterPremium), c.count, c.kept, c.note || ""]);
+  }
+  aoa.push([]);
+  aoa.push(["5대 핵심담보", "전", "후", "증감"]);
+  for (const g of model.core) {
+    const v = (x) => (g.measure === "presence" ? (x.has ? "가입" : "미보유") : g.measure === "daily" ? man(x.value) : man(x.value));
+    aoa.push([`${g.label}${g.measure === "lump" ? "(만원)" : g.measure === "daily" ? "(만원/일)" : ""}`, v(g.before), v(g.after), g.measure === "presence" ? "" : man(g.delta)]);
+  }
+  aoa.push([]);
+  aoa.push(["담보별 전후", "보험사", "상품명", "그룹", "전 금액(만원)", "후 금액(만원)", "월 보험료(원)"]);
+  for (const r of model.beforeRows) {
+    const group = GROUP_BY_ID[r.group];
+    aoa.push([r.name, r.insurer || "", r.product || "", group ? group.label : r.group || "", r.kind === "daily" ? man(r.amount) : r.kind === "rate" ? (r.rate || "") : man(r.amount), "", won(r.premium)]);
+  }
+  if (model.proposal.length) {
+    aoa.push([]);
+    aoa.push(["신규 제안", "그룹", "금액(만원)", "월 보험료(원)"]);
+    for (const r of model.proposal) {
+      const group = GROUP_BY_ID[r.group];
+      aoa.push([r.name, group ? group.label : r.group || "", r.kind === "daily" ? man(r.amount) : r.kind === "rate" ? (r.rate || "") : man(r.amount), won(r.premium)]);
+    }
+  }
+  aoa.push([]);
+  aoa.push([model.note]);
+  return aoa;
+}
+
 /* ────────────────────────────── 샘플 ────────────────────────────── */
 
 /** 화면 예시용 가상 자료(실제 고객 아님) — 두 설계의 차이를 보여 준다. 보험사·상품명도 가상이다. */

@@ -423,13 +423,19 @@ export function pdfWordsToRows(words) {
 
 /**
  * PDF·텍스트에서 온 줄을 표로 바꾼다.
- * 탭(\t)이 칸 구분자다. 탭이 없으면 공백 2칸 이상도 칸으로 본다.
+ * 탭(\t)이 칸 구분자다. 탭이 없으면 '|'(복사한 웹 표)·공백 2칸 이상도 칸으로 본다.
  */
 export function parseTablesFromLines(name, lines) {
   const rows = (lines || [])
     .map((line) => String(line || "").replace(/\u00a0/g, " "))
     .filter((line) => line.trim())
-    .map((line) => (line.includes("\t") ? line.split("\t") : line.split(/\s{2,}/)).map((c) => c.trim()));
+    .map((line) => {
+      const cut = line.includes("\t") ? /\t/ : line.includes("|") ? /\|/ : /\s{2,}/;
+      return line
+        .split(cut)
+        .map((c) => c.trim())
+        .filter((c, i, a) => !(c === "" && (i === 0 || i === a.length - 1)));
+    });
   return [{ name: name || "PDF", rows }];
 }
 
@@ -959,6 +965,248 @@ export function analyze(tables, options = {}) {
     questionUnsure,
     cards,
   };
+}
+
+/* ────────────────────────── 고지 필터 프리셋 · 청약일 D-Day ────────────────────────── */
+
+/**
+ * 원클릭 고지 필터 — 건강체(표준체) 4종 · 유병자(간편심사) 3종.
+ *
+ * Plink 가 '버튼 하나로 필터'를 보여 주는 자리를, 우리는 **청약 예정일을 옮겨 가며
+ * 각 이력이 언제 고지에서 빠지는지'까지 계산한다.
+ *
+ * window.pick 은 아래 pickWindow() 의 선택자 이름이다(함수를 내보내지 않는다 — 화면·검사가 이름만 읽는다).
+ */
+export const FILTER_PRESETS = [
+  {
+    key: "health3m",
+    side: "health",
+    sideLabel: "건강체(표준체)",
+    label: "3개월 이내 진찰·검사·투약",
+    short: "3개월",
+    windows: [{ id: "m3", label: "3개월 이내 진찰·검사·투약", days: 92, pick: "visits3m" }],
+  },
+  {
+    key: "health1y",
+    side: "health",
+    sideLabel: "건강체(표준체)",
+    label: "1년 이내 재검사·추가검사",
+    short: "1년",
+    windows: [{ id: "re1", label: "1년 이내 재검사·추가검사·질병의심소견", days: 365, pick: "recheck1y" }],
+  },
+  {
+    key: "health5y",
+    side: "health",
+    sideLabel: "건강체(표준체)",
+    label: "5년 이내 입원·수술·7일 이상 치료·30일 이상 투약",
+    short: "5년",
+    windows: [
+      { id: "e5", label: "5년 이내 입원·수술", days: 1825, pick: "events5y" },
+      { id: "t7", label: "5년 이내 같은 상병 7일 이상 치료", days: 1825, pick: "treat7d" },
+      { id: "rx30", label: "5년 이내 30일 이상 투약", days: 1825, pick: "meds30d" },
+    ],
+  },
+  {
+    key: "health10",
+    side: "health",
+    sideLabel: "건강체(표준체)",
+    label: "5년 이내 10대 중대질병",
+    short: "10대 질병",
+    windows: [{ id: "ten5", label: "5년 이내 10대 중대질병 진단·치료", days: 1825, pick: "ten5y" }],
+  },
+  {
+    key: "easy325",
+    side: "easy",
+    sideLabel: "유병자(간편심사)",
+    label: "3.2.5 — 3개월 · 2년 · 5년",
+    short: "3.2.5",
+    windows: [
+      { id: "m3", label: "3개월 이내 진찰·검사·투약", days: 92, pick: "visits3m" },
+      { id: "e2", label: "2년 이내 입원·수술", days: 730, pick: "events2y" },
+      { id: "ten5", label: "5년 이내 10대 중대질병", days: 1825, pick: "ten5y" },
+    ],
+  },
+  {
+    key: "easy355",
+    side: "easy",
+    sideLabel: "유병자(간편심사)",
+    label: "3.5.5 — 3개월 · 5년 · 5년",
+    short: "3.5.5",
+    windows: [
+      { id: "m3", label: "3개월 이내 진찰·검사·투약", days: 92, pick: "visits3m" },
+      { id: "e5", label: "5년 이내 입원·수술", days: 1825, pick: "events5y" },
+      { id: "ten5", label: "5년 이내 10대 중대질병", days: 1825, pick: "ten5y" },
+    ],
+  },
+  {
+    key: "easy3105",
+    side: "easy",
+    sideLabel: "유병자(간편심사)",
+    label: "3.10.5 — 3개월 · 10년 · 5년",
+    short: "3.10.5",
+    windows: [
+      { id: "m3", label: "3개월 이내 진찰·검사·투약", days: 92, pick: "visits3m" },
+      { id: "e10", label: "10년 이내 입원·수술", days: 3650, pick: "events10y" },
+      { id: "ten5", label: "5년 이내 10대 중대질병", days: 1825, pick: "ten5y" },
+    ],
+  },
+];
+
+export const PRESET_BY_KEY = Object.fromEntries(FILTER_PRESETS.map((p) => [p.key, p]));
+
+const PRESET_NOTE =
+  "기간은 청약 예정일에서 뒤로 셉니다. 같은 이력이라도 청약일이 밀리면 고지 대상에서 빠질 수 있어, 남은 날짜를 함께 보여 줍니다. 판정은 '청약서 문항에 걸리는 근거가 있는지'까지만 하고 가입 가능 여부는 정하지 않습니다.";
+
+function pickWindow(result, pick, days, baseISO) {
+  const out = [];
+  /* 기간을 넘긴 줄도 담는다 — 화면이 '경과(고지 제외)'로 보여 주고, 청약일을 미루면
+     어느 항목이 빠지는지 한눈에 보이게 하기 위해서다. 기준일보다 뒤(미래)의 기록만 뺀다. */
+  const push = (date, o) => {
+    if (!date) return;
+    const d = daysBetween(date, baseISO);
+    if (d < 0) return;
+    out.push({ date, ...o });
+  };
+  if (pick === "visits3m") {
+    for (const r of result.recent3mAll || []) {
+      push(r.date, {
+        kind: r.isRx ? "투약" : r.isSurgery ? "수술" : r.inpatient ? "입원" : "진찰·검사",
+        hospital: r.hospital || "",
+        code: r.code || "",
+        name: r.name || r.drug || "",
+        detail: r.isRx ? [r.drug || r.name, r.supplyDays ? r.supplyDays + "일" : ""].filter(Boolean).join(" · ") : r.dept || r.category || "",
+      });
+    }
+    return out;
+  }
+  if (pick === "recheck1y") {
+    for (const r of result.records || []) {
+      if (r.isRx) continue;
+      const label = `${r.category || ""} ${r.item || ""} ${r.name || ""}`;
+      if (!/(재검사|추가검사|재촬영|조직검사|재생검|추적검사|정밀검사|재검|이차검사|의심)/.test(label)) continue;
+      push(r.date, { kind: "검사", hospital: r.hospital || "", code: r.code || "", name: r.name || r.item || "", detail: r.item || r.category || "" });
+    }
+    return out;
+  }
+  if (pick === "events5y" || pick === "events2y" || pick === "events10y") {
+    for (const a of result.admissions || []) {
+      if (!a || !a.rec) continue;
+      push(a.rec.date, { kind: "입원", hospital: a.rec.hospital || "", code: a.rec.code || "", name: a.rec.name || "", detail: `${a.days}일` });
+    }
+    for (const s of result.surgeries || []) {
+      push(s.date, { kind: "수술", hospital: s.hospital || "", code: s.code || "", name: s.name || "", detail: s.item || s.category || "" });
+    }
+    const seen = new Set(out.map((x) => `${x.date}|${x.hospital}|${x.kind}`));
+    for (const a of result.anesthesia || []) {
+      const k = `${a.date}|${a.hospital}|수술`;
+      if (seen.has(k)) continue;
+      push(a.date, { kind: "마취", hospital: a.hospital || "", code: a.code || "", name: a.name || "", detail: a.item || "마취 기록(수술 확인 필요)" });
+    }
+    return out;
+  }
+  if (pick === "treat7d") {
+    for (const f of result.frequent || []) {
+      /* 기간은 '마지막 치료일'에서 5년을 센다 — 같은 질병으로 계속 다니면 그만큼 늦게 빠진다. */
+      const dates = Array.isArray(f.dates) ? f.dates : [];
+      const date = dates.length ? dates[dates.length - 1] : (f.rec && f.rec.date) || "";
+      push(date, { kind: "통원 7일 이상", hospital: (f.rec && f.rec.hospital) || "", code: f.code || "", name: f.name || f.key || "", detail: `${f.count || 0}회 · ${dotDate(dates[0] || date)}~${dotDate(date)}` });
+    }
+    return out;
+  }
+  if (pick === "meds30d") {
+    for (const c of result.longCourses || []) {
+      push(c.end || c.start, { kind: "투약 30일 이상", hospital: (c.recs && c.recs[0] && c.recs[0].hospital) || "", code: (c.recs && c.recs[0] && c.recs[0].code) || "", name: c.drug || "", detail: `${c.days}일 · ${c.start}~${c.end}` });
+    }
+    return out;
+  }
+  if (pick === "ten5y") {
+    for (const t of result.tenHits || []) {
+      const r = t.rec || {};
+      push(r.date, { kind: "10대 질병", hospital: r.hospital || "", code: r.code || "", name: r.name || t.key || "", detail: t.key || "" });
+    }
+    return out;
+  }
+  return out;
+}
+
+function badgeOf(daysLeft) {
+  if (daysLeft == null) return { status: "unknown", label: "날짜 확인" };
+  if (daysLeft >= 0) return { status: "target", label: `D-${daysLeft}` };
+  return { status: "passed", label: `${-daysLeft}일 경과` };
+}
+
+/**
+ * 청약 예정일 기준 D-Day 판정.
+ *
+ * 고지 대상(target)은 기간이 아직 남은 이력, 경과(passed)는 그 기간이 지나 문항에서 빠지는 이력이다.
+ * 청약일을 미루면 target → passed 로 바뀌는 것을 화면이 배지로 보여 준다.
+ */
+export function dday(result, options = {}) {
+  const baseISO = options.baseDate || result.baseDate || todayISO();
+  const preset = PRESET_BY_KEY[options.presetKey] || FILTER_PRESETS[0];
+  const seen = new Set();
+  const windows = preset.windows.map((w) => {
+    const rows = [];
+    for (const ev of pickWindow(result, w.pick, w.days, baseISO)) {
+      const key = `${w.id}|${ev.date}|${ev.hospital}|${ev.kind}|${ev.code || ev.name}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const untilISO = isoAddDays(ev.date, w.days);
+      const daysLeft = daysBetween(baseISO, untilISO);
+      rows.push({ ...ev, windowId: w.id, windowLabel: w.label, untilISO, daysLeft, ...badgeOf(daysLeft) });
+    }
+    rows.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    return {
+      id: w.id,
+      label: w.label,
+      days: w.days,
+      target: rows.filter((r) => r.status === "target").length,
+      passed: rows.filter((r) => r.status === "passed").length,
+      rows,
+    };
+  });
+  const all = windows.flatMap((w) => w.rows);
+  const targets = all.filter((r) => r.status === "target");
+  const next = targets.slice().sort((a, b) => a.daysLeft - b.daysLeft)[0] || null;
+  return {
+    format: "simpyeong-dday/1",
+    baseDate: baseISO,
+    presetKey: preset.key,
+    presetLabel: preset.label,
+    presetShort: preset.short,
+    side: preset.side,
+    sideLabel: preset.sideLabel,
+    windows,
+    targetCount: targets.length,
+    passedCount: all.filter((r) => r.status === "passed").length,
+    nextExpiring: next ? { date: next.date, untilISO: next.untilISO, daysLeft: next.daysLeft, label: `${next.kind} · ${next.name || next.hospital}` } : null,
+    note: PRESET_NOTE,
+  };
+}
+
+/** 고지 판정 요약 — 카톡·메모에 붙여넣는 평문(고지서 정리 문구 1클릭 복사) */
+export function ddayText(model, options = {}) {
+  if (!model) return "";
+  const name = options.customer ? `${options.customer}님 ` : "";
+  const lines = [];
+  lines.push(`${name}청약 고지 정리 (${model.presetLabel})`);
+  lines.push(`청약 예정일 ${dotDate(model.baseDate)} · 고지 대상 ${model.targetCount}건${model.passedCount ? ` · 기간 경과 ${model.passedCount}건` : ""}`);
+  for (const w of model.windows) {
+    const t = w.rows.filter((r) => r.status === "target");
+    lines.push("");
+    lines.push(`[${w.label}] 해당 ${t.length}건`);
+    if (!t.length) {
+      lines.push("· 해당 없음");
+      continue;
+    }
+    for (const r of t.slice(0, 8)) {
+      lines.push(`· ${dotDate(r.date)} ${r.hospital || "병원 미기재"}${r.name ? " / " + r.name : ""} (${r.kind}${r.detail ? " · " + r.detail : ""}) — ${r.untilISO ? dotDate(r.untilISO) + "까지" : "날짜 확인"}${r.daysLeft >= 0 ? ` · D-${r.daysLeft}` : ""}`);
+    }
+    if (t.length > 8) lines.push(`· 외 ${t.length - 8}건`);
+  }
+  if (model.nextExpiring) lines.push("", `가장 먼저 빠지는 항목: ${model.nextExpiring.label} — ${model.nextExpiring.daysLeft}일 뒤`);
+  lines.push("", "참고용 정리입니다. 실제 고지는 고객 확인과 보험사 청약서 문항 기준을 따르며, 가입 가능 여부는 판정하지 않습니다.");
+  return lines.join("\n");
 }
 
 /* ────────────────────────────── 문자열 출력 ────────────────────────────── */

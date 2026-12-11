@@ -344,3 +344,74 @@ export function buildBookHTML(
     letter?: string;
   },
 ): string;
+
+/* ── v3.14.0 — 리모델링(유지·감액·해지·배서) 전후 비교 ── */
+export type RemodelStatus = "keep" | "reduce" | "cancel" | "endorse";
+export type RemodelContract = {
+  key: string;
+  insurer: string;
+  product: string;
+  startDate: string;
+  payTerm: string;
+  status: RemodelStatus;
+  statusLabel: string;
+  unnamed: boolean;
+  beforePremium: number | null;
+  afterPremium: number | null;
+  beforePaid: number | null;
+  afterPaid: number | null;
+  count: number;
+  kept: number;
+  note: string;
+  rows: Coverage[];
+};
+export type RemodelCore = {
+  id: GroupId;
+  label: string;
+  tone: string;
+  measure: "presence" | "lump" | "daily";
+  before: { count: number; has: boolean; value: number | null; target?: number | null; ratio?: number | null; level?: string; levelLabel?: string };
+  after: { count: number; has: boolean; value: number | null };
+  delta: number;
+};
+export type RemodelModel = {
+  format: string;
+  at: string;
+  name: string;
+  contracts: RemodelContract[];
+  changedCount: number;
+  statusCounts: Record<RemodelStatus, number>;
+  beforeRows: Coverage[];
+  afterRows: Coverage[];
+  proposal: Coverage[];
+  before: Summary;
+  after: Summary;
+  cmp: Comparison;
+  core: RemodelCore[];
+  premium: { before: number | null; after: number | null; delta: number | null; rate: number | null; unknown: number };
+  paidTotal: { before: number | null; after: number | null; delta: number | null; unknown: number };
+  lines: string[];
+  note: string;
+};
+export const REMODEL_STATUS: { key: RemodelStatus; label: string; note: string }[];
+export const REMODEL_CORE_IDS: GroupId[];
+export function remodelRowKey(row: Partial<Coverage>, index: number): string;
+export function remodel(
+  coverages: Coverage[],
+  opts?: {
+    contracts?: Partial<ContractGroup>[];
+    status?: Record<string, RemodelStatus>;
+    reducePremium?: Record<string, number>;
+    reduceAmounts?: Record<string, number>;
+    excluded?: Record<string, boolean>;
+    endorseNote?: Record<string, string>;
+    proposal?: Coverage[];
+    proposalPremium?: number;
+    beforePremium?: number | null;
+    beforePaid?: number | null;
+    name?: string;
+    at?: string;
+  },
+): RemodelModel;
+export function remodelMessage(model: RemodelModel, opts?: { name?: string; agent?: { org?: string; name?: string } }): string;
+export function remodelSheet(model: RemodelModel, opts?: { name?: string; date?: string; agent?: { name?: string } }): (string | number)[][];
