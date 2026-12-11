@@ -9,7 +9,7 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 10 Dec 2026 23:48:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:30:25 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>국고채 3년·10년 금리차 0.167%p, 1억 세후 차이는 월 1만 1,774원</title>
@@ -18,6 +18,22 @@
       <category>투자</category>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>기준금리 인상에도 장기 국고채 금리가 내리면서 3년물과 10년물 금리차가 0.167%p로 좁혀졌습니다. 1억원 기준 세후 이자와 미국 물가·재정적자 변수를 계산했습니다.</description>
+    </item>
+    <item>
+      <title>수익률 18.7%가 16.4%로 줄었다: 매매일지에 남길 여섯 칸</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-03-trading-journal-six-fields-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-03-trading-journal-six-fields-2026/</guid>
+      <category>금융</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>미국 개인투자자 66,465가구의 6년 매매 기록에서 비용 차감 전 연평균 수익률은 18.7%였지만 비용을 빼자 16.4%로 내려갔습니다. 회전율과 판단 근거를 대조하는 매매일지 여섯 칸을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>담석이 있는데 왜 누구는 지켜보고 누구는 수술할까: 담낭염·췌장염과 수술비·ERCP 약관</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-gallstone-cholecystitis-pancreatitis/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-gallstone-cholecystitis-pancreatitis/</guid>
+      <category>보험</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>건강검진 복부 초음파에서 담석(K80)이 발견돼도 무증상이면 경과 관찰이 원칙이지만, 담낭관·총담관을 막으면 급성 담낭염(K81)이나 담석성 췌장염(K85)으로 이어집니다. 복강경 담낭절제술과 내시경 역행 담췌관 조영술(ERCP)의 수술비 약관 차이를 정리했습니다.</description>
     </item>
     <item>
       <title>대출 4.64%와 예금 3.62%, 그 1퍼센트포인트를 먼저 갚는 이유</title>
@@ -234,22 +250,6 @@
       <category>금융</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <description>금값이 10% 오를 때 100g 기준으로 KRX 금시장은 112만 4,400원(9.3%), 골드뱅킹은 80만 2,008원(6.6%)이 남습니다. 골드뱅킹은 매입·매도에 각 1%가 붙어 금값이 2.02% 올라야 본전이고, KRX는 0.60%면 본전입니다.</description>
-    </item>
-    <item>
-      <title>천식: 증상이 잠잠해도 흡입기를 끊기 어려운 이유와 J45·J82.12 기준</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-asthma-airway-inflammation/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-asthma-airway-inflammation/</guid>
-      <category>보험</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>천식은 증상이 가라앉은 날에도 기관지 점막의 만성 염증과 과민성이 남아 있는 질환입니다. 조절제와 완화제의 역할 차이, KCD-9에서 신설된 J82.12와 기존 J45·J46 코드 구분, 약국 특례 V252 및 고지의무 확인 포인트를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>월세 세액공제, 연말 전에 확인할 5가지: 주소·무주택·증빙 체크</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/monthly-rent-tax-credit-2026-checklist/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/monthly-rent-tax-credit-2026-checklist/</guid>
-      <category>금융</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026년에 낸 월세는 연 1,000만 원까지 세액공제 대상입니다. 총급여 5,500만 원 이하이면서 종합소득금액 4,500만 원 이하라면 17%, 그 밖에 총급여 8,000만 원 이하라면 15%입니다. 월 70만 원을 냈다면 142만 8,000원 또는 126만 원이 줄어듭니다.</description>
     </item>
   </channel>
 </rss>
