@@ -1,0 +1,124 @@
+{
+  "slug": "isa-pension-irp-partial-withdrawal-2026",
+  "reviewedDraftHash": "sha256:84468648d1e2545bed01ea847f07d70c320c2fb0e0a1785a18c146e5a4f067e8",
+  "hashAlgo": "sha256",
+  "hashSource": "draft-file",
+  "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/isa-pension-irp-partial-withdrawal-2026.md",
+  "scores": {
+    "content": 28,
+    "evidence": 23,
+    "search": 18,
+    "ai": 14,
+    "tech": 9
+  },
+  "total": 92,
+  "p0": [],
+  "blocking": false,
+  "reviewer": "보반과장 + 뮤즈대리",
+  "reviewedAt": "2026-12-12T05:41:59+09:00",
+  "rubric": {
+    "content": 30,
+    "evidence": 25,
+    "search": 20,
+    "ai": 15,
+    "tech": 10
+  },
+  "minTotal": 90,
+  "merge": "per-category-min",
+  "keys": [
+    {
+      "reviewer": "보반과장",
+      "key": 1,
+      "role": "수치·법령·1차출처·계산검증",
+      "scope": [
+        "조세특례제한법 제91조의18 제7·8항 원문 대조",
+        "소득세법 시행령 제40조의3 · 제20조의2 원문 대조",
+        "근로자퇴직급여 보장법 시행령 제2조 · 제14조 원문 대조",
+        "원화 예시(1,500만·46만 2,000·400만·66만·900만·148만 5,000·118만 8,000·29만 7,000원) 검산",
+        "verify_tax_consistency 26/26 통과 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 24,
+        "search": 19,
+        "ai": 14,
+        "tech": 9
+      },
+      "total": 94,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "3대 절세계좌의 부분 인출·세금 0원 조건·한도 복원 불가 및 IRP 무주택 사유의 16.5% 과세 구분까지 법령 조문과 일치함",
+        "verify_tax_consistency 26/26 및 강조 기호 0개 통과 확인"
+      ],
+      "reviewedAt": "2026-12-12T05:44:00+09:00"
+    },
+    {
+      "reviewer": "뮤즈대리",
+      "key": 2,
+      "role": "시각·390px·가독성·AI인용·UX",
+      "scope": [
+        "제목·요약·12~18자 호흡 줄바꿈 점검",
+        "4열 비교표 모바일 카드 전환 구조 점검",
+        "매거진형 인용구(1)·형광펜(3) 및 강조 기호 0건 확인",
+        "compare 카드 및 /apps/pension-tax/run 연동 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 23,
+        "search": 18,
+        "ai": 14,
+        "tech": 9
+      },
+      "total": 92,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "4열 표 1개와 12~18자 호흡으로 390px 모바일 가독성 양호",
+        "매거진형 인용구·형광펜 적용 및 강조 기호 0개 확인"
+      ],
+      "reviewedAt": "2026-12-12T05:44:00+09:00"
+    }
+  ],
+  "keyTotals": {
+    "보반과장": 94,
+    "뮤즈대리": 92
+  },
+  "gate95": {
+    "reviewers": [
+      "인스팅대리",
+      "보반과장"
+    ],
+    "scores": {
+      "numbers": 25,
+      "law": 20,
+      "sources": 15,
+      "osmu": 12,
+      "style": 15,
+      "mobile": 9
+    },
+    "total": 96,
+    "zeroItems": [],
+    "minTotal": 95,
+    "notes": [
+      "조특법 제91조의18·소득세법 시행령 제40조의3/제20조의2·근퇴법 시행령 제2조/제14조 및 금감원 안내 교차검증 완료",
+      "세후 계산 8종 검산 일치, 강조 기호 0개, 4연동(/apps/pension-tax/run) 연결"
+    ],
+    "reviewedAt": "2026-12-12T05:44:00+09:00"
+  },
+  "reruns": 3,
+  "maxReruns": 3,
+  "gate": {
+    "minTotal": 90,
+    "requireHashBinding": true
+  },
+  "generator": "scripts/generate_review_json.py",
+  "generatedAt": "2026-12-12T05:41:59+09:00",
+  "warnings": [],
+  "draft": {
+    "title": "돈 급할 때 ISA·연금저축·IRP, 16.5% 안 물고 빼는 순서",
+    "category": "pension",
+    "publishedAt": "2026-12-12",
+    "baseDate": "2026-12-12"
+  }
+}
