@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 11 Dec 2026 08:30:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:28:42 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>돈 급할 때 ISA·연금저축·IRP, 16.5% 안 물고 빼는 순서</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/isa-pension-irp-partial-withdrawal-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/isa-pension-irp-partial-withdrawal-2026/</guid>
+      <category>연금</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>12월 31일 연금계좌 마감을 앞두고 급전이 생길 때 ISA 납입원금과 연금저축 당해 납입분은 추징세 없이 인출되지만, IRP 900만 원 전액 해지 시에는 16.5%(148만 5,000원)가 부과됩니다.</description>
+    </item>
     <item>
       <title>국고채 3년·10년 금리차 0.167%p, 1억 세후 차이는 월 1만 1,774원</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/bond-yield-curve-167bp-gap-2026/</link>
@@ -242,14 +250,6 @@
       <category>경제</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <description>2027년 예산안이 12월 2일 국회를 통과하며 0~2세 보육료 지원단가가 6% 오릅니다. 2026년 단가에 적용한 계산값은 0세반 619,040원, 1세반 545,900원, 2세반 451,560원입니다. 0~2세 부모부담보육료는 0원이라 학부모 고지서는 그대로입니다.</description>
-    </item>
-    <item>
-      <title>금 투자 3가지 비교: KRX 금시장, 골드뱅킹, 금 ETF의 비용과 세금</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/gold-investment-krx-bank-etf-cost-tax/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/gold-investment-krx-bank-etf-cost-tax/</guid>
-      <category>금융</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>금값이 10% 오를 때 100g 기준으로 KRX 금시장은 112만 4,400원(9.3%), 골드뱅킹은 80만 2,008원(6.6%)이 남습니다. 골드뱅킹은 매입·매도에 각 1%가 붙어 금값이 2.02% 올라야 본전이고, KRX는 0.60%면 본전입니다.</description>
     </item>
   </channel>
 </rss>
