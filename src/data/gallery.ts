@@ -106,12 +106,12 @@ export const galleryItems: GalleryItem[] = [
   /* quant-screening-daily:BEGIN — render_quant_cards.mjs --gallery가 매일 이 블록만 새로 씁니다 */
   {
     id: "quant-screening-daily",
-    title: "4대 시장 퀀트 스크리닝 (12/12)",
+    title: "4대 시장 퀀트 스크리닝 (12/13)",
     tagline: "골든 시그널로 본 4종목",
     summary:
-      "12월 12일 토요일 08:20 퀀트 스크리닝에서 미국 주식 맥도날드(MCD, 100점)·미국 ETF TLT(100점)·국내 주식 현대모비스(95점)·국내 ETF TIGER 미국채30년스트립액티브(합성_H)(100점)가 시장별 1위에 올랐습니다. 미국장은 나스닥(+1.07%)과 S&P500(+0.27%)이 반등했지만 퀀트 상위는 방어주와 채권 ETF가 차지했고, 국내는 전일 코스피 -5.36% 급락 속 현대모비스와 미국채 30년물 ETF가 상위에 올랐습니다.",
+      "12월 13일 일요일 08:20 퀀트 스크리닝은 주말 휴장으로 직전 거래일(미국 12-12 · 국내 12-11) 기준을 유지하며 맥도날드(MCD, 100점)·TLT(100점)·현대모비스(95점)·TIGER 미국채30년스트립액티브(합성_H)(100점)가 각 시장 1위를 지켰습니다. 200종목 중 81개가 골든 시그널을 유지했고 방어주와 장기 채권 ETF 강세가 이어졌습니다.",
     category: "cardnews",
-    createdAt: "2026-12-12",
+    createdAt: "2026-12-13",
     tags: ["퀀트 스크리닝", "골든 시그널", "미국 주식", "국내 주식", "ETF"],
     slides: [
       { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 MCD·미국 ETF TLT·국내 주식 현대모비스·국내 ETF 미국채30년스트립", caption: "표지 — 골든 시그널로 본 4종목" },
@@ -119,10 +119,10 @@ export const galleryItems: GalleryItem[] = [
       { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — iShares 20년+ 미 국채 $81.78 (+0.28%), 거래량 약 4,128.9만 주, RSI / 제공 52.5, 골든 시그널 / 제공 100점", caption: "미국 ETF 1위 — iShares 20년+ 미 국채 $81.78 (+0.28%)" },
       { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — 현대모비스 374,000원 (-2.09%), 거래량 약 60.4만 주, RSI / 제공 64.9, 골든 시그널 / 제공 95점", caption: "국내 주식 1위 — 현대모비스 374,000원 (-2.09%)" },
       { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — TIGER 미국채30년스트립액티브(합성_H) 34,670원 (+1.54%), 거래량 약 20.4만 주, RSI / 제공 57.3, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — TIGER 미국채30년스트립액티브(합성_H) 34,670원 (+1.54%)" },
-      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "주말 정리, 세 가지 체크포인트 — 미국장 마감 S&P500 7,065.27 (+0.27%) / 나스닥 23,584.28 (+1.07%), 주간 시그널 미국 MCD·TLT / 국내 현대모비스·미국채30년, 환율·금리 원/달러 1,327.7원 (+6.5원) / 미 10년물 4.90%", caption: "마무리 — 개장 전 체크포인트 3" },
+      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "월요일 개장 전, 세 가지 체크포인트 — 미국장 마감 S&P500 7,066.17 (+0.28%) / 나스닥 23,587.96 (+1.09%), 주간 시그널 미국 MCD·TLT / 국내 현대모비스·미국채30년, 환율·국내장 원/달러 1,325.3원대 / 코스피 5,064.32 (-5.36%)", caption: "마무리 — 개장 전 체크포인트 3" },
     ],
     basis:
-      "기준 2026. 12. 12 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
+      "기준 2026. 12. 13 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
     related: [{ label: "오늘의 시장 확인 — 데일리 브리프", href: "/board/" }],
   },
   /* quant-screening-daily:END */
