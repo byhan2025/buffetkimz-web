@@ -1,5 +1,5 @@
 {
-  "default": "2026-12-12",
+  "default": "2026-12-13",
   "paths": {
     "/posts/ai-coverage-tool": "2026-11-21",
     "/posts/ai-work-order": "2026-11-21",
@@ -78,6 +78,7 @@
     "/posts/mistaken-transfer-return-support-2026": "2026-12-07",
     "/posts/monthly-rent-tax-credit-2026-checklist": "2026-12-03",
     "/posts/overseas-stock-capital-gains-tax-2026": "2026-11-27",
+    "/posts/overseas-stock-year-end-sell-deadline-2026": "2026-12-13",
     "/posts/parking-cma-mmf-withdrawal-order": "2026-12-03",
     "/posts/pension-900-limit-tax-break-even": "2026-12-04",
     "/posts/pension-account-government-bond-20y-compound": "2026-12-02",
@@ -123,7 +124,7 @@
     "/gallery/pension-accounts": "2026-11-22",
     "/gallery/pension-draw-order": "2026-11-22",
     "/gallery/pension-retire-checklist": "2026-11-22",
-    "/board": "2026-12-12",
+    "/board": "2026-12-13",
     "/letters/2026-11-21": "2026-11-21"
   }
 }
