@@ -1,6 +1,6 @@
 {
   "slug": "isa-pension-irp-partial-withdrawal-2026",
-  "reviewedDraftHash": "sha256:84468648d1e2545bed01ea847f07d70c320c2fb0e0a1785a18c146e5a4f067e8",
+  "reviewedDraftHash": "sha256:ac64f1691df851a3c22e602a265455b73e8e6fafbcab91ae71b4a9ba5244dc37",
   "hashAlgo": "sha256",
   "hashSource": "draft-file",
   "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/isa-pension-irp-partial-withdrawal-2026.md",
@@ -15,7 +15,7 @@
   "p0": [],
   "blocking": false,
   "reviewer": "보반과장 + 뮤즈대리",
-  "reviewedAt": "2026-12-12T05:41:59+09:00",
+  "reviewedAt": "2026-12-12T09:53:21+09:00",
   "rubric": {
     "content": 30,
     "evidence": 25,
@@ -113,7 +113,7 @@
     "requireHashBinding": true
   },
   "generator": "scripts/generate_review_json.py",
-  "generatedAt": "2026-12-12T05:41:59+09:00",
+  "generatedAt": "2026-12-12T09:53:21+09:00",
   "warnings": [],
   "draft": {
     "title": "돈 급할 때 ISA·연금저축·IRP, 16.5% 안 물고 빼는 순서",
