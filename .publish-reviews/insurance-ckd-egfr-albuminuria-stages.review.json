@@ -1,0 +1,99 @@
+{
+  "slug": "insurance-ckd-egfr-albuminuria-stages",
+  "reviewedDraftHash": "sha256:e5c3b7959dc661233ec878039870c3af9ccf0bb69bad270056ac78a8112ea42a",
+  "hashAlgo": "sha256",
+  "hashSource": "draft-file",
+  "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/insurance-ckd-egfr-albuminuria-stages.md",
+  "scores": {
+    "content": 28,
+    "evidence": 23,
+    "search": 19,
+    "ai": 14,
+    "tech": 9
+  },
+  "total": 93,
+  "p0": [],
+  "blocking": false,
+  "reviewer": "보반과장 + 뮤즈대리",
+  "reviewedAt": "2026-12-12T14:11:58+09:00",
+  "rubric": {
+    "content": 30,
+    "evidence": 25,
+    "search": 20,
+    "ai": 15,
+    "tech": 10
+  },
+  "minTotal": 90,
+  "merge": "per-category-min",
+  "keys": [
+    {
+      "reviewer": "보반과장",
+      "key": 1,
+      "role": "수치·법령·출처·빌드",
+      "scope": [
+        "질병관리청 국가건강정보포털 만성콩팥병 대조",
+        "NIDDK 진단 기준 대조",
+        "KCD-9 N18 및 복지부 산정특례 고시 제2026-243호 대조",
+        "금감원 금융꿀팁 154호 고지의무 대조"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 24,
+        "search": 19,
+        "ai": 14,
+        "tech": 9
+      },
+      "total": 94,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "eGFR 60/15, UACR 30/300, 3개월 기준, N18.1~18.5, V001/V003/V005 10% 당일 한정 모두 1차 출처 확인"
+      ],
+      "reviewedAt": "2026-12-12T14:12:00+09:00"
+    },
+    {
+      "reviewer": "뮤즈대리",
+      "key": 2,
+      "role": "시각·문체·강조기호·구조",
+      "scope": [
+        "1200x630 WebP 썸네일 실물 검수",
+        "강조 기호 0건 확인",
+        "비교 카드 및 마크다운 표·인용구 가독성 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 23,
+        "search": 19,
+        "ai": 14,
+        "tech": 9
+      },
+      "total": 93,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "AI 강조기호 0개 통과, 썸네일 텍스트 없음 확인"
+      ],
+      "reviewedAt": "2026-12-12T14:12:00+09:00"
+    }
+  ],
+  "keyTotals": {
+    "보반과장": 94,
+    "뮤즈대리": 93
+  },
+  "gate95": {},
+  "reruns": 3,
+  "maxReruns": 3,
+  "gate": {
+    "minTotal": 90,
+    "requireHashBinding": true
+  },
+  "generator": "scripts/generate_review_json.py",
+  "generatedAt": "2026-12-12T14:11:58+09:00",
+  "warnings": [],
+  "draft": {
+    "title": "콩팥 수치 한 번 낮으면 바로 만성콩팥병일까: 사구체 여과율·알부민뇨와 N18 약관",
+    "category": "insurance",
+    "publishedAt": "2026-12-12",
+    "baseDate": "2026-12-12"
+  }
+}
