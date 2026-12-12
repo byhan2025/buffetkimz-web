@@ -1,0 +1,101 @@
+{
+  "slug": "column-04-non-consumption-spending-order-2026",
+  "reviewedDraftHash": "sha256:f8ddf79e9328c90cb9f5c12bd180ef1e1b4bfbacb3190d92f3262787d7912d5b",
+  "hashAlgo": "sha256",
+  "hashSource": "draft-file",
+  "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/column-04-non-consumption-spending-order-2026.md",
+  "scores": {
+    "content": 28,
+    "evidence": 23,
+    "search": 18,
+    "ai": 14,
+    "tech": 9
+  },
+  "total": 92,
+  "p0": [],
+  "blocking": false,
+  "reviewer": "보반과장 + 뮤즈대리",
+  "reviewedAt": "2026-12-12T16:47:17+09:00",
+  "rubric": {
+    "content": 30,
+    "evidence": 25,
+    "search": 20,
+    "ai": 15,
+    "tech": 10
+  },
+  "minTotal": 90,
+  "merge": "per-category-min",
+  "keys": [
+    {
+      "reviewer": "보반과장",
+      "key": 1,
+      "role": "수치·1차출처·계산검증",
+      "scope": [
+        "국가데이터처 2026년 3/4분기 가계동향조사 결과 원문 대조",
+        "한국은행 2026년 3/4분기중 가계신용(잠정) 원문 대조",
+        "닥터총괄 3대 검토사항(가구소득/근로소득 구분, 가계신용 인과 단정 배제, AI 개인정보 분리) 반영",
+        "비소비지출 2.9% 가정 계산(105만 8,000원·108만 9,000원·8만 5,000원·102만 원·6.7%) 검산"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 24,
+        "search": 18,
+        "ai": 14,
+        "tech": 9
+      },
+      "total": 93,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "1차 기관 보도자료 원문과 전 수치 일치",
+        "강조 기호 0개 및 줄표 0개 준수"
+      ],
+      "reviewedAt": "2026-12-12T16:47:17+09:00"
+    },
+    {
+      "reviewer": "뮤즈대리",
+      "key": 2,
+      "role": "가독성·구조·SEO·규정검증",
+      "scope": [
+        "Answer-First 도입부 및 질문-직답 구조 확인",
+        "표·FAQ·체크 순서 4단계 가독성 점검",
+        "AI 강조 기호·금지어·내부 표기 0건 점검"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 23,
+        "search": 19,
+        "ai": 14,
+        "tech": 9
+      },
+      "total": 93,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "정기결제와 통계상 비소비지출 구분 명확화",
+        "1200x630 썸네일 규격 확인"
+      ],
+      "reviewedAt": "2026-12-12T16:47:17+09:00"
+    }
+  ],
+  "keyTotals": {
+    "보반과장": 93,
+    "뮤즈대리": 93
+  },
+  "gate95": {},
+  "reruns": 0,
+  "maxReruns": 3,
+  "gate": {
+    "minTotal": 90,
+    "requireHashBinding": true
+  },
+  "generator": "scripts/generate_review_json.py",
+  "generatedAt": "2026-12-12T16:47:17+09:00",
+  "warnings": [],
+  "draft": {
+    "title": "가구소득 0.8% 늘 때 비소비지출은 11% 늘었다: 지출 점검 순서",
+    "category": "finance",
+    "publishedAt": "2026-12-12",
+    "baseDate": "2026-12-12"
+  }
+}
