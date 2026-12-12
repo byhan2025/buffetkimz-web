@@ -1,0 +1,123 @@
+{
+  "slug": "overseas-stock-year-end-sell-deadline-2026",
+  "reviewedDraftHash": "sha256:35c8cb9a108383dd9b48f355bfcdcba68391933429de70780e37de6ee1f3377a",
+  "hashAlgo": "sha256",
+  "hashSource": "draft-file",
+  "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/overseas-stock-year-end-sell-deadline-2026.md",
+  "scores": {
+    "content": 28,
+    "evidence": 23,
+    "search": 18,
+    "ai": 14,
+    "tech": 9
+  },
+  "total": 92,
+  "p0": [],
+  "blocking": false,
+  "reviewer": "보반과장 + 뮤즈대리",
+  "reviewedAt": "2026-12-13T05:38:45+09:00",
+  "rubric": {
+    "content": 30,
+    "evidence": 25,
+    "search": 20,
+    "ai": 15,
+    "tech": 10
+  },
+  "minTotal": 90,
+  "merge": "per-category-min",
+  "keys": [
+    {
+      "reviewer": "보반과장",
+      "key": 1,
+      "role": "수치·법령·1차 출처·빌드 (1-Key)",
+      "scope": [
+        "소득세법 제98조·제103조·제118조의2 및 지방세법 제103조의3 대조",
+        "토스증권(2026-12-09)·유안타증권(2026-12-07) 최종 매매일 공지 확인",
+        "audit_number_checks.py 99/100(미확인 0)·verify:tax 26/26 통과",
+        "calendar.ts 12월 29일 마감 일정 연동 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 24,
+        "search": 19,
+        "ai": 14,
+        "tech": 9
+      },
+      "total": 94,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "미국 12월 29일 최종 매도(한국시간 30일 09:50)·국내 결제일 12월 31일 및 30일 데이마켓 2027년 귀속 분기 확인",
+        "650만 원 이익 계좌에서 400만 원 손실 확정 시 세액 88만 원->0원 산수 및 250만 원 공제 이월 불가 확인"
+      ],
+      "reviewedAt": "2026-12-13T05:38:00+09:00"
+    },
+    {
+      "reviewer": "뮤즈대리",
+      "key": 2,
+      "role": "시각·카드·390px 실물 UX·문체 (2-Key)",
+      "scope": [
+        "1200x630 WebP 썸네일 대비(7.87) 및 줄바꿈 육안 확인",
+        "4열 표 2개(390px 카드 전환 규격 충족)",
+        "매거진형 인용구 2·형광펜 3·강조 기호 0건 확인",
+        "제목 줄표 제거 및 첫 문장 직답형 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 23,
+        "search": 18,
+        "ai": 14,
+        "tech": 9
+      },
+      "total": 92,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "제목과 요약, 본문에서 강조 기호('', \"\", **) 0건 확인",
+        "비교 카드 2항목과 /apps/overseas-stock-tax/run 도구 링크 배치 확인"
+      ],
+      "reviewedAt": "2026-12-13T05:38:30+09:00"
+    }
+  ],
+  "keyTotals": {
+    "보반과장": 94,
+    "뮤즈대리": 92
+  },
+  "gate95": {
+    "reviewers": [
+      "인스팅대리",
+      "보반과장"
+    ],
+    "scores": {
+      "numbers": 25,
+      "law": 20,
+      "sources": 15,
+      "osmu": 13,
+      "style": 15,
+      "mobile": 9
+    },
+    "total": 97,
+    "zeroItems": [],
+    "minTotal": 95,
+    "notes": [
+      "수치 67건 전수 검산 99/100(미확인 0)·소득세법 제98조·제103조 및 증권사 2026-12 공지 5건 대조 완료",
+      "글·일정(calendar.ts 12월 29일 마감) 2종 연동 및 /apps/overseas-stock-tax/run 연결 완료"
+    ],
+    "reviewedAt": "2026-12-13T05:39:00+09:00"
+  },
+  "reruns": 1,
+  "maxReruns": 3,
+  "gate": {
+    "minTotal": 90,
+    "requireHashBinding": true
+  },
+  "generator": "scripts/generate_review_json.py",
+  "generatedAt": "2026-12-13T05:38:45+09:00",
+  "warnings": [],
+  "draft": {
+    "title": "미국주식 연말 손실 확정, 12월 29일 넘기면 88만 원 세금이 그대로 남습니다",
+    "category": "invest",
+    "publishedAt": "2026-12-13",
+    "baseDate": "2026-12-13"
+  }
+}

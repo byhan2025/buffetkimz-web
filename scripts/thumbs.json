@@ -1615,6 +1615,24 @@
       "sub": "66,465가구 6년 추적 · 판단과 결과를 대조하는 표",
       "date": "2026.12.11",
       "alt": "어두운 남색 책상 위에 펼쳐진 가죽 노트와 만년필, 6칸으로 나뉜 기록표와 나란히 놓인 황동 시계 — 매수 판단과 사후 결과를 대조하는 매매일지 자리"
+    },
+    {
+      "slug": "overseas-stock-year-end-sell-deadline-2026",
+      "out": "public/thumbs/overseas-stock-year-end-sell-deadline-2026.webp",
+      "art": "downloads/thumbs-raw/column-03-trading-journal-six-fields-2026.png",
+      "badge": [
+        "투자 · 절세",
+        "2026.12"
+      ],
+      "accent": "#F2D08C",
+      "headline": [
+        "12월 29일 마감",
+        "88만 원 세금 차이"
+      ],
+      "accentLine": 1,
+      "sub": "결제일 12월 31일 기준 · 이동평균법 재매수 순서까지",
+      "date": "2026.12.13",
+      "alt": "12월 29일과 31일에 표시가 된 탁상 달력 옆에 증권사 체결 내역서와 계산기가 놓인 책상 풍경"
     }
   ]
 }
