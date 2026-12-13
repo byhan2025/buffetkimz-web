@@ -861,11 +861,15 @@ export default function SilsonCompare({ compact = false }: { compact?: boolean }
             step={10000}
             hint="영수증의 공단부담금. 넣으면 실제 건보 본인부담률로 계산합니다(넣지 않으면 병원 등급 평균)."
           />
-          <label className="block py-2.5 md:col-span-3">
-            <span className="mb-1 block text-[12px] text-ink-faint">산정특례 등록 — 5세대 급여 통원 건보 본인부담률</span>
+          <div className="py-2.5 md:col-span-3">
+            <label className="block" htmlFor="silson-special">
+              <span className="mb-1 block text-[12px] text-ink-faint">산정특례 등록 — 5세대 급여 통원 건보 본인부담률</span>
+            </label>
             <select
+              id="silson-special"
               value={specialType}
               onChange={(e) => setSpecialType(e.target.value as SpecialType)}
+              aria-describedby="silson-special-hint"
               className="w-full rounded-lg border border-line bg-white px-2 py-1.5 text-[12.5px] text-ink focus:border-brand focus:outline-none md:max-w-[320px]"
             >
               {SPECIAL_LIST.map((s) => (
@@ -874,10 +878,10 @@ export default function SilsonCompare({ compact = false }: { compact?: boolean }
                 </option>
               ))}
             </select>
-            <span className="mt-1 block text-[11.5px] leading-relaxed text-ink-faint">
+            <span id="silson-special-hint" className="mt-1 block text-[11.5px] leading-relaxed text-ink-faint">
               암은 5%, 희귀·중증난치질환은 2026년 12월 1일 진료분부터 7%(그 이전 10%)이고, 20% 하한과 비교합니다. 비급여 ‘중증(특약1)’ 선택과는 별개입니다(중증 비급여라도 산정특례가 아니면 병원 등급 본인부담률).
             </span>
-          </label>
+          </div>
           <p className="py-3 text-[12px] leading-relaxed text-ink-faint md:col-span-2 md:py-6">
             금액은 진료 1건 기준입니다. 연간 누적 한도(비급여 5천만·1천만원, 통원 100회·100일)와 보험료는 반영하지 않습니다. 도수치료는 2026년 7월부터 관리급여(본인부담 95%)로 바뀌어
             급여 칸에 넣는 것이 맞고, 비급여 3대 칸에는 2026년 7월 이전 진료만 넣으세요.
