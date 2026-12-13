@@ -130,7 +130,7 @@ export type TodayData = {
   tool: { label: string; cta: string; href: string; note: string };
 };
 
-const AS_OF = "2026-12-14T06:20:00+09:00";
+const AS_OF = "2026-12-14T08:20:00+09:00";
 const NEXT_CHECK = "2026-12-14T17:00:00+09:00";
 
 /** 등락률 계산 기준 — 퍼센트마다 분모를 다시 쓰지 않고 여기서 한 번 밝힌다. */
@@ -308,8 +308,8 @@ export const today: TodayData = {
         "누구에게 — 2013년 3월 이전 가입·재가입 조건이 없는 실손 계약",
       ],
       publishedAt: "2026-11-19",
-      asOf: "2026-12-14T06:20:00+09:00",
-      fetchedAt: "2026-12-14T06:20:00+09:00",
+      asOf: "2026-12-14T08:20:00+09:00",
+      fetchedAt: "2026-12-14T08:20:00+09:00",
       nextCheckAt: "2026-12-14T17:00:00+09:00",
       status: "ok",
       sourceLabel: "금융위원회 보도자료 (2026. 11. 19.)",
@@ -330,8 +330,8 @@ export const today: TodayData = {
         "수령 — 퇴직연금사업자 35곳 중 30곳이 비대면 청구를 받습니다. 사업자 홈페이지나 앱에서 신청하고 증빙서류를 온라인으로 내면 은행에 가지 않아도 되고, 나머지 5곳은 2027년 6월까지 도입합니다",
       ],
       publishedAt: "2026-12-01",
-      asOf: "2026-12-14T06:20:00+09:00",
-      fetchedAt: "2026-12-14T06:20:00+09:00",
+      asOf: "2026-12-14T08:20:00+09:00",
+      fetchedAt: "2026-12-14T08:20:00+09:00",
       nextCheckAt: "2026-12-14T17:00:00+09:00",
       status: "ok",
       sourceLabel: "금융위원회·고용노동부·금융감독원 보도자료 (2026. 12. 1.)",
@@ -349,8 +349,8 @@ export const today: TodayData = {
         "확인 — 금융사 마감 시각을 피해 12월 29~30일에 이체를 마칩니다",
       ],
       publishedAt: "2026-07-01",
-      asOf: "2026-12-14T06:20:00+09:00",
-      fetchedAt: "2026-12-14T06:20:00+09:00",
+      asOf: "2026-12-14T08:20:00+09:00",
+      fetchedAt: "2026-12-14T08:20:00+09:00",
       nextCheckAt: "2026-12-14T17:00:00+09:00",
       status: "ok",
       sourceLabel: "소득세법 제59조의3 (연금계좌세액공제)",
@@ -369,8 +369,8 @@ export const today: TodayData = {
         "결과 — 한국시간 12월 10일 새벽 4시에 결정과 점도표가, 4시 30분에 기자회견이 나옵니다",
       ],
       publishedAt: "2026-11-28",
-      asOf: "2026-12-14T06:20:00+09:00",
-      fetchedAt: "2026-12-14T06:20:00+09:00",
+      asOf: "2026-12-14T08:20:00+09:00",
+      fetchedAt: "2026-12-14T08:20:00+09:00",
       nextCheckAt: "2026-12-14T17:00:00+09:00",
       status: "ok",
       sourceLabel: "CME 페드워치 · 미 연준 FOMC 일정 (2026. 11. 28. 04:05 확인)",
@@ -384,8 +384,8 @@ export const today: TodayData = {
 
   ai: {
     label: "AI 정리",
-    asOf: "2026-12-14T06:20:00+09:00",
-    asOfLabel: "기준 12. 14. 06:20",
+    asOf: "2026-12-14T08:20:00+09:00",
+    asOfLabel: "기준 12. 14. 08:20",
     sourceLabel: "CNBC · Reuters · 금융위원회 · 한국은행 (12. 14. 06:20 확인)",
     sourceUrl: "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
     lines: [
