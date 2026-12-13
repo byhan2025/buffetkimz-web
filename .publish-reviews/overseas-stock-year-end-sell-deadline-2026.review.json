@@ -1,6 +1,6 @@
 {
   "slug": "overseas-stock-year-end-sell-deadline-2026",
-  "reviewedDraftHash": "sha256:35c8cb9a108383dd9b48f355bfcdcba68391933429de70780e37de6ee1f3377a",
+  "reviewedDraftHash": "sha256:460ce542af4e1d3ca3f4cca10db5a9912d7e5be78267fb5ce52f1eb5b0082d49",
   "hashAlgo": "sha256",
   "hashSource": "draft-file",
   "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/overseas-stock-year-end-sell-deadline-2026.md",
@@ -15,7 +15,7 @@
   "p0": [],
   "blocking": false,
   "reviewer": "보반과장 + 뮤즈대리",
-  "reviewedAt": "2026-12-13T05:38:45+09:00",
+  "reviewedAt": "2026-12-13T09:58:00+09:00",
   "rubric": {
     "content": 30,
     "evidence": 25,
@@ -48,9 +48,10 @@
       "blocking": false,
       "notes": [
         "미국 12월 29일 최종 매도(한국시간 30일 09:50)·국내 결제일 12월 31일 및 30일 데이마켓 2027년 귀속 분기 확인",
-        "650만 원 이익 계좌에서 400만 원 손실 확정 시 세액 88만 원->0원 산수 및 250만 원 공제 이월 불가 확인"
+        "650만 원 이익 계좌에서 400만 원 손실 확정 시 세액 88만 원->0원 산수 및 250만 원 공제 이월 불가 확인",
+        "2026-12-13 정정 반영 — 마감은 12/31 국내 결제 기준이고, 12/30 09:50 KST는 토스증권 공지 기준, 정규장 종료 전 매도는 여유를 둔 권고로만 서술. 확정신고는 소득세법 제110조 제2항에 따라 세액 0원·결손이어도 적용."
       ],
-      "reviewedAt": "2026-12-13T05:38:00+09:00"
+      "reviewedAt": "2026-12-13T09:58:00+09:00"
     },
     {
       "reviewer": "뮤즈대리",
@@ -76,7 +77,7 @@
         "제목과 요약, 본문에서 강조 기호('', \"\", **) 0건 확인",
         "비교 카드 2항목과 /apps/overseas-stock-tax/run 도구 링크 배치 확인"
       ],
-      "reviewedAt": "2026-12-13T05:38:30+09:00"
+      "reviewedAt": "2026-12-13T09:58:00+09:00"
     }
   ],
   "keyTotals": {
@@ -101,23 +102,37 @@
     "minTotal": 95,
     "notes": [
       "수치 67건 전수 검산 99/100(미확인 0)·소득세법 제98조·제103조 및 증권사 2026-12 공지 5건 대조 완료",
-      "글·일정(calendar.ts 12월 29일 마감) 2종 연동 및 /apps/overseas-stock-tax/run 연결 완료"
+      "글·일정(calendar.ts 12월 29일 마감) 2종 연동 및 /apps/overseas-stock-tax/run 연결 완료",
+      "2026-12-13 정정 반영 — calendar.ts 항목도 토스·유안타 공지 구분과 체결 기준을 함께 적도록 수정(마감일 상수는 현지 12/29 유지)."
     ],
-    "reviewedAt": "2026-12-13T05:39:00+09:00"
+    "reviewedAt": "2026-12-13T09:58:00+09:00"
   },
-  "reruns": 1,
+  "reruns": 2,
   "maxReruns": 3,
   "gate": {
     "minTotal": 90,
     "requireHashBinding": true
   },
   "generator": "scripts/generate_review_json.py",
-  "generatedAt": "2026-12-13T05:38:45+09:00",
+  "generatedAt": "2026-12-13T09:58:00+09:00",
   "warnings": [],
   "draft": {
     "title": "미국주식 연말 손실 확정, 12월 29일 넘기면 88만 원 세금이 그대로 남습니다",
     "category": "invest",
     "publishedAt": "2026-12-13",
     "baseDate": "2026-12-13"
-  }
+  },
+  "rebind": [
+    {
+      "at": "2026-12-13T09:58:00+09:00",
+      "reason": "회의실 닥터총괄 정정(17시 갱신 전) — 마감 안내를 12/31 국내 결제 기준으로 통일하고, 토스증권 한국시간 12/30 09:50은 토스 기준으로만 남기며 정규장 종료 전은 여유 권고로 구분. 주문 접수만으로는 반영되지 않고 체결 기준임을 명시. 확정신고 안내를 소득세법 제110조 제2항 기준(과세표준 없음·결손에도 신고 규정 적용)으로 교체하고 88만→0원 예시 전제를 명시.",
+      "checked": [
+        "토스증권 2026-12-09 공지 원문(corp.tossinvest.com/ko/post?category=52&id=26914) — 마지막 매매 한국시간 2026-12-30 09:50(현지 12/29 애프터마켓 종료), 결제일 12/31, 이동평균법",
+        "유안타증권 2026-12-07 공지 원문 — 미국 12.29 매도·12.31 국내 결제(T+2), 시각 미표기, 최종 매도일 이전 매도 권고",
+        "소득세법 제110조 원문(law.go.kr) — 제1항 신고기간 다음 해 5월 1일~31일, 제2항 과세표준 없음·결손금액에도 제1항 적용",
+        "audit_number_checks 99/100·publish_pipeline validate 오류 0 재확인"
+      ],
+      "supersedes": "1-Key 노트의 12/29 최종 매도(한국시간 30일 09:50) 단일 마감 서술, gate95 노트의 'calendar.ts 12월 29일 마감' 서술"
+    }
+  ]
 }
