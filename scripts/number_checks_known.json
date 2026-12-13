@@ -640,6 +640,762 @@
    "formula": "(650 - 400 - 250) * 10000 * 0.22",
    "basis": "650만 원 이익 계좌에서 400만 원 손실을 확정해 순 양도소득 250만 원 이하가 되면 기본공제 250만 원 차감 후 과세표준과 세액이 0원이 된다",
    "source": "소득세법 제103조(연 250만 원 기본공제) 및 국세청 해외주식과 세금 안내로 직접 계산"
+  },
+  {
+   "text": "2억원",
+   "value": 200000000,
+   "family": "krw",
+   "formula": "100000000 / 0.5",
+   "basis": "1억원을 PBR 0.5배 기업에 투자할 때 매입하는 장부 순자산",
+   "source": "PBR 정의로 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "400만원",
+   "value": 4000000,
+   "family": "krw",
+   "formula": "200000000 * 0.02",
+   "basis": "장부 순자산 2억원에 ROE 2%를 곱한 연간 순이익",
+   "source": "PBR=PER×ROE로 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "4.0%",
+   "value": 4.0,
+   "family": "pct",
+   "formula": "4000000 / 100000000 * 100",
+   "basis": "투자금 1억원 대비 연간 순이익 400만원 비율",
+   "source": "시나리오 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "25.0배",
+   "value": 25.0,
+   "family": "multiple",
+   "formula": "0.5 / 0.02",
+   "basis": "PBR 0.5배 ÷ ROE 2% = 실질 PER 25.0배",
+   "source": "PBR=PER×ROE로 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1억 2,500만원",
+   "value": 125000000,
+   "family": "krw",
+   "formula": "100000000 / 0.8",
+   "basis": "1억원을 PBR 0.8배 기업에 투자할 때 매입하는 장부 순자산",
+   "source": "PBR 정의로 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1,500만원",
+   "value": 15000000,
+   "family": "krw",
+   "formula": "125000000 * 0.12",
+   "basis": "장부 순자산 1억 2,500만원에 ROE 12%를 곱한 연간 순이익",
+   "source": "PBR=PER×ROE로 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "15.0%",
+   "value": 15.0,
+   "family": "pct",
+   "formula": "15000000 / 100000000 * 100",
+   "basis": "투자금 1억원 대비 연간 순이익 1,500만원 비율",
+   "source": "시나리오 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "6.67배",
+   "value": 6.67,
+   "family": "multiple",
+   "formula": "0.8 / 0.12",
+   "basis": "PBR 0.8배 ÷ ROE 12% = 실질 PER 6.67배",
+   "source": "PBR=PER×ROE로 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "3.75배",
+   "value": 3.75,
+   "family": "multiple",
+   "formula": "15000000 / 4000000",
+   "basis": "1,500만원 ÷ 400만원 = 3.75배",
+   "source": "시나리오 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1,100만원",
+   "value": 11000000,
+   "family": "krw",
+   "formula": "15000000 - 4000000",
+   "basis": "연간 순이익 차이 1,500만원 - 400만원",
+   "source": "시나리오 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "3억 3,333만원",
+   "value": 333330000,
+   "family": "krw",
+   "formula": "100000000 / 0.3",
+   "basis": "1억원을 PBR 0.3배 기업에 투자할 때의 장부 순자산(만원 단위 반올림)",
+   "source": "PBR 정의로 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1,667만원",
+   "value": 16670000,
+   "family": "krw",
+   "formula": "333330000 * 0.05",
+   "basis": "장부 순자산 3억 3,333만원에 ROE -5% 적용 시 연간 순손실 크기",
+   "source": "시나리오 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "16.7%",
+   "value": 16.7,
+   "family": "pct",
+   "formula": "16670000 / 100000000 * 100",
+   "basis": "투자금 1억원 대비 연간 순손실률 크기",
+   "source": "시나리오 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "2억 5,793만원",
+   "value": 257930000,
+   "family": "krw",
+   "formula": "333330000 * (0.95 ** 5)",
+   "basis": "적자 -5%가 5년 지속될 때 남는 장부 순자산",
+   "source": "복리 감소 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "77.4%",
+   "value": 77.4,
+   "family": "pct",
+   "formula": "(0.95 ** 5) * 100",
+   "basis": "매년 5% 자본 감소 5년 후 잔존 비율",
+   "source": "복리 감소 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "800만원",
+   "value": 8000000,
+   "family": "krw",
+   "formula": "10000000 * 0.8",
+   "basis": "원금 1,000만원 -20% 하락 시 남은 평가액",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "25.0%",
+   "value": 25.0,
+   "family": "pct",
+   "formula": "(1 / 0.8 - 1) * 100",
+   "basis": "-20% 하락 시 원금 회복 필요 수익률",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "2.3년",
+   "value": 2.3,
+   "family": "period",
+   "formula": "2.34",
+   "basis": "연 10% 복리로 +25.0% 회복에 걸리는 기간",
+   "source": "복리 회복 기간 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "700만원",
+   "value": 7000000,
+   "family": "krw",
+   "formula": "10000000 * 0.7",
+   "basis": "원금 1,000만원 -30% 하락 시 남은 평가액",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "42.9%",
+   "value": 42.9,
+   "family": "pct",
+   "formula": "(1 / 0.7 - 1) * 100",
+   "basis": "-30% 하락 시 원금 회복 필요 수익률",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "3.7년",
+   "value": 3.7,
+   "family": "period",
+   "formula": "3.74",
+   "basis": "연 10% 복리로 +42.9% 회복에 걸리는 기간",
+   "source": "복리 회복 기간 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "600만원",
+   "value": 6000000,
+   "family": "krw",
+   "formula": "10000000 * 0.6",
+   "basis": "원금 1,000만원 -40% 하락 시 남은 평가액",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "66.7%",
+   "value": 66.7,
+   "family": "pct",
+   "formula": "(1 / 0.6 - 1) * 100",
+   "basis": "-40% 하락 시 원금 회복 필요 수익률",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "5.4년",
+   "value": 5.4,
+   "family": "period",
+   "formula": "5.36",
+   "basis": "연 10% 복리로 +66.7% 회복에 걸리는 기간",
+   "source": "복리 회복 기간 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "500만원",
+   "value": 5000000,
+   "family": "krw",
+   "formula": "10000000 * 0.5",
+   "basis": "원금 1,000만원 -50% 하락 시 남은 평가액",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "100.0%",
+   "value": 100.0,
+   "family": "pct",
+   "formula": "(1 / 0.5 - 1) * 100",
+   "basis": "-50% 하락 시 원금 회복 필요 수익률",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "7.3년",
+   "value": 7.3,
+   "family": "period",
+   "formula": "7.27",
+   "basis": "연 10% 복리로 +100.0% 회복에 걸리는 기간",
+   "source": "복리 회복 기간 직접 계산",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "3년",
+   "value": 3,
+   "family": "period",
+   "formula": "3",
+   "basis": "최근 3년 평균 ROE 확인 기준 기간",
+   "source": "실무 점검 기준",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "3%",
+   "value": 3,
+   "family": "pct",
+   "formula": "3",
+   "basis": "시중 예금·국고채 금리 연 3%대 비교 기준",
+   "source": "한국은행·채권시장 연 3%대 금리 기준",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "2억원",
+   "value": 200000000,
+   "family": "krw",
+   "formula": "100000000 / 0.5",
+   "basis": "1억원을 PBR 0.5배 기업에 투자할 때 매입하는 장부 순자산",
+   "source": "PBR 정의로 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "400만원",
+   "value": 4000000,
+   "family": "krw",
+   "formula": "200000000 * 0.02",
+   "basis": "장부 순자산 2억원에 ROE 2%를 곱한 연간 순이익",
+   "source": "PBR=PER×ROE로 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "4.0%",
+   "value": 4.0,
+   "family": "pct",
+   "formula": "4000000 / 100000000 * 100",
+   "basis": "투자금 1억원 대비 연간 순이익 400만원 비율",
+   "source": "시나리오 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "25.0배",
+   "value": 25.0,
+   "family": "multiple",
+   "formula": "0.5 / 0.02",
+   "basis": "PBR 0.5배 ÷ ROE 2% = 실질 PER 25.0배",
+   "source": "PBR=PER×ROE로 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1억 2,500만원",
+   "value": 125000000,
+   "family": "krw",
+   "formula": "100000000 / 0.8",
+   "basis": "1억원을 PBR 0.8배 기업에 투자할 때 매입하는 장부 순자산",
+   "source": "PBR 정의로 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1,500만원",
+   "value": 15000000,
+   "family": "krw",
+   "formula": "125000000 * 0.12",
+   "basis": "장부 순자산 1억 2,500만원에 ROE 12%를 곱한 연간 순이익",
+   "source": "PBR=PER×ROE로 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "15.0%",
+   "value": 15.0,
+   "family": "pct",
+   "formula": "15000000 / 100000000 * 100",
+   "basis": "투자금 1억원 대비 연간 순이익 1,500만원 비율",
+   "source": "시나리오 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "6.67배",
+   "value": 6.67,
+   "family": "multiple",
+   "formula": "0.8 / 0.12",
+   "basis": "PBR 0.8배 ÷ ROE 12% = 실질 PER 6.67배",
+   "source": "PBR=PER×ROE로 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "3.75배",
+   "value": 3.75,
+   "family": "multiple",
+   "formula": "15000000 / 4000000",
+   "basis": "1,500만원 ÷ 400만원 = 3.75배",
+   "source": "시나리오 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1,100만원",
+   "value": 11000000,
+   "family": "krw",
+   "formula": "15000000 - 4000000",
+   "basis": "연간 순이익 차이 1,500만원 - 400만원",
+   "source": "시나리오 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "3억 3,333만원",
+   "value": 333330000,
+   "family": "krw",
+   "formula": "100000000 / 0.3",
+   "basis": "1억원을 PBR 0.3배 기업에 투자할 때의 장부 순자산(만원 단위 반올림)",
+   "source": "PBR 정의로 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1,667만원",
+   "value": 16670000,
+   "family": "krw",
+   "formula": "333330000 * 0.05",
+   "basis": "장부 순자산 3억 3,333만원에 ROE -5% 적용 시 연간 순손실 크기",
+   "source": "시나리오 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "16.7%",
+   "value": 16.7,
+   "family": "pct",
+   "formula": "16670000 / 100000000 * 100",
+   "basis": "투자금 1억원 대비 연간 순손실률 크기",
+   "source": "시나리오 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "2억 5,793만원",
+   "value": 257930000,
+   "family": "krw",
+   "formula": "333330000 * (0.95 ** 5)",
+   "basis": "적자 -5%가 5년 지속될 때 남는 장부 순자산",
+   "source": "복리 감소 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "77.4%",
+   "value": 77.4,
+   "family": "pct",
+   "formula": "(0.95 ** 5) * 100",
+   "basis": "매년 5% 자본 감소 5년 후 잔존 비율",
+   "source": "복리 감소 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "800만원",
+   "value": 8000000,
+   "family": "krw",
+   "formula": "10000000 * 0.8",
+   "basis": "원금 1,000만원 -20% 하락 시 남은 평가액",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "25.0%",
+   "value": 25.0,
+   "family": "pct",
+   "formula": "(1 / 0.8 - 1) * 100",
+   "basis": "-20% 하락 시 원금 회복 필요 수익률",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "2.3년",
+   "value": 2.3,
+   "family": "period",
+   "formula": "2.34",
+   "basis": "연 10% 복리로 +25.0% 회복에 걸리는 기간",
+   "source": "복리 회복 기간 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "700만원",
+   "value": 7000000,
+   "family": "krw",
+   "formula": "10000000 * 0.7",
+   "basis": "원금 1,000만원 -30% 하락 시 남은 평가액",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "42.9%",
+   "value": 42.9,
+   "family": "pct",
+   "formula": "(1 / 0.7 - 1) * 100",
+   "basis": "-30% 하락 시 원금 회복 필요 수익률",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "3.7년",
+   "value": 3.7,
+   "family": "period",
+   "formula": "3.74",
+   "basis": "연 10% 복리로 +42.9% 회복에 걸리는 기간",
+   "source": "복리 회복 기간 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "600만원",
+   "value": 6000000,
+   "family": "krw",
+   "formula": "10000000 * 0.6",
+   "basis": "원금 1,000만원 -40% 하락 시 남은 평가액",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "66.7%",
+   "value": 66.7,
+   "family": "pct",
+   "formula": "(1 / 0.6 - 1) * 100",
+   "basis": "-40% 하락 시 원금 회복 필요 수익률",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "5.4년",
+   "value": 5.4,
+   "family": "period",
+   "formula": "5.36",
+   "basis": "연 10% 복리로 +66.7% 회복에 걸리는 기간",
+   "source": "복리 회복 기간 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "500만원",
+   "value": 5000000,
+   "family": "krw",
+   "formula": "10000000 * 0.5",
+   "basis": "원금 1,000만원 -50% 하락 시 남은 평가액",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "100.0%",
+   "value": 100.0,
+   "family": "pct",
+   "formula": "(1 / 0.5 - 1) * 100",
+   "basis": "-50% 하락 시 원금 회복 필요 수익률",
+   "source": "손실-회복 산수 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "7.3년",
+   "value": 7.3,
+   "family": "period",
+   "formula": "7.27",
+   "basis": "연 10% 복리로 +100.0% 회복에 걸리는 기간",
+   "source": "복리 회복 기간 직접 계산",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "3년",
+   "value": 3,
+   "family": "period",
+   "formula": "3",
+   "basis": "최근 3년 평균 ROE 확인 기준 기간",
+   "source": "실무 점검 기준",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "3%",
+   "value": 3,
+   "family": "pct",
+   "formula": "3",
+   "basis": "시중 예금·국고채 금리 연 3%대 비교 기준",
+   "source": "한국은행·채권시장 연 3%대 금리 기준",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "0.5배",
+   "value": 0.5,
+   "family": "multiple",
+   "formula": "0.5",
+   "basis": "비교 시나리오 A 가정 PBR(0.5배)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "0.8배",
+   "value": 0.8,
+   "family": "multiple",
+   "formula": "0.8",
+   "basis": "비교 시나리오 B 가정 PBR(0.8배)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "0.3배",
+   "value": 0.3,
+   "family": "multiple",
+   "formula": "0.3",
+   "basis": "비교 시나리오 C 가정 PBR(0.3배)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1억원",
+   "value": 100000000,
+   "family": "krw",
+   "formula": "100000000",
+   "basis": "비교 시나리오 투자 원금 기준(1억원)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1,000만원",
+   "value": 10000000,
+   "family": "krw",
+   "formula": "10000000",
+   "basis": "손실 회복 표 원금 기준(1,000만원)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "2%",
+   "value": 2,
+   "family": "pct",
+   "formula": "2",
+   "basis": "비교 시나리오 A 가정 ROE(2%)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "12%",
+   "value": 12,
+   "family": "pct",
+   "formula": "12",
+   "basis": "비교 시나리오 B 가정 ROE(12%)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "5%",
+   "value": 5,
+   "family": "pct",
+   "formula": "5",
+   "basis": "비교 시나리오 C 가정 ROE(-5% 적자) 및 매년 감소율 크기",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "20%",
+   "value": 20,
+   "family": "pct",
+   "formula": "20",
+   "basis": "하락 폭 시나리오(-20%)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "30%",
+   "value": 30,
+   "family": "pct",
+   "formula": "30",
+   "basis": "하락 폭 시나리오(-30%)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "40%",
+   "value": 40,
+   "family": "pct",
+   "formula": "40",
+   "basis": "하락 폭 시나리오(-40%)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "50%",
+   "value": 50,
+   "family": "pct",
+   "formula": "50",
+   "basis": "하락 폭 시나리오(-50%, 반토막)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "10%",
+   "value": 10,
+   "family": "pct",
+   "formula": "10",
+   "basis": "복리 회복 기간 가정 수익률(연 10%)",
+   "source": "시나리오 가정값",
+   "document": "invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "0.5배",
+   "value": 0.5,
+   "family": "multiple",
+   "formula": "0.5",
+   "basis": "비교 시나리오 A 가정 PBR(0.5배)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "0.8배",
+   "value": 0.8,
+   "family": "multiple",
+   "formula": "0.8",
+   "basis": "비교 시나리오 B 가정 PBR(0.8배)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "0.3배",
+   "value": 0.3,
+   "family": "multiple",
+   "formula": "0.3",
+   "basis": "비교 시나리오 C 가정 PBR(0.3배)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1억원",
+   "value": 100000000,
+   "family": "krw",
+   "formula": "100000000",
+   "basis": "비교 시나리오 투자 원금 기준(1억원)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "1,000만원",
+   "value": 10000000,
+   "family": "krw",
+   "formula": "10000000",
+   "basis": "손실 회복 표 원금 기준(1,000만원)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "2%",
+   "value": 2,
+   "family": "pct",
+   "formula": "2",
+   "basis": "비교 시나리오 A 가정 ROE(2%)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "12%",
+   "value": 12,
+   "family": "pct",
+   "formula": "12",
+   "basis": "비교 시나리오 B 가정 ROE(12%)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "5%",
+   "value": 5,
+   "family": "pct",
+   "formula": "5",
+   "basis": "비교 시나리오 C 가정 ROE(-5% 적자) 및 매년 감소율 크기",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "20%",
+   "value": 20,
+   "family": "pct",
+   "formula": "20",
+   "basis": "하락 폭 시나리오(-20%)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "30%",
+   "value": 30,
+   "family": "pct",
+   "formula": "30",
+   "basis": "하락 폭 시나리오(-30%)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "40%",
+   "value": 40,
+   "family": "pct",
+   "formula": "40",
+   "basis": "하락 폭 시나리오(-40%)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "50%",
+   "value": 50,
+   "family": "pct",
+   "formula": "50",
+   "basis": "하락 폭 시나리오(-50%, 반토막)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "text": "10%",
+   "value": 10,
+   "family": "pct",
+   "formula": "10",
+   "basis": "복리 회복 기간 가정 수익률(연 10%)",
+   "source": "시나리오 가정값",
+   "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
   }
  ]
 }
