@@ -1633,6 +1633,25 @@
       "sub": "증권사 공지 시각 확인 · 이동평균법 재매수 순서까지",
       "date": "2026.12.13",
       "alt": "12월 29일과 31일에 표시가 된 탁상 달력 옆에 증권사 체결 내역서와 계산기가 놓인 책상 풍경"
+    },
+    {
+      "slug": "insurance-kidney-stone-obstruction",
+      "out": "public/thumbs/insurance-kidney-stone-obstruction.webp",
+      "art": "downloads/thumbs-raw/insurance-kidney-stone-obstruction.png",
+      "badge": [
+        "보험",
+        "약관 해독"
+      ],
+      "accent": "#F2D08C",
+      "headline": [
+        "옆구리 통증 멎으면",
+        "신장결석도",
+        "빠진 걸까"
+      ],
+      "accentLine": 2,
+      "sub": "요로폐색·영상검사 구분과 체외충격파쇄석술 약관 기준",
+      "date": "2026.12.13",
+      "alt": "어두운 남색 책상 위 반투명 유리 신장·요관 모형과 호박색 결정, 황동 캘리퍼스가 놓인 차분한 에디토리얼 장면"
     }
   ]
 }
