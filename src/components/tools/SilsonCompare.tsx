@@ -14,9 +14,11 @@ import {
   PROFILES,
   RULE_SOURCE,
   RULE_TABLE,
+  SPECIAL_LIST,
   VISIT_CAPS,
   type HospitalId,
   type ProfileId,
+  type SpecialType,
   type Variant23,
 } from "@/lib/silson/engine";
 import { Note, ResultStat, RunnerShell, SaveResultCard, Segmented, StickySummary, formatKrw } from "./ui";
@@ -288,7 +290,7 @@ export default function SilsonCompare({ compact = false }: { compact?: boolean }
   const [room, setRoom] = useState(0);
   const [roomDays, setRoomDays] = useState(1);
   const [coPayment, setCoPayment] = useState(0);
-  const [special, setSpecial] = useState(false);
+  const [specialType, setSpecialType] = useState<SpecialType>("none");
   const [visitCap, setVisitCap] = useState(200000);
   const [gen1Cap, setGen1Cap] = useState(300000);
   const [gen23Cap, setGen23Cap] = useState(300000);
@@ -364,7 +366,7 @@ export default function SilsonCompare({ compact = false }: { compact?: boolean }
     visit,
     hospital,
     severity,
-    special,
+    specialType,
     variant23,
     gen2Early,
     coveredPartial,
@@ -382,7 +384,7 @@ export default function SilsonCompare({ compact = false }: { compact?: boolean }
   };
   const result = useMemo(
     () => compare(input),
-    [visit, hospital, severity, special, variant23, gen2Early, coveredPartial, coveredFull, prescription, non, room, roomDays, coPayment, visitCap, gen1Cap, gen23Cap, primary]
+    [visit, hospital, severity, specialType, variant23, gen2Early, coveredPartial, coveredFull, prescription, non, room, roomDays, coPayment, visitCap, gen1Cap, gen23Cap, primary]
   );
   const rows = comparisonRows(result);
   const p = result.primary;
@@ -859,11 +861,21 @@ export default function SilsonCompare({ compact = false }: { compact?: boolean }
             step={10000}
             hint="영수증의 공단부담금. 넣으면 실제 건보 본인부담률로 계산합니다(넣지 않으면 병원 등급 평균)."
           />
-          <label className="flex items-start gap-2 py-2.5 text-[12.5px] text-ink-muted md:col-span-2">
-            <input type="checkbox" checked={special} onChange={(e) => setSpecial(e.target.checked)} className="mt-0.5 h-4 w-4" />
-            <span>
-              <b className="font-semibold text-ink">산정특례(암·뇌혈관·심장·희귀난치) 등록 환자</b> — 체크하면 5세대 급여 통원의 건강보험 본인부담률을 5%로 보고,
-              20% 하한과 비교합니다. 비급여 ‘중증(특약1)’ 선택과는 별개입니다(중증 비급여라도 산정특례가 아니면 병원 등급 본인부담률).
+          <label className="block py-2.5 md:col-span-3">
+            <span className="mb-1 block text-[12px] text-ink-faint">산정특례 등록 — 5세대 급여 통원 건보 본인부담률</span>
+            <select
+              value={specialType}
+              onChange={(e) => setSpecialType(e.target.value as SpecialType)}
+              className="w-full rounded-lg border border-line bg-white px-2 py-1.5 text-[12.5px] text-ink focus:border-brand focus:outline-none md:max-w-[320px]"
+            >
+              {SPECIAL_LIST.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.label}
+                </option>
+              ))}
+            </select>
+            <span className="mt-1 block text-[11.5px] leading-relaxed text-ink-faint">
+              암은 5%, 희귀·중증난치질환은 2026년 12월 1일 진료분부터 7%(그 이전 10%)이고, 20% 하한과 비교합니다. 비급여 ‘중증(특약1)’ 선택과는 별개입니다(중증 비급여라도 산정특례가 아니면 병원 등급 본인부담률).
             </span>
           </label>
           <p className="py-3 text-[12px] leading-relaxed text-ink-faint md:col-span-2 md:py-6">

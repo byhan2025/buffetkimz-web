@@ -74,6 +74,19 @@ export const ADMIT_SELF_CAP = 2000000;
 export const GEN5_SEVERE_CAP = 5000000;
 
 /**
+ * 산정특례 본인부담률 — 암 5%, 희귀·중증난치질환 7%.
+ *  · 희귀·중증난치질환은 2026-12-01 진료분부터 10% → 7%(보건복지부 고시 제2026-243호 제5조·별표 4의2, 시행 2026. 12. 1.)
+ *  · 5세대 급여 통원의 건강보험 본인부담률로만 쓴다(비급여 중증·비중증 공제와 무관).
+ */
+export const SPECIAL_RATES = { none: 0, cancer: 0.05, rare: 0.07 };
+export const SPECIAL_LIST = [
+  { id: "none", label: "해당 없음 (병원 등급 평균)", rate: 0 },
+  { id: "cancer", label: "암 — 본인부담 5%", rate: 0.05 },
+  { id: "rare", label: "희귀·중증난치질환 — 본인부담 7%", rate: 0.07 },
+];
+export const SPECIAL_LABELS = { none: "산정특례 아님", cancer: "암 산정특례", rare: "희귀·중증난치 산정특례" };
+
+/**
  * 세대 프로필.
  *  · purchase: 판매 시기(세대 판별용)
  *  · era: 세대 번호 — 구조 분기의 기준
@@ -196,7 +209,14 @@ export function normalizeInput(input = {}) {
   const visit = input.visit === "inpatient" ? "inpatient" : "outpatient";
   const hospital = HOSPITALS[input.hospital] ? input.hospital : "hospital";
   const severity = input.severity === "severe" ? "severe" : "mild";
-  const variant23 = input.variant23 === "selective" ? "selective" : input.variant23 === "sel2" ? "sel2" : "standard";  const non = {};
+  const variant23 = input.variant23 === "selective" ? "selective" : input.variant23 === "sel2" ? "sel2" : "standard";
+  const specialType =
+    input.specialType === "cancer" || input.specialType === "rare"
+      ? input.specialType
+      : input.special
+        ? "cancer"
+        : "none";
+  const non = {};
   for (const k of NON_KEYS) non[k] = won((input.non || {})[k]);
 
   /* 급여 — 일부본인부담금과 전액본인부담금을 나눈다. 옛 입력(coveredAmount+coveredKind)도 받는다. */
@@ -208,8 +228,13 @@ export function normalizeInput(input = {}) {
     visit,
     hospital,
     severity,
-    /** 산정특례(암·뇌·심장·희귀) 등록 환자 — 비급여 중증 선택과 별개로 급여 통원 건보율에만 쓴다 */
-    special: Boolean(input.special),
+    /**
+     * 산정특례(암 5%·희귀·중증난치 7%) — 비급여 중증 선택과 별개로 급여 통원 건보율에만 쓴다.
+     * 옛 입력(special: true)은 암(5%)으로 읽는다(InsureCRM은 아직 체크박스만 보낸다).
+     */
+    specialType,
+    special: specialType !== "none",
+    specialRate: SPECIAL_RATES[specialType] || 0,
     variant23,
     /** 2세대 2013.1 이전 판 — 통원 공제가 정액뿐(20%와 비교하지 않음) */
     gen2Early: Boolean(input.gen2Early),
@@ -617,10 +642,10 @@ function calcGen5(_profile, ctx) {
     }
   } else if (ctx.coveredPartial || ctx.prescription) {
     const base = ctx.coveredPartial + ctx.prescription;
-    /* 건보 본인부담률은 영수증의 일부본인부담금 ÷ (일부본인부담금 + 공단부담금). 산정특례는 체크했을 때만 5%. */
+    /* 건보 본인부담률은 영수증의 일부본인부담금 ÷ (일부본인부담금 + 공단부담금). 산정특례를 고르면 암 5%·희귀·중증난치 7%. */
     const measured = ctx.coPayment > 0 ? base / (base + ctx.coPayment) : null;
-    const specialRate = ctx.special ? 0.05 : ctx.ghRate;
-    const ghRate = measured != null ? measured : specialRate;
+    const specialRate = ctx.specialRate || 0;
+    const ghRate = measured != null ? measured : specialRate || ctx.ghRate;
     const gh = Math.round(base * ghRate);
     const self = Math.min(base, Math.max(ctx.minFixed45, Math.round(base * 0.2), gh));
     items.push(
@@ -631,7 +656,7 @@ function calcGen5(_profile, ctx) {
           ? `영수증의 공단부담금 ${comma(ctx.coPayment)}원으로 계산한 건강보험 본인부담률 ${pct(ghRate)}(${comma(gh)}원), 20%(${comma(
               base * 0.2
             )}원), 최소 공제 ${comma(ctx.minFixed45)}원 중 큰 ${comma(self)}원을 뺐습니다. 통원 회당 한도 ${comma(ctx.visitCap)}원입니다.`
-          : `건강보험 본인부담률 ${pct(ghRate)}(${comma(gh)}원)${ctx.special ? " (산정특례 5% 가정)" : ` (${ctx.h.label} 기준)`}, 20%(${comma(
+          : `건강보험 본인부담률 ${pct(ghRate)}(${comma(gh)}원)${specialRate ? ` (${SPECIAL_LABELS[ctx.specialType]} ${pct(specialRate)} 가정)` : ` (${ctx.h.label} 기준)`}, 20%(${comma(
               base * 0.2
             )}원), 최소 공제 ${comma(ctx.minFixed45)}원 중 큰 ${comma(self)}원을 뺐습니다. 통원 회당 한도 ${comma(ctx.visitCap)}원입니다.`,
       })
@@ -639,7 +664,7 @@ function calcGen5(_profile, ctx) {
     notes.push(
       measured != null
         ? "건강보험 본인부담률은 영수증에 적힌 일부본인부담금과 공단부담금으로 계산했습니다(표준약관 방식)."
-        : "공단부담금을 넣으면 영수증의 실제 건강보험 본인부담률로 계산합니다. 넣지 않으면 병원 등급 평균값을 쓰고, '산정특례'를 체크한 경우에만 5%로 봅니다 — 어느 쪽이든 20% 하한이 더 크면 20%를 씁니다."
+        : "공단부담금을 넣으면 영수증의 실제 건강보험 본인부담률로 계산합니다. 넣지 않으면 병원 등급 평균값을 쓰고, 산정특례를 고르면 암 5%·희귀·중증난치질환 7%로 봅니다 — 어느 쪽이든 20% 하한이 더 크면 20%를 씁니다."
     );
     if (ctx.coveredFull) {
       items.push(

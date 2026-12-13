@@ -9,6 +9,8 @@ export type Visit = "outpatient" | "inpatient";
 export type HospitalId = "clinic" | "hospital" | "general" | "tertiary";
 export type CoveredKind = "partial" | "full";
 export type Severity = "mild" | "severe";
+/** 산정특례 유형 — 암 5%, 희귀·중증난치질환 7%(2026-12-01 시행) */
+export type SpecialType = "none" | "cancer" | "rare";
 export type Variant23 = "standard" | "selective" | "sel2";
 export type ProfileId = "gen1d" | "gen1l" | "gen2" | "gen3" | "gen4" | "gen5" | "chronic";
 export type NonKey = "general" | "physical" | "injection" | "mri";
@@ -71,6 +73,8 @@ export type SilsonInput = {
   /** 옛 입력 — 일부·전액을 나누기 전 화면·저장본과 호환 */
   coveredKind?: CoveredKind;
   severity?: Severity;
+  /** 산정특례 유형 — 없으면 special 불리언으로 읽는다(옛 화면·CRM 호환) */
+  specialType?: SpecialType;
   special?: boolean;
   variant23?: Variant23;
   coveredAmount?: number;
@@ -93,6 +97,8 @@ export type SilsonInputNorm = {
   hospital: HospitalId;
   severity: Severity;
   special: boolean;
+  specialType: SpecialType;
+  specialRate: number;
   variant23: Variant23;
   gen2Early: boolean;
   coveredPartial: number;
@@ -153,6 +159,10 @@ export const PROFILES: Profile[];
 export const PROFILE_IDS: ProfileId[];
 export const RULE_TABLE: RuleRow[];
 export const RULE_SOURCE: string;
+/** 산정특례 본인부담률 — none 0, cancer 0.05, rare 0.07 */
+export const SPECIAL_RATES: Record<SpecialType, number>;
+export const SPECIAL_LIST: { id: SpecialType; label: string; rate: number }[];
+export const SPECIAL_LABELS: Record<SpecialType, string>;
 
 export function generationFromDate(dateStr: string): { id: string; label: string; note: string } | null;
 export function normalizeInput(input?: SilsonInput): SilsonInputNorm;

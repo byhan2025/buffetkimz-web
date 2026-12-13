@@ -28,6 +28,7 @@ import {
   generationFromDate,
   buildMessage,
   comparisonRows,
+  normalizeInput,
 } from "../src/lib/silson/engine.js";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -184,6 +185,19 @@ test("A-3d 산정특례는 비급여 중증 공제율(30%)을 바꾸지 않는�
   const off = calculateProfile("gen5", { ...base, severity: "severe", coveredAmount: 0, non: { general: 1000000 } }).payout;
   const on = calculateProfile("gen5", { ...base, severity: "severe", special: true, coveredAmount: 0, non: { general: 1000000 } }).payout;
   assert.equal(off, on);
+});
+test("A-3e 산정특례 유형 — 암 5%·희귀·중증난치 7%, 옛 special:true는 암", () => {
+  assert.equal(normalizeInput({ specialType: "cancer" }).specialRate, 0.05);
+  assert.equal(normalizeInput({ specialType: "rare" }).specialRate, 0.07);
+  assert.equal(normalizeInput({}).specialRate, 0);
+  assert.equal(normalizeInput({ special: true }).specialType, "cancer");
+});
+test("A-3f 희귀·중증난치(7%) — 사유 문구에 7%가 남고 공제는 20% 하한(40,000)", () => {
+  const r = calculateProfile("gen5", { ...base, severity: "severe", specialType: "rare", coveredAmount: 200000, non: {} });
+  const cov = r.items.find((i) => i.key === "covered");
+  assert.equal(cov.deductible, 40000);
+  assert.match(cov.reason, /7%/);
+  assert.match(cov.reason, /희귀·중증난치/);
 });
 test("A-4 5세대 500만 상한 모수 = 일반+MRI (도수·주사 제외): 2,100만 → 1,920만", () => {
   const r = calculateProfile("gen5", {
