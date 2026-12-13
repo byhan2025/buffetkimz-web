@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 13 Dec 2026 08:16:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:42:27 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PBR 1배 미만 1,626개, 0.5배가 0.8배보다 비싼 이유와 회복 산수</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/invest-low-pbr-roe-value-trap-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/invest-low-pbr-roe-value-trap-2026/</guid>
+      <category>투자</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>주가 하락으로 PBR 1배 미만 상장사가 1,626개까지 늘었습니다. PBR 0.5배와 0.8배 기업에 1억원을 넣었을 때 연간 이익 차이와 반토막 계좌 회복 기간을 계산했습니다.</description>
+    </item>
     <item>
       <title>20거래일 600%를 믿고 보낸 6억 원, 앱 수익은 왜 출금되지 않았나</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-05-reading-room-scam-check-2026/</link>
@@ -242,14 +250,6 @@
       <category>금융</category>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
       <description>중소기업에 취업한 청년은 소득세의 90%를 5년간, 60세 이상·장애인·경력단절 근로자는 70%를 3년간 감면받습니다. 과세기간별 200만 원 한도가 붙고, 신청서는 취업일이 속한 달의 다음 달 말일까지 회사에 내야 급여에서 빠집니다.</description>
-    </item>
-    <item>
-      <title>2026 교육비 세액공제, 학원비 전부가 아니라 학령과 한도부터 봅니다</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/education-expense-tax-credit-2026-limits/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/education-expense-tax-credit-2026-limits/</guid>
-      <category>금융</category>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>교육비 세액공제는 낸 교육비의 15%를 산출세액에서 뺍니다. 취학 전 아동과 초중고생은 1명당 연 300만 원, 대학생은 900만 원까지 인정되어 최대 45만 원과 135만 원이 됩니다. 교복 50만 원과 현장체험학습비 30만 원은 이 300만 원 안에 포함되는 항목 한도이고, 2026년 1월 1일 이후 지급분부터는 자녀 소득요건이 폐지되고 초등 2학년 이하 예능학원·체육시설 수강료도 대상에 들어옵니다.</description>
     </item>
   </channel>
 </rss>
