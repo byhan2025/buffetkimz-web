@@ -1652,6 +1652,25 @@
       "sub": "요로폐색·영상검사 구분과 체외충격파쇄석술 약관 기준",
       "date": "2026.12.13",
       "alt": "어두운 남색 책상 위 반투명 유리 신장·요관 모형과 호박색 결정, 황동 캘리퍼스가 놓인 차분한 에디토리얼 장면"
+    },
+    {
+      "slug": "column-05-reading-room-scam-check-2026",
+      "out": "public/thumbs/column-05-reading-room-scam-check-2026.webp",
+      "art": "downloads/thumbs-raw/column-05-reading-room-scam-check-2026.png",
+      "badge": [
+        "칼럼",
+        "금융사기 예방"
+      ],
+      "accent": "#F2D08C",
+      "headline": [
+        "20거래일 600% 믿고",
+        "보낸 6억 원,",
+        "왜 출금 안 됐나"
+      ],
+      "accentLine": 1,
+      "sub": "가짜 앱 구별법과 송금 직후 지급정지·신고 순서",
+      "date": "2026.12.13",
+      "alt": "어두운 남색 책상 위 깨진 스마트폰에 뜬 초록색 가짜 주식 차트 옆에 놓인 황동 돋보기와 종이 은행 통장"
     }
   ]
 }
