@@ -1,37 +1,37 @@
 {
-  "dataFile": "scripts/quant-data/2026-12-14.json",
-  "date": "2026-12-14",
-  "headerDate": "2026.12.14",
-  "renderedAt": "2026-12-13T23:41:59.830Z",
-  "basis": "2026-12-14 08:20 퀀트 스크리닝 결과 (월요일 09:00 국장 개장 전 · 국내 12-11 종가 / 미국 12-12 06:00 정규장 마감)",
+  "dataFile": "scripts/quant-data/2026-12-15.json",
+  "date": "2026-12-15",
+  "headerDate": "2026.12.15",
+  "renderedAt": "2026-12-14T23:47:09.531Z",
+  "basis": "2026-12-15 08:20 퀀트 스크리닝 결과 (화요일 09:00 국장 개장 전 · 국내 12-14 종가 / 미국 12-15 06:00 정규장 마감)",
   "cards": [
     {
       "file": "01.webp",
-      "bytes": 57210
+      "bytes": 58920
     },
     {
       "file": "02.webp",
-      "bytes": 96810
+      "bytes": 96372
     },
     {
       "file": "03.webp",
-      "bytes": 102488
+      "bytes": 110424
     },
     {
       "file": "04.webp",
-      "bytes": 87720
+      "bytes": 87704
     },
     {
       "file": "05.webp",
-      "bytes": 135552
+      "bytes": 141550
     },
     {
       "file": "06.webp",
-      "bytes": 99830
+      "bytes": 102530
     }
   ],
   "previous": {
-    "date": "2026-12-13",
-    "renderedAt": "2026-12-12T23:41:49.923Z"
+    "date": "2026-12-14",
+    "renderedAt": "2026-12-13T23:41:59.830Z"
   }
 }
