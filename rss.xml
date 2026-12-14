@@ -9,8 +9,32 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 13 Dec 2026 23:48:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:31:12 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>서울 집값 2주 하락과 30억 경매 낙찰률 15%, 내 연봉으로 살 수 있는 집값 한도</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-seoul-apt-drop-dsr-limit-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-seoul-apt-drop-dsr-limit-2026/</guid>
+      <category>금융</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>서울 아파트값이 2주 연속 내리고 고가 경매 낙찰률이 15.2%로 떨어진 가운데, 2026년 12월 현행 스트레스 DSR 3.0%p와 시가 구간별 6억·4억·2억 원 대출 상한, 필요 현금을 연봉별로 계산했습니다.</description>
+    </item>
+    <item>
+      <title>내 주담대도 걸릴까, 2027년 고위험 주택담보대출 자본규제 기준선</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-high-risk-mortgage-capital-regulation-2027/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-high-risk-mortgage-capital-regulation-2027/</guid>
+      <category>금융</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>금융위원회가 2026년 12월 10일 발표한 고위험 주택담보대출 자본규제 개편안의 위험가중치 2~4배 상향 기준과 대출액 4억원·DSR 35%·LTV 40~60% 조건, 기존 차주와 신규 심사에 미치는 영향을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>방광염과 신우신염, 감염 위치가 가르는 증상과 약관 확인 기준</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-cystitis-pyelonephritis-uti/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-cystitis-pyelonephritis-uti/</guid>
+      <category>보험</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>소변볼 때 아픈 증상에 열과 옆구리 통증이 더해졌다면 방광염이 아니라 상부 요로인 신장까지 침범한 신우신염일 수 있습니다. 세균성·비감염성 방광염 구분, KCD 코드(N30·N10)와 입원·실손 약관 확인 포인트를 정리했습니다.</description>
+    </item>
     <item>
       <title>PBR 1배 미만 1,626개, 0.5배가 0.8배보다 비싼 이유와 회복 산수</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/invest-low-pbr-roe-value-trap-2026/</link>
@@ -226,30 +250,6 @@
       <category>금융</category>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>대출원금 1억 원, 고정금리 연 3%, 60개월 조건으로 원금균등·원리금균등·만기일시상환의 월 납입액과 총이자를 직접 계산해 비교합니다.</description>
-    </item>
-    <item>
-      <title>미국 실업률 4.0%, 노동시장을 떠난 17만 8,000명의 산수</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-us-jobs-178k-labor-force-exit/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-us-jobs-178k-labor-force-exit/</guid>
-      <category>경제</category>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>미국 11월 일자리는 6,000개 줄었는데 실업률은 4.1%에서 4.0%로 내려갔습니다. 실업자 감소 20만 명 가운데 17만 8,000명이 노동시장 밖으로 나간 결과이고, 0.25%p가 1억 원 예금 반년에 만드는 세후 금액은 10만 5,750원입니다.</description>
-    </item>
-    <item>
-      <title>폐쇄성 수면무호흡증: 기도 폐쇄와 AHI 15·G47.3·양압기 기준</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-sleep-apnea-ahi-cpap/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-sleep-apnea-ahi-cpap/</guid>
-      <category>보험</category>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>폐쇄성 수면무호흡증은 상기도가 반복적으로 막혀 저산소와 각성을 부르는 질환입니다. 제1형 수면다원검사 AHI 5·10·15 기준, G47.3 코드, 양압기 건강보험 순응기간 90일과 실손 확인 포인트를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>중소기업 취업자 소득세 감면, 2026년 취업분까지 청년 90%·5년</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/sme-hire-income-tax-reduction-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/sme-hire-income-tax-reduction-2026/</guid>
-      <category>금융</category>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>중소기업에 취업한 청년은 소득세의 90%를 5년간, 60세 이상·장애인·경력단절 근로자는 70%를 3년간 감면받습니다. 과세기간별 200만 원 한도가 붙고, 신청서는 취업일이 속한 달의 다음 달 말일까지 회사에 내야 급여에서 빠집니다.</description>
     </item>
   </channel>
 </rss>
