@@ -1,0 +1,122 @@
+{
+  "slug": "pension-lifetime-vs-fixed-payout-2026",
+  "reviewedDraftHash": "sha256:37625af66dfebe4aa08acff0f060f7efa7793523bebf48998c10e878558293ca",
+  "hashAlgo": "sha256",
+  "hashSource": "draft-file",
+  "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/pension-lifetime-vs-fixed-payout-2026.md",
+  "scores": {
+    "content": 28,
+    "evidence": 23,
+    "search": 18,
+    "ai": 13,
+    "tech": 9
+  },
+  "total": 91,
+  "p0": [],
+  "blocking": false,
+  "reviewer": "보반과장 + 뮤즈대리",
+  "reviewedAt": "2026-12-16T05:48:44+09:00",
+  "rubric": {
+    "content": 30,
+    "evidence": 25,
+    "search": 20,
+    "ai": 15,
+    "tech": 10
+  },
+  "minTotal": 90,
+  "merge": "per-category-min",
+  "keys": [
+    {
+      "reviewer": "보반과장",
+      "key": 1,
+      "role": "수치·법령·1차 출처·4연동 (1-Key, 재검수 1회)",
+      "scope": [
+        "수치 원문 대조 (1,500만원 × 5.5%/4.4%/3.3%, 이연퇴직 70%/60%/50%)",
+        "법령 시행일 (소득세법 제129조 2026-01-01 적용·시행령 제40조의3)",
+        "1차 출처 URL 5건 생존 및 내용 일치",
+        "verify:tax·4연동 정합성 및 5대 권고 수정 반영 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 24,
+        "search": 18,
+        "ai": 13,
+        "tech": 9
+      },
+      "total": 92,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "1차 검수 권고 5건(표 66만원·33만원 표기, 250만/150만원 예시 명시, 제목 41자 축약, 연금저축 상품 범위 일치, 시행령 제40조의3 출처 보강) 모두 반영 확인",
+        "국세청 cntntsId=7888 및 소득세법 제129조(종신계약 3%·20년 초과 50%, 2026.1.1. 적용)와 일치"
+      ],
+      "reviewedAt": "2026-12-16T05:48:00+09:00"
+    },
+    {
+      "reviewer": "뮤즈대리",
+      "key": 2,
+      "role": "시각·카드·390px 실물 UX·강조기호 (2-Key, 재검수 1회)",
+      "scope": [
+        "390·320·768·1280px Playwright 실물 빌드 가로 넘침 0 확인",
+        "4열 표 2개 table-stack 카드 전환 및 표기(66만원·33만원) 교정 확인",
+        "강조 기호 0건·제목 41자·매거진 인용구 2·형광펜 3 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 23,
+        "search": 19,
+        "ai": 13,
+        "tech": 9
+      },
+      "total": 92,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "표 66만원·33만원 표기 교정 및 제목 41자(48자 이하) 축약으로 title-length 경고 해소",
+        "390·320px 가로 넘침 0, 콘솔 오류 0, 4열 표 카드 전환 정상"
+      ],
+      "reviewedAt": "2026-12-16T05:48:00+09:00"
+    }
+  ],
+  "keyTotals": {
+    "보반과장": 92,
+    "뮤즈대리": 92
+  },
+  "gate95": {
+    "reviewers": [
+      "인스팅대리",
+      "보반과장"
+    ],
+    "scores": {
+      "numbers": 25,
+      "law": 20,
+      "sources": 15,
+      "osmu": 15,
+      "style": 15,
+      "mobile": 10
+    },
+    "total": 100,
+    "zeroItems": [],
+    "minTotal": 95,
+    "notes": [
+      "1차 검수 권고 5건(표 표기·예시·제목 41자·연금저축 범위·시행령 제40조의3 출처) 반영 완료",
+      "95점 루브릭 100/100 통과 (0점 항목 0, P0 0)"
+    ],
+    "reviewedAt": "2026-12-16T05:48:00+09:00"
+  },
+  "reruns": 2,
+  "maxReruns": 3,
+  "gate": {
+    "minTotal": 90,
+    "requireHashBinding": true
+  },
+  "generator": "scripts/generate_review_json.py",
+  "generatedAt": "2026-12-16T05:48:44+09:00",
+  "warnings": [],
+  "draft": {
+    "title": "종신연금 세율 3.3% 인하, 은퇴 뒤 연금이 월 100만원씩 흔들리는 이유",
+    "category": "pension",
+    "publishedAt": "2026-12-16",
+    "baseDate": "2026-12-16"
+  }
+}
