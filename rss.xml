@@ -9,7 +9,7 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 14 Dec 2026 23:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:14:04 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>서울 집값 2주 하락과 30억 경매 낙찰률 15%, 내 연봉으로 살 수 있는 집값 한도</title>
@@ -18,6 +18,14 @@
       <category>금융</category>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <description>서울 아파트값이 2주 연속 내리고 고가 경매 낙찰률이 15.2%로 떨어진 가운데, 2026년 12월 현행 스트레스 DSR 3.0%p와 시가 구간별 6억·4억·2억 원 대출 상한, 필요 현금을 연봉별로 계산했습니다.</description>
+    </item>
+    <item>
+      <title>전립선비대증, 암이 아닌데도 배뇨 증상과 약관을 따로 봐야 하는 이유</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-bph-prostate-enlargement-n40/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-bph-prostate-enlargement-n40/</guid>
+      <category>보험</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <description>밤마다 화장실을 찾는다고 전립선암을 뜻하는 것은 아니지만, 두 질환은 초기 배뇨 증상이 겹쳐 검사로 가려야 합니다. 전립선비대증(N40)의 요도 압박 기전, PSA 감별 기준, 급여·비급여 시술별 실손 입원 및 질병수술비 약관 확인 포인트를 정리했습니다.</description>
     </item>
     <item>
       <title>내 주담대도 걸릴까, 2027년 고위험 주택담보대출 자본규제 기준선</title>
@@ -242,14 +250,6 @@
       <category>보험</category>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>폐렴은 세균이나 바이러스가 폐포에 염증을 일으켜 산소 교환을 방해하는 급성 감염 질환입니다. 고령자의 비전형 증상, 지역사회와 병원 감염의 차이, KCD J12~J18 코드와 65세 국가예방접종·보험 확인 기준을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>대출금리만 보면 놓칩니다: 1억 원·연 3%·5년, 상환방식별 월 부담과 총이자</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/loan-repayment-methods-100m-5yr-comparison/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/loan-repayment-methods-100m-5yr-comparison/</guid>
-      <category>금융</category>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>대출원금 1억 원, 고정금리 연 3%, 60개월 조건으로 원금균등·원리금균등·만기일시상환의 월 납입액과 총이자를 직접 계산해 비교합니다.</description>
     </item>
   </channel>
 </rss>
