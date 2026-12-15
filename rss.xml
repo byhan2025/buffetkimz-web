@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 15 Dec 2026 08:14:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:29:23 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>종신연금 세율 3.3% 인하, 은퇴 뒤 연금이 월 100만원씩 흔들리는 이유</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/pension-lifetime-vs-fixed-payout-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/pension-lifetime-vs-fixed-payout-2026/</guid>
+      <category>연금</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026년부터 종신형 연금 원천징수세율이 3.3%로 내려가고 20년 초과 이연퇴직소득 세금도 절반으로 줄었습니다. 적립기 수익률과 인출기 안정성 사이에서 내 연금 수령 방식을 고르는 기준을 숫자로 정리했습니다.</description>
+    </item>
     <item>
       <title>서울 집값 2주 하락과 30억 경매 낙찰률 15%, 내 연봉으로 살 수 있는 집값 한도</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-seoul-apt-drop-dsr-limit-2026/</link>
@@ -242,14 +250,6 @@
       <category>경제</category>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>2026년 12월 OpenAI와 Anthropic이 기존 인터넷 암호의 수학적 취약점을 미 정부에 보고하고 2027년 상반기 양자내성암호 전환을 앞당겼습니다. 은행과 국내 거래소 콜드월렛 80% 의무화, 개인 지갑의 안전 경계를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>폐렴: 폐포 염증과 산소 교환, J12~J18 코드와 담보 구분</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-pneumonia-alveoli-j18/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-pneumonia-alveoli-j18/</guid>
-      <category>보험</category>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>폐렴은 세균이나 바이러스가 폐포에 염증을 일으켜 산소 교환을 방해하는 급성 감염 질환입니다. 고령자의 비전형 증상, 지역사회와 병원 감염의 차이, KCD J12~J18 코드와 65세 국가예방접종·보험 확인 기준을 정리했습니다.</description>
     </item>
   </channel>
 </rss>
