@@ -256,6 +256,27 @@ const jsonLd = graph([
           )
         }
 
+        <!-- 2026-12-16 감사 P1 — 도구마다 작성자·검토일·공식·수정 이력·오류 신고·이해관계를 한 줄씩 남긴다 -->
+        <div class="mt-6 rounded-xl border border-line bg-paper-deep p-3.5 text-[12px] leading-[1.7] text-ink-muted" data-tool-trust>
+          <p>
+            <b class="font-semibold text-ink">작성·검토</b>{" "}버핏킴즈 운영자 (현직 손해보험 설계사, 실명·소속 보험사 비공개) ·
+            기준일 {site.baseDateLabel}
+          </p>
+          <p class="mt-1">
+            <b class="font-semibold text-ink">공식</b>{" "}위 기준과 출처의 법령 조문·산식과 도구 안내의 가정에 따릅니다.
+            <b class="font-semibold text-ink">수정 이력</b>{" "}정정 시 날짜와 내용을 이 화면과 글에 남깁니다.
+          </p>
+          <p class="mt-1">
+            <b class="font-semibold text-ink">오류 신고</b>{" "}
+            <a href={site.contact.url} target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-deep underline decoration-brand/30 underline-offset-4">카카오톡 1:1 상담문의</a> ·
+            <a href={withBase("/about#operator")} class="font-semibold text-brand-deep underline decoration-brand/30 underline-offset-4">운영자와 검토 기준</a>
+          </p>
+          <p class="mt-1">
+            <b class="font-semibold text-ink">이해관계</b>{" "}운영자는 보험 설계사입니다. 이 도구는 특정 상품 추천·가입 유도가 아니라
+            입력값과 공개 기준을 나란히 놓고 확인 항목을 정리하는 참고 도구입니다.
+          </p>
+        </div>
+
         <div class="mt-8 note-box">
           <p>
             <strong class="font-semibold text-ink">결과는 판정이 아닙니다.</strong>

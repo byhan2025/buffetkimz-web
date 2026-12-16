@@ -14,12 +14,12 @@ const year = site.today.getFullYear();
 /* v8.8.0 — 보관함(archived) 도구는 푸터 색인에서도 뺀다. 코드·주소만 남기고 노출하지 않는다. */
 const internalApps = apps.filter((a) => a.internal && !a.archived);
 const mainLinks = [
-  { href: "/posts", label: "자산리포트 전체" },
-  { href: "/apps", label: "앱스토어" },
-  { href: "/calendar", label: "골든타임" },
-  { href: "/gallery", label: "자료앨범" },
-  { href: "/academy", label: "아카데미" },
-  { href: "/about", label: "소개" },
+  { href: "/posts", label: "자산리포트(금융정보) 전체" },
+  { href: "/apps", label: "앱스토어(무료 계산기·도구)" },
+  { href: "/calendar", label: "골든타임(금융달력)" },
+  { href: "/gallery", label: "자료앨범(무료 자료실)" },
+  { href: "/academy", label: "아카데미(금융학교)" },
+  { href: "/about", label: "버핏킴즈(소개·상담)" },
 ];
 const policyLinks = [
   { href: "/principles", label: "편집 원칙" },

@@ -134,9 +134,62 @@
   }
 
   .mboard-name {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 6px;
     font-size: 12px;
     font-weight: 600;
     color: var(--color-on-night-muted);
+  }
+
+  /* 지표 상태 배지 — 전체 확인 시각과 지표 기준일이 다르다는 사실을 드러낸다 (2026-12-16) */
+  .mboard-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 1px 6px;
+    border-radius: 999px;
+    font-family: var(--font-mono, ui-monospace, monospace);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0;
+    white-space: nowrap;
+    border: 1px solid transparent;
+  }
+
+  .mboard-status.is-latest {
+    border-color: rgb(143 214 176 / 0.42);
+    background: rgb(143 214 176 / 0.16);
+    color: #c9efd9;
+  }
+
+  .mboard-status.is-close {
+    border-color: rgb(143 198 240 / 0.4);
+    background: rgb(143 198 240 / 0.14);
+    color: #c2e0f8;
+  }
+
+  .mboard-status.is-delayed {
+    border-color: rgb(232 185 138 / 0.5);
+    background: rgb(232 185 138 / 0.16);
+    color: #f4d2ab;
+  }
+
+  .mboard-status.is-event {
+    border-color: rgb(196 190 255 / 0.42);
+    background: rgb(196 190 255 / 0.14);
+    color: #d9d4ff;
+  }
+
+  .mboard-status.is-checking {
+    border-color: rgb(255 255 255 / 0.24);
+    background: rgb(255 255 255 / 0.08);
+    color: var(--color-on-night-muted);
+  }
+
+  .mboard-asof {
+    color: var(--color-on-night);
   }
 
   .mboard-value {
@@ -274,8 +327,9 @@
 
   .mboard-mini-item {
     display: inline-flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 5px;
+    gap: 2px 5px;
     /* v8.9.1 — 모바일 터치 타깃 44px */
     min-height: 44px;
     padding: 4px 9px;
@@ -291,6 +345,16 @@
   }
 
   .mboard-mini-name {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 3px 5px;
+    color: var(--color-on-night-muted);
+  }
+
+  .mboard-mini-asof {
+    flex-basis: 100%;
+    font-size: 12px;
     color: var(--color-on-night-muted);
   }
 

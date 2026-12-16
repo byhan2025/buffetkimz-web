@@ -68,71 +68,7 @@ function SalaryNetPane({ compact = false }: { compact?: boolean }) {
   const [family, setFamily] = useState(1);
   const [meal, setMeal] = useState(20); // 만원
 
-  const calc = useMemo(() => {
-    const annualGross = annual * MAN;
-    const monthlyGross = annualGross / 12;
-    const mealMonthly = Math.min(Math.max(meal, 0), 20) * MAN;
-    const taxableMonthly = Math.max(0, monthlyGross - mealMonthly);
-    const taxableAnnual = Math.max(0, taxableMonthly * 12);
-
-    const pensionBase = Math.min(PENSION_MAX, Math.max(PENSION_MIN, Math.floor(taxableMonthly / 1000) * 1000));
-    const pension = floor10(pensionBase * PENSION_RATE);
-    const health = floor10(taxableMonthly * HEALTH_RATE);
-    const care = floor10(health * CARE_RATIO);
-    const employ = floor10(taxableMonthly * EMPLOY_RATE);
-    const insurance = pension + health + care + employ;
-
-    const deduction = earnedIncomeDeduction(taxableAnnual);
-    const earnedIncome = taxableAnnual - deduction;
-    const personal = 150 * MAN * Math.max(1, family);
-    /* 소득세법 제52조① — 근로자가 부담한 국민연금·건강·장기요양·고용보험료는 전액 공제된다. */
-    const pensionDeduction = pension * 12;
-    const insuranceDeduction = (health + care + employ) * 12;
-    const taxBaseRaw = Math.max(0, earnedIncome - personal - pensionDeduction - insuranceDeduction);
-    const taxBase = Math.floor(taxBaseRaw / 1000) * 1000;
-
-    const computed = Math.max(0, basicTax(taxBase));
-    const rawCredit = computed <= 130 * MAN ? computed * 0.55 : 71.5 * MAN + (computed - 130 * MAN) * 0.3;
-    const credit = Math.min(rawCredit, creditLimit(taxableAnnual / MAN));
-    const standardCredit = 13 * MAN;
-    const decided = Math.max(0, computed - credit - standardCredit);
-
-    const incomeTax = floor10(decided / 12);
-    const localTax = floor10(incomeTax * 0.1);
-    const tax = incomeTax + localTax;
-    const net = monthlyGross - insurance - tax;
-
-    return {
-      annualGross,
-      monthlyGross,
-      mealMonthly,
-      taxableMonthly,
-      pensionBase,
-      pension,
-      health,
-      care,
-      employ,
-      insurance,
-      deduction,
-      earnedIncome,
-      personal,
-      pensionDeduction,
-      insuranceDeduction,
-      taxBase,
-      computed,
-      credit,
-      decided,
-      incomeTax,
-      localTax,
-      tax,
-      net,
-      netAnnual: net * 12,
-      deductionRatio: monthlyGross > 0 ? (insurance + tax) / monthlyGross : 0,
-      insuranceRatio: monthlyGross > 0 ? insurance / monthlyGross : 0,
-      employer:
-        pension + health + care + employ + floor10(taxableMonthly * 0.0025), // 고용안정·직능 0.25%는 사업주 전액
-    };
-  }, [annual, family, meal]);
+  const calc = useMemo(() => calcSalaryNet(annual, family, meal), [annual, family, meal]);
 
   return (
     <RunnerShell
@@ -389,6 +325,74 @@ function SalaryNetPane({ compact = false }: { compact?: boolean }) {
  */
 const SALARY_MODES = ["salary", "hourly"] as const;
 type SalaryMode = (typeof SALARY_MODES)[number];
+
+export function calcSalaryNet(annual: number, family: number, meal: number) {
+    const annualGross = annual * MAN;
+    const monthlyGross = annualGross / 12;
+    const mealMonthly = Math.min(Math.max(meal, 0), 20) * MAN;
+    const taxableMonthly = Math.max(0, monthlyGross - mealMonthly);
+    const taxableAnnual = Math.max(0, taxableMonthly * 12);
+
+    /* 소득이 0원이면 하한(410만? 41만원)을 강제하지 않는다 — 무급휴직·0원 입력에서 보험료가 붙지 않게 */
+    const pensionBase =
+      taxableMonthly <= 0 ? 0 : Math.min(PENSION_MAX, Math.max(PENSION_MIN, Math.floor(taxableMonthly / 1000) * 1000));
+    const pension = floor10(pensionBase * PENSION_RATE);
+    const health = floor10(taxableMonthly * HEALTH_RATE);
+    const care = floor10(health * CARE_RATIO);
+    const employ = floor10(taxableMonthly * EMPLOY_RATE);
+    const insurance = pension + health + care + employ;
+
+    const deduction = earnedIncomeDeduction(taxableAnnual);
+    const earnedIncome = taxableAnnual - deduction;
+    const personal = 150 * MAN * Math.max(1, family);
+    /* 소득세법 제52조① — 근로자가 부담한 국민연금·건강·장기요양·고용보험료는 전액 공제된다. */
+    const pensionDeduction = pension * 12;
+    const insuranceDeduction = (health + care + employ) * 12;
+    const taxBaseRaw = Math.max(0, earnedIncome - personal - pensionDeduction - insuranceDeduction);
+    const taxBase = Math.floor(taxBaseRaw / 1000) * 1000;
+
+    const computed = Math.max(0, basicTax(taxBase));
+    const rawCredit = computed <= 130 * MAN ? computed * 0.55 : 71.5 * MAN + (computed - 130 * MAN) * 0.3;
+    const credit = Math.min(rawCredit, creditLimit(taxableAnnual / MAN));
+    const standardCredit = 13 * MAN;
+    const decided = Math.max(0, computed - credit - standardCredit);
+
+    const incomeTax = floor10(decided / 12);
+    const localTax = floor10(incomeTax * 0.1);
+    const tax = incomeTax + localTax;
+    const net = monthlyGross - insurance - tax;
+
+    return {
+      annualGross,
+      monthlyGross,
+      mealMonthly,
+      taxableMonthly,
+      pensionBase,
+      pension,
+      health,
+      care,
+      employ,
+      insurance,
+      deduction,
+      earnedIncome,
+      personal,
+      pensionDeduction,
+      insuranceDeduction,
+      taxBase,
+      computed,
+      credit,
+      decided,
+      incomeTax,
+      localTax,
+      tax,
+      net,
+      netAnnual: net * 12,
+      deductionRatio: monthlyGross > 0 ? (insurance + tax) / monthlyGross : 0,
+      insuranceRatio: monthlyGross > 0 ? insurance / monthlyGross : 0,
+      employer:
+        pension + health + care + employ + floor10(taxableMonthly * 0.0025), // 고용안정·직능 0.25%는 사업주 전액
+    };
+  }
 
 export default function SalaryNetCalc({ compact = false }: { compact?: boolean }) {
   const [mode, setMode] = useMode<SalaryMode>("salary", SALARY_MODES);

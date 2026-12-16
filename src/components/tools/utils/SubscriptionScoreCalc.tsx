@@ -26,14 +26,7 @@ const accountTable = Array.from({ length: 17 }, (_, i) => {
 
 const dependScore = (n: number) => Math.min(35, 5 + n * 5);
 
-export default function SubscriptionScoreCalc({ compact = false }: { compact?: boolean }) {
-  const [noHouse, setNoHouse] = useState(6);
-  const [owned, setOwned] = useState<"no" | "yes">("no");
-  const [dependents, setDependents] = useState(2);
-  const [account, setAccount] = useState(8);
-  const [spouse, setSpouse] = useState(0);
-
-  const calc = useMemo(() => {
+export function calcSubscriptionScore(noHouse: number, owned: "yes" | "no", dependents: number, account: number, spouse: number) {
     const noHouseScore =
       owned === "yes" ? 0 : noHouse < 1 ? 2 : Math.min(32, 2 * (Math.floor(noHouse) + 1));
     const depScore = dependScore(dependents);
@@ -42,7 +35,16 @@ export default function SubscriptionScoreCalc({ compact = false }: { compact?: b
     const accountScore = Math.min(17, ownAccount + spouseAdd);
     const total = noHouseScore + depScore + accountScore;
     return { noHouseScore, depScore, ownAccount, spouseAdd, accountScore, total };
-  }, [noHouse, owned, dependents, account, spouse]);
+  }
+
+export default function SubscriptionScoreCalc({ compact = false }: { compact?: boolean }) {
+  const [noHouse, setNoHouse] = useState(6);
+  const [owned, setOwned] = useState<"no" | "yes">("no");
+  const [dependents, setDependents] = useState(2);
+  const [account, setAccount] = useState(8);
+  const [spouse, setSpouse] = useState(0);
+
+  const calc = useMemo(() => calcSubscriptionScore(noHouse, owned, dependents, account, spouse), [noHouse, owned, dependents, account, spouse]);
 
   const grade = calc.total >= 70 ? "상위권" : calc.total >= 55 ? "중상위권" : calc.total >= 40 ? "중위권" : "하위권";
 

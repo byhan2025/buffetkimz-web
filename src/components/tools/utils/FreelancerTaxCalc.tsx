@@ -12,14 +12,14 @@ import { AmountField, CaveatBox, Line, QuickChoices, TableScroll, num } from "./
 
 const won = (n: number) => `${Math.floor(n).toLocaleString("ko-KR")}원`;
 
-function fromGross(gross: number) {
+export function fromGross(gross: number) {
   let incomeTax = Math.floor(gross * 0.03);
   if (incomeTax < 1000) incomeTax = 0; // 소액부징수
   const localTax = Math.floor(incomeTax * 0.1);
   return { gross, incomeTax, localTax, net: gross - incomeTax - localTax };
 }
 
-function toGross(net: number) {
+export function toGross(net: number) {
   /* 0.967로 나눈 근사값에서 시작해 원 단위로 맞춘다 */
   let g = Math.max(0, Math.round(net / 0.967));
   let guard = 0;

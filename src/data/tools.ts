@@ -24,8 +24,8 @@ export const hubTools: HubTool[] = [
   {
     key: "pension",
     name: "연금저축·IRP 세액공제 계산기",
-    what: "총급여 구간과 올해 납입액으로 예상 세액공제액과 12월 31일 전에 채울 금액을 계산합니다.",
-    short: "올해 세액공제액과 12월 전 채울 금액을 계산합니다.",
+    what: "총급여 구간과 올해 납입액으로 예상 세액공제액과 12월 31일까지 채울 금액을 계산합니다.",
+    short: "올해 세액공제액과 연말까지 채울 금액을 계산합니다.",
     meta: "소득세법 제59조의3 기준",
     href: "/apps/pension-tax",
     runHref: "/apps/pension-tax/run",

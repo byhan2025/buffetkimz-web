@@ -33,7 +33,7 @@ const POINT_WON = HEALTH_INSURANCE.propertyPointWon;
 
 const won = (n: number) => `${Math.round(n).toLocaleString("ko-KR")}원`;
 
-function propertyScore(baseWon: number) {
+export function propertyScore(baseWon: number) {
   const after = Math.max(0, baseWon - 100000000) / 10000; // 만원
   if (after <= 0) return { score: 0, grade: 0, after };
   const idx = PROPERTY_GRADES.findIndex(([max]) => after <= max);
@@ -41,13 +41,7 @@ function propertyScore(baseWon: number) {
   return { score: PROPERTY_GRADES[g][1], grade: g + 1, after };
 }
 
-export default function HealthPremiumCompare({ compact = false }: { compact?: boolean }) {
-  const [salary, setSalary] = useState(5000000);
-  const [retireIncome, setRetireIncome] = useState(3600); // 사업·이자·배당 등 (만원/년)
-  const [pensionIncome, setPensionIncome] = useState(1200); // 연금·근로소득 (만원/년)
-  const [propertyBase, setPropertyBase] = useState(45000); // 만원
-
-  const calc = useMemo(() => {
+export function calcHealthPremium(salary: number, retireIncome: number, pensionIncome: number, propertyBase: number) {
     // 직장
     const workHealth = salary * RATE;
     const workSelf = workHealth / 2;
@@ -87,7 +81,15 @@ export default function HealthPremiumCompare({ compact = false }: { compact?: bo
       diff,
       optional,
     };
-  }, [salary, retireIncome, pensionIncome, propertyBase]);
+  }
+
+export default function HealthPremiumCompare({ compact = false }: { compact?: boolean }) {
+  const [salary, setSalary] = useState(5000000);
+  const [retireIncome, setRetireIncome] = useState(3600); // 사업·이자·배당 등 (만원/년)
+  const [pensionIncome, setPensionIncome] = useState(1200); // 연금·근로소득 (만원/년)
+  const [propertyBase, setPropertyBase] = useState(45000); // 만원
+
+  const calc = useMemo(() => calcHealthPremium(salary, retireIncome, pensionIncome, propertyBase), [salary, retireIncome, pensionIncome, propertyBase]);
 
   return (
     <UtilShell

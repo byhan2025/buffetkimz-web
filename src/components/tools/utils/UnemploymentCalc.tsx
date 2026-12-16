@@ -25,14 +25,7 @@ const DAYS_TABLE: { label: string; under50: number; over50: number; min: number 
 
 const won = (n: number) => `${Math.floor(n).toLocaleString("ko-KR")}원`;
 
-export default function UnemploymentCalc({ compact = false }: { compact?: boolean }) {
-  const [wage, setWage] = useState(3000000);
-  const [age, setAge] = useState(35);
-  const [years, setYears] = useState(4);
-  const [hours, setHours] = useState(8);
-  const [disabled, setDisabled] = useState<"no" | "yes">("no");
-
-  const calc = useMemo(() => {
+export function calcUnemployment(wage: number, age: number, years: number, hours: number, disabled: "yes" | "no") {
     const avgDaily = (wage * 3) / 91;
     const baseDay = Math.min(avgDaily, BASE_CAP);
     const sixty = baseDay * 0.6;
@@ -51,7 +44,16 @@ export default function UnemploymentCalc({ compact = false }: { compact?: boolea
     const days = over50 ? row.over50 : row.under50;
     const total = daily * days;
     return { avgDaily, baseDay, sixty, lower, upper, daily, isUpper, isLower, row, over50, days, total, month28: daily * 28 };
-  }, [wage, age, years, hours, disabled]);
+  }
+
+export default function UnemploymentCalc({ compact = false }: { compact?: boolean }) {
+  const [wage, setWage] = useState(3000000);
+  const [age, setAge] = useState(35);
+  const [years, setYears] = useState(4);
+  const [hours, setHours] = useState(8);
+  const [disabled, setDisabled] = useState<"no" | "yes">("no");
+
+  const calc = useMemo(() => calcUnemployment(wage, age, years, hours, disabled), [wage, age, years, hours, disabled]);
 
   return (
     <UtilShell

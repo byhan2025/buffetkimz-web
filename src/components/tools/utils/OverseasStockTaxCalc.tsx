@@ -18,12 +18,7 @@ function taxOf(taxableWon: number) {
   return { income, local, total: income + local };
 }
 
-export default function OverseasStockTaxCalc({ compact = false }: { compact?: boolean }) {
-  const [gain, setGain] = useState(1200); // 만원
-  const [loss, setLoss] = useState(300);
-  const [domestic, setDomestic] = useState(0);
-
-  const calc = useMemo(() => {
+export function calcOverseasStockTax(gain: number, loss: number, domestic: number) {
     const gainWon = gain * 10000;
     const lossWon = loss * 10000;
     const domesticWon = domestic * 10000;
@@ -40,7 +35,14 @@ export default function OverseasStockTaxCalc({ compact = false }: { compact?: bo
 
     const remainingDeduction = Math.max(0, 2500000 - deductionUsed);
     return { net, deductionUsed, taxable, tax, taxNoLoss, saving, remainingDeduction };
-  }, [gain, loss, domestic]);
+  }
+
+export default function OverseasStockTaxCalc({ compact = false }: { compact?: boolean }) {
+  const [gain, setGain] = useState(1200); // 만원
+  const [loss, setLoss] = useState(300);
+  const [domestic, setDomestic] = useState(0);
+
+  const calc = useMemo(() => calcOverseasStockTax(gain, loss, domestic), [gain, loss, domestic]);
 
   return (
     <UtilShell

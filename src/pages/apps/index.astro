@@ -18,7 +18,7 @@ import AppStoreIcon from "@/components/apps/AppStoreIcon.astro";
 import VaultRoom from "@/components/apps/VaultRoom.astro";
 import { withBase, site, menuLabel } from "@/config/site";
 import { APP_CATEGORIES } from "@/data/apps";
-import { storeItems, toolCount, storeAuxCount } from "@/data/store";
+import { storeItems, storeCount, toolCount, storeAuxCount } from "@/data/store";
 import { boardEntries } from "@/data/board";
 import { breadcrumbList, graph, pageUrl, partOfWebsite } from "@/lib/schema";
 
@@ -40,6 +40,12 @@ const TONES: Record<string, [string, string][]> = {
     ["#0b4f66", "#2fa3c0"],
     ["#12684f", "#4fcc8c"],
     ["#0f5749", "#27967c"],
+  ],
+  living: [
+    ["#0e5568", "#1f8aa3"],
+    ["#0b4f66", "#2fa3c0"],
+    ["#12684f", "#4fcc8c"],
+    ["#15546b", "#3aa6c4"],
   ],
   utility: [
     ["#8f5f14", "#f0bf62"],
@@ -183,7 +189,7 @@ const jsonLd = graph([
         <p class="dw-head-kicker">앱스토어 · 작업실</p>
         <h1 class="dw-head-title">버핏킴즈 작업실</h1>
         <p class="dw-head-sub">
-          금융 도구 {toolCount}종이 놓인 바탕화면. 아이콘을 누르면 창이 열리고, 휴대폰에서는 홈 화면으로
+          금융·보험·생활·일반 도구 {toolCount}종이 놓인 바탕화면. 아이콘을 누르면 창이 열리고, 휴대폰에서는 홈 화면으로
           바뀝니다.
         </p>
         <ul class="dw-head-chips">
@@ -198,9 +204,10 @@ const jsonLd = graph([
             </li>
           ))}
           <li class="dw-head-chip-plain">{externalCount}종은 새 창에서 열림</li>
+          <li class="dw-head-chip-plain" data-slot-note>진열대 {storeCount}칸 = 도구 {toolCount}종 + 보조 페이지 {storeAuxCount}개(골든타임·자료앨범)</li>
         </ul>
         <div class="dw-head-mobile">
-          <span class="dw-head-mobile-line">필요한 금융 도구를 바로 여세요</span>
+          <span class="dw-head-mobile-line">필요한 도구를 바로 여세요</span>
           <span class="dw-head-mobile-note">도구 {toolCount}종 · 기준일 {site.baseDateLabel}</span>
         </div>
       </div>

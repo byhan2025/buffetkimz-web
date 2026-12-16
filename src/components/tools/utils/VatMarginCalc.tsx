@@ -16,8 +16,49 @@ import FreelancerTaxCalc from "./FreelancerTaxCalc";
 type Tab = "vat" | "margin" | "discount";
 
 const VAT_RATE = 0.1;
-const supplyOf = (total: number) => Math.round(total / (1 + VAT_RATE));
-const vatOf = (supply: number) => Math.round(supply * VAT_RATE);
+export const supplyOf = (total: number) => Math.round(total / (1 + VAT_RATE));
+export const vatOf = (supply: number) => Math.round(supply * VAT_RATE);
+
+export function calcVat(vatAmount: number, vatMode: "supply" | "total") {
+    if (vatMode === "supply") {
+      const supply = vatAmount;
+      const tax = vatOf(supply);
+      return { supply, tax, total: supply + tax };
+    }
+    const total = vatAmount;
+    const supply = supplyOf(total);
+    return { supply, tax: total - supply, total };
+  }
+
+export function calcMargin(buy: number, sell: number, vatIncluded: "included" | "excluded") {
+    const buySupply = vatIncluded === "included" ? supplyOf(buy) : buy;
+    const sellSupply = vatIncluded === "included" ? supplyOf(sell) : sell;
+    const buyTax = vatIncluded === "included" ? buy - buySupply : vatOf(buy);
+    const sellTax = vatIncluded === "included" ? sell - sellSupply : vatOf(sell);
+    const profit = sellSupply - buySupply;
+    const vatPayable = sellTax - buyTax;
+    return {
+      buySupply,
+      sellSupply,
+      buyTax,
+      sellTax,
+      profit,
+      vatPayable,
+      rateOnCost: buySupply > 0 ? (profit / buySupply) * 100 : 0,
+      rateOnSales: sellSupply > 0 ? (profit / sellSupply) * 100 : 0,
+      totalReceived: sellSupply + sellTax,
+    };
+  }
+
+export function calcDiscount(listPrice: number, first: number, second: number) {
+    const a = Math.min(100, Math.max(0, first)) / 100;
+    const b = Math.min(100, Math.max(0, second)) / 100;
+    const afterFirst = Math.round(listPrice * (1 - a));
+    const finalPrice = Math.round(listPrice * (1 - a) * (1 - b));
+    const saved = listPrice - finalPrice;
+    const totalRate = listPrice > 0 ? (saved / listPrice) * 100 : 0;
+    return { afterFirst, finalPrice, saved, totalRate };
+  }
 
 function VatMarginPane({ compact = false }: { compact?: boolean }) {
   const [tab, setTab] = useState<Tab>("vat");
@@ -36,46 +77,11 @@ function VatMarginPane({ compact = false }: { compact?: boolean }) {
   const [first, setFirst] = useState(10);
   const [second, setSecond] = useState(5);
 
-  const vat = useMemo(() => {
-    if (vatMode === "supply") {
-      const supply = vatAmount;
-      const tax = vatOf(supply);
-      return { supply, tax, total: supply + tax };
-    }
-    const total = vatAmount;
-    const supply = supplyOf(total);
-    return { supply, tax: total - supply, total };
-  }, [vatAmount, vatMode]);
+  const vat = useMemo(() => calcVat(vatAmount, vatMode), [vatAmount, vatMode]);
 
-  const margin = useMemo(() => {
-    const buySupply = vatIncluded === "included" ? supplyOf(buy) : buy;
-    const sellSupply = vatIncluded === "included" ? supplyOf(sell) : sell;
-    const buyTax = vatIncluded === "included" ? buy - buySupply : vatOf(buy);
-    const sellTax = vatIncluded === "included" ? sell - sellSupply : vatOf(sell);
-    const profit = sellSupply - buySupply;
-    const vatPayable = sellTax - buyTax;
-    return {
-      buySupply,
-      sellSupply,
-      buyTax,
-      sellTax,
-      profit,
-      vatPayable,
-      rateOnCost: buySupply > 0 ? (profit / buySupply) * 100 : 0,
-      rateOnSales: sellSupply > 0 ? (profit / sellSupply) * 100 : 0,
-      totalReceived: sellSupply + sellTax,
-    };
-  }, [buy, sell, vatIncluded]);
+  const margin = useMemo(() => calcMargin(buy, sell, vatIncluded), [buy, sell, vatIncluded]);
 
-  const discount = useMemo(() => {
-    const a = Math.min(100, Math.max(0, first)) / 100;
-    const b = Math.min(100, Math.max(0, second)) / 100;
-    const afterFirst = Math.round(listPrice * (1 - a));
-    const finalPrice = Math.round(listPrice * (1 - a) * (1 - b));
-    const saved = listPrice - finalPrice;
-    const totalRate = listPrice > 0 ? (saved / listPrice) * 100 : 0;
-    return { afterFirst, finalPrice, saved, totalRate };
-  }, [listPrice, first, second]);
+  const discount = useMemo(() => calcDiscount(listPrice, first, second), [listPrice, first, second]);
 
   const sticky =
     tab === "vat"

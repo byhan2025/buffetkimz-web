@@ -34,8 +34,24 @@ export type Indicator = {
   basis?: string;
   /** 묶음 — 마켓보드의 세 줄(국내 · 해외 · 금리·원자재)을 정한다 (v7.0) */
   group?: "kr" | "global" | "rates";
-  /** 최근 흐름 — 스파크라인용 숫자 12개(오래된 순). 없으면 막대 없이 값만 그린다 */
+  /** 최근 흐름 — 스파크라인용 숫자(오래된 순, 마지막 값은 현재 값과 같아야 한다). 없으면 막대 없이 값만 그린다 */
   series?: number[];
+  /**
+   * 이 지표 값의 상태 — 전체 확인 시각(asOf)과 지표 기준일이 다르다는 사실을 배지로 드러낸다.
+   *   latest   최신(당일 확인) · close 최근 종가(마지막 거래일 종가) · delayed 지연(기준일이 여러 날 전)
+   *   checking 확인 중 · event 정책 결정값(금통위 같은 일정 값)
+   */
+  status?: IndicatorStatus;
+};
+
+export type IndicatorStatus = "latest" | "close" | "delayed" | "checking" | "event";
+
+export const INDICATOR_STATUS_LABEL: Record<IndicatorStatus, string> = {
+  latest: "최신",
+  close: "최근 종가",
+  delayed: "지연",
+  checking: "확인 중",
+  event: "최근 결정",
 };
 
 export type TodayKind = "확인" | "일정" | "지식";
@@ -156,6 +172,7 @@ export const today: TodayData = {
   indicators: [
     {
       id: "kospi",
+      status: "latest",
       name: "코스피",
       value: "5,039.69",
       change: "+0.59%",
@@ -166,10 +183,11 @@ export const today: TodayData = {
       sourceUrl: "https://www.yna.co.kr/view/AKR20261216139551008",
       basis: "전일 종가 5,010.04 대비 29.65포인트(+0.59%) 상승 마감 · 장중 4,862.12(-2.95%)까지 밀린 뒤 미중 반도체 합의 보도에 반등, 외국인 9,413억 원 순매도(9거래일 연속)",
       group: "kr",
-      series: [5067.44, 5137.89, 4869.96, 4708.54, 5006.03, 4697.51, 4711.21, 4915.68, 5221.17, 5284.58, 5328.41, 5260.88],
+      series: [5284.58, 5348.86, 5518.27, 5241.55, 5223.94, 5328.41, 5260.88, 5351.09, 5064.32, 5010.04, 5039.69],
     },
     {
       id: "kosdaq",
+      status: "latest",
       name: "코스닥",
       value: "732.52",
       change: "-1.08%",
@@ -180,10 +198,11 @@ export const today: TodayData = {
       sourceUrl: "https://www.yna.co.kr/view/AKR20261216139551008",
       basis: "전일 종가 740.52 대비 8.00포인트(-1.08%) 하락 마감 · 외국인 3,146억 원·기관 535억 원 순매도, 개인 3,570억 원 순매수",
       group: "kr",
-      series: [662.81, 684.81, 645.68, 635.45, 665.88, 650.64, 655.71, 708.99, 736.55, 731.72, 729.53, 724.63],
+      series: [731.72, 732.2, 756.13, 711.39, 707.27, 729.53, 724.63, 733.78, 707.88, 740.52, 732.52],
     },
     {
       id: "usdkrw",
+      status: "latest",
       name: "원/달러",
       value: "1,350.0",
       change: "+5.6원",
@@ -194,10 +213,11 @@ export const today: TodayData = {
       sourceUrl: "https://www.newsis.com/view/NISI20261216_0021570519",
       basis: "전일 서울외환시장 주간종가 1,344.4원 대비 5.6원(+0.42%) 상승 마감",
       group: "kr",
-      series: [1335.6, 1345.6, 1341.3, 1342.6, 1344.9, 1342.7, 1337.9, 1333.0, 1324.8, 1326.1, 1320.2, 1321.2],
+      series: [1335.6, 1345.6, 1341.3, 1342.6, 1344.9, 1342.7, 1337.9, 1333.0, 1324.8, 1326.1, 1320.2, 1350.0],
     },
     {
       id: "sp500",
+      status: "close",
       name: "S&P500",
       value: "6,893.46",
       change: "-1.30%",
@@ -208,10 +228,11 @@ export const today: TodayData = {
       sourceUrl: "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
       basis: "12월 15일(현지) 정규장 마감 6,893.46(-91.12포인트, -1.30%) · 미 11월 식품·에너지·유통서비스 제외 최종수요 PPI 전월비 +0.4%와 내년 추가 금리 인상 경계 속 기술주·은행주 동반 하락",
       group: "global",
-      series: [7561.67, 7416.59, 7340.53, 7323.63, 7175.83, 6910.39, 7237.17, 7201.09, 7182.78, 7297.49, 7344.73, 7404.2],
+      series: [7561.67, 7416.59, 7340.53, 7323.63, 7175.83, 6910.39, 7237.17, 7201.09, 7182.78, 7297.49, 7344.73, 6893.46],
     },
     {
       id: "nasdaq",
+      status: "close",
       name: "나스닥",
       value: "23,106.43",
       change: "-0.87%",
@@ -222,10 +243,11 @@ export const today: TodayData = {
       sourceUrl: "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
       basis: "12월 15일(현지) 정규장 마감 23,106.43(-202.32포인트, -0.87%) · 엔비디아 3% 넘게 하락하며 필라델피아 반도체지수 8,840.19(-0.52%) 마감",
       group: "global",
-      series: [25136.27, 24509.76, 24328.38, 24429.88, 23879.2, 22617.73, 24089.56, 23733.54, 23585.8, 24129.5, 24479.21, 24800.05],
+      series: [25136.27, 24509.76, 24328.38, 24429.88, 23879.2, 22617.73, 24089.56, 23733.54, 23585.8, 24129.5, 24479.21, 23106.43],
     },
     {
       id: "vix",
+      status: "close",
       name: "VIX",
       value: "25.40",
       change: "+3.21%",
@@ -236,10 +258,11 @@ export const today: TodayData = {
       sourceUrl: "https://finance.yahoo.com/quote/%5EVIX/",
       basis: "전일 24.61 대비 0.79포인트(+3.21%) 상승 · 미 증시 이틀 연속 하락 속 단기 경계심 반영",
       group: "global",
-      series: [22.91, 25.46, 24.56, 28.44, 35.89, 26.62, 26.36, 28.29, 26.8, 23.81, 21.96, 20.73],
+      series: [22.91, 25.46, 24.56, 28.44, 35.89, 26.62, 26.36, 28.29, 26.8, 23.81, 21.96, 25.4],
     },
     {
       id: "us10y",
+      status: "close",
       name: "미 국채 10년",
       value: "4.84%",
       change: "-0.04%p",
@@ -250,10 +273,11 @@ export const today: TodayData = {
       sourceUrl: "https://www.marketwatch.com/story/u-s-treasury-yields-decline-following-mixed-wholesale-price-data-3rd-update-c867cd62",
       basis: "미 10년물 수익률 4.838% 마감(전일 4.880% 대비 약 4bp 하락) · 증시 약세 속 안전자산 선호 유입",
       group: "rates",
-      series: [5.154, 5.121, 5.103, 5.066, 5.052, 4.912, 4.918, 4.904, 4.848, 4.936, 4.93, 5.056],
+      series: [5.154, 5.121, 5.103, 5.066, 5.052, 4.912, 4.918, 4.904, 4.848, 4.936, 4.93, 4.84],
     },
     {
       id: "ktb3y",
+      status: "delayed",
       name: "국고채 3년",
       value: "3.555%",
       change: "−7.3bp",
@@ -264,10 +288,11 @@ export const today: TodayData = {
       sourceUrl: "https://www.yna.co.kr/view/AKR20261211142400008",
       basis: "전일 3.628% 대비 7.3bp 하락 · 2년 3.658%(−5.9bp), 5년 3.598%(−8.4bp), 10년 3.642%(−8.8bp), 30년 3.801%(−9.0bp) 등 위험회피 분위기에 전 구간 하락",
       group: "rates",
-      series: [3.78, 3.76, 3.77, 3.74, 3.73, 3.716, 3.642, 3.622, 3.685, 3.674, 3.693, 3.739],
+      series: [3.78, 3.76, 3.77, 3.74, 3.73, 3.716, 3.642, 3.622, 3.685, 3.674, 3.693, 3.555],
     },
     {
       id: "ktb10y",
+      status: "delayed",
       name: "국고채 10년",
       value: "3.642%",
       change: "−8.8bp",
@@ -278,10 +303,11 @@ export const today: TodayData = {
       sourceUrl: "https://www.yna.co.kr/view/AKR20261211142400008",
       basis: "전일 3.730% 대비 8.8bp 하락 · 3년물과의 금리 차는 8.7bp로 2024년 8월 이후 가장 평평해졌습니다",
       group: "rates",
-      series: [3.98, 3.96, 3.97, 3.94, 3.955, 3.942, 3.857, 3.790, 3.832, 3.841, 3.860, 3.930],
+      series: [3.98, 3.96, 3.97, 3.94, 3.955, 3.942, 3.857, 3.790, 3.832, 3.841, 3.860, 3.642],
     },
     {
       id: "base-rate",
+      status: "event",
       name: "기준금리",
       value: "3.25%",
       change: "+0.25%p",
@@ -403,6 +429,38 @@ export const today: TodayData = {
     note: "남은 한도와 예상 환급액을 브라우저에서 계산합니다 · 소득세법 제59조의3 기준",
   },
 };
+
+/** 두 ISO 시각이 서울 날짜로 며칠 차이인지 (앞이 더 이르면 양수) */
+function seoulDayDiff(laterIso: string, earlierIso: string): number {
+  const day = (iso: string) =>
+    new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(iso));
+  return Math.round((Date.parse(day(laterIso)) - Date.parse(day(earlierIso))) / 86400000);
+}
+
+/**
+ * 지표 하나의 상태 — 명시한 status가 있으면 그대로, 없으면 전체 확인 시각과 지표 기준일을 비교해 정한다.
+ *   · 전체 확인이 실패했으면 '확인 중'
+ *   · 기준일이 2일 이상 앞서면 '지연'
+ *   · 같은 날 오전 9시 전이면 '최근 종가', 그 밖의 당일 값은 '최신'
+ */
+export function indicatorStatusOf(ind: Indicator, data: TodayData = today): IndicatorStatus {
+  if (ind.status) return ind.status;
+  if (data.status === "failed" || !ind.asOf) return "checking";
+  const diff = seoulDayDiff(data.asOf, ind.asOf);
+  if (diff >= 2) return "delayed";
+  if (diff <= 0) {
+    const hour = Number(
+      new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Seoul", hour: "2-digit", hour12: false }).format(new Date(ind.asOf)),
+    );
+    return hour < 9 ? "close" : "latest";
+  }
+  return "close";
+}
+
+/** 지표 기준일이 전체 확인 시각보다 며칠 앞서는지(서울 날짜 기준) */
+export function indicatorLagDays(ind: Indicator, data: TodayData = today): number {
+  return Math.max(0, seoulDayDiff(data.asOf, ind.asOf));
+}
 
 /** '2026. 11. 21. 14:00' — 화면에 쓰는 기준 시각 표기 (24시간제) */
 export function hubStamp(value: string | Date = today.asOf): string {

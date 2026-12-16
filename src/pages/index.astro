@@ -3,17 +3,14 @@ import Base from "@/layouts/Base.astro";
 import BrandFilm from "@/components/home/BrandFilm.tsx";
 import StartHere from "@/components/home/StartHere.astro";
 import TodayHub from "@/components/home/TodayHub.astro";
-import AudiencePick from "@/components/home/AudiencePick.astro";
-import UsageGuide from "@/components/home/UsageGuide.astro";
 import DepthMark from "@/components/DepthMark.astro";
-import TrustSplit from "@/components/home/TrustSplit.astro";
 import ChannelBand from "@/components/home/ChannelBand.astro";
 import PortalPicks from "@/components/home/PortalPicks.astro";
 import ToolPreview from "@/components/ToolPreview.astro";
 import Guide from "@/components/guide/Guide.astro";
 import { withBase, site } from "@/config/site";
 import { channels } from "@/data/channels";
-import { mainTools } from "@/data/tools";
+import { hubTools } from "@/data/tools";
 import { APP_CATEGORIES } from "@/data/apps";
 import { categoryCount, storeCount, toolCount } from "@/data/store";
 import { depthOfTool } from "@/data/depth";
@@ -51,10 +48,14 @@ if (categorySum !== storeCount) {
 const channelCount = channels.length;
 
 /**
- * 홈에 세우는 대표 도구 — 계산기가 있는 네 개(세액공제·인출·은퇴·복리).
- * 달력은 도구 카드가 아니라 섹션 머리의 한 줄 링크로 보낸다(카드 3중 노출 제거).
+ * 홈에 세우는 대표 계산기 6개 — 세액공제·인출·은퇴·복리(금융) + 보장 점검·실손 비교(보험).
+ * 2026-12-16 감사 P0: 연금·세금에 치우친 첫 화면을 통합 금융·보험 포털에 맞춰 6개로 넓혔다.
+ * 전체 도구는 /apps, 이번 달 일정은 /calendar 링크가 맡는다.
  */
-const homeTools = mainTools.filter((t) => Boolean(t.runHref));
+const HOME_TOOL_KEYS = ["pension", "pension-draw", "retirement-flow", "compound-return", "coverage", "silson"];
+const homeTools = HOME_TOOL_KEYS
+  .map((key) => hubTools.find((t) => t.key === key))
+  .filter((t): t is NonNullable<typeof t> => Boolean(t));
 
 const shortToolLabel: Record<string, string> = {
   pension: "세액공제 계산 열기",
@@ -82,38 +83,10 @@ const jsonLd = graph([websiteNode(), organizationNode(), personNode()]);
   path="/"
   jsonLd={jsonLd}
 >
-  <!-- ① 첫 화면 — 3초 재무 진단 · 13월의 월급 지도 · 이달의 기한 · 계산기 4개 (v9.8.0) -->
+  <!-- ① 고민 선택 — 질문형 컨시어지 첫 화면 (v9.9.0) -->
   <StartHere />
 
-  <!-- ② 오늘 확인 허브 — 지표 4 · 3줄 · 기한 인용 · 확인 카드 -->
-  <TodayHub />
-
-  <!-- ②-1 데일리 브리프 게시판 — 허브에 다 담지 못한 확인 메모로 가는 한 줄 (v9.2.0) -->
-  <section class="scene-white border-b border-line" aria-label="데일리 브리프 게시판 안내">
-    <div class="wrap pb-8 md:pb-10">
-      <div class="board-entry">
-        <p class="board-entry-text">
-          <span class="board-entry-kicker">데일리 브리프</span>
-          오늘 허브에 다 담지 못한 시황·제도·AI 메모를 하루 세 번(06:00 · 13:00 · 19:00) 확인해 쌓아 둡니다.
-          지금 <b class="mono text-ink">{boardEntries.length}</b>건.
-        </p>
-        <a class="btn btn-secondary btn-sm board-entry-link" href={withBase("/board")}>
-          데일리 브리프 게시판 보기
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ②-2 사용법 5탭 안내 — 왼쪽 설명, 오른쪽 화면 예시, 자동 순환 (깃밥 벤치마킹 2항) -->
-  <UsageGuide />
-
-  <!-- ⑥-1 상황별 맞춤 — 한 번 고르면 그 상황의 계산기·글이 바뀐다 (깃밥 벤치마킹 1항) -->
-  <AudiencePick />
-
-  <!-- ③ 읽고 열어 보기 — 자산리포트 최신 3편 + 앱스토어 추천 4종 -->
-  <PortalPicks />
-
-  <!-- ④ 미스트 — 대표 계산기 4개 (첫 화면의 빠른 계산기 4개와 다른 도구) -->
+  <!-- ② 대표 계산기 6개 — 금융 4 + 보험 2, 브라우저에서만 계산 (2026-12-16 감사 P0 재정렬) -->
   <section class="scene-mist border-b border-line" data-area="4" id="tools">
     <div class="wrap py-10 md:py-14">
       <div class="sec-head" data-guide="tools">
@@ -134,7 +107,7 @@ const jsonLd = graph([websiteNode(), organizationNode(), personNode()]);
         </div>
       </div>
 
-      <ul class="mt-5 grid gap-3 md:grid-cols-2 xl:grid-cols-4" data-main-tools>
+      <ul class="mt-5 grid gap-3 md:grid-cols-2 lg:grid-cols-3" data-main-tools>
         {
           homeTools.map((t) => (
             <li class="card card-lift flex flex-col p-4 md:p-5">
@@ -148,7 +121,17 @@ const jsonLd = graph([websiteNode(), organizationNode(), personNode()]);
               </div>
 
               <div class="mt-3">
-                <ToolPreview variant={previewVariant[t.key] ?? "pension"} />
+                {previewVariant[t.key] ? (
+                  <ToolPreview variant={previewVariant[t.key]!} />
+                ) : (
+                  <div class="mini">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-[12px] font-semibold text-ink-soft">확인하는 것</span>
+                      <span class="mono text-[12px] text-ink-faint">화면 예시</span>
+                    </div>
+                    <p class="mt-2 line-clamp-3 text-[12px] leading-[1.6] text-ink">{t.what}</p>
+                  </div>
+                )}
               </div>
 
               <div class="mt-auto pt-3">
@@ -170,28 +153,21 @@ const jsonLd = graph([websiteNode(), organizationNode(), personNode()]);
     </div>
   </section>
 
-  <!-- ⑤ 필름 — 소개 영역의 마지막. 첫 화면에서 내려 브랜드 이야기로 남긴다 (v9.8.0)
-       · h1은 첫 화면(StartHere)이 갖는다. 여기 문장은 h2로 같은 모양을 유지한다.
-       · 일간 머리글(기준일·확인 시각)은 첫 화면으로 옮겼다 — 같은 날짜를 두 번 쓰지 않는다. -->
+
+  <!-- ③ 오늘 확인 허브 — 전체 확인 시각과 지표별 기준일, 이번 달 일정, 확인할 것 3건 -->
+  <TodayHub />
+
+  <!-- ④ 읽고 열어 보기 — 자산리포트 최신 3편 + 카드뉴스 2세트 + 앱스토어 추천 4종 + 금융생활학교 -->
+  <PortalPicks />
+
+  <!-- ⑤ 소개 — 브랜드 필름 12초와 정의 한 줄 -->
   <section data-area="1" id="film" class="hero-film">
     <BrandFilm client:load appsHref={withBase("/apps")} aboutHref={withBase("/about")} />
 
-    <!--
-      크레딧 1줄 — 상영관에서 종이로 돌아오는 경계 (v8.7.0: 5줄 + 기준일 2줄 → 1줄)
-      v9.5.0(2026-11-24 1단계) — 필름 아래 첫 문장이 '무엇을 하는 곳인지'를 말하게 했다.
-        필름 12초는 그대로 두고, 필름 바로 아래(첫 화면 안)에 정의 한 줄 + 버튼 1개를 둔다.
-        정의문은 전수 감사 §2-4의 B안 — 이 사이트가 미리 계산해 두는 곳이라는 약속만 말한다.
-    -->
     <div class="film-credits" id="film-credits">
       <div class="hero-def" id="hero-def">
-        {/*
-          v9.6.0(2026-11-25) — 첫 화면의 h1.
-            감사 P0-1: 화면에서 가장 큰 첫 화면 글자가 24px(필름 정적 록업)이고 섹션 h2가 34px이라
-            위계가 뒤집혀 있었다. sr-only h1을 지우고, 이 정의문을 실제 h1(모바일 27px · 넓은 화면 40px)으로
-            승격해 h2(24~34px) 위에 세운다. 카피는 확정된 B안 그대로다.
-        */}
         <h2 class="hero-def-line">
-          받을 때 알게 되는 연금,<br />5월에 알게 되는 세금 — <span class="hero-def-tail">미리 계산해 두는 곳</span>
+          내 돈에 관한 모든 결정,<br />숫자로 먼저 <span class="hero-def-tail">확인하세요</span>
         </h2>
         <a class="btn btn-primary hero-def-cta" href={withBase("/apps")}>계산기 열어 보기</a>
       </div>
@@ -208,11 +184,7 @@ const jsonLd = graph([websiteNode(), organizationNode(), personNode()]);
     </div>
   </section>
 
-
-  <!-- ⑤ 신뢰 2단 스플릿 (이번 달 달력 카드는 v8.7.0에서 걷어냈다 — 허브·/calendar와 중복) -->
-  <TrustSplit postsCount={posts.length} toolCount={toolCount} channelCount={channelCount} />
-
-  <!-- ⑥ 확인된 링크 + 딥그린 상담문의 배너 -->
+  <!-- ⑥ 소식·상담 — 확인된 SNS 채널과 1:1 상담문의 -->
   <ChannelBand />
 
   <!-- 첫 방문 3스텝 스포트라이트 투어 + `? 가이드` (driver.js) -->

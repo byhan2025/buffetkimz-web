@@ -28,22 +28,7 @@ const TAX_LABEL: Record<TaxType, string> = {
 
 const won = (n: number) => `${Math.floor(n).toLocaleString("ko-KR")}원`;
 
-export default function DepositSavingsCalc({
-  compact = false,
-  embedded = false,
-}: {
-  compact?: boolean;
-  /** v8.8.0 — `compound-return`의 '예금·적금' 탭으로 들어갈 때 껍데기 없이 본문만 그린다 */
-  embedded?: boolean;
-}) {
-  const [kind, setKind] = useState<Kind>("deposit");
-  const [amount, setAmount] = useState(1000); // 만원 (예금 원금 또는 월납입)
-  const [months, setMonths] = useState(12);
-  const [rate, setRate] = useState(3.2); // 연 %
-  const [compound, setCompound] = useState<"simple" | "monthly">("simple");
-  const [tax, setTax] = useState<TaxType>("general");
-
-  const calc = useMemo(() => {
+export function calcDepositSavings(kind: Kind, amount: number, months: number, rate: number, compound: "simple" | "monthly", tax: TaxType) {
     const n = Math.max(0, Math.round(months));
     const principal = amount * 10000;
     const i = rate / 100 / 12;
@@ -77,7 +62,24 @@ export default function DepositSavingsCalc({
     });
 
     return { n, principal, totalPrincipal, interest, taxAmount, netInterest, netTotal, effectiveAnnual, compare };
-  }, [kind, amount, months, rate, compound, tax]);
+  }
+
+export default function DepositSavingsCalc({
+  compact = false,
+  embedded = false,
+}: {
+  compact?: boolean;
+  /** v8.8.0 — `compound-return`의 '예금·적금' 탭으로 들어갈 때 껍데기 없이 본문만 그린다 */
+  embedded?: boolean;
+}) {
+  const [kind, setKind] = useState<Kind>("deposit");
+  const [amount, setAmount] = useState(1000); // 만원 (예금 원금 또는 월납입)
+  const [months, setMonths] = useState(12);
+  const [rate, setRate] = useState(3.2); // 연 %
+  const [compound, setCompound] = useState<"simple" | "monthly">("simple");
+  const [tax, setTax] = useState<TaxType>("general");
+
+  const calc = useMemo(() => calcDepositSavings(kind, amount, months, rate, compound, tax), [kind, amount, months, rate, compound, tax]);
 
   const content = (
     <>

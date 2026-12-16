@@ -45,15 +45,7 @@ const wonLabel = (man: number) => {
   return `${num(man)}만원`;
 };
 
-export default function BrokerageFeeCalc({ compact = false }: { compact?: boolean }) {
-  const [deal, setDeal] = useState<Deal>("sale");
-  const [target, setTarget] = useState<Target>("house");
-  const [price, setPrice] = useState(50000); // 만원
-  const [deposit, setDeposit] = useState(10000); // 만원
-  const [monthly, setMonthly] = useState(60); // 만원
-  const [vat, setVat] = useState<Vat>("general");
-
-  const calc = useMemo(() => {
+export function calcBrokerageFee(deal: Deal, target: Target, price: number, deposit: number, monthly: number, vat: Vat) {
     // 거래금액(원)
     let baseWon = 0;
     let converted = "";
@@ -96,7 +88,17 @@ export default function BrokerageFeeCalc({ compact = false }: { compact?: boolea
     const vatAmount = vat === "general" ? Math.floor(fee * 0.1) : vat === "simple" ? Math.floor(fee * 0.04) : 0;
     const total = fee + vatAmount;
     return { baseWon, converted, rate, cap, band, fee, capApplied, vatAmount, total, raw };
-  }, [deal, target, price, deposit, monthly, vat]);
+  }
+
+export default function BrokerageFeeCalc({ compact = false }: { compact?: boolean }) {
+  const [deal, setDeal] = useState<Deal>("sale");
+  const [target, setTarget] = useState<Target>("house");
+  const [price, setPrice] = useState(50000); // 만원
+  const [deposit, setDeposit] = useState(10000); // 만원
+  const [monthly, setMonthly] = useState(60); // 만원
+  const [vat, setVat] = useState<Vat>("general");
+
+  const calc = useMemo(() => calcBrokerageFee(deal, target, price, deposit, monthly, vat), [deal, target, price, deposit, monthly, vat]);
 
   const vatLabel = vat === "general" ? "부가세 10%(일반과세)" : vat === "simple" ? "간이과세 실효 4%" : "부가세 없음";
 

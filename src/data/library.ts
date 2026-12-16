@@ -172,7 +172,7 @@ export const allLibrarySeries: LibrarySeries[] = [...librarySeries, pensionMaste
 export const firstReads: { id: string; reason: string }[] = [
   {
     id: "pension-master-03-yearend-900",
-    reason: "12월 31일 전에 확인할 600·900·300 세 숫자 — 연금 글이 많아도 이 한 편이면 시작점이 잡힙니다.",
+    reason: "12월 31일까지 확인할 600·900·300 세 숫자 — 연금 글이 많아도 이 한 편이면 시작점이 잡힙니다.",
   },
   {
     id: "retire-fixed-cost",

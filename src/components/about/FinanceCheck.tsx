@@ -72,7 +72,7 @@ const RECS: Record<Interest, Rec> = {
       "총급여 구간에 따라 공제율이 갈리고, 세액공제는 산출세액을 넘을 수 없습니다. 남은 한도와 실제 환급액을 함께 계산합니다.",
     ],
     apps: [
-      { name: "연금저축·IRP 세액공제 계산기", href: "/apps/pension-tax/run", note: "올해 남은 한도와 12월 전 채울 금액" },
+      { name: "연금저축·IRP 세액공제 계산기", href: "/apps/pension-tax/run", note: "올해 남은 한도와 연말까지 채울 금액" },
       { name: "연금 인출·세금 시뮬레이터", href: "/apps/pension-draw/run", note: "받을 때의 세금까지 이어서" },
     ],
     post: { title: "연말 연금저축 600·IRP 900, 채우기 전에 볼 것", href: "/posts/pension-master-03-yearend-900" },

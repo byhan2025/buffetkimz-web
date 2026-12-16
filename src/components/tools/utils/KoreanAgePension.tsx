@@ -76,22 +76,7 @@ const PENSION_ROWS = [
   { band: "1969년생 이후", age: 65 },
 ];
 
-export default function KoreanAgePension({
-  compact = false,
-  embedded = false,
-}: {
-  compact?: boolean;
-  /** v8.8.0 — `pension-draw`의 '개시일·나이' 탭으로 들어갈 때 껍데기 없이 본문만 그린다 */
-  embedded?: boolean;
-}) {
-  const [birthText, setBirthText] = useState("1975-03-15");
-  const [earlyYears, setEarlyYears] = useState<"0" | "1" | "2" | "3" | "4" | "5">("0");
-  const [monthlyPension, setMonthlyPension] = useState(120);
-
-  const base: YMD = useMemo(() => parseYmd(site.baseDate) ?? { y: 2026, m: 11, d: 21 }, []);
-  const birth = parseYmd(birthText);
-
-  const calc = useMemo(() => {
+export function calcKoreanAgePension(birth: YMD | null, base: YMD, earlyYears: string) {
     if (!birth) return null;
     const age = fullAge(birth, base);
     const start = pensionStartAge(birth.y);
@@ -118,7 +103,24 @@ export default function KoreanAgePension({
       dEarly,
       pensioned,
     };
-  }, [birth, base, earlyYears]);
+  }
+
+export default function KoreanAgePension({
+  compact = false,
+  embedded = false,
+}: {
+  compact?: boolean;
+  /** v8.8.0 — `pension-draw`의 '개시일·나이' 탭으로 들어갈 때 껍데기 없이 본문만 그린다 */
+  embedded?: boolean;
+}) {
+  const [birthText, setBirthText] = useState("1975-03-15");
+  const [earlyYears, setEarlyYears] = useState<"0" | "1" | "2" | "3" | "4" | "5">("0");
+  const [monthlyPension, setMonthlyPension] = useState(120);
+
+  const base: YMD = useMemo(() => parseYmd(site.baseDate) ?? { y: 2026, m: 11, d: 21 }, []);
+  const birth = parseYmd(birthText);
+
+  const calc = useMemo(() => calcKoreanAgePension(birth, base, earlyYears), [birth, base, earlyYears]);
 
   const monthly = monthlyPension * 10000;
   const reduced = Math.round(monthly * (1 - (calc ? calc.reduction : 0) / 100));

@@ -12,18 +12,7 @@ import { AmountField, CaveatBox, Line, TableScroll } from "./fields-c";
  * 대출이자·예금이자 기회비용은 단리로 계산하고, 취득세·이사비·중개수수료는 넣지 않는다.
  */
 
-export default function RentJeonseCalc({ compact = false }: { compact?: boolean }) {
-  const [jeonse, setJeonse] = useState(30000); // 만원
-  const [deposit, setDeposit] = useState(3000);
-  const [rent, setRent] = useState(60);
-  const [loanRate, setLoanRate] = useState(3.5);
-  const [loanRatio, setLoanRatio] = useState(80);
-  const [marketRate, setMarketRate] = useState(5.0);
-  const [depositRate, setDepositRate] = useState(3.0);
-  const [includeOpportunity, setIncludeOpportunity] = useState<"include" | "exclude">("include");
-  const [baseRate, setBaseRate] = useState(2.5);
-
-  const calc = useMemo(() => {
+export function calcRentJeonse(jeonse: number, deposit: number, rent: number, loanRate: number, loanRatio: number, marketRate: number, depositRate: number, includeOpportunity: "include" | "exclude", baseRate: number) {
     const invalid = deposit > jeonse; // 월세보증금이 전세보증금보다 큰 비현실 입력
     const gap = Math.max(0, jeonse - deposit); // 만원
     const conversion = gap > 0 ? ((rent * 12) / gap) * 100 : 0;
@@ -62,7 +51,20 @@ export default function RentJeonseCalc({ compact = false }: { compact?: boolean 
       cheaper: diff > 0 ? "전세" : diff < 0 ? "월세" : "같음",
       conversionGap: conversion - legalCap,
     };
-  }, [jeonse, deposit, rent, loanRate, loanRatio, marketRate, depositRate, includeOpportunity, baseRate]);
+  }
+
+export default function RentJeonseCalc({ compact = false }: { compact?: boolean }) {
+  const [jeonse, setJeonse] = useState(30000); // 만원
+  const [deposit, setDeposit] = useState(3000);
+  const [rent, setRent] = useState(60);
+  const [loanRate, setLoanRate] = useState(3.5);
+  const [loanRatio, setLoanRatio] = useState(80);
+  const [marketRate, setMarketRate] = useState(5.0);
+  const [depositRate, setDepositRate] = useState(3.0);
+  const [includeOpportunity, setIncludeOpportunity] = useState<"include" | "exclude">("include");
+  const [baseRate, setBaseRate] = useState(2.5);
+
+  const calc = useMemo(() => calcRentJeonse(jeonse, deposit, rent, loanRate, loanRatio, marketRate, depositRate, includeOpportunity, baseRate), [jeonse, deposit, rent, loanRate, loanRatio, marketRate, depositRate, includeOpportunity, baseRate]);
 
   const maxCost = Math.max(calc.jeonseCost, calc.rentCost, 1);
 

@@ -194,11 +194,18 @@ export type NavChild = {
 export type NavItem = {
   href: string;
   label: string;
+  /** 괄호로 병기하는 쉬운 이름 — '골든타임(금융달력)'처럼 역할을 바로 알게 한다 (2026-12-16 감사 P1) */
+  hint?: string;
   /** 메뉴판 머리에 붙는 한 줄 — 이 메뉴가 무엇을 담는지 */
   desc: string;
   match: string;
   children?: NavChild[];
 };
+
+/** 메뉴 이름을 괄호 병기까지 포함해 한 번에 읽는다 — 헤더·푸터·본문이 같은 이름을 쓴다. */
+export function navLabel(item: { label: string; hint?: string }): string {
+  return item.hint ? `${item.label}(${item.hint})` : item.label;
+}
 
 /**
  * 메뉴 이름 — v7.0 전면 개편, v7.2 자료앨범 + 하위 메뉴(드롭다운).
@@ -217,6 +224,7 @@ export const nav: NavItem[] = [
   {
     href: "/posts",
     label: "자산리포트",
+    hint: "금융정보",
     desc: "돈이 되는 기록 · 연금·투자·보험",
     match: "/posts",
     children: [
@@ -237,18 +245,21 @@ export const nav: NavItem[] = [
   {
     href: "/apps",
     label: "앱스토어",
+    hint: "무료 계산기·도구",
     desc: "직접 계산하는 머니랩",
     match: "/apps",
     children: [
       { href: "/apps", label: "전체 앱", note: "가입 없이 쓰는 도구 전체" },
-      { href: "/apps/#cat-finance", label: "금융투자앱", note: "금리·세금·연금·수익률" },
-      { href: "/apps/#cat-insurance", label: "보험앱", note: "담보·고지·실손" },
-      { href: "/apps/#cat-utility", label: "유용한앱", note: "날짜·절차" },
+      { href: "/apps/#cat-finance", label: "금융", note: "연금·세금·월급·대출" },
+      { href: "/apps/#cat-insurance", label: "보험", note: "담보·고지·실손" },
+      { href: "/apps/#cat-living", label: "생활", note: "전세·퇴직금·부가세·연차" },
+      { href: "/apps/#cat-utility", label: "일반 도구", note: "PDF·이미지·QR·명함" },
     ],
   },
   {
     href: "/calendar",
     label: "골든타임",
+    hint: "금융달력",
     desc: "놓치면 손해인 금융·세제 캘린더",
     match: "/calendar",
     children: [
@@ -261,6 +272,7 @@ export const nav: NavItem[] = [
   {
     href: "/gallery",
     label: "자료앨범",
+    hint: "무료 자료실",
     desc: "한장브리프 · 카드뉴스·도표",
     match: "/gallery",
     children: [
@@ -273,12 +285,14 @@ export const nav: NavItem[] = [
   {
     href: "/academy",
     label: "아카데미",
+    hint: "금융학교",
     desc: "금융생활학교 · 6트랙 52주",
     match: "/academy",
   },
   {
     href: "/about",
     label: "버핏킴즈",
+    hint: "소개·상담",
     desc: "왜 버핏킴즈인가 · 1:1 문의",
     match: "/about",
     children: [

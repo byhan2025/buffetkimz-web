@@ -15,14 +15,7 @@ import { AmountField, CaveatBox, Line, QuickChoices, num } from "./fields-c";
 const won = (n: number) => `${Math.round(n).toLocaleString("ko-KR")}원`;
 const eok = (n: number) => (n * 10000).toLocaleString("ko-KR"); // 만원 → 원 표기 보조
 
-export default function AcquisitionTaxCalc({ compact = false }: { compact?: boolean }) {
-  const [price, setPrice] = useState(80000); // 만원
-  const [houses, setHouses] = useState<1 | 2 | 3 | 4>(1);
-  const [adjust, setAdjust] = useState<"yes" | "no">("yes");
-  const [over85, setOver85] = useState<"no" | "yes">("no");
-  const [first, setFirst] = useState<"no" | "yes">("no");
-
-  const calc = useMemo(() => {
+export function calcAcquisitionTax(price: number, houses: 1 | 2 | 3 | 4, adjust: "yes" | "no", over85: "no" | "yes", first: "no" | "yes") {
     const p = price * 10000;
     const baseRate = p <= 600000000 ? 0.01 : p <= 900000000 ? Math.round((((p / 100000000) * 2) / 3 - 3) * 10000) / 10000 / 100 : 0.03;
     let rate = baseRate;
@@ -63,7 +56,16 @@ export default function AcquisitionTaxCalc({ compact = false }: { compact?: bool
       effective: p > 0 ? total / p : 0,
       baseRate,
     };
-  }, [price, houses, adjust, over85, first]);
+  }
+
+export default function AcquisitionTaxCalc({ compact = false }: { compact?: boolean }) {
+  const [price, setPrice] = useState(80000); // 만원
+  const [houses, setHouses] = useState<1 | 2 | 3 | 4>(1);
+  const [adjust, setAdjust] = useState<"yes" | "no">("yes");
+  const [over85, setOver85] = useState<"no" | "yes">("no");
+  const [first, setFirst] = useState<"no" | "yes">("no");
+
+  const calc = useMemo(() => calcAcquisitionTax(price, houses, adjust, over85, first), [price, houses, adjust, over85, first]);
 
   return (
     <UtilShell

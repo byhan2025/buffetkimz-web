@@ -10,7 +10,13 @@
  *   · 스파크라인은 시리즈를 0~1로 정규화해 SVG 한 줄로 그린다(장식이며 축·눈금은 두지 않는다).
  *   · 상승은 클레이, 하락은 파랑 — 빨강으로 겁주지 않는 이 사이트의 규칙을 따른다.
  */
-import { hubStamp, today as hub } from "@/data/today";
+import {
+  INDICATOR_STATUS_LABEL,
+  hubStamp,
+  indicatorLagDays,
+  indicatorStatusOf,
+  today as hub,
+} from "@/data/today";
 import type { Indicator } from "@/data/today";
 import { withBase } from "@/config/site";
 
@@ -37,6 +43,17 @@ function spark(series: number[] | undefined): { line: string; area: string } | n
 
 const dirClass = (d: Indicator["direction"]) =>
   d === "down" ? "ind-change is-down" : d === "up" ? "ind-change is-up" : "ind-change";
+
+/** 상태 배지 — 전체 확인 시각(12/16 17:00)과 지표별 기준일이 다르다는 사실을 카드 안에서 드러낸다. */
+const statusOf = (ind: Indicator) => indicatorStatusOf(ind, hub);
+const statusLabel = (ind: Indicator) => {
+  const status = statusOf(ind);
+  if (status === "delayed") {
+    const lag = indicatorLagDays(ind, hub);
+    return lag > 0 ? `지연 · ${lag}일 전` : INDICATOR_STATUS_LABEL[status];
+  }
+  return INDICATOR_STATUS_LABEL[status];
+};
 ---
 
 <div class="mboard" data-market-board id="mod-market">
@@ -47,12 +64,13 @@ const dirClass = (d: Indicator["direction"]) =>
     <div class="mboard-legend mono" aria-hidden="true">
       <span><i class="is-up"></i>상승</span>
       <span><i class="is-down"></i>하락</span>
-      <span class="mboard-legend-note">최근 12회 · 흐름</span>
+      <span class="mboard-legend-note">최근 종가 흐름</span>
     </div>
   </div>
 
   <p class="mboard-meta mono">
-    <span class="mboard-meta-time">확인 {hubStamp(hub.asOf)}</span>
+    <span class="mboard-meta-time">전체 확인 {hubStamp(hub.asOf)}</span>
+    <span class="mboard-meta-sep">· 지표별 기준일은 카드에</span>
     <span>출처 한국거래소, 금융투자협회, CNBC, 한국은행</span>
   </p>
 
@@ -70,7 +88,12 @@ const dirClass = (d: Indicator["direction"]) =>
               data-indicator-card={ind.id}
               title={`${ind.name} ${ind.value} ${ind.change} · ${ind.asOfLabel} · ${ind.source}${ind.basis ? ` (${ind.basis})` : ""}`}
             >
-              <span class="mboard-name">{ind.name}</span>
+              <span class="mboard-name">
+                {ind.name}
+                <span class={`mboard-status is-${statusOf(ind)}`} data-indicator-status={statusOf(ind)}>
+                  {statusLabel(ind)}
+                </span>
+              </span>
               <span class="mboard-value mono">{ind.value}</span>
               <span class={`mboard-change ${ind.direction}`}>{ind.change}</span>
               {s ? (
@@ -82,7 +105,7 @@ const dirClass = (d: Indicator["direction"]) =>
                 <span class="mboard-spark-empty" aria-hidden="true" />
               )}
               <span class="mboard-foot mono">
-                {ind.asOfLabel}
+                <span class="mboard-asof">기준 {ind.asOfLabel}</span>
                 <span class="mboard-src">{ind.source}</span>
               </span>
             </a>
@@ -107,9 +130,15 @@ const dirClass = (d: Indicator["direction"]) =>
                 data-indicator={ind.id}
                 title={`${ind.name} ${ind.value} ${ind.change} · ${ind.asOfLabel} · ${ind.source}${ind.basis ? ` (${ind.basis})` : ""}`}
               >
-                <span class="mboard-mini-name">{ind.name}</span>
+                <span class="mboard-mini-name">
+                  {ind.name}
+                  <span class={`mboard-status is-${statusOf(ind)}`} data-indicator-status={statusOf(ind)}>
+                    {statusLabel(ind)}
+                  </span>
+                </span>
                 <span class="mboard-mini-value mono">{ind.value}</span>
                 <span class={dirClass(ind.direction)}>{ind.change}</span>
+                <span class="mboard-mini-asof mono">기준 {ind.asOfLabel}</span>
               </a>
             </li>
           ))}
@@ -119,7 +148,8 @@ const dirClass = (d: Indicator["direction"]) =>
   }
 
   <p class="mboard-note">
-    지표마다 마지막 확인 시각이 다릅니다. 등락률은 전일 종가·직전 고시 대비이며, 값은 참고용입니다.
+    전체 확인 시각은 데이터 묶음을 확인한 시각이고, 각 값의 기준일은 카드 아래와 상태 배지(최신·최근 종가·지연)에 따로 적습니다.
+    등락률은 전일 종가·직전 고시 대비이며, 값은 참고용입니다. 국고채 금리는 최종호가수익률이 나온 마지막 거래일 기준입니다.
   </p>
 
   {/* 2026-12-01 — 지수에서 업종으로 한 걸음. 장마감 뒤 업종 거래대금을 복기하는 화면으로 보낸다. */}

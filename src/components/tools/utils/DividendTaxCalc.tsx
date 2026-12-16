@@ -18,14 +18,7 @@ const RATE = INCOME_TAX.dividendWithLocal;
 /** 지방소득세 10% — 초과분 추가 부담을 원천징수율(15.4%, 지방세 포함)과 같은 기준으로 맞출 때 곱한다 */
 const LOCAL = 1.1;
 
-export default function DividendTaxCalc({ compact = false }: { compact?: boolean }) {
-  const [interest, setInterest] = useState(500); // 만원
-  const [domestic, setDomestic] = useState(800);
-  const [foreign, setForeign] = useState(300);
-  const [foreignRate, setForeignRate] = useState(15);
-  const [marginal, setMarginal] = useState<"15" | "24" | "35" | "38">("24");
-
-  const calc = useMemo(() => {
+export function calcDividendTax(interest: number, domestic: number, foreign: number, foreignRate: number, marginal: "15" | "24" | "35" | "38") {
     const total = interest + domestic + foreign;
     const domesticBase = interest + domestic;
     const domesticTax = Math.round(domesticBase * RATE * MAN);
@@ -56,7 +49,16 @@ export default function DividendTaxCalc({ compact = false }: { compact?: boolean
       effectiveRate,
       ratio: total / THRESHOLD,
     };
-  }, [interest, domestic, foreign, foreignRate, marginal]);
+  }
+
+export default function DividendTaxCalc({ compact = false }: { compact?: boolean }) {
+  const [interest, setInterest] = useState(500); // 만원
+  const [domestic, setDomestic] = useState(800);
+  const [foreign, setForeign] = useState(300);
+  const [foreignRate, setForeignRate] = useState(15);
+  const [marginal, setMarginal] = useState<"15" | "24" | "35" | "38">("24");
+
+  const calc = useMemo(() => calcDividendTax(interest, domestic, foreign, foreignRate, marginal), [interest, domestic, foreign, foreignRate, marginal]);
 
   return (
     <RunnerShell

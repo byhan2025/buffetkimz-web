@@ -15,7 +15,7 @@ const picks = ["pension-tax", "retirement-flow", "trade-timemachine"]
   .filter((x): x is NonNullable<typeof x> => Boolean(x));
 
 const blurb: Record<string, string> = {
-  "pension-tax": "올해 납입액으로 예상 세액공제와 12월 전 채울 금액을 계산합니다.",
+  "pension-tax": "올해 납입액으로 예상 세액공제와 연말까지 채울 금액을 계산합니다.",
   "retirement-flow": "은퇴 시점 월 수령액을 명목과 오늘 가치로 나눠 보여 줍니다.",
   "trade-timemachine": "진입·손절·목표를 과거 봉에 1만 번 다시 걸어 분포를 셉니다.",
 };

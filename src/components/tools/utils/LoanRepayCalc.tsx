@@ -8,7 +8,7 @@ import { AmountField, CaveatBox, Line, TableScroll } from "./fields-c";
  * 거치기간에는 이자만 내고, 거치가 끝난 뒤 남은 기간으로 원금을 나눈다.
  */
 
-type Method = "equal" | "principal" | "bullet";
+export type Method = "equal" | "principal" | "bullet";
 
 const METHOD_LABEL: Record<Method, string> = {
   equal: "원리금균등",
@@ -27,7 +27,7 @@ type Result = {
   totalPayment: number;
 };
 
-function schedule(principal: number, annualRate: number, months: number, grace: number, method: Method): Result {
+export function schedule(principal: number, annualRate: number, months: number, grace: number, method: Method): Result {
   const r = annualRate / 100 / 12;
   const rows: Row[] = [];
   let balance = principal;

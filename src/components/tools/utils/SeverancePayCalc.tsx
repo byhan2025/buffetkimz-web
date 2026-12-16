@@ -37,14 +37,7 @@ function addMonths(d: YMD, n: number): YMD {
 
 const label = (d: YMD) => `${d.y}. ${d.m}. ${d.d}.`;
 
-export default function SeverancePayCalc({ compact = false }: { compact?: boolean }) {
-  const [joinText, setJoinText] = useState("2021-01-01");
-  const [leaveText, setLeaveText] = useState<string>(site.baseDate);
-  const [monthly, setMonthly] = useState(400); // 만원
-  const [bonus, setBonus] = useState(800); // 연간 상여금(만원)
-  const [annualLeave, setAnnualLeave] = useState(0); // 연간 연차수당(만원)
-
-  const calc = useMemo(() => {
+export function calcSeverancePay(joinText: string, leaveText: string, monthly: number, bonus: number, annualLeave: number) {
     const join = parseYmd(joinText);
     const leave = parseYmd(leaveText);
     if (!join || !leave) return { error: "입사일과 퇴사일을 날짜로 입력해 주세요." as const };
@@ -88,7 +81,16 @@ export default function SeverancePayCalc({ compact = false }: { compact?: boolea
       eligible,
       severance,
     };
-  }, [joinText, leaveText, monthly, bonus, annualLeave]);
+  }
+
+export default function SeverancePayCalc({ compact = false }: { compact?: boolean }) {
+  const [joinText, setJoinText] = useState("2021-01-01");
+  const [leaveText, setLeaveText] = useState<string>(site.baseDate);
+  const [monthly, setMonthly] = useState(400); // 만원
+  const [bonus, setBonus] = useState(800); // 연간 상여금(만원)
+  const [annualLeave, setAnnualLeave] = useState(0); // 연간 연차수당(만원)
+
+  const calc = useMemo(() => calcSeverancePay(joinText, leaveText, monthly, bonus, annualLeave), [joinText, leaveText, monthly, bonus, annualLeave]);
 
   return (
     <RunnerShell

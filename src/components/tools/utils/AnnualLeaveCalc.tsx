@@ -39,14 +39,7 @@ const YEARS_TABLE = [
   { years: "21년 이상", days: 25 },
 ];
 
-export default function AnnualLeaveCalc({ compact = false }: { compact?: boolean }) {
-  const [hire, setHire] = useState("2023-03-02");
-  const [base, setBase] = useState("2026-11-21");
-  const [wage, setWage] = useState(3000000);
-  const [used, setUsed] = useState(8);
-  const [weeklyHours, setWeeklyHours] = useState(40);
-
-  const calc = useMemo(() => {
+export function calcAnnualLeave(hire: string, base: string, wage: number, used: number, weeklyHours: number) {
     const h = parseDate(hire);
     const b = parseDate(base);
     if (!h || !b || b < h) return null;
@@ -63,7 +56,16 @@ export default function AnnualLeaveCalc({ compact = false }: { compact?: boolean
     const unused = Math.max(0, Math.round((days - used) * 10) / 10);
     const pay = unused * dailyWage;
     return { months, years, ratio, baseDays, days, hourly, dayHours, dailyWage, unused, pay };
-  }, [hire, base, wage, used, weeklyHours]);
+  }
+
+export default function AnnualLeaveCalc({ compact = false }: { compact?: boolean }) {
+  const [hire, setHire] = useState("2023-03-02");
+  const [base, setBase] = useState("2026-11-21");
+  const [wage, setWage] = useState(3000000);
+  const [used, setUsed] = useState(8);
+  const [weeklyHours, setWeeklyHours] = useState(40);
+
+  const calc = useMemo(() => calcAnnualLeave(hire, base, wage, used, weeklyHours), [hire, base, wage, used, weeklyHours]);
 
   return (
     <UtilShell

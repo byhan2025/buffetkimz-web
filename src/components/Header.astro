@@ -106,7 +106,7 @@ const menuCountText = (item: (typeof nav)[number], menu: { live: NavChild[] }) =
                 class="nav-link"
                 aria-current={isActive(item.match) ? "page" : undefined}
               >
-                {item.label}
+                {item.label}{item.hint && <span class="nav-hint">({item.hint})</span>}
               </a>
               {menu && (
                 <button
@@ -280,7 +280,9 @@ const menuCountText = (item: (typeof nav)[number], menu: { live: NavChild[] }) =
             class="flex min-h-[52px] items-center justify-between border-b border-line-soft text-[16px] font-semibold text-ink"
             aria-current={isActive(item.match) ? "page" : undefined}
           >
-            {item.label}
+            <span>
+              {item.label}{item.hint && <span class="nav-hint nav-hint--menu">({item.hint})</span>}
+            </span>
             {isActive(item.match) && <span class="h-1.5 w-1.5 rounded-full bg-brand" aria-hidden="true" />}
           </a>
         ))

@@ -16,20 +16,7 @@ import { AmountField, CaveatBox, Line, num, TableScroll } from "./fields-c";
 const MIN_WAGE_2026 = 10320;
 const WEEKS_PER_MONTH = 4.345;
 
-export default function HourlyWageCalc({
-  compact = false,
-  embedded = false,
-}: {
-  compact?: boolean;
-  /** v8.8.0 — `salary-net`의 '시급' 탭으로 들어갈 때 껍데기 없이 본문만 그린다 */
-  embedded?: boolean;
-}) {
-  const [wage, setWage] = useState(MIN_WAGE_2026);
-  const [hours, setHours] = useState(8);
-  const [days, setDays] = useState(5);
-  const [attendance, setAttendance] = useState<"full" | "miss">("full");
-
-  const calc = useMemo(() => {
+export function calcHourlyWage(wage: number, hours: number, days: number, attendance: string) {
     const weekHours = hours * days;
     const eligible = weekHours >= 15 && attendance === "full";
     const holidayHours = eligible ? Math.min(8, (weekHours / 40) * 8) : 0;
@@ -65,7 +52,22 @@ export default function HourlyWageCalc({
       overtimeEligible,
       holidayShare: monthly > 0 ? monthlyHoliday / monthly : 0,
     };
-  }, [wage, hours, days, attendance]);
+  }
+
+export default function HourlyWageCalc({
+  compact = false,
+  embedded = false,
+}: {
+  compact?: boolean;
+  /** v8.8.0 — `salary-net`의 '시급' 탭으로 들어갈 때 껍데기 없이 본문만 그린다 */
+  embedded?: boolean;
+}) {
+  const [wage, setWage] = useState(MIN_WAGE_2026);
+  const [hours, setHours] = useState(8);
+  const [days, setDays] = useState(5);
+  const [attendance, setAttendance] = useState<"full" | "miss">("full");
+
+  const calc = useMemo(() => calcHourlyWage(wage, hours, days, attendance), [wage, hours, days, attendance]);
 
   const content = (
     <>

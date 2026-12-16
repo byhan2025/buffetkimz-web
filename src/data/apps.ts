@@ -20,7 +20,7 @@ export type AppStatus = "live" | "preview";
  *
  * 순서가 화면 순서다 — 금융·투자가 앞, 보험과 생활 도구가 뒤.
  */
-export type AppCategoryId = "finance" | "insurance" | "utility";
+export type AppCategoryId = "finance" | "insurance" | "living" | "utility";
 
 export type AppCategory = {
   id: AppCategoryId;
@@ -33,31 +33,39 @@ export type AppCategory = {
   /** 카드 아이콘 바탕 (그라디언트 두 색) */
   tone: [string, string];
   /** 아이콘 키 — AppStoreIcon이 해석한다 */
-  icon: "chart" | "shield" | "grid";
+  icon: "chart" | "shield" | "grid" | "home";
 };
 
 export const APP_CATEGORIES: AppCategory[] = [
   {
     id: "finance",
-    label: "금융투자앱",
-    en: "FINANCE · INVEST",
-    blurb: "금리·세금·연금·수익률을 내 숫자로 계산하는 금융·투자 도구입니다.",
+    label: "금융",
+    en: "FINANCE",
+    blurb: "연금·세금·월급·대출·투자 수익률을 내 숫자로 계산하는 금융 도구입니다.",
     tone: ["#1233b8", "#1a4ffd"],
     icon: "chart",
   },
   {
     id: "insurance",
-    label: "보험앱",
-    en: "RISK · COVERAGE",
-    blurb: "담보·고지·실손을 약관 기준으로 확인하는 리스크 관리 도구입니다.",
+    label: "보험",
+    en: "INSURANCE",
+    blurb: "담보·고지·실손을 약관 기준으로 확인하는 보험 점검 도구입니다.",
     tone: ["#243b53", "#3c5a7c"],
     icon: "shield",
   },
   {
+    id: "living",
+    label: "생활",
+    en: "LIVING · MONEY",
+    blurb: "전세·월세, 퇴직금, 부가세, 연차, 청약처럼 생활에서 바로 묻는 숫자를 계산합니다.",
+    tone: ["#0e5568", "#1f8aa3"],
+    icon: "home",
+  },
+  {
     id: "utility",
-    label: "유용한앱",
+    label: "일반 도구",
     en: "UTILITY",
-    blurb: "날짜·서류·사진처럼 반복해서 손대는 일을 브라우저에서 끝내는 생활·업무 도구입니다.",
+    blurb: "PDF·이미지·QR·명함·글자수처럼 반복해서 손대는 일을 브라우저에서 끝냅니다.",
     tone: ["#6b5322", "#8a6320"],
     icon: "grid",
   },
@@ -641,7 +649,7 @@ export const apps: App[] = [
   {
     slug: "pension-tax",
     name: "연금저축·IRP 세액공제 계산기",
-    subtitle: "12월 31일 전에 확인할 숫자",
+    subtitle: "연말까지 확인할 숫자",
     summary:
       "올해 연금저축·IRP에 넣은 금액으로 예상 세액공제액과 남은 한도를 계산합니다.",
     question: "올해 연금계좌로 얼마를 돌려받을 수 있을까",
@@ -649,7 +657,7 @@ export const apps: App[] = [
     madeIn: "2026년 11월",
     status: "live",
     oneLine:
-      "총급여 구간과 납입액을 넣으면 예상 세액공제액과 12월 31일 전에 채울 금액을 계산합니다.",
+      "총급여 구간과 납입액을 넣으면 예상 세액공제액과 12월 31일까지 채울 금액을 계산합니다.",
     why: [
       "연금저축은 연 600만원, IRP를 합치면 연 900만원까지 세액공제 대상입니다. 그런데 이 숫자만 알고 12월에 돈을 넣으면 절감액이 생각보다 작을 수 있습니다.",
       "공제율은 총급여에 따라 16.5%와 13.2%로 갈리고, 세액공제는 그해 산출세액을 넘을 수 없습니다. 이 도구는 그 한계까지 함께 표시합니다.",
@@ -674,9 +682,9 @@ export const apps: App[] = [
       "공제 대상은 본인 명의 계좌에 납입한 금액이며, 퇴직금 이전액·계좌 간 이전액·회사 부담금은 제외됩니다.",
     ],
     inputs: ["총급여 구간", "연금저축 납입액", "IRP 납입액", "ISA 만기 이전액(선택)"],
-    outputs: ["예상 세액공제액", "계좌별 남은 한도", "12월 31일 전 채울 금액"],
+    outputs: ["예상 세액공제액", "계좌별 남은 한도", "12월 31일까지 채울 금액"],
     runNote:
-      "올해 납입액을 넣으면 예상 세액공제액과 남은 한도, 12월 전에 채울 금액을 계산합니다.",
+      "올해 납입액을 넣으면 예상 세액공제액과 남은 한도, 연말까지 채울 금액을 계산합니다.",
     sourceLine: "소득세법 제59조의3·국세청 연말정산 안내 · 기준일 2026. 11. 21.",
     assumptions: [
       "본인 명의 계좌에 납입한 금액만 대상으로 하며, 퇴직금 이전액·회사 부담금은 제외합니다.",

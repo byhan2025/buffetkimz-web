@@ -234,7 +234,7 @@ export const utilsCApps: UtilsCApp[] = [
     ],
     internal: true,
     runMode: "calc",
-    category: "utility",
+    category: "living",
     art: "vat",
     tags: ["부가세", "부가가치세", "세금계산서", "마진율", "할인율", "중복할인", "스마트스토어"],
     store: {
@@ -299,7 +299,7 @@ export const utilsCApps: UtilsCApp[] = [
     ],
     internal: true,
     runMode: "calc",
-    category: "utility",
+    category: "living",
     art: "rent",
     tags: ["전세", "월세", "전환율", "주거비", "전세대출", "보증금", "월세전환"],
     store: {
@@ -363,7 +363,7 @@ export const utilsCApps: UtilsCApp[] = [
     ],
     internal: true,
     runMode: "calc",
-    category: "utility",
+    category: "living",
     art: "severance",
     tags: ["퇴직금", "평균임금", "통상임금", "재직일수", "퇴직소득세", "근로기준법"],
     store: {
@@ -428,7 +428,7 @@ export const utilsCApps: UtilsCApp[] = [
     ],
     internal: true,
     runMode: "calc",
-    category: "utility",
+    category: "living",
     art: "dividend",
     tags: ["배당소득", "이자소득", "원천징수", "금융소득종합과세", "2,000만원", "외국납부세액공제", "15.4%"],
     store: {

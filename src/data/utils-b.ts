@@ -398,7 +398,7 @@ export const utilsBApps: UtilsApp[] = [
     assumptions: ["공휴일·임시공휴일은 반영하지 않습니다. 기한이 중요한 일은 공휴일을 따로 확인하세요."],
     internal: true,
     runMode: "tool",
-    category: "utility",
+    category: "living",
     art: "unit-date-calc",
     tags: ["날짜", "D-Day", "영업일", "평수", "단위변환", "용량"],
   },

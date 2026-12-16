@@ -10,7 +10,7 @@ import { UTILS_D_ICONS } from "@/data/utils-d.ts";
 import { UTILS_E_ICONS } from "@/data/utils-e.ts";
 
 interface Props {
-  name: "pension" | "credit-card" | "pension-draw" | "retirement" | "compound" | "accounts" | "coverage" | "disclosure" | "silson" | "bojang" | "guide" | "timemachine" | "calendar" | "gallery" | "chart" | "shield" | "grid" | "exif" | "url" | "pdf" | "compress" | "qr" | "resize" | "watermark" | "text-counter" | "privacy-masker" | "json-csv-formatter" | "diff-checker" | "color-extractor" | "text-to-card" | "unit-date-calc" | "age" | "salary" | "loan" | "vat" | "rent" | "severance" | "dividend" | "hourly" | "u-upscale" | "u-shorten" | "u-pdf-split" | "u-clock" | "svg-logo" | "brokerage-fee" | "acquisition-tax" | "subscription-score" | "moving-dday" | "health-premium" | "annual-leave" | "unemployment" | "freelancer-tax" | "overseas-tax" | "deposit-compare" | "money-ring" | "consent" | "ledger" | "card-studio" | "hidden-claim";
+  name: "pension" | "credit-card" | "pension-draw" | "retirement" | "compound" | "accounts" | "coverage" | "disclosure" | "silson" | "bojang" | "guide" | "timemachine" | "calendar" | "gallery" | "chart" | "shield" | "grid" | "home" | "exif" | "url" | "pdf" | "compress" | "qr" | "resize" | "watermark" | "text-counter" | "privacy-masker" | "json-csv-formatter" | "diff-checker" | "color-extractor" | "text-to-card" | "unit-date-calc" | "age" | "salary" | "loan" | "vat" | "rent" | "severance" | "dividend" | "hourly" | "u-upscale" | "u-shorten" | "u-pdf-split" | "u-clock" | "svg-logo" | "brokerage-fee" | "acquisition-tax" | "subscription-score" | "moving-dday" | "health-premium" | "annual-leave" | "unemployment" | "freelancer-tax" | "overseas-tax" | "deposit-compare" | "money-ring" | "consent" | "ledger" | "card-studio" | "hidden-claim";
   size?: number;
   class?: string;
 }
@@ -50,6 +50,8 @@ const paths: Record<string, string> = {
   shield: "M12 2.9 5 5.7v5.2c0 4.2 2.9 7.6 7 10.2 4.1-2.6 7-6 7-10.2V5.7L12 2.9ZM12 8.4v4.4M12 15.4v.1",
   /* 카테고리 — 유용한 */
   grid: "M4 4h6.4v6.4H4V4ZM13.6 4H20v6.4h-6.4V4ZM4 13.6h6.4V20H4v-6.4ZM13.6 13.6H20V20h-6.4v-6.4Z",
+  /* 카테고리 — 생활 */
+  home: "M3.4 11.4 12 3.8l8.6 7.6M5.6 10.2V20h12.8v-9.8M9.8 20v-5.4h4.4V20",
   /* 사진 + 위치 핀 — EXIF·모자이크 */
   exif: "M3.6 6.2h10.8v11.6H3.6zM3.6 14.6l3-2.8 2.4 2.2 1.8-1.6 3.6 3.2M18.2 3.2c1.5 1.6 1.5 3.6 0 5.2-1.5-1.6-1.5-3.6 0-5.2M16.4 11.6l4.4 4.4M20.8 11.6l-4.4 4.4",
   /* 사슬 고리 — 링크 추적제거 */

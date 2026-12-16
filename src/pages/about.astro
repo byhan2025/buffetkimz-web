@@ -530,6 +530,75 @@ const jsonLd = graph([
     </div>
   </section>
 
+  <!-- ⑥ 운영자와 검토 기준 (2026-12-16 감사 P1 — 실명·소속 보험사는 공개하지 않는다) -->
+  <section class="border-b border-line bg-paper" id="operator" aria-labelledby="ab-operator-title">
+    <div class="wrap py-10 md:py-14">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">운영자 · 검토</p>
+          <h2 class="sec-title" id="ab-operator-title">누가 쓰고,<br />어떻게 확인하나</h2>
+        </div>
+        <p class="sec-desc">
+          누가 만든 글인지, 어떤 공식과 절차로 확인하는지, 틀린 곳을 어떻게 알릴 수 있는지 한자리에 적습니다.
+          실명과 소속 보험사는 공개하지 않습니다.
+        </p>
+      </div>
+
+      <dl class="mt-5 grid gap-3 md:grid-cols-2 lg:grid-cols-3" data-operator-trust>
+        <div class="card p-4">
+          <dt class="text-[12px] font-semibold tracking-[0.01em] text-ink-faint">운영자 · 작성자</dt>
+          <dd class="mt-1.5 text-[13px] leading-[1.72] text-ink-soft">
+            버핏킴즈 운영자 1인이 글과 도구를 직접 쓰고 검토합니다. 초안과 검산은 자동화가 도울 수 있지만,
+            화면에 나가는 숫자와 문장의 최종 확인은 사람이 합니다.
+          </dd>
+        </div>
+        <div class="card p-4">
+          <dt class="text-[12px] font-semibold tracking-[0.01em] text-ink-faint">경력 · 자격</dt>
+          <dd class="mt-1.5 text-[13px] leading-[1.72] text-ink-soft">
+            현직 손해보험 설계사(FC)로 보장 상담 현장에서 일합니다. 개인 신상과 소속 보험사는 밝히지 않으며,
+            확인 가능한 자격과 업무 범위만 적습니다.
+          </dd>
+        </div>
+        <div class="card p-4">
+          <dt class="text-[12px] font-semibold tracking-[0.01em] text-ink-faint">검토일</dt>
+          <dd class="mt-1.5 text-[13px] leading-[1.72] text-ink-soft">
+            모든 글과 도구에 기준일·검토일을 붙입니다. 이 페이지의 사이트 기준일은 {site.baseDateLabel}이고,
+            개별 글과 도구의 기준일은 각 화면에 따로 적습니다.
+          </dd>
+        </div>
+        <div class="card p-4">
+          <dt class="text-[12px] font-semibold tracking-[0.01em] text-ink-faint">계산 공식</dt>
+          <dd class="mt-1.5 text-[13px] leading-[1.72] text-ink-soft">
+            각 도구의 기준과 출처 칸에 법령 조문·산식·가정을 적습니다. 예를 들어 연금계좌 세액공제는
+            소득세법 제59조의3, 연금저축 600만원과 연금저축·IRP 합산 900만원 한도를 기준으로 계산합니다.
+          </dd>
+        </div>
+        <div class="card p-4">
+          <dt class="text-[12px] font-semibold tracking-[0.01em] text-ink-faint">수정 이력</dt>
+          <dd class="mt-1.5 text-[13px] leading-[1.72] text-ink-soft">
+            숫자나 문장이 틀리면 본문과 계산 기준을 함께 고치고, 무엇을 언제 고쳤는지 남깁니다.{" "}
+            <a href={withBase("/principles")} class="font-semibold text-brand-deep underline decoration-brand/30 underline-offset-4">편집 원칙 보기</a>
+          </dd>
+        </div>
+        <div class="card p-4">
+          <dt class="text-[12px] font-semibold tracking-[0.01em] text-ink-faint">오류 신고</dt>
+          <dd class="mt-1.5 text-[13px] leading-[1.72] text-ink-soft">
+            계산 결과나 문장이 이상하면{" "}
+            <a href={site.contact.url} target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-deep underline decoration-brand/30 underline-offset-4">카카오톡 1:1 상담문의</a>로
+            알려 주세요. 확인한 뒤 수정 내용과 날짜를 해당 화면에 남깁니다.
+          </dd>
+        </div>
+        <div class="card p-4 md:col-span-2 lg:col-span-3">
+          <dt class="text-[12px] font-semibold tracking-[0.01em] text-ink-faint">이해관계</dt>
+          <dd class="mt-1.5 text-[13px] leading-[1.72] text-ink-soft">
+            운영자는 보험 설계사로 상담 창구에서 보험사 제도와 보장 구조를 안내할 수 있습니다. 다만 글과 도구는
+            특정 상품 추천이나 가입 유도를 목적으로 하지 않으며, 광고·제휴가 들어가는 글에는 글 상단에 먼저 밝힙니다.
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
   <!-- ⑥ 커뮤니티 · 1:1 문의 + 마무리 -->
   <section class="ab-hubs" id="channels" aria-labelledby="ab-hubs-title">
     <div class="wrap">
