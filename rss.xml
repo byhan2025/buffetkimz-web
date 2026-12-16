@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 16 Dec 2026 13:42:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:26:30 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>12월 28일 결산배당 마감, 일반계좌 15.4%와 ISA 9.9%의 실수령 차이</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/invest-dividend-tax-isa-year-end-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/invest-dividend-tax-isa-year-end-2026/</guid>
+      <category>투자</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026년 12월 결산배당 마지막 매수일은 12월 28일입니다. 같은 배당금 500만 원~2,500만 원을 받아도 일반계좌(15.4%·건보료 합산·종합과세)와 ISA(비과세 200만~400만 원·초과 9.9%)의 실수령과 세금 차이를 법령 기준으로 정리했습니다.</description>
+    </item>
     <item>
       <title>금이 32% 내려가는 동안 실질금리는 0.88%p 올랐습니다: 비중과 세금으로 본 금</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-06-gold-real-rate-rebalancing-2026/</link>
@@ -242,14 +250,6 @@
       <category>투자</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>나스닥과 NYSE 아르카가 2026년 12월 7일 한국시간 오전 11시부터 하루 23시간 거래를 시작했습니다. 세션을 한국시간 표로 다시 그리고, 블랙록이 측정한 야간 호가 스프레드를 1,000만 원 주문의 원화 비용으로 환산했습니다.</description>
-    </item>
-    <item>
-      <title>잘못 보낸 돈, 예금보험공사보다 은행에 먼저 알려야 하는 이유</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/mistaken-transfer-return-support-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/mistaken-transfer-return-support-2026/</guid>
-      <category>금융</category>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>착오송금 반환지원은 건당 5만 원 이상 1억 원 이하, 송금일부터 1년 이내에 신청합니다. 예금보험공사에 바로 접수하는 것이 아니라 이체에 쓴 금융회사나 간편송금업체에 먼저 반환을 요청해야 하고, 회수액에서는 비용이 빠집니다.</description>
     </item>
   </channel>
 </rss>
