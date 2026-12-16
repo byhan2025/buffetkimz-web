@@ -1690,6 +1690,25 @@
       "sub": "요도 압박·PSA 감별과 내시경·최소침습 시술 약관 기준",
       "date": "2026.12.15",
       "alt": "어두운 남색 바탕 위에 반투명 유리 질감의 방광과 좁아진 요도 모형, 황동 캘리퍼스를 배치한 에디토리얼 일러스트"
+    },
+    {
+      "slug": "insurance-osteoporosis-remodeling-fracture",
+      "out": "public/thumbs/insurance-osteoporosis-remodeling-fracture.webp",
+      "art": "scripts/thumb-bg/insurance-osteoporosis-remodeling-fracture.png",
+      "badge": [
+        "보험",
+        "약관 해독"
+      ],
+      "accent": "#F2D08C",
+      "headline": [
+        "살짝 넘어졌는데",
+        "뼈가 부러졌다면",
+        "약관부터 다른 이유"
+      ],
+      "accentLine": 2,
+      "sub": "골다공증 M81·M80·상해 S코드와 T-score 기준",
+      "date": "2026.12.16",
+      "alt": "어두운 남색 바탕 위에 반투명 유리 질감의 척추뼈와 미세 골소주 격자 모형, 황동 캘리퍼스를 배치한 에디토리얼 일러스트"
     }
   ]
 }
