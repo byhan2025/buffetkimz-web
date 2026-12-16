@@ -1728,6 +1728,25 @@
       "sub": "9,682만 원 리밸런싱과 KRX·ETF 과세 기준",
       "date": "2026.12.16",
       "alt": "어두운 남색 바탕 위에 황동 천칭 저울 한쪽에 놓인 금괴와 반대편 반투명 유리 국채 증서 모형을 배치한 에디토리얼 일러스트"
+    },
+    {
+      "slug": "invest-dividend-tax-isa-year-end-2026",
+      "out": "public/thumbs/invest-dividend-tax-isa-year-end-2026.webp",
+      "art": "scripts/thumb-bg/invest-dividend-tax-isa-year-end-2026.png",
+      "badge": [
+        "투자",
+        "연말배당"
+      ],
+      "accent": "#F2D08C",
+      "headline": [
+        "12월 28일 마감,",
+        "배당 1,200만 원",
+        "일반 vs ISA"
+      ],
+      "accentLine": 1,
+      "sub": "15.4%·건보료 합산과 9.9% 분리과세 비교",
+      "date": "2026.12.17",
+      "alt": "어두운 남색 바탕 위에 28일이 표시된 유리 달력과 황동 천칭 저울, 금화가 놓인 에디토리얼 일러스트"
     }
   ]
 }

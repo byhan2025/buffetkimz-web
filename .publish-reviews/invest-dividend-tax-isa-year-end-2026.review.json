@@ -1,0 +1,126 @@
+{
+  "slug": "invest-dividend-tax-isa-year-end-2026",
+  "reviewedDraftHash": "sha256:54f45a62ef842884a937acdc7005ff83798ee2c1793a5a819cd57b8481508bd2",
+  "hashAlgo": "sha256",
+  "hashSource": "draft-file",
+  "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/invest-dividend-tax-isa-year-end-2026.md",
+  "scores": {
+    "content": 28,
+    "evidence": 23,
+    "search": 18,
+    "ai": 14,
+    "tech": 9
+  },
+  "total": 92,
+  "p0": [],
+  "blocking": false,
+  "reviewer": "보반과장 + 뮤즈대리",
+  "reviewedAt": "2026-12-17T05:37:13+09:00",
+  "rubric": {
+    "content": 30,
+    "evidence": 25,
+    "search": 20,
+    "ai": 15,
+    "tech": 10
+  },
+  "minTotal": 90,
+  "merge": "per-category-min",
+  "keys": [
+    {
+      "reviewer": "보반과장",
+      "key": 1,
+      "role": "수치·법령·1차 출처·빌드 (1-Key)",
+      "scope": [
+        "소득세법 제14조·제129조 원문 대조",
+        "조특법 제91조의18·제104조의27 원문 대조",
+        "건보법 시행규칙 제44조·별표1의2 대조",
+        "KRX 2026-12-28~31 결제 일정 검증",
+        "500만~2,500만 원 세액·절세액 산수 검산"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 23,
+        "search": 18,
+        "ai": 14,
+        "tech": 9
+      },
+      "total": 92,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "15.4% 원천징수와 ISA 200만/400만 비과세 및 초과 9.9% 계산 오차 0건",
+        "2026년 12월 28일(월) 매수 -> 12월 30일(수) 결제 완료·12월 31일(목) 휴장 구조 정확",
+        "DART 배당절차 개선 기업 예외 안내 포함"
+      ],
+      "reviewedAt": "2026-12-17T05:40:00+09:00"
+    },
+    {
+      "reviewer": "뮤즈대리",
+      "key": 2,
+      "role": "시각·카드·390px 실물 UX·문체 (2-Key)",
+      "scope": [
+        "썸네일 1200x630 WebP 대비 4.90 및 육안 검수",
+        "표 4열·5열 모바일 카드 전환 규격 확인",
+        "매거진형 인용구 1·형광펜 3 배치 확인",
+        "강조 기호·AI 마케터형 문구 0건 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 23,
+        "search": 18,
+        "ai": 14,
+        "tech": 9
+      },
+      "total": 92,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "표 2개(4열·5열) 모두 모바일 390px 카드 전환 규격 충족",
+        "썸네일 텍스트 좌측 그라데이션 스크림으로 시인성 확보",
+        "질문형 첫 문단 직답 구조 및 비교 카드 요약 정합"
+      ],
+      "reviewedAt": "2026-12-17T05:40:00+09:00"
+    }
+  ],
+  "keyTotals": {
+    "보반과장": 92,
+    "뮤즈대리": 92
+  },
+  "gate95": {
+    "reviewers": [
+      "보반과장",
+      "뮤즈대리"
+    ],
+    "scores": {
+      "numbers": 25,
+      "law": 20,
+      "sources": 15,
+      "osmu": 14,
+      "style": 15,
+      "mobile": 9
+    },
+    "total": 98,
+    "zeroItems": [],
+    "minTotal": 95,
+    "notes": [
+      "글·일정(calendar.ts 12/28)·도구(/apps/account-tax-compare/run) 3연동 완료",
+      "법령 1차 출처 4건 + 보도 1건 명시, 강조 기호 0건"
+    ],
+    "reviewedAt": "2026-12-17T05:40:00+09:00"
+  },
+  "reruns": 1,
+  "maxReruns": 3,
+  "gate": {
+    "minTotal": 90,
+    "requireHashBinding": true
+  },
+  "generator": "scripts/generate_review_json.py",
+  "generatedAt": "2026-12-17T05:37:13+09:00",
+  "warnings": [],
+  "draft": {
+    "title": "12월 28일 결산배당 마감, 일반계좌 15.4%와 ISA 9.9%의 실수령 차이",
+    "category": "invest",
+    "publishedAt": "2026-12-17",
+    "baseDate": "2026-12-17"
+  }
+}
