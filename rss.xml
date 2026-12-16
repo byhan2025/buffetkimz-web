@@ -9,8 +9,24 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 16 Dec 2026 02:39:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:08:15 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>금이 32% 내려가는 동안 실질금리는 0.88%p 올랐습니다: 비중과 세금으로 본 금</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-06-gold-real-rate-rebalancing-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-06-gold-real-rate-rebalancing-2026/</guid>
+      <category>금융</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>국제 금값 고점 대비 31.8% 하락 구간에서 미국 10년 TIPS 실질금리 2.78%, WGC 3분기 수급 변화, 포트폴리오 리밸런싱(286만 2,000원 vs 318만 원)과 KRX·ETF 과세 기준을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>살짝 넘어졌는데 뼈가 부러졌다면, 골다공증과 골절 약관을 따로 봐야 하는 이유</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-osteoporosis-remodeling-fracture/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-osteoporosis-remodeling-fracture/</guid>
+      <category>보험</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>가벼운 낙상이나 기침만으로도 골절이 생겼다면 외부 충격보다 뼈의 강도 저하가 원인일 수 있습니다. 뼈 재형성 불균형 기전과 DXA T-score -2.5 기준, 질병코드 M81·M80·상해 골절 S코드의 보험 확인 포인트를 정리했습니다.</description>
+    </item>
     <item>
       <title>연금계좌 적격 종신계약 세율 3.3%, 은퇴 뒤 연금이 월 100만원씩 흔들리는 이유</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/pension-lifetime-vs-fixed-payout-2026/</link>
@@ -234,22 +250,6 @@
       <category>금융</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>착오송금 반환지원은 건당 5만 원 이상 1억 원 이하, 송금일부터 1년 이내에 신청합니다. 예금보험공사에 바로 접수하는 것이 아니라 이체에 쓴 금융회사나 간편송금업체에 먼저 반환을 요청해야 하고, 회수액에서는 비용이 빠집니다.</description>
-    </item>
-    <item>
-      <title>신용카드 결제일, 월급날보다 먼저 볼 것은 청구기간입니다</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/credit-card-payment-date-billing-cycle-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/credit-card-payment-date-billing-cycle-2026/</guid>
-      <category>금융</category>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>신용카드 결제일을 월급날 직후로 맞추기 전에 결제일별 이용기간(청구기간)과 명세서 작성기준일을 먼저 확인해야 합니다. KB국민카드 기준 14일 결제일은 전월 1일~말일 이용분이 청구됩니다.</description>
-    </item>
-    <item>
-      <title>AI 암호 취약점 경고, 내 은행 계좌와 가상자산 지키는 기준</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-pqc-asset-security-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-pqc-asset-security-2026/</guid>
-      <category>경제</category>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026년 12월 OpenAI와 Anthropic이 기존 인터넷 암호의 수학적 취약점을 미 정부에 보고하고 2027년 상반기 양자내성암호 전환을 앞당겼습니다. 은행과 국내 거래소 콜드월렛 80% 의무화, 개인 지갑의 안전 경계를 정리했습니다.</description>
     </item>
   </channel>
 </rss>
