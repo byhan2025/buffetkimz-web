@@ -1709,6 +1709,25 @@
       "sub": "골다공증 M81·M80·상해 S코드와 T-score 기준",
       "date": "2026.12.16",
       "alt": "어두운 남색 바탕 위에 반투명 유리 질감의 척추뼈와 미세 골소주 격자 모형, 황동 캘리퍼스를 배치한 에디토리얼 일러스트"
+    },
+    {
+      "slug": "column-06-gold-real-rate-rebalancing-2026",
+      "out": "public/thumbs/column-06-gold-real-rate-rebalancing-2026.webp",
+      "art": "scripts/thumb-bg/column-06-gold-real-rate-rebalancing-2026.png",
+      "badge": [
+        "금융",
+        "한대리 칼럼"
+      ],
+      "accent": "#F2D08C",
+      "headline": [
+        "금값 32% 하락,",
+        "실질금리 2.78%에",
+        "비중·세금 따질 때"
+      ],
+      "accentLine": 1,
+      "sub": "9,682만 원 리밸런싱과 KRX·ETF 과세 기준",
+      "date": "2026.12.16",
+      "alt": "어두운 남색 바탕 위에 황동 천칭 저울 한쪽에 놓인 금괴와 반대편 반투명 유리 국채 증서 모형을 배치한 에디토리얼 일러스트"
     }
   ]
 }
