@@ -1,16 +1,21 @@
 [
   {
-    "slug": "overseas-stock-year-end-sell-deadline-2026",
-    "out": "public/thumbs/overseas-stock-year-end-sell-deadline-2026.webp",
-    "bytes": 65562,
+    "slug": "column-06-gold-real-rate-rebalancing-2026",
+    "out": "public/thumbs/column-06-gold-real-rate-rebalancing-2026.webp",
+    "bytes": 63210,
     "lines": [
       {
-        "text": "12월 31일 국내 결제",
+        "text": "금값 32% 하락,",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "88만 원 세금 차이",
+        "text": "실질금리 2.78%에",
+        "size": 64,
+        "overflow": false
+      },
+      {
+        "text": "비중·세금 따질 때",
         "size": 64,
         "overflow": false
       }
