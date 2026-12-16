@@ -1,21 +1,21 @@
 [
   {
-    "slug": "column-06-gold-real-rate-rebalancing-2026",
-    "out": "public/thumbs/column-06-gold-real-rate-rebalancing-2026.webp",
-    "bytes": 63210,
+    "slug": "invest-dividend-tax-isa-year-end-2026",
+    "out": "public/thumbs/invest-dividend-tax-isa-year-end-2026.webp",
+    "bytes": 41598,
     "lines": [
       {
-        "text": "금값 32% 하락,",
+        "text": "배당기준일 12월 31일",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "실질금리 2.78%에",
+        "text": "종목은 12월 28일 마감",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "비중·세금 따질 때",
+        "text": "일반 vs ISA",
         "size": 64,
         "overflow": false
       }

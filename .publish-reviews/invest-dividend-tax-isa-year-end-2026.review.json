@@ -1,6 +1,6 @@
 {
   "slug": "invest-dividend-tax-isa-year-end-2026",
-  "reviewedDraftHash": "sha256:54f45a62ef842884a937acdc7005ff83798ee2c1793a5a819cd57b8481508bd2",
+  "reviewedDraftHash": "sha256:48870632c09aa54ca5c4853be63e3b8da46bee1ffedde31e2370a0b18352b1ca",
   "hashAlgo": "sha256",
   "hashSource": "draft-file",
   "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/invest-dividend-tax-isa-year-end-2026.md",
@@ -15,7 +15,7 @@
   "p0": [],
   "blocking": false,
   "reviewer": "보반과장 + 뮤즈대리",
-  "reviewedAt": "2026-12-17T05:37:13+09:00",
+  "reviewedAt": "2026-12-17T06:48:36+09:00",
   "rubric": {
     "content": 30,
     "evidence": 25,
@@ -115,10 +115,10 @@
     "requireHashBinding": true
   },
   "generator": "scripts/generate_review_json.py",
-  "generatedAt": "2026-12-17T05:37:13+09:00",
+  "generatedAt": "2026-12-17T06:48:36+09:00",
   "warnings": [],
   "draft": {
-    "title": "12월 28일 결산배당 마감, 일반계좌 15.4%와 ISA 9.9%의 실수령 차이",
+    "title": "12월 31일 배당기준일 종목, 12월 28일 매수 마감…일반계좌 vs ISA 차이",
     "category": "invest",
     "publishedAt": "2026-12-17",
     "baseDate": "2026-12-17"

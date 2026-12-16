@@ -1,8 +1,8 @@
 {
  "generated_at": null,
  "dist": "/workspace/apps/buffetkimz-web/dist",
- "pages_total": 501,
- "pages_indexable": 222,
+ "pages_total": 503,
+ "pages_indexable": 223,
  "health_score": 99.8,
  "categories": {
   "technical": 100,
@@ -49,8 +49,8 @@
   },
   "llms": {
    "present": true,
-   "bytes": 57023,
-   "links": 215,
+   "bytes": 61681,
+   "links": 216,
    "has_h1": true,
    "has_summary": true,
    "missing_key_paths": []
@@ -530,7 +530,7 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 4771,
+   "text_len": 4783,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 151,
@@ -1538,7 +1538,7 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 11881,
+   "text_len": 11880,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 294,
@@ -1898,7 +1898,7 @@
    "noindex": false,
    "title": "연금저축·IRP 세액공제 계산기 — 연말까지 확인할 숫자 · buffetkimz",
    "title_len": 44,
-   "description_len": 93,
+   "description_len": 56,
    "h1": 1,
    "h2": 5,
    "jsonld": [
@@ -1909,7 +1909,7 @@
     "SoftwareApplication",
     "Offer"
    ],
-   "text_len": 5236,
+   "text_len": 5753,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 143,
@@ -1924,7 +1924,7 @@
    "h1": 1,
    "h2": 1,
    "jsonld": [],
-   "text_len": 4868,
+   "text_len": 5200,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 139,
@@ -2618,7 +2618,7 @@
    "title_len": 57,
    "description_len": 106,
    "h1": 1,
-   "h2": 17,
+   "h2": 18,
    "jsonld": [
     "BreadcrumbList",
     "ListItem",
@@ -2696,9 +2696,10 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 48354,
+   "text_len": 48878,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 137,
@@ -2730,10 +2731,10 @@
     "Question",
     "Answer"
    ],
-   "text_len": 4978,
+   "text_len": 5427,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 134,
+   "internal_links": 135,
    "canonical": true,
    "og_image": true
   },
@@ -2759,7 +2760,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4750,
+   "text_len": 4770,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 146,
@@ -2788,7 +2789,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4157,
+   "text_len": 4177,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 140,
@@ -2817,7 +2818,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4466,
+   "text_len": 4486,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 142,
@@ -2846,7 +2847,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4571,
+   "text_len": 4591,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 145,
@@ -2875,7 +2876,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4317,
+   "text_len": 4337,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 142,
@@ -2904,7 +2905,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4443,
+   "text_len": 4463,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 144,
@@ -2933,7 +2934,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4623,
+   "text_len": 4643,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 142,
@@ -2962,7 +2963,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4167,
+   "text_len": 4187,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 140,
@@ -2991,7 +2992,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4212,
+   "text_len": 4232,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 141,
@@ -3063,7 +3064,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4272,
+   "text_len": 4292,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 145,
@@ -3092,7 +3093,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4690,
+   "text_len": 4710,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 147,
@@ -3121,7 +3122,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4539,
+   "text_len": 4559,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 146,
@@ -3148,7 +3149,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4319,
+   "text_len": 4339,
    "images": 11,
    "img_no_alt": 0,
    "internal_links": 144,
@@ -3172,7 +3173,7 @@
     "Article",
     "ImageObject"
    ],
-   "text_len": 3962,
+   "text_len": 3982,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 141,
@@ -3196,7 +3197,7 @@
     "Article",
     "ImageObject"
    ],
-   "text_len": 3866,
+   "text_len": 3886,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 139,
@@ -3225,7 +3226,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4272,
+   "text_len": 4292,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 140,
@@ -3254,7 +3255,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4654,
+   "text_len": 4674,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 142,
@@ -3283,7 +3284,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4400,
+   "text_len": 4420,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 141,
@@ -3312,7 +3313,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4383,
+   "text_len": 4403,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 145,
@@ -3341,7 +3342,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4302,
+   "text_len": 4322,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 142,
@@ -3370,7 +3371,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4247,
+   "text_len": 4267,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 140,
@@ -3399,7 +3400,7 @@
     "ImageObject",
     "ImageObject"
    ],
-   "text_len": 4296,
+   "text_len": 4316,
    "images": 15,
    "img_no_alt": 0,
    "internal_links": 144,
@@ -3419,7 +3420,7 @@
     "ImageObject",
     "WebSite"
    ],
-   "text_len": 15192,
+   "text_len": 15362,
    "images": 7,
    "img_no_alt": 0,
    "internal_links": 240,
@@ -3444,7 +3445,7 @@
    "text_len": 5792,
    "images": 2,
    "img_no_alt": 0,
-   "internal_links": 137,
+   "internal_links": 141,
    "canonical": true,
    "og_image": true
   },
@@ -3503,7 +3504,7 @@
     "ListItem",
     "WebPage"
    ],
-   "text_len": 6315,
+   "text_len": 6329,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -3561,7 +3562,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7201,
+   "text_len": 7197,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 162,
@@ -3595,7 +3596,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6554,
+   "text_len": 6560,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -3629,7 +3630,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9040,
+   "text_len": 9084,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 162,
@@ -3695,7 +3696,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8900,
+   "text_len": 8902,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -3855,10 +3856,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 11527,
+   "text_len": 11578,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 158,
+   "internal_links": 159,
    "canonical": true,
    "og_image": true
   },
@@ -4502,7 +4503,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 12883,
+   "text_len": 12885,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -5163,10 +5164,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 32442,
-   "images": 113,
+   "text_len": 32504,
+   "images": 114,
    "img_no_alt": 0,
-   "internal_links": 476,
+   "internal_links": 479,
    "canonical": true,
    "og_image": true
   },
@@ -6119,12 +6120,13 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 5392,
-   "images": 13,
+   "text_len": 5735,
+   "images": 14,
    "img_no_alt": 0,
-   "internal_links": 173,
+   "internal_links": 176,
    "canonical": true,
    "og_image": true
   },
@@ -6155,7 +6157,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7162,
+   "text_len": 7164,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -6189,10 +6191,44 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6945,
+   "text_len": 6983,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 162,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/invest-dividend-tax-isa-year-end-2026/": {
+   "noindex": false,
+   "title": "12월 28일 결산배당 마감, 일반계좌 15.4%와 ISA 9.9%의 실수령 차이 · buffetkimz",
+   "title_len": 58,
+   "description_len": 146,
+   "h1": 1,
+   "h2": 13,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 9582,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 158,
    "canonical": true,
    "og_image": true
   },
@@ -6223,7 +6259,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6541,
+   "text_len": 6579,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -6257,7 +6293,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7113,
+   "text_len": 7115,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -6291,7 +6327,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9057,
+   "text_len": 9101,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 162,
@@ -6325,7 +6361,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10874,
+   "text_len": 10876,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -6393,7 +6429,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8504,
+   "text_len": 8540,
    "images": 6,
    "img_no_alt": 0,
    "internal_links": 167,
@@ -6427,7 +6463,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10761,
+   "text_len": 10797,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 162,
@@ -6665,7 +6701,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10580,
+   "text_len": 10624,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 159,
@@ -6769,7 +6805,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8873,
+   "text_len": 8909,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 162,
@@ -7041,7 +7077,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9001,
+   "text_len": 9037,
    "images": 7,
    "img_no_alt": 0,
    "internal_links": 169,
@@ -7200,7 +7236,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6404,
+   "text_len": 6402,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 158,
@@ -10558,6 +10594,7 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
     "ListItem"
    ],
    "text_len": 5221,
@@ -10583,6 +10620,21 @@
    "og_image": false
   },
   "/topics/invest/invest-dca-rule/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
+  },
+  "/topics/invest/invest-dividend-tax-isa-year-end-2026/": {
    "noindex": true,
    "title": "글로 이동",
    "title_len": 5,
@@ -10701,7 +10753,7 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 5341,
+   "text_len": 5353,
    "images": 9,
    "img_no_alt": 0,
    "internal_links": 160,
