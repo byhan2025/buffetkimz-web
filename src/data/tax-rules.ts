@@ -32,6 +32,8 @@ export const PENSION_ACCOUNT = {
   savingsLimit: 600,
   /** 연금저축 + IRP 합산 한도(만원) */
   combinedLimit: 900,
+  /** 계좌에 넣을 수 있는 연 납입 한도(만원) — 시행령 제40조의2 ②1호 가목. ISA 전환금액은 이 한도와 별도(나목) */
+  annualDepositLimit: 1800,
   /** 총급여 5,500만원 이하 공제율 — 소득세 15% + 지방소득세 1.5% */
   creditRateLow: 0.165,
   /** 총급여 5,500만원 초과 공제율 — 소득세 12% + 지방소득세 1.2% */

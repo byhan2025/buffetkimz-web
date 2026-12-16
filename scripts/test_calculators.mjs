@@ -158,12 +158,15 @@ section("세율·한도 상수 (tax-rules)");
 }
 
 /* ------------------------------------------------------------------ */
-/* 2. 연금저축·IRP 세액공제 (P0 수정)                                  */
+/* 2. 연금저축·IRP 세액공제 — ISA 전환금액의 기본 한도 포함 정정        */
+/*    소득세법 제59조의3 ③(전환금액은 그 해 연금계좌 납입액에 포함)      */
+/*    ④(전환금액의 10%·최대 300만원을 기본 한도 위에 더함)              */
 /* ------------------------------------------------------------------ */
 section("연금저축·IRP 세액공제 (PensionTax)");
 {
   const { calcPensionTax } = M.pensionTax;
-  check("기본(연금저축 200만·IRP 100만·ISA 0원): 한도 900만·남은 600만·공제 495,000원", () => {
+
+  check("사례1 ISA 0원: 연금저축 200 + IRP 100 → 공제대상 300·잔여 600·추가 0", () => {
     const r = calcPensionTax({ bracket: "low", pension: 200, irp: 100, isa: 0 });
     eq(r.baseEligible, 300, "공제 대상");
     eq(r.eligible, 300, "총 공제 대상");
@@ -173,44 +176,122 @@ section("연금저축·IRP 세액공제 (PensionTax)");
     eq(r.extraCredit, 990000, "추가 공제액 16.5%");
     eq(r.isaExtra, 0, "ISA 추가 한도");
     eq(r.maxLimit, 1200, "조건부 최대 한도");
+    eq(r.maxCredit, 1980000, "조건부 최대 공제액 1,200만×16.5%");
   });
+
   check("총급여 5,500만 초과(13.2%): 396,000원 / 추가 792,000원", () => {
     const r = calcPensionTax({ bracket: "high", pension: 200, irp: 100, isa: 0 });
     eq(r.credit, 396000);
     eq(r.extraCredit, 792000);
     eq(r.appliedLimit, 900);
   });
-  check("ISA 이전 0원이면 추가 한도도 0 (1,200만원 고정 출력 오류 수정)", () => {
+
+  check("ISA 0원·음수면 추가 한도 0 (1,200만원 고정 출력 오류 방지)", () => {
     for (const isa of [0, -100]) {
       const r = calcPensionTax({ bracket: "low", pension: 200, irp: 100, isa });
       eq(r.isaExtra, 0, `isa ${isa}`);
       eq(r.eligible, 300, `isa ${isa} 공제대상`);
     }
   });
-  check("ISA 일부 이전 1,000만원 → 추가 한도 100만원, 적용 한도 1,000만원", () => {
-    const r = calcPensionTax({ bracket: "low", pension: 200, irp: 100, isa: 1000 });
-    eq(r.isaExtra, 100);
-    eq(r.appliedLimit, 1000);
-    eq(r.eligible, 400);
-    eq(r.credit, 660000);
-    eq(r.remainingTotal, 600);
-    eq(r.isaLeft, 200);
-    eq(r.isaExtraCredit, 330000);
+
+  check("사례2 ISA→IRP 1,000만: 기본 900 + 추가 100 = 1,000만·잔여 0·165만원", () => {
+    const r = calcPensionTax({ bracket: "low", pension: 200, irp: 100, isa: 1000, isaTarget: "irp" });
+    eq(r.pensionEligible, 200, "연금저축 인정분");
+    eq(r.irpEligible, 700, "IRP 인정분(직접 100 + 전환 1,000 중 700)");
+    eq(r.baseEligible, 900, "기본 공제 대상");
+    eq(r.isaExtra, 100, "전환 추가분(10%)");
+    eq(r.appliedLimit, 1000, "지금 적용 한도");
+    eq(r.eligible, 1000, "총 공제 대상");
+    eq(r.remainingTotal, 0, "남은 기본 한도");
+    eq(r.credit, 1650000, "세액공제 1,000만×16.5%");
+    eq(r.isaInBase, 600, "전환액 중 기본 한도에 들어간 몫");
+    eq(r.isaDropped, 400, "전환액 중 한도에 막힌 몫");
+    eq(r.isaLeft, 200, "추가 한도 여유");
+    eq(r.isaExtraCredit, 330000, "ISA 추가 여유의 공제액");
   });
-  check("ISA 이전 3,000만원 → 추가 한도 300만원(최대), 조건부 최대 1,200만원", () => {
-    const r = calcPensionTax({ bracket: "low", pension: 200, irp: 100, isa: 3000 });
-    eq(r.isaExtra, 300);
+
+  check("사례2 13.2%: 1,000만 × 13.2% = 1,320,000원", () => {
+    const r = calcPensionTax({ bracket: "high", pension: 200, irp: 100, isa: 1000, isaTarget: "irp" });
+    eq(r.eligible, 1000);
+    eq(r.credit, 1320000);
+  });
+
+  check("사례3 ISA→IRP 3,000만(그 외 0): 기본 900 + 추가 300 = 1,200만·198만원", () => {
+    const r = calcPensionTax({ bracket: "low", pension: 0, irp: 0, isa: 3000, isaTarget: "irp" });
+    eq(r.baseEligible, 900, "기본 900(전환액이 기본 한도를 채움)");
+    eq(r.isaExtra, 300, "추가 300");
+    eq(r.eligible, 1200, "총 1,200만");
     eq(r.appliedLimit, 1200);
-    eq(r.eligible, 600);
-    eq(r.credit, 990000);
+    eq(r.remainingTotal, 0);
+    eq(r.credit, 1980000, "1,200만×16.5%");
     eq(r.isaLeft, 0);
+    eq(r.isaDropped, 2100, "전환액 중 한도에 막힌 몫");
   });
-  check("ISA 이전 5,000만원도 추가 한도는 300만원에서 멈춘다", () => {
-    const r = calcPensionTax({ bracket: "high", pension: 0, irp: 0, isa: 5000 });
+
+  check("사례4 ISA→연금저축 1,000만: 연금저축 600 상한 → 기본 600·총 700만·잔여 300", () => {
+    const r = calcPensionTax({ bracket: "low", pension: 200, irp: 0, isa: 1000, isaTarget: "pension" });
+    eq(r.pensionEligible, 600, "연금저축 단독 한도 600에서 멈춤");
+    eq(r.baseEligible, 600);
+    eq(r.isaExtra, 100);
+    eq(r.eligible, 700, "총 700만");
+    eq(r.remainingTotal, 300, "IRP 여분 300");
+    eq(r.credit, 1155000, "700만×16.5%");
+    eq(r.isaDropped, 600, "600만 상한에 막힌 전환액");
+  });
+
+  check("같은 전환액이라도 받는 계좌에 따라 공제대상이 갈린다(IRP 1,000 vs 연금저축 800)", () => {
+    const toIrp = calcPensionTax({ bracket: "low", pension: 200, irp: 100, isa: 1000, isaTarget: "irp" });
+    const toPension = calcPensionTax({ bracket: "low", pension: 200, irp: 100, isa: 1000, isaTarget: "pension" });
+    eq(toIrp.eligible, 1000);
+    eq(toPension.pensionEligible, 600);
+    eq(toPension.irpEligible, 100);
+    eq(toPension.eligible, 800, "600 + IRP 100 + 추가 100");
+    eq(toIrp.credit - toPension.credit, 330000, "계좌 선택 차이 33만원");
+  });
+
+  check("사례4 연금저축으로만 3,000만 전환 → 600 + 300 = 900만(글 isa-pension-300과 같은 결론)", () => {
+    const r = calcPensionTax({ bracket: "low", pension: 0, irp: 0, isa: 3000, isaTarget: "pension" });
+    eq(r.pensionEligible, 600, "연금저축 600 상한");
+    eq(r.baseEligible, 600);
     eq(r.isaExtra, 300);
-    eq(r.eligible, 300);
-    eq(r.credit, 396000);
+    eq(r.eligible, 900, "연금저축으로만 옮기면 900만에 그침");
+    eq(r.remainingTotal, 300, "IRP로 채울 자리");
+    eq(r.credit, 1485000);
   });
+
+  check("연금저축 700만 + ISA→연금저축 1,000만 → 600 + 100 = 700만", () => {
+    const r = calcPensionTax({ bracket: "low", pension: 700, irp: 0, isa: 1000, isaTarget: "pension" });
+    eq(r.pensionEligible, 600);
+    eq(r.eligible, 700);
+    eq(r.isaDropped, 1000, "연금저축 자리가 없어 전환액 전부 미인정");
+  });
+
+  check("연금저축 0·IRP 200 + ISA→연금저축 1,000 → 600 + 200 + 100 = 900만", () => {
+    const r = calcPensionTax({ bracket: "low", pension: 0, irp: 200, isa: 1000, isaTarget: "pension" });
+    eq(r.pensionEligible, 600);
+    eq(r.irpEligible, 200);
+    eq(r.baseEligible, 800);
+    eq(r.eligible, 900);
+    eq(r.remainingTotal, 100);
+  });
+
+  check("전환액만으로 기본 한도 채우기: 0/0/ISA→IRP 1,200만 → 900 + 120 = 1,020만", () => {
+    const r = calcPensionTax({ bracket: "low", pension: 0, irp: 0, isa: 1200, isaTarget: "irp" });
+    eq(r.baseEligible, 900);
+    eq(r.isaExtra, 120);
+    eq(r.eligible, 1020);
+    eq(r.credit, 1683000);
+  });
+
+  check("전환 2,000만 → 추가 200 / 3,000만 → 300 / 5,000만도 300에서 멈춤", () => {
+    eq(calcPensionTax({ bracket: "low", pension: 0, irp: 0, isa: 2000 }).isaExtra, 200);
+    eq(calcPensionTax({ bracket: "low", pension: 0, irp: 0, isa: 3000 }).isaExtra, 300);
+    const cap = calcPensionTax({ bracket: "high", pension: 0, irp: 0, isa: 5000 });
+    eq(cap.isaExtra, 300);
+    eq(cap.eligible, 1200);
+    eq(cap.credit, 1584000, "1,200만×13.2%");
+  });
+
   check("연금저축 700만·IRP 0원 → 연금저축분은 600만까지만 공제", () => {
     const r = calcPensionTax({ bracket: "low", pension: 700, irp: 0, isa: 0 });
     eq(r.pensionEligible, 600);
@@ -218,6 +299,7 @@ section("연금저축·IRP 세액공제 (PensionTax)");
     eq(r.credit, 990000);
     eq(r.remainingTotal, 300);
   });
+
   check("연금저축 700만 + IRP 200만 → 600 + 200 = 800만, 남은 100만", () => {
     const r = calcPensionTax({ bracket: "low", pension: 700, irp: 200, isa: 0 });
     eq(r.pensionEligible, 600);
@@ -226,12 +308,14 @@ section("연금저축·IRP 세액공제 (PensionTax)");
     eq(r.remainingTotal, 100);
     eq(r.extraCredit, 165000);
   });
+
   check("연금저축 0 + IRP 900만 → 900만 공제(최대 1,485,000원)", () => {
     const r = calcPensionTax({ bracket: "low", pension: 0, irp: 900, isa: 0 });
     eq(r.baseEligible, 900);
     eq(r.credit, 1485000);
     eq(r.remainingTotal, 0);
   });
+
   check("납입 0원 → 공제 0, 남은 한도 900만(16.5% 1,485,000 / 13.2% 1,188,000)", () => {
     const low = calcPensionTax({ bracket: "low", pension: 0, irp: 0, isa: 0 });
     const high = calcPensionTax({ bracket: "high", pension: 0, irp: 0, isa: 0 });
@@ -240,11 +324,39 @@ section("연금저축·IRP 세액공제 (PensionTax)");
     eq(low.extraCredit, 1485000);
     eq(high.extraCredit, 1188000);
   });
-  check("한도 초과 납입(연금 1,000·IRP 1,000) → 공제 900만에서 멈춤", () => {
-    const r = calcPensionTax({ bracket: "low", pension: 1000, irp: 1000, isa: 0 });
-    eq(r.baseEligible, 900);
-    eq(r.credit, 1485000);
-    eq(r.remainingTotal, 0);
+
+  check("경계값: 음수 납입·전환은 0으로 보고, 한도 초과 납입은 900만에서 멈춤", () => {
+    const minus = calcPensionTax({ bracket: "low", pension: -100, irp: -100, isa: -100 });
+    eq(minus.eligible, 0, "음수 공제대상");
+    eq(minus.credit, 0, "음수 공제액");
+    eq(minus.remainingTotal, 900, "남은 한도는 그대로 900");
+    const over = calcPensionTax({ bracket: "low", pension: 1000, irp: 1000, isa: 0 });
+    eq(over.baseEligible, 900);
+    eq(over.credit, 1485000);
+    eq(over.remainingTotal, 0);
+  });
+
+  check("직접 납입 합계가 연 1,800만원을 넘으면 경고값(overAnnualDeposit)이 선다", () => {
+    eq(calcPensionTax({ bracket: "low", pension: 900, irp: 900, isa: 0 }).overAnnualDeposit, 0);
+    eq(calcPensionTax({ bracket: "low", pension: 1800, irp: 1800, isa: 0 }).overAnnualDeposit, 1800);
+    eq(calcPensionTax({ bracket: "low", pension: 1800, irp: 0, isa: 3000 }).overAnnualDeposit, 0, "ISA 전환액은 1,800만원 한도와 별도");
+  });
+
+  check("UI: 일반 납입과 전환액이 분리 입력이고, 받는 계좌 선택·연도 경계 안내가 있다", () => {
+    const src = fs.readFileSync(path.join(ROOT, "src/components/tools/PensionTax.tsx"), "utf8");
+    for (const need of [
+      "연금저축 직접 납입액",
+      "IRP 직접 납입액",
+      "ISA 만기 전환액",
+      "전환받는 계좌",
+      "위 두 납입액에 더하지 말고 여기에만 적습니다",
+      "60일 이내",
+      "넣은 날이 속한 해에 계산",
+      "나눠 넣으면 300만원 추가 한도를 두 해가 나눠",
+    ]) {
+      assert(src.includes(need), `문구 없음: ${need}`);
+    }
+    assert(!src.includes("이미 위 금액"), "중복 입력 안내 문구를 쓰지 않는다");
   });
 }
 
