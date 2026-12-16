@@ -106,23 +106,23 @@ export const galleryItems: GalleryItem[] = [
   /* quant-screening-daily:BEGIN — render_quant_cards.mjs --gallery가 매일 이 블록만 새로 씁니다 */
   {
     id: "quant-screening-daily",
-    title: "4대 시장 퀀트 스크리닝 (12/16)",
+    title: "4대 시장 퀀트 스크리닝 (12/17)",
     tagline: "골든 시그널로 본 4종목",
     summary:
-      "12월 16일 수요일 08:20 퀀트 스크리닝은 미국(12-16 06:00 마감)·국내(12-15 종가) 기준으로 브로드컴(AVGO, 85점)·SQQQ(100점)·KT(100점)·KODEX 코스닥150레버리지(100점)가 각 시장 1위에 올랐습니다. 200종목 중 83개가 골든 시그널에 진입했습니다.",
+      "12월 17일 목요일 08:20 퀀트 스크리닝은 미국(12-17 06:00 마감)·국내(12-16 종가) 기준으로 넷플릭스(NFLX, 90점)·XLC(90점)·삼성전기(100점)·KODEX 미국채울트라30년선물(H)(100점)이 각 시장 1위에 올랐습니다. 200종목 중 80개가 골든 시그널에 진입했습니다.",
     category: "cardnews",
-    createdAt: "2026-12-16",
+    createdAt: "2026-12-17",
     tags: ["퀀트 스크리닝", "골든 시그널", "미국 주식", "국내 주식", "ETF"],
     slides: [
-      { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 AVGO·미국 ETF SQQQ·국내 주식 KT·국내 ETF 코스닥150레버리지", caption: "표지 — 골든 시그널로 본 4종목" },
-      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 / 제공 스크리닝 1위 — 브로드컴 $349.95 (+0.53%), 거래량 약 3,125.5만 주, RSI / 제공 69.5, 골든 시그널 / 제공 85점", caption: "미국 주식 1위 — 브로드컴 $349.95 (+0.53%)" },
-      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — ProShares UltraPro Short QQQ $50.64 (+2.55%), 거래량 약 5,598.0만 주, RSI / 제공 53.6, 골든 시그널 / 제공 100점", caption: "미국 ETF 1위 — ProShares UltraPro Short QQQ $50.64 (+2.55%)" },
-      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — KT 47,100원 (+2.61%), 거래량 약 87.3만 주, RSI / 제공 57.1, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — KT 47,100원 (+2.61%)" },
-      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — KODEX 코스닥150레버리지 4,480원 (+2.63%), 거래량 약 1억 5,335만 주, RSI / 제공 59.3, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — KODEX 코스닥150레버리지 4,480원 (+2.63%)" },
-      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 마감 S&P500 6,893.46 (-1.30%) / 나스닥 23,106.43 (-0.87%), 개장 전 시그널 미국 AVGO·SQQQ / 국내 KT·코스닥150레버리지, 환율·국내장 원/달러(08:22 역외) 1,339.9원 / 코스피 5,010.04 (-2.36%)", caption: "마무리 — 개장 전 체크포인트 3" },
+      { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 NFLX·미국 ETF XLC·국내 주식 삼성전기·국내 ETF 미국채울트라30년", caption: "표지 — 골든 시그널로 본 4종목" },
+      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 / 제공 스크리닝 1위 — 넷플릭스 $59.60 (+1.76%), 거래량 51,897,234주, RSI / 제공 50.7, 골든 시그널 / 제공 90점", caption: "미국 주식 1위 — 넷플릭스 $59.60 (+1.76%)" },
+      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — 커뮤니케이션 서비스 ETF $108.80 (+0.73%), 거래량 7,500,314주, RSI / 제공 58.7, 골든 시그널 / 제공 90점", caption: "미국 ETF 1위 — 커뮤니케이션 서비스 ETF $108.80 (+0.73%)" },
+      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — 삼성전기 946,000원 (+4.07%), 거래량 659,761주, RSI / 제공 64.1, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — 삼성전기 946,000원 (+4.07%)" },
+      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — KODEX 미국채울트라30년선물(H) 7,345원 (+0.14%), 거래량 18,013주, RSI / 제공 54.8, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — KODEX 미국채울트라30년선물(H) 7,345원 (+0.14%)" },
+      { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 마감 S&P500 6,974.08 (+1.17%) / 나스닥 23,448.50 (+1.48%), 개장 전 시그널 미국 NFLX·XLC / 국내 삼성전기·미국채울트라30년, 환율·국내장 원/달러(08:20 역외) 1,354.61원 / 코스피 5,039.69 (+0.59%)", caption: "마무리 — 개장 전 체크포인트 3" },
     ],
     basis:
-      "기준 2026. 12. 16 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
+      "기준 2026. 12. 17 08:20 · 시세 Yahoo Finance·KRX / 지수 S&P·Nasdaq / 환율 08:20 기준 · 투자 권유가 아닌 기록입니다",
     related: [{ label: "오늘의 시장 확인 — 데일리 브리프", href: "/board/" }],
   },
   /* quant-screening-daily:END */
