@@ -42,6 +42,8 @@ compare:
       url: "https://www.niams.nih.gov/health-topics/osteoporosis"
     - label: "PMC Osteoporosis: Pathophysiology and therapeutic options"
       url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7415937/"
+    - label: "질병관리청 국가건강정보포털 건강검진(국가건강검진) — 골밀도 검사 54·60·66세 여성"
+      url: "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6671"
 sources:
   - label: "질병관리청 국가건강정보포털 골다공증"
     url: "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5833"
@@ -51,6 +53,8 @@ sources:
     url: "https://www.niams.nih.gov/health-topics/osteoporosis"
   - label: "PMC Osteoporosis: Pathophysiology and therapeutic options"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7415937/"
+  - label: "질병관리청 국가건강정보포털 건강검진(국가건강검진) — 골밀도 검사 54·60·66세 여성"
+    url: "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6671"
 ---
 
 가벼운 엉덩방아를 찧거나 물건을 들다가 뼈가 부러졌을 때 많은 분이 순간의 충격이 컸기 때문이라고 생각하지만, 건강한 뼈라면 일상적인 넘어짐이나 기침 정도로는 쉽게 금이 가지 않습니다.
