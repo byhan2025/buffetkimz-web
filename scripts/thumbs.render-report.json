@@ -1,21 +1,21 @@
 [
   {
-    "slug": "invest-dividend-tax-isa-year-end-2026",
-    "out": "public/thumbs/invest-dividend-tax-isa-year-end-2026.webp",
-    "bytes": 41598,
+    "slug": "column-07-fx-rate-overseas-return-2026",
+    "out": "public/thumbs/column-07-fx-rate-overseas-return-2026.webp",
+    "bytes": 50782,
     "lines": [
       {
-        "text": "배당기준일 12월 31일",
+        "text": "지수는 3.22% 올랐는데",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "종목은 12월 28일 마감",
+        "text": "원화 계좌는 5.30% 줄었다",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "일반 vs ISA",
+        "text": "환율·세금·헤지 비용",
         "size": 64,
         "overflow": false
       }

@@ -1396,6 +1396,186 @@
    "basis": "복리 회복 기간 가정 수익률(연 10%)",
    "source": "시나리오 가정값",
    "document": "2026-12-14-invest-low-pbr-roe-value-trap-2026"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "3.22%",
+   "value": 3.22,
+   "family": "pct",
+   "formula": "7066.17 / 6845.5 * 100 - 100",
+   "basis": "S&P 500 2025년 마지막 거래일 6,845.50 → 2026년 12월 11일 7,066.17 상승률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "5.30%",
+   "value": 5.3,
+   "family": "pct",
+   "formula": "(1 - (7066.17 / 6845.5) * (1325.28 / 1444.55)) * 100",
+   "basis": "지수 상승률과 원/달러 하락률을 곱한 원화 환산 손실률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "-5.30%",
+   "value": -5.3,
+   "family": "pct",
+   "formula": "((7066.17 / 6845.5) * (1325.28 / 1444.55) - 1) * 100",
+   "basis": "지수와 환율을 2026-12-11 기준으로 곱한 원화 환산 수익률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "8.26%",
+   "value": 8.26,
+   "family": "pct",
+   "formula": "(1 - 1325.28 / 1444.55) * 100",
+   "basis": "원/달러 2025년 마지막 거래일 1,444.55원 → 2026년 12월 11일 1,325.28원 하락률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "-8.26%",
+   "value": -8.26,
+   "family": "pct",
+   "formula": "1325.28 / 1444.55 * 100 - 100",
+   "basis": "원/달러 2025년 마지막 거래일 1,444.55원 → 2026년 12월 11일 1,325.28원 변화율",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "947만 87원",
+   "value": 9470087.0,
+   "family": "krw",
+   "formula": "10000000 * (7066.17 * 1325.28) / (6845.5 * 1444.55)",
+   "basis": "1,000만 원을 넣었다고 놓고 지수와 환율을 2026-12-11 기준으로 곱한 평가액(배당·수수료·세금 제외)",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "-2.25%",
+   "value": -2.25,
+   "family": "pct",
+   "formula": "1444.55 / 1477.86 * 100 - 100",
+   "basis": "원/달러 2024년 마지막 거래일 1,477.86원 → 2025년 마지막 거래일 1,444.55원 변화율",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "23.31%",
+   "value": 23.31,
+   "family": "pct",
+   "formula": "5881.63 / 4769.83 * 100 - 100",
+   "basis": "S&P 500 2023년 마지막 거래일 4,769.83 → 2024년 마지막 거래일 5,881.63 상승률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "14.48%",
+   "value": 14.48,
+   "family": "pct",
+   "formula": "1477.86 / 1290.97 * 100 - 100",
+   "basis": "원/달러 2023년 마지막 거래일 1,290.97원 → 2024년 마지막 거래일 1,477.86원 상승률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "41.16%",
+   "value": 41.16,
+   "family": "pct",
+   "formula": "(5881.63 * 1477.86) / (4769.83 * 1290.97) * 100 - 100",
+   "basis": "2024년 한 해 지수와 환율을 곱한 원화 환산 수익률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "84.04%",
+   "value": 84.04,
+   "family": "pct",
+   "formula": "7066.17 / 3839.5 * 100 - 100",
+   "basis": "S&P 500 2022년 마지막 거래일 3,839.50 → 2026년 12월 11일 7,066.17 누적 상승률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "93.55%",
+   "value": 93.55,
+   "family": "pct",
+   "formula": "(7066.17 * 1325.28) / (3839.5 * 1260.18) * 100 - 100",
+   "basis": "2022년 마지막 거래일부터 2026년 12월 11일까지 지수와 환율을 곱한 원화 환산 누적 수익률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "815만 1,113원",
+   "value": 8151113.0,
+   "family": "krw",
+   "formula": "10000000 * (7066.17 * 1325.28) / (7383.74 * 1555.96)",
+   "basis": "1,000만 원을 2026년 6월 5일(원/달러 1,555.96원, 지수 7,383.74)에 넣었다고 놓고 12월 11일 기준으로 계산한 평가액",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "14.83%",
+   "value": 14.83,
+   "family": "pct",
+   "formula": "(1 - 1325.28 / 1555.96) * 100",
+   "basis": "원/달러 2026년 6월 5일 1,555.96원 → 12월 11일 1,325.28원 하락률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "18.49%",
+   "value": 18.49,
+   "family": "pct",
+   "formula": "(1 - (7066.17 / 7383.74) * (1325.28 / 1555.96)) * 100",
+   "basis": "2026년 6월 5일 대비 12월 11일 원화 환산 손실률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "15.59%",
+   "value": 15.59,
+   "family": "pct",
+   "formula": "(1 - 1313.32 / 1555.96) * 100",
+   "basis": "원/달러 2026년 6월 5일 1,555.96원 → 12월 7일 1,313.32원 하락률",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "1,500원",
+   "value": 1500.0,
+   "family": "krw",
+   "formula": "1500",
+   "basis": "계산 예시로 놓은 매수 시점 원/달러 환율 가정값(2만 달러 매수, 3,000만 원)",
+   "source": "예시 가정 — 소득세법 시행령 제178조의5 외화환산 계산의 출발점"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "-1.8%",
+   "value": -1.8,
+   "family": "pct",
+   "formula": "-1.8",
+   "basis": "자본시장연구원이 인용한 2022년 12월~2023년 11월 1개월 만기 스왑레이트 평균",
+   "source": "자본시장연구원, 한미금리 역전에 따른 환헤지 비용의 증가와 시사점(2023-25호)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "2.25%",
+   "value": 2.25,
+   "family": "pct",
+   "formula": "(1 - 1444.55 / 1477.86) * 100",
+   "basis": "원/달러 2024년 마지막 거래일 1,477.86원 → 2025년 마지막 거래일 1,444.55원 하락률(표에는 -2.25%로 표기)",
+   "source": "FRED SP500·DEXKOUS(2026-12-17 조회)"
+  },
+  {
+   "document": "column-07-fx-rate-overseas-return-2026",
+   "text": "1.8%",
+   "value": 1.8,
+   "family": "pct",
+   "formula": "1.8",
+   "basis": "자본시장연구원이 인용한 2022년 12월~2023년 11월 스왑레이트 평균 1.8%의 절댓값 표기",
+   "source": "자본시장연구원, 한미금리 역전에 따른 환헤지 비용의 증가와 시사점(2023-25호)"
   }
  ]
 }

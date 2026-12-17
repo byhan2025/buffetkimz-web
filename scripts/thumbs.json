@@ -1766,6 +1766,25 @@
       "sub": "골관절염 KL 등급·M17 코드와 MRI 급여·수술비 기준",
       "date": "2026.12.17",
       "alt": "어두운 남색 바탕 위에 반투명 유리 질감의 무릎 관절 뼈와 연골·반월상 연골 모형, 황동 캘리퍼스를 배치한 에디토리얼 일러스트"
+    },
+    {
+      "slug": "column-07-fx-rate-overseas-return-2026",
+      "out": "public/thumbs/column-07-fx-rate-overseas-return-2026.webp",
+      "art": "scripts/thumb-bg/column-07-fx-rate-overseas-return-2026.png",
+      "badge": [
+        "금융",
+        "한대리 칼럼"
+      ],
+      "accent": "#F2D08C",
+      "headline": [
+        "지수는 3.22% 올랐는데",
+        "원화 계좌는 5.30% 줄었다",
+        "환율·세금·헤지 비용"
+      ],
+      "accentLine": 1,
+      "sub": "공통일 2026.12.11로 다시 계산한 원화 성과",
+      "date": "2026.12.17",
+      "alt": "어두운 남색 바탕 위에 황동 저울 한쪽에 반투명 유리 막대, 다른 쪽에 유리 원판 더미를 올리고 뒤편으로 꺾은선 그래프를 겹친 에디토리얼 일러스트"
     }
   ]
 }
