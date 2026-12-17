@@ -1747,6 +1747,25 @@
       "sub": "15.4%·건보료 합산과 9.9% 분리과세 비교",
       "date": "2026.12.17",
       "alt": "어두운 남색 바탕 위에 28일이 표시된 유리 달력과 황동 천칭 저울, 금화가 놓인 에디토리얼 일러스트"
+    },
+    {
+      "slug": "insurance-osteoarthritis-knee-joint-m17",
+      "out": "public/thumbs/insurance-osteoarthritis-knee-joint-m17.webp",
+      "art": "scripts/thumb-bg/insurance-osteoarthritis-knee-joint-m17.png",
+      "badge": [
+        "보험",
+        "약관 해독"
+      ],
+      "accent": "#F2D08C",
+      "headline": [
+        "엑스레이는 가벼운데",
+        "무릎이 아픈 이유",
+        "영상·통증·약관 기준"
+      ],
+      "accentLine": 2,
+      "sub": "골관절염 KL 등급·M17 코드와 MRI 급여·수술비 기준",
+      "date": "2026.12.17",
+      "alt": "어두운 남색 바탕 위에 반투명 유리 질감의 무릎 관절 뼈와 연골·반월상 연골 모형, 황동 캘리퍼스를 배치한 에디토리얼 일러스트"
     }
   ]
 }
