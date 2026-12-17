@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 17 Dec 2026 13:44:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:36:16 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>월세 1,400만 원·청년 17%, 12월 31일과 1월 1일 사이에 갈리는 세 가지</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-2027-tax-changes-december-or-january/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-2027-tax-changes-december-or-january/</guid>
+      <category>금융</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2027년 1월 1일부터 월세 세액공제 대상 한도가 연 1,400만 원으로 오르고 청년은 17%가 적용됩니다. 부양가족 기본공제 요건은 소득금액 100만 원에서 300만 원으로, 연금계좌 900만 원은 12월 31일이 2026년 마감입니다. 마감일과 시행일을 나눠 계산했습니다.</description>
+    </item>
     <item>
       <title>지수가 3.22% 오른 해에 원화 계좌는 5.30% 줄었습니다: 환율이 닿는 세 곳</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-07-fx-rate-overseas-return-2026/</link>
@@ -242,14 +250,6 @@
       <category>보험</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>가슴이 쓰리면 역류성 식도염이라 단정하기 쉽습니다. 내시경에서 식도염이 보이지 않는 경우가 절반을 넘는다는 점, K21.0과 K21.9의 구분, 수면내시경 급여 기준과 실손 비중증 비급여 자기부담률 50%까지 확인할 지점을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>카드포인트 계좌입금, 1점부터 되지만 누르면 되돌릴 수 없습니다</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/card-point-account-deposit-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/card-point-account-deposit-2026/</guid>
-      <category>금융</category>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>카드포인트 통합조회로 모아 보면 현금이 되는 포인트와 제휴처에서만 쓰는 포인트가 섞여 있습니다. 계좌입금은 카드사별 대표 포인트만 1포인트=1원, 본인 명의 계좌로 하루 한 번, 신청 뒤에는 취소나 정정이 되지 않습니다.</description>
     </item>
   </channel>
 </rss>
