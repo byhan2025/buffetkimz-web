@@ -1612,6 +1612,213 @@
    "formula": "12",
    "basis": "상환기간 10년 이상 15년 미만 구간을 보여 주는 예시 만기. 이 구간에서는 고정금리이거나 비거치식이어야 600만 원 한도가 열리므로, 변동금리·거치식인 12년 만기 대출은 조건별 공제한도표 어느 칸에도 들지 못해 공제 대상이 아니다",
    "source": "국세청 연말정산 종합 안내(특별소득공제) 조건별 공제한도 — 상환기간 15년 이상(2,000만·1,800만·800만 원)과 10년 이상(600만 원) 구분"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "6배",
+   "value": 6.0,
+   "family": "multiple",
+   "formula": "6",
+   "basis": "1996~2025년 달러 S&P 500 총수익률 모의계산에서 원금 3,000만 원 대비 연초 납입 6.68배(2억 25만 1,042원), 연말 납입 6.08배(1억 8,253만 1,236원)를 가리키는 표현의 반올림",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "51개",
+   "value": 51.0,
+   "family": "count",
+   "formula": "690 * 0.0739",
+   "basis": "SPIVA 2026년 중간보고서 Report 1a의 20년 미달률 92.61%에서 지수를 이긴 비율 7.39%를 구하고 시작 펀드 690개를 곱한 추산 50.99개 → 약 51개. 생존 252개 기준 20.2%×252=50.9개로도 같은 값",
+   "source": "SPIVA U.S. Scorecard Mid-Year 2026 Report 1a·2"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "51.0개",
+   "value": 51.0,
+   "family": "count",
+   "formula": "690 * 0.0739",
+   "basis": "690개에 7.39%를 곱한 실수값 50.991개를 소수 첫째 자리까지 적은 것",
+   "source": "SPIVA U.S. Scorecard Mid-Year 2026 Report 1a·2"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "2억 25만 1,042원",
+   "value": 200251042.0,
+   "family": "krw",
+   "formula": "200251042",
+   "basis": "Damodaran S&P 500 배당 포함 누적가치(1928년 초 $100=100)로 1996~2025년 매년 연초에 100만 원씩 30회 납입을 복리 계산한 2025년 말 잔액 200,251,042.41원(원금 3,000만 원의 6.675배)",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "1억 8,253만 1,236원",
+   "value": 182531236.0,
+   "family": "krw",
+   "formula": "182531236",
+   "basis": "같은 Damodaran 누적가치 표로 1996~2025년 매년 연말에 100만 원씩 30회 납입을 복리 계산한 2025년 말 잔액 182,531,235.93원(원금 3,000만 원의 6.084배)",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "1억 8,719만 8,065원",
+   "value": 187198065.0,
+   "family": "krw",
+   "formula": "187198065",
+   "basis": "1996년 초 1,000만 원을 2025년 말까지 30년 굴린 금액. 누적가치 비율 1,157,598.95/61,838.19=18.7198배 ×1,000만 원 =187,198,064.05원",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "69개",
+   "value": 69.0,
+   "family": "count",
+   "formula": "2025 - 1928 + 1 - 30 + 1",
+   "basis": "1928~2025년(98년)을 30년씩 한 해씩 옮겨 가며 자른 겹치는 창의 수",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "10.26%",
+   "value": 10.26,
+   "family": "pct",
+   "formula": "10.257983430281548",
+   "basis": "1995년 말 누적 61,838.19 → 2025년 말 1,157,598.95의 30년 연복리수익률 (1,157,598.95/61,838.19)^(1/30)-1 =10.25798%",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "36.55%",
+   "value": 36.55,
+   "family": "pct",
+   "formula": "36.55",
+   "basis": "2008년 S&P 500 배당 포함 연도별 총수익률 -36.55% (검산기는 음수 수치를 절댓값 크기로 대조하므로 36.55로 기록)",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "6.68배",
+   "value": 6.68,
+   "family": "multiple",
+   "formula": "200251042 / 30000000",
+   "basis": "연초 납입 30년 적립 잔액 2억 25만 1,042원 ÷ 원금 3,000만 원 =6.675배",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "6.08배",
+   "value": 6.08,
+   "family": "multiple",
+   "formula": "182531236 / 30000000",
+   "basis": "연말 납입 30년 적립 잔액 1억 8,253만 1,236원 ÷ 원금 3,000만 원 =6.084배",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "13.63%",
+   "value": 13.63,
+   "family": "pct",
+   "formula": "13.62993270752202",
+   "basis": "30년 창 중 가장 좋았던 1970~1999년 구간의 연복리수익률(누적 46.21배)",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "10.80%",
+   "value": 10.8,
+   "family": "pct",
+   "formula": "10.802006391363816",
+   "basis": "1928~2025년 겹치는 30년 창 69개의 연복리수익률 중간값",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "908만 6,343원",
+   "value": 9086343.0,
+   "family": "krw",
+   "formula": "9086342.51",
+   "basis": "2000년 1월 1,000만 원을 한 번 넣어 2009년 말까지 둔 잔액. 2000~2009년 누적가치 비율 0.90863 ×1,000만 원 =9,086,342.51원",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "9.14%",
+   "value": 9.14,
+   "family": "pct",
+   "formula": "(1 - 0.908634251479576) * 100",
+   "basis": "2000~2009년 10년 누적 0.90863배에서 구한 하락률 9.14%",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "1,052만 1,223원",
+   "value": 10521223.0,
+   "family": "krw",
+   "formula": "10521223.39",
+   "basis": "2000~2009년 매년 연초에 100만 원씩 10회 납입(원금 1,000만 원)의 2009년 말 잔액 10,521,223.39원",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "8,556만 2,319원",
+   "value": 85562319.0,
+   "family": "krw",
+   "formula": "85562318.83",
+   "basis": "2009년 말 10,521,223.39원을 2025년 말까지 16년 더 굴린 금액",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "26년",
+   "value": 26.0,
+   "family": "period",
+   "formula": "2025 - 2000 + 1",
+   "basis": "2000년부터 2025년까지 매년 납입하는 횟수의 기간(26년)",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "2,600만 원",
+   "value": 26000000.0,
+   "family": "krw",
+   "formula": "1000000 * 26",
+   "basis": "26년간 매년 100만 원씩 납입한 원금 합계",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "1억 4,587만 5,731원",
+   "value": 145875731.0,
+   "family": "krw",
+   "formula": "145875730.51",
+   "basis": "2000~2025년 26년간 매년 연초 100만 원씩 납입(원금 2,600만 원)의 2025년 말 잔액 145,875,730.51원",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "5.61배",
+   "value": 5.61,
+   "family": "multiple",
+   "formula": "145875730.51 / 26000000",
+   "basis": "26년 적립 잔액 1억 4,587만 5,731원 ÷ 원금 2,600만 원 =5.6106배",
+   "source": "Damodaran NYU histretSP 1928-2025 S&P 500 (includes dividends)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "360번",
+   "value": 360.0,
+   "family": "count",
+   "formula": "30 * 12",
+   "basis": "30년 동안 매달 한 번씩 하는 납입 판단의 횟수",
+   "source": "계산(30년×12개월)"
+  },
+  {
+   "document": "column-08-active-fund-survivors-30year-dca-2026",
+   "text": "0번",
+   "value": 0.0,
+   "family": "count",
+   "formula": "0",
+   "basis": "자동이체로 날짜와 금액을 정하면 사람이 내리는 판단 횟수",
+   "source": "계산"
   }
  ]
 }

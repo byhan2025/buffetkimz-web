@@ -1,21 +1,21 @@
 [
   {
-    "slug": "column-07-fx-rate-overseas-return-2026",
-    "out": "public/thumbs/column-07-fx-rate-overseas-return-2026.webp",
-    "bytes": 50782,
+    "slug": "column-08-active-fund-survivors-30year-dca-2026",
+    "out": "public/thumbs/column-08-active-fund-survivors-30year-dca-2026.webp",
+    "bytes": 53264,
     "lines": [
       {
-        "text": "지수는 3.22% 올랐는데",
+        "text": "대형주 펀드 690개 중",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "원화 계좌는 5.30% 줄었다",
+        "text": "지수를 이긴 쪽은 51개",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "환율·세금·헤지 비용",
+        "text": "30년 적립 6배는 달러 기준",
         "size": 64,
         "overflow": false
       }
