@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 18 Dec 2026 01:38:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:16:10 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>대형주 펀드 690개 중 51개: 30년 적립 6배는 달러 총수익률 과거 모의계산</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-08-active-fund-survivors-30year-dca-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-08-active-fund-survivors-30year-dca-2026/</guid>
+      <category>금융</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>SPIVA 2026년 중간보고서 기준 직전 20년 동안 지수를 이긴 미국 대형주 액티브 펀드는 690개 중 약 51개로 추산됩니다. 1996~2025년 S&amp;P 500 달러 총수익률로 다시 계산한 30년 적립은 환율 고정과 물가·세금·상품비용 미반영을 가정한 과거 모의계산입니다.</description>
+    </item>
     <item>
       <title>월세 1,400만 원·청년 17%, 12월 31일과 1월 1일 사이에 갈리는 세 가지</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-2027-tax-changes-december-or-january/</link>
@@ -18,6 +26,14 @@
       <category>금융</category>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>2027년 1월 1일부터 월세 세액공제 대상 한도가 연 1,400만 원으로 오르고 청년은 17%가 적용됩니다. 부양가족 기본공제 요건은 소득금액 100만 원에서 300만 원으로 오릅니다. 2026년 연금계좌 공제는 올해 정상 처리된 납입액 기준이므로 금융회사·계좌별 연말 마감일과 시각을 확인해야 합니다.</description>
+    </item>
+    <item>
+      <title>아침마다 손가락이 뻣뻣하다면, 혈액검사 하나로 류마티스관절염을 단정할 수 없는 이유</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-rheumatoid-arthritis-synovium-m05/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-rheumatoid-arthritis-synovium-m05/</guid>
+      <category>보험</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>아침에 손가락이 1시간 넘게 뻣뻣한 증상은 단순 과사용만으로 설명되지 않습니다. 국내 인구의 0.5~1.0%에서 발병하는 류마티스관절염의 활막 염증 기전과 2010 ACR/EULAR 진단 기준, M05·M06 질병코드, 산정특례 7% 적용과 실손·수술비 약관 확인 지점을 정리했습니다.</description>
     </item>
     <item>
       <title>지수가 3.22% 오른 해에 원화 계좌는 5.30% 줄었습니다: 환율이 닿는 세 곳</title>
@@ -234,22 +250,6 @@
       <category>보험</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>혈액검사 간 수치 AST와 ALT가 정상 범위인 40 IU/L 이하라도 간의 섬유화와 간경변증은 진행될 수 있습니다. 간 탄성도검사 노-829와 M2BPGi 누-198의 급여 차이, K74 코드와 말기간경화 진단비 약관 요건까지 정리했습니다.</description>
-    </item>
-    <item>
-      <title>AI 곡 차트 1위, 작곡 저작권료 0원과 사람이 쓴 가사에 남는 권리</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-ai-music-copyright-registration-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-ai-music-copyright-registration-2026/</guid>
-      <category>경제</category>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>AI로 작곡하고 가창한 노래가 국내 가요 차트 정상에 올랐지만 제작팀은 작사·작곡 저작권료를 받지 못한다고 밝혔습니다. 가사는 사람이 썼습니다. 한 곡 안에서 작곡·가사·가창·음반의 권리가 어떻게 갈리는지와 등록 2만 3,600원이 여는 법정손해배상 1,000만 원을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>가슴 쓰림의 두 갈래: 역류성 식도염 K21과 심장 흉통</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-gerd-reflux-esophagitis-k21/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-gerd-reflux-esophagitis-k21/</guid>
-      <category>보험</category>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>가슴이 쓰리면 역류성 식도염이라 단정하기 쉽습니다. 내시경에서 식도염이 보이지 않는 경우가 절반을 넘는다는 점, K21.0과 K21.9의 구분, 수면내시경 급여 기준과 실손 비중증 비급여 자기부담률 50%까지 확인할 지점을 정리했습니다.</description>
     </item>
   </channel>
 </rss>
