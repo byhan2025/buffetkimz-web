@@ -146,7 +146,7 @@ export type TodayData = {
   tool: { label: string; cta: string; href: string; note: string };
 };
 
-const AS_OF = "2026-12-19T06:28:00+09:00";
+const AS_OF = "2026-12-19T08:20:00+09:00";
 const NEXT_CHECK = "2026-12-19T17:00:00+09:00";
 
 /** 등락률 계산 기준 — 퍼센트마다 분모를 다시 쓰지 않고 여기서 한 번 밝힌다. */
@@ -159,7 +159,7 @@ export const today: TodayData = {
   status: "ok",
   staleAfterDays: 3,
   scheduleConnected: true,
-  updatedAtLabel: "12/19 06:20",
+  updatedAtLabel: "12/19 08:20",
   cadence: "하루 두 번(06:20 · 17:00) 자동 확인",
   stripNote: `등락률은 ${CHANGE_BASIS}입니다. 지표마다 마지막 확인 시각이 다르고, 값은 참고용입니다.`,
 
@@ -334,8 +334,8 @@ export const today: TodayData = {
         "누구에게 — 2013년 3월 이전 가입·재가입 조건이 없는 실손 계약",
       ],
       publishedAt: "2026-11-19",
-      asOf: "2026-12-19T06:28:00+09:00",
-      fetchedAt: "2026-12-19T06:28:00+09:00",
+      asOf: "2026-12-19T08:20:00+09:00",
+      fetchedAt: "2026-12-19T08:20:00+09:00",
       nextCheckAt: "2026-12-19T17:00:00+09:00",
       status: "ok",
       sourceLabel: "금융위원회 보도자료 (2026. 11. 19.)",
@@ -356,8 +356,8 @@ export const today: TodayData = {
         "수령 — 퇴직연금사업자 35곳 중 30곳이 비대면 청구를 받습니다. 사업자 홈페이지나 앱에서 신청하고 증빙서류를 온라인으로 내면 은행에 가지 않아도 되고, 나머지 5곳은 2027년 6월까지 도입합니다",
       ],
       publishedAt: "2026-12-01",
-      asOf: "2026-12-19T06:28:00+09:00",
-      fetchedAt: "2026-12-19T06:28:00+09:00",
+      asOf: "2026-12-19T08:20:00+09:00",
+      fetchedAt: "2026-12-19T08:20:00+09:00",
       nextCheckAt: "2026-12-19T17:00:00+09:00",
       status: "ok",
       sourceLabel: "금융위원회·고용노동부·금융감독원 보도자료 (2026. 12. 1.)",
@@ -375,8 +375,8 @@ export const today: TodayData = {
         "확인 — 금융사 마감 시각을 피해 12월 29~30일에 이체를 마칩니다",
       ],
       publishedAt: "2026-07-01",
-      asOf: "2026-12-19T06:28:00+09:00",
-      fetchedAt: "2026-12-19T06:28:00+09:00",
+      asOf: "2026-12-19T08:20:00+09:00",
+      fetchedAt: "2026-12-19T08:20:00+09:00",
       nextCheckAt: "2026-12-19T17:00:00+09:00",
       status: "ok",
       sourceLabel: "소득세법 제59조의3 (연금계좌세액공제)",
@@ -395,8 +395,8 @@ export const today: TodayData = {
         "왜 — 유럽중앙은행은 3월부터 이어진 에너지 가격 충격이 예상보다 오래가 물가를 다시 밀어 올린다고 보고, 2026·2027년 물가 전망을 3.1%로 높였습니다",
       ],
       publishedAt: "2026-12-17",
-      asOf: "2026-12-19T06:28:00+09:00",
-      fetchedAt: "2026-12-19T06:28:00+09:00",
+      asOf: "2026-12-19T08:20:00+09:00",
+      fetchedAt: "2026-12-19T08:20:00+09:00",
       nextCheckAt: "2026-12-19T17:00:00+09:00",
       status: "ok",
       sourceLabel: "유럽중앙은행 보도자료 (2026. 12. 17.)",
@@ -410,8 +410,8 @@ export const today: TodayData = {
 
   ai: {
     label: "AI 정리",
-    asOf: "2026-12-19T06:28:00+09:00",
-    asOfLabel: "기준 12. 19. 06:28",
+    asOf: "2026-12-19T08:20:00+09:00",
+    asOfLabel: "기준 12. 19. 08:20",
     sourceLabel: "CNBC · Yahoo Finance · AP · 미 재무부 · Cboe (12. 19. 확인)",
     sourceUrl: "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac",
     lines: [
