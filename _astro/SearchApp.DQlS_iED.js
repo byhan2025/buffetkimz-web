@@ -1,1 +1,0 @@
-export{t as default}from"./SearchApp.-pEuv3GA.js";
