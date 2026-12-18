@@ -32,6 +32,11 @@ fi
 if [ -z "$DOMAIN" ] && { [ "${DOMAIN_MODE:-0}" = "1" ] && [ -f deploy/CNAME ]; }; then
   DOMAIN="$(tr -d '\r\n' < deploy/CNAME | tr -d ' ')"
 fi
+# SITE_URL을 직접 넘긴 경우도 도메인 모드로 본다 (github.io 가 아니면 그 호스트를 CNAME으로 쓴다).
+if [ -z "$DOMAIN" ] && [ -n "$SITE_URL" ] && [ "$SITE_URL" != "https://byhan2025.github.io" ]; then
+  DOMAIN="${SITE_URL#https://}"
+  DOMAIN="${DOMAIN%%/*}"
+fi
 if [ -n "$DOMAIN" ]; then
   : "${SITE_URL:=https://$DOMAIN}"
   : "${BASE_PATH:=/}"

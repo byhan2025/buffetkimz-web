@@ -73,6 +73,10 @@ fi
 if [ -z "$_DOMAIN" ] && [ "${DOMAIN_MODE:-0}" = "1" ] && [ -f deploy/CNAME ]; then
   _DOMAIN="$(tr -d '\r\n' < deploy/CNAME | tr -d ' ')"
 fi
+if [ -z "$_DOMAIN" ] && [ -n "$SITE_URL" ] && [ "$SITE_URL" != "https://byhan2025.github.io" ]; then
+  _DOMAIN="${SITE_URL#https://}"
+  _DOMAIN="${_DOMAIN%%/*}"
+fi
 if [ -n "$_DOMAIN" ]; then
   : "${SITE_URL:=https://$_DOMAIN}"
   : "${BASE_PATH:=/}"
