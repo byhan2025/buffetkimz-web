@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 18 Dec 2026 15:23:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:32:34 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>미국 우량 회사채 1.85% 손실, 정크본드보다 못한 해에 갈린 것은 만기</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/invest-ai-corporate-bond-loss-duration-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/invest-ai-corporate-bond-loss-duration-2026/</guid>
+      <category>투자</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>올해 미국 우량 회사채 지수는 12월 16일까지 1.85% 손실을 냈고 정크본드는 0.12% 손실에 그쳤습니다. 금리 1%p가 오를 때 만기 2년은 1.8%, 30년은 13.8% 빠지는 구조와 2027년 발행 26% 증가 전망을 계산했습니다.</description>
+    </item>
     <item>
       <title>대형주 펀드 690개 중 51개: 30년 적립 6배는 달러 총수익률 과거 모의계산</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-08-active-fund-survivors-30year-dca-2026/</link>
@@ -242,14 +250,6 @@
       <category>경제</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <description>미국 물가지수(PCE)는 2026년 10월에도 1년 전보다 3.8% 올랐고 연준은 12월 8~9일 회의를 남겨뒀습니다. 방향을 맞히는 대신 같은 0.25%포인트가 3억 원 대출에서 연 75만 원, 1,000만 원 예금에서 연 2만 5,000원이 되는 잔액 기준으로 대출과 예금의 순서를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>간 수치가 정상이어도 남는 흉터: 간 섬유화와 간경변 K74</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-liver-fibrosis-cirrhosis-k74/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-liver-fibrosis-cirrhosis-k74/</guid>
-      <category>보험</category>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>혈액검사 간 수치 AST와 ALT가 정상 범위인 40 IU/L 이하라도 간의 섬유화와 간경변증은 진행될 수 있습니다. 간 탄성도검사 노-829와 M2BPGi 누-198의 급여 차이, K74 코드와 말기간경화 진단비 약관 요건까지 정리했습니다.</description>
     </item>
   </channel>
 </rss>
