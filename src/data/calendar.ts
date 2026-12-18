@@ -488,7 +488,7 @@ export const calendar: CalendarItem[] = [
     action: "전환 전에 자기부담률 변화와 할인 종료(3년 뒤) 후 보험료를 함께 계산하고, 청약철회 기한(3개월·6개월)도 확인합니다.",
     source: "금융위원회 보도자료 (2026-11-19)",
     sourceUrl: "https://www.fsc.go.kr/no010101/88173",
-    dueDate: "2026-11-23",
+    dueDate: "2027-05-22",
   },
   {
     month: 11,

@@ -17,7 +17,7 @@
  *  ③ 3대 전문 영역 — 금융·투자 / 연금·노후 / 리스크·보장 인터랙티브 탭
  *  ④ 서사 3막 — 확인 → 기록 → 설계
  *  ⑤ 설계 철학 3장 — 숫자·시간·균형
- *  ⑥ 커뮤니티 · 1:1 문의 + 마무리 CTA
+ *  ⑥ 커뮤니티 · 오류 신고·의견 보내기 + 마무리 CTA
  *
  * v7.1 — '브랜드 쇼케이스(서표 하나, 손글씨 두 장)' 섹션은 걷어냈다. 히어로 쇼케이스와
  * 브랜드 필름이 이미 같은 이야기를 하고 있어, 같은 그림을 두 번 보여 주지 않는다.
@@ -204,8 +204,7 @@ const jsonLd = graph([
           시뮬레이터로 바로 검증합니다.
         </p>
         <p class="ab-lede-sub">
-          모든 시뮬레이션은 브라우저 안에서 즉시 계산되고, 숫자가 결정에 닿는 지점에서는 1:1 문의로
-          이어집니다.
+          모든 시뮬레이션은 브라우저 안에서 즉시 계산되고, 결과는 판정이 아니라 확인할 항목을 정리한 참고 자료입니다.
         </p>
 
         <div class="ab-hero-actions">
@@ -584,27 +583,27 @@ const jsonLd = graph([
           <dt class="text-[12px] font-semibold tracking-[0.01em] text-ink-faint">오류 신고</dt>
           <dd class="mt-1.5 text-[13px] leading-[1.72] text-ink-soft">
             계산 결과나 문장이 이상하면{" "}
-            <a href={site.contact.url} target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-deep underline decoration-brand/30 underline-offset-4">카카오톡 1:1 상담문의</a>로
+            <a href={site.contact.url} class="font-semibold text-brand-deep underline decoration-brand/30 underline-offset-4">오류 신고·의견 보내기 ({site.contact.email})</a>로
             알려 주세요. 확인한 뒤 수정 내용과 날짜를 해당 화면에 남깁니다.
           </dd>
         </div>
         <div class="card p-4 md:col-span-2 lg:col-span-3">
           <dt class="text-[12px] font-semibold tracking-[0.01em] text-ink-faint">이해관계</dt>
           <dd class="mt-1.5 text-[13px] leading-[1.72] text-ink-soft">
-            운영자는 보험 설계사로 상담 창구에서 보험사 제도와 보장 구조를 안내할 수 있습니다. 다만 글과 도구는
-            특정 상품 추천이나 가입 유도를 목적으로 하지 않으며, 광고·제휴가 들어가는 글에는 글 상단에 먼저 밝힙니다.
+            운영자는 보험 설계사로 일하고 있습니다. 다만 이 사이트의 글과 도구는 정보 제공 목적이며,
+            특정 상품 추천이나 가입 유도를 하지 않습니다. 광고·제휴가 들어가는 글에는 글 상단에 먼저 밝힙니다.
           </dd>
         </div>
       </dl>
     </div>
   </section>
 
-  <!-- ⑥ 커뮤니티 · 1:1 문의 + 마무리 -->
+  <!-- ⑥ 커뮤니티 · 오류 신고·의견 보내기 + 마무리 -->
   <section class="ab-hubs" id="channels" aria-labelledby="ab-hubs-title">
     <div class="wrap">
       <div class="ab-hubs-head">
         <div>
-          <p class="ab-kicker ab-kicker--ink">커뮤니티 · 1:1 문의</p>
+          <p class="ab-kicker ab-kicker--ink">커뮤니티 · 의견</p>
           <h2 class="ab-h2" id="ab-hubs-title">어디서든 같은 기준으로<br />만납니다</h2>
         </div>
         <p class="ab-hubs-desc">
@@ -659,13 +658,13 @@ const jsonLd = graph([
       <div class="cta-band ab-cta">
         <div class="ab-cta-copy">
           <p class="ab-cta-label mono">{site.contact.label}</p>
-          <h3 class="ab-cta-title">내 숫자 하나부터, 함께 확인해 보시죠.</h3>
+          <h3 class="ab-cta-title">틀린 숫자나 이상한 문장을 알려 주세요.</h3>
           <p class="ab-cta-desc">
-            연금·세액공제·현금흐름·보장 중 어디서 막히는지 알려 주시면, 그 자리부터 숫자를 놓고 봅니다.
+            화면의 계산 결과나 안내 문장이 이상하면 이메일로 알려 주세요. 확인한 뒤 수정 내용과 날짜를 해당 화면에 남깁니다.
           </p>
         </div>
         <div class="ab-cta-actions">
-          <a href={site.contact.url} target="_blank" rel="noopener noreferrer" class="btn cta-outline">
+          <a href={site.contact.url} class="btn cta-outline">
             {site.contact.label}
           </a>
           <a href="#diagnosis" class="btn cta-outline ab-cta-ghost">3초 진단 다시 보기</a>

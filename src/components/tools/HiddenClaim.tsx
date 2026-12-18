@@ -607,14 +607,12 @@ export default function HiddenClaim({ compact = false }: { compact?: boolean }) 
             </a>
             <a
               href={site.contact.url}
-              target="_blank"
-              rel="noopener noreferrer"
               className="rounded-xl border border-line bg-white px-3.5 py-3 transition-colors hover:border-brand/40"
             >
-              <p className="text-[12px] font-semibold text-ink-muted">청구 이력과 함께</p>
-              <p className="mt-0.5 text-[13.5px] font-bold text-ink">1:1 상담문의</p>
+              <p className="text-[12px] font-semibold text-ink-muted">화면이 이상하면</p>
+              <p className="mt-0.5 text-[13.5px] font-bold text-ink">오류 신고·의견 보내기</p>
               <p className="mt-1 text-[12px] leading-relaxed text-ink-faint">
-                의료비와 받은 보험금을 놓고 남은 청구를 확인합니다.
+                계산 결과나 기준이 이상하면 이메일로 알려 주세요.
               </p>
             </a>
           </div>

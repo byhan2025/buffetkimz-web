@@ -169,21 +169,27 @@ def _checks(pw) -> None:
     brokerage = text_of(page, "/apps/brokerage-fee/run")
     check("중개보수 표 15억원 표기", "150,000만원" not in brokerage and "15억원" in brokerage)
 
-    # ── F2. 스파크라인 마지막 구간 = 카드 등락률(데이터 수준) ──
+    # ── F2. 스파크라인 마지막 구간 = 카드 등락 방향(데이터 수준) ──
+    # 2026-12-18 — 하루 등락 방향을 손으로 박은 표(sign)가 그날 시장이 바뀌면 어긋났다.
+    #   today.ts의 direction을 기준으로 본다(update_today_hub.series_problems와 같은 기준).
     today_src = (APP / "src" / "data" / "today.ts").read_text(encoding="utf-8")
-    series = dict(
-        (m.group(1), [float(x) for x in m.group(2).split(",")])
-        for m in re.finditer(r"id: \"([a-z0-9-]+)\"[\s\S]*?series: \[([^\]]+)\]", today_src)
-    )
+    series = {}
+    for m in re.finditer(
+        r"id: \"([a-z0-9-]+)\"[\s\S]*?value: \"[^\"]+\"[\s\S]*?direction: \"(up|down|flat)\"[\s\S]*?series: \[([^\]]+)\]",
+        today_src,
+    ):
+        series[m.group(1)] = (m.group(2), [float(x) for x in m.group(3).split(",")])
     mismatched = []
-    for ind_id, sign in (("kospi", -1), ("kosdaq", -1), ("nasdaq", -1), ("sp500", -1), ("vix", 1), ("us10y", -1), ("ktb3y", -1), ("ktb10y", -1)):
-        s_ = series.get(ind_id)
-        if not s_:
+    for ind_id in ("kospi", "kosdaq", "nasdaq", "sp500", "vix", "us10y", "ktb3y", "ktb10y"):
+        row = series.get(ind_id)
+        if not row:
             mismatched.append(f"{ind_id}:none")
             continue
+        direction, s_ = row
         step = s_[-1] - s_[-2]
-        if (step > 0) != (sign > 0):
-            mismatched.append(f"{ind_id}:{s_[-2]}→{s_[-1]}")
+        ok = (direction == "up" and step > 0) or (direction == "down" and step < 0) or (direction == "flat" and step == 0)
+        if not ok:
+            mismatched.append(f"{ind_id}:{direction} {s_[-2]}→{s_[-1]}")
     check("스파크라인 마지막 구간 방향 = 등락 방향", not mismatched, ", ".join(mismatched))
 
     # ── G. 글 20편 메타 채움 ──

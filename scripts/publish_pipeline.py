@@ -41,6 +41,11 @@ from urllib.parse import urlparse
 
 import yaml
 
+try:  # 같은 scripts/ 폴더의 허브 갱신기 — 시리즈 정합 검사 한 곳만 쓴다
+    from update_today_hub import series_problems as _today_series_problems
+except Exception:  # pragma: no cover - 단독 실행 환경
+    _today_series_problems = None
+
 ROOT = Path(__file__).resolve().parents[1]
 POSTS_DIR = ROOT / "src" / "content" / "posts"
 PUBLIC_DIR = ROOT / "public"
@@ -2538,6 +2543,14 @@ def cmd_validate(args) -> int:
 
     rep = ratio_report(archive, cfg)
     ratio_bad = ratio_findings(rep, cfg)
+
+    # 2026-12-18 — 홈 시세 스파크라인 정합 게이트: series 끝값 = 표시 값, 마지막 구간 방향 = 등락 방향
+    if _today_series_problems is not None:
+        today_ts = ROOT / "src" / "data" / "today.ts"
+        if today_ts.exists():
+            hub_problems = _today_series_problems(today_ts.read_text(encoding="utf-8"))
+            if hub_problems:
+                all_findings["today-hub"] = [Finding("error", "hub-series", msg) for msg in hub_problems]
 
     total = count_levels([f for fs in all_findings.values() for f in fs] + ratio_bad)
     if args.json:

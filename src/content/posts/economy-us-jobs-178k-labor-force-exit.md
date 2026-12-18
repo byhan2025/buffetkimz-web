@@ -7,7 +7,7 @@ publishedAt: 2026-12-05
 readingMinutes: 9
 question: "미국 고용이 줄면 내 예금과 대출 금리는 어떻게 되나"
 app: "deposit-compare"
-toolHref: "/apps/deposit-compare/run"
+toolHref: "/apps/deposit-savings/run"
 toolTitle: "예금·적금 이자 비교하기"
 tags: ["미국고용보고서", "실업률", "예금만기"]
 sources:
@@ -31,7 +31,7 @@ summary: "미 노동통계국 11월 고용보고서는 사업체조사에서 일
 hook: "일자리는 6,000개 줄었는데 실업률은 4.0%로 내려갔습니다. 두 표 사이에 노동력 17만 8,000명이 있습니다."
 gain: "BLS 가계조사 표와 사업체조사 요약문을 같은 달로 맞대어, 실업자 -20만 명·노동력 -17만 8,000명·취업자 +2만 2,000명의 항등식으로 실업률 4.0%가 어떻게 나왔는지 계산해 보이고, 수정치를 더한 9~11월 고용 14만 1,000명과 임금 3.0% 대 물가 3.8%를 한 줄에 놓은 뒤, 0.25%p가 1억 원 반년 예금에 만드는 세후 10만 5,750원으로 만기 분할의 손익분기를 지금 금리와 같다고 구했습니다."
 gainType: "original-data"
-compare: {"title": "1억 원 예금, 1년에 한 번 vs 6개월 두 번 (연 3.60% 가정)", "asOfLabel": "BLS 고용보고서(2026-12-04) · BEA PCE(2026-10) · FOMC 일정(2026-12-08~09) · 기준 2026. 12. 5.", "a": {"label": "1년 만기로 한 번", "points": ["세전 이자 360만 원, 이자소득세 15.4%를 뺀 304만 5,600원", "금리가 내려도 약정금리 그대로 받습니다", "만기가 한 번이라 관리가 단순합니다"]}, "b": {"label": "6개월 만기로 두 번", "points": ["6개월 뒤 금리가 3.85%면 세후 315만 1,350원", "3.35%로 내려가면 세후 293만 9,850원", "방향을 맞히면 10만 5,750원을 더 받고, 틀리면 같은 금액을 덜 받습니다"]}, "note": "0.25%p는 1억 원 반년에 세전 12만 5,000원, 세후 10만 5,750원입니다. 만기를 나누면 어느 쪽이든 절반은 맞지만 절반은 틀립니다.", "toolHref": "/apps/deposit-compare/run", "toolLabel": "내 예금·적금 이자 비교하기", "sources": [{"label": "한국은행 — 기준금리 추이 (2026-11-26 3.25%)", "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?menuNo=200643"}, {"label": "미 노동통계국(BLS) — The Employment Situation, November 2026", "url": "https://www.bls.gov/news.release/empsit.nr0.htm"}]}
+compare: {"title": "1억 원 예금, 1년에 한 번 vs 6개월 두 번 (연 3.60% 가정)", "asOfLabel": "BLS 고용보고서(2026-12-04) · BEA PCE(2026-10) · FOMC 일정(2026-12-08~09) · 기준 2026. 12. 5.", "a": {"label": "1년 만기로 한 번", "points": ["세전 이자 360만 원, 이자소득세 15.4%를 뺀 304만 5,600원", "금리가 내려도 약정금리 그대로 받습니다", "만기가 한 번이라 관리가 단순합니다"]}, "b": {"label": "6개월 만기로 두 번", "points": ["6개월 뒤 금리가 3.85%면 세후 315만 1,350원", "3.35%로 내려가면 세후 293만 9,850원", "방향을 맞히면 10만 5,750원을 더 받고, 틀리면 같은 금액을 덜 받습니다"]}, "note": "0.25%p는 1억 원 반년에 세전 12만 5,000원, 세후 10만 5,750원입니다. 만기를 나누면 어느 쪽이든 절반은 맞지만 절반은 틀립니다.", "toolHref": "/apps/deposit-savings/run", "toolLabel": "내 예금·적금 이자 비교하기", "sources": [{"label": "한국은행 — 기준금리 추이 (2026-11-26 3.25%)", "url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?menuNo=200643"}, {"label": "미 노동통계국(BLS) — The Employment Situation, November 2026", "url": "https://www.bls.gov/news.release/empsit.nr0.htm"}]}
 ---
 
 미국 11월 일자리는 6,000개 줄었습니다.
@@ -163,7 +163,7 @@ compare: {"title": "1억 원 예금, 1년에 한 번 vs 6개월 두 번 (연 3.6
 이 계산은 1억 원, 연 3.60%, 이자소득세 15.4%,
 만기마다 이자를 따로 받는 조건입니다.
 내 계좌의 약정금리와 만기일로는
-[예금·적금 이자 비교](/apps/deposit-compare/run)에서
+[예금·적금 이자 비교](/apps/deposit-savings/run)에서
 같은 방식으로 다시 계산할 수 있습니다.
 
 ## 오늘 확인할 세 가지

@@ -138,20 +138,16 @@ export const site = {
    */
   today: kstDate(todayHub.asOf),
   /**
-   * 1:1 상담문의 — 이 값 하나로 홈·푸터·소개의 링크가 함께 살아난다.
-   * http://pf.kakao.com/_UxkVxnn/chat 은 HTTPS로 308 리다이렉트되므로 https 주소를 쓴다(2026-11-19 확인).
-   * v4.1부터 화면 표기는 '카카오톡 채널'이 아니라 '1:1 상담문의'로 통일한다.
-   * 무엇을 함께 보는 자리인지 한 줄로 밝힌다.
-   * v5.8에서 걷어냈다가 v5.8.2(2026-11-21)에서 사용자 선택으로 원래대로 복원 — 홈 채널 밴드·푸터·소개.
-   * `/principles`(편집 원칙) 링크는 그대로 두고 나란히 공존시킨다.
+   * 오류 신고·의견 보내기 — 2026-12-18 결정으로 1:1 보험 상담(카카오톡 채널) 링크를 걷어내고
+   * 메일 창구 하나만 남겼다(중립 정보·도구 포털로 선 긋기, 준법감시 시비 소지 원천 차단).
+   * 이 값 하나로 홈 배너·푸터·소개·도구 안내의 문의 링크가 함께 바뀐다.
    */
-  kakaoChannelUrl: "https://pf.kakao.com/_UxkVxnn/chat",
   contact: {
-    label: "1:1 상담문의",
-    url: "https://pf.kakao.com/_UxkVxnn/chat",
-    note: "금융·연금·재무 상담",
-    /* 상담 창구를 부정형으로 변호하지 않는다 — 무엇을 함께 보는지로 적는다. */
-    disclaimer: "숫자와 조건을 함께 놓고 확인하는 상담 창구입니다.",
+    label: "오류 신고·의견 보내기",
+    email: "gogokhk2021@gmail.com",
+    url: "mailto:gogokhk2021@gmail.com",
+    note: "계산·문장 오류 신고와 의견",
+    disclaimer: "화면의 숫자나 문장이 이상하면 메일로 알려 주세요. 확인한 뒤 수정 내용과 날짜를 남깁니다.",
   },
   author: {
     name: "buffetkimz",
@@ -183,7 +179,7 @@ export type NavChild = {
   note?: string;
   /** 아직 열지 않은 카테고리 — 누를 수 없는 <span aria-disabled>로 그리고 '준비중' 배지를 붙인다 */
   soon?: boolean;
-  /** 사이트 밖 주소(예: 1:1 상담문의) — 새 창으로 연다 */
+  /** 사이트 밖 주소 — 새 창으로 연다 */
   external?: boolean;
   /**
    * 분류가 아닌 별도 발행물 — 메뉴판 머리의 'N개 분류'에는 세지 않는다.
@@ -292,13 +288,13 @@ export const nav: NavItem[] = [
   {
     href: "/about",
     label: "버핏킴즈",
-    hint: "소개·상담",
-    desc: "왜 버핏킴즈인가 · 1:1 문의",
+    hint: "소개·기준",
+    desc: "왜 버핏킴즈인가 · 운영자와 검토 기준",
     match: "/about",
     children: [
       { href: "/about", label: "왜 버핏킴즈인가", note: "어떤 기준으로 쓰는 사람인지" },
       { href: "/principles", label: "편집 원칙", note: "1차 자료·사람 검수·비저장" },
-      { href: site.kakaoChannelUrl, label: "1:1 문의", note: "카카오톡 채널로 묻기", external: true },
+      { href: "/about#operator", label: "운영자·검토 기준", note: "오류 신고와 이해관계" },
     ],
   },
 ];

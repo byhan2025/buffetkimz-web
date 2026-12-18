@@ -213,7 +213,7 @@ body{
 .brand{font-size:30px;font-weight:500;letter-spacing:.2px;color:#e6eef7;}
 .hdate{font-size:30px;font-weight:400;letter-spacing:.4px;color:#c8d6e4;}
 
-.hero{position:relative;margin-top:16px;height:534px;overflow:hidden;background:#0a1725;}
+.hero{position:relative;margin-top:16px;height:500px;overflow:hidden;background:#0a1725;}
 .hero .img{position:absolute;inset:0;background-size:cover;background-position:center;}
 .hero .fade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,23,40,.30) 0%,rgba(10,23,40,0) 26%,rgba(9,20,35,.18) 52%,rgba(10,23,40,.86) 84%,#0a1728 100%);}
 .badge{position:absolute;left:20px;top:20px;z-index:3;padding:9px 15px;border:1px solid rgba(201,162,39,.85);background:rgba(8,19,32,.74);font-size:25px;font-weight:600;letter-spacing:.2px;color:#e6c478;}
@@ -222,7 +222,7 @@ body{
 .hero .name{font-size:74px;font-weight:800;letter-spacing:-1.2px;line-height:1.06;white-space:nowrap;}
 .hero .sub{font-size:27px;font-weight:400;color:rgba(255,255,255,.74);white-space:nowrap;white-space:normal;}
 
-.price{display:flex;justify-content:space-between;align-items:flex-end;margin-top:26px;}
+.price{display:flex;justify-content:space-between;align-items:flex-end;margin-top:20px;}
 .price .l .cap{font-size:23px;font-weight:400;color:#93a5b9;margin-bottom:4px;}
 .price .l .num{font-size:84px;font-weight:700;letter-spacing:-1.4px;line-height:1;font-variant-numeric:tabular-nums;}
 .price .r{text-align:right;}
@@ -231,7 +231,7 @@ body{
 .up{color:#e3b961;}
 .down{color:#ef8f8f;}
 
-.metrics{margin-top:24px;display:grid;grid-template-columns:1fr 1fr 1.18fr;border:1px solid rgba(255,255,255,.11);border-radius:10px;background:rgba(255,255,255,.035);overflow:hidden;}
+.metrics{margin-top:20px;display:grid;grid-template-columns:1fr 1fr 1.18fr;border:1px solid rgba(255,255,255,.11);border-radius:10px;background:rgba(255,255,255,.035);overflow:hidden;}
 .metrics .cell{padding:17px 26px 19px;}
 .metrics .cell+.cell{border-left:1px solid rgba(255,255,255,.11);}
 .metrics .k{font-size:22px;font-weight:400;color:#8b9db1;margin-bottom:6px;white-space:nowrap;}
@@ -240,11 +240,13 @@ body{
 
 .note{margin-top:19px;font-size:24px;font-weight:400;color:#8fa3b7;white-space:nowrap;}
 .note b{font-weight:500;color:#a9cde8;}
-.rule{margin-top:21px;border-top:1px solid rgba(255,255,255,.10);}
-.headline{margin-top:24px;font-size:44px;font-weight:700;letter-spacing:-.8px;color:#d8b36a;line-height:1.28;}
-.body{margin-top:14px;font-size:29px;font-weight:400;color:#dbe4ee;line-height:1.62;letter-spacing:-.2px;}
+.rule{margin-top:16px;border-top:1px solid rgba(255,255,255,.10);}
+.headline{margin-top:18px;font-size:44px;font-weight:700;letter-spacing:-.8px;color:#d8b36a;line-height:1.28;}
+.body{margin-top:10px;font-size:29px;font-weight:400;color:#dbe4ee;line-height:1.58;letter-spacing:-.2px;}
 
-.footer{position:absolute;left:44px;right:44px;bottom:38px;display:flex;align-items:center;justify-content:space-between;}
+.footer-wrap{position:absolute;left:44px;right:44px;bottom:22px;}
+.disclaimer{font-size:24px;font-weight:700;letter-spacing:.1px;color:#f0cf82;text-align:center;padding-bottom:6px;margin-bottom:6px;border-bottom:1px solid rgba(230,196,120,.35);line-height:1.2;}
+.footer{display:flex;align-items:center;justify-content:space-between;}
 .footer .src{font-size:21px;font-weight:400;color:#7f92a7;}
 .footer .pg{font-size:24px;font-weight:500;letter-spacing:1px;color:#9cc6e8;}
 .spacer{flex:1;}
@@ -281,8 +283,10 @@ body{
 function header(d) {
   return `<div class="header"><div class="brand">buffetkimz</div><div class="hdate">${esc(d.headerDate)}</div></div>`;
 }
+// 2026-12-18 — 모든 카드 하단에 투자 권유가 아닌 데이터 기록임을 분명히 적는다(면책 문구).
+const DISCLAIMER = "본 정보는 데이터 기록이며 투자 권유가 아닙니다";
 function footer(left, pageNo) {
-  return `<div class="footer"><div class="src">${esc(left)}</div><div class="pg">${pageNo} / 06</div></div>`;
+  return `<div class="footer-wrap"><div class="disclaimer" data-disclaimer>${DISCLAIMER}</div><div class="footer"><div class="src">${esc(left)}</div><div class="pg">${pageNo} / 06</div></div></div>`;
 }
 const frame = () => `<div class="corner tl"></div><div class="corner br"></div>`;
 
@@ -452,6 +456,19 @@ try {
       );
     });
     await page.evaluate(AUTO_FIT_JS);
+    if (process.env.DEBUG_LAYOUT) {
+      const boxes = await page.evaluate(() =>
+        Object.fromEntries(
+          [".header", ".hero", ".price", ".metrics", ".note", ".rule", ".headline", ".body", ".boxes", ".close-items", ".footer-wrap"].map((s) => {
+            const el = document.querySelector(s);
+            if (!el) return [s, null];
+            const r = el.getBoundingClientRect();
+            return [s, [Math.round(r.top), Math.round(r.bottom), Math.round(r.height)]];
+          }),
+        ),
+      );
+      console.log(`   layout ${card.file}:`, JSON.stringify(boxes));
+    }
     if (process.env.DEBUG_FIT) {
       const dbg = await page.evaluate(() =>
         [...document.querySelectorAll("[data-fit],[data-fit-price]")].map((e) => {

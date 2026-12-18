@@ -7,7 +7,7 @@ publishedAt: 2026-12-06
 readingMinutes: 7
 question: "AI와 양자컴퓨터 암호 경고에 내 은행 돈과 가상자산은 안전한가"
 app: "deposit-compare"
-toolHref: "/apps/deposit-compare/run"
+toolHref: "/apps/deposit-savings/run"
 toolTitle: "예금·적금 이자 비교하기"
 tags: ["양자내성암호", "금융보안", "가상자산보호"]
 sources:
@@ -27,7 +27,7 @@ summary: "2026년 12월 2일 미국 백악관 국가사이버국·NSA·CISA 공�
 hook: "AI가 암호를 뚫는다는 뉴스에 놀라기 전에, 내 돈이 묶인 자리의 암호 구조부터 갈라 봐야 합니다."
 gain: "2026년 12월 미국 정부(ONCD·NSA·CISA)와 OpenAI·Anthropic 공동 성명 원문, 한국 가상자산이용자보호법 시행령 제11조와 감독규정 제9조(콜드월렛 80%), 국정원·과기정통부 2035년 PQC 마스터플랜을 한 표에 맞대어, 은행·국내 원화거래소·개인 지갑 가운데 실제로 무엇이 안전하고 무엇을 당장 점검해야 하는지 세 가지 행동 기준으로 정리했습니다."
 gainType: "original-data"
-compare: {"title": "자산 보관처별 암호 전환 구조 비교", "asOfLabel": "CISA·NSA(2026-12-02) · OpenAI·Anthropic(2026-12-05) · 가상자산업감독규정 제9조 · 기준 2026. 12. 6.", "a": {"label": "은행·증권사·국내 거래소", "points": ["중앙 서버와 인증 체계를 금융사가 일괄 업데이트합니다", "국내 거래소는 이용자 가상자산의 80% 이상을 콜드월렛에 분리 보관합니다", "당장 계좌나 예금이 해독될 즉각적 위험은 확인되지 않았습니다"]}, "b": {"label": "개인 가상자산 지갑", "points": ["중앙 관리자 없이 본인이 주소와 개인키를 직접 관리합니다", "과거에 출금한 적 있는 주소는 공개키가 블록체인에 이미 노출돼 있습니다", "새 주소로 자산을 옮기거나 다중인증·하드웨어 월렛 관리가 필요합니다"]}, "note": "공포가 커지는 날일수록 암호 자체보다 이를 악용한 피싱 문자와 사칭 링크 피해가 먼저 늘어납니다.", "toolHref": "/apps/deposit-compare/run", "toolLabel": "예금·적금 이자 비교하기", "sources": [{"label": "OpenAI & Anthropic — Joint statement on recent advances in cryptography (2026-12-05)", "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"}, {"label": "금융위원회 — 가상자산업감독규정 제9조(콜드월렛 80%)", "url": "https://www.fsc.go.kr/po040200/82653"}]}
+compare: {"title": "자산 보관처별 암호 전환 구조 비교", "asOfLabel": "CISA·NSA(2026-12-02) · OpenAI·Anthropic(2026-12-05) · 가상자산업감독규정 제9조 · 기준 2026. 12. 6.", "a": {"label": "은행·증권사·국내 거래소", "points": ["중앙 서버와 인증 체계를 금융사가 일괄 업데이트합니다", "국내 거래소는 이용자 가상자산의 80% 이상을 콜드월렛에 분리 보관합니다", "당장 계좌나 예금이 해독될 즉각적 위험은 확인되지 않았습니다"]}, "b": {"label": "개인 가상자산 지갑", "points": ["중앙 관리자 없이 본인이 주소와 개인키를 직접 관리합니다", "과거에 출금한 적 있는 주소는 공개키가 블록체인에 이미 노출돼 있습니다", "새 주소로 자산을 옮기거나 다중인증·하드웨어 월렛 관리가 필요합니다"]}, "note": "공포가 커지는 날일수록 암호 자체보다 이를 악용한 피싱 문자와 사칭 링크 피해가 먼저 늘어납니다.", "toolHref": "/apps/deposit-savings/run", "toolLabel": "예금·적금 이자 비교하기", "sources": [{"label": "OpenAI & Anthropic — Joint statement on recent advances in cryptography (2026-12-05)", "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"}, {"label": "금융위원회 — 가상자산업감독규정 제9조(콜드월렛 80%)", "url": "https://www.fsc.go.kr/po040200/82653"}]}
 ---
 
 2026년 12월 초,

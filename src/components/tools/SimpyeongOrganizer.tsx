@@ -561,7 +561,7 @@ function SimpyeongPane({ compact = false }: { compact?: boolean }) {
         <div className="mt-4 space-y-4">
           <ResultLists result={result} />
 
-          {/* 정리한 표를 들고 이어서 할 일 — 보장 리모델링 · 청구서 작성 · 상담 (2026-12-11) */}
+          {/* 정리한 표를 들고 이어서 할 일 — 보장 리모델링 · 청구서 작성 · 의견 보내기 (2026-12-11, 12-18 상담 링크 제거) */}
           <div className="mt-3 rounded-xl border border-line-soft bg-[#fbfbf8] px-3.5 py-3 text-[12.5px] leading-relaxed text-ink-soft">
             고지 정리 다음에 이어지는 자리 —{" "}
             <a href={withBase("/tools/bojang-summary/run")} className="font-semibold text-brand-deep link">
@@ -572,8 +572,8 @@ function SimpyeongPane({ compact = false }: { compact?: boolean }) {
               보험금 청구서 자동 작성(청구한장)
             </a>
             ,{" "}
-            <a href="https://pf.kakao.com/_UxkVxnn/chat" target="_blank" rel="noopener" className="font-semibold text-brand-deep link">
-              1:1 상담문의
+            <a href="mailto:gogokhk2021@gmail.com" className="font-semibold text-brand-deep link">
+              오류 신고·의견 보내기
             </a>
             .
           </div>

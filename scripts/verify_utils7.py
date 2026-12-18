@@ -240,7 +240,7 @@ def main() -> int:
         check("SVG 저장", svg_text.startswith("<svg") and "<path" in svg_text, f"{len(svg_text)}자")
         page.get_by_role("button", name="전화번호").click()
         page.wait_for_timeout(300)
-        check("전화번호형 tel: 반영", "tel:01049084175" in page.locator("text=QR에 들어가는 값").inner_text())
+        check("전화번호형 tel: 반영", "tel:01000000000" in page.locator("text=QR에 들어가는 값").inner_text())
         page.screenshot(path=str(OUT / "test-qr-generator.png"))
 
         # --- EXIF 제거·모자이크

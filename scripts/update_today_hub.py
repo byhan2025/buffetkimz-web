@@ -339,6 +339,136 @@ def insert_after_field(block: str, after: str, field: str, value: str, indent: s
     return block
 
 
+# ---------------------------------------------------------------------------- 시리즈(스파크라인)
+# 2026-12-18 — 홈 시세 그래프(스파크라인) 역방향 버그를 막는다.
+#   · 갱신 때마다 지표의 series 끝값을 새 value에 맞춘다.
+#     - 같은 날(asOf 날짜 동일)이면 마지막 점만 교체, 다음 날이면 맨 뒤에 새 점을 붙이고 가장 오래된 점을 뺀다.
+#     - 새 asOf가 기존보다 이전이면(과거 날짜로 덮는 경우) 시리즈는 손대지 않는다.
+#   · 갱신 뒤에는 'series 끝값 = 표시 값', '마지막 구간 방향 = direction'을 검사해 어긋나면 갱신을 거부한다.
+#   · publish_pipeline.py validate 도 같은 검사(series_problems)를 게이트로 돌린다.
+SERIES_RE = re.compile(r"(\n      series: \[)([^\]]*)(\],)")
+_MINUS_CHARS = "\u2212\u2013\u2014"
+
+
+def _to_num(text: str) -> tuple[float, int] | None:
+    """표시 문자열에서 숫자와 소수 자릿수를 뽑는다 ('5,150.48' → (5150.48, 2), '3.543%' → (3.543, 3))."""
+    s = str(text).strip().replace(",", "").replace(" ", "")
+    for ch in _MINUS_CHARS:
+        s = s.replace(ch, "-")
+    s = s.replace("%p", "").replace("%", "").replace("원", "")
+    if not re.fullmatch(r"-?\d+(?:\.\d+)?", s):
+        return None
+    decimals = len(s.split(".")[1]) if "." in s else 0
+    return float(s), decimals
+
+
+def _series_of(block: str) -> list[float] | None:
+    m = SERIES_RE.search(block)
+    if not m:
+        return None
+    vals: list[float] = []
+    for x in m.group(2).split(","):
+        x = x.strip()
+        if not x:
+            continue
+        try:
+            vals.append(float(x))
+        except ValueError:
+            return None
+    return vals
+
+
+def _fmt_num(v: float) -> str:
+    return f"{v:.6f}".rstrip("0").rstrip(".")
+
+
+def update_series_block(block: str, value: str, new_as_of: str, old_as_of: str | None) -> tuple[str, bool]:
+    """지표 블록의 series를 새 값에 맞춘다. (새 블록, 시리즈를 바꿨는지)"""
+    m = SERIES_RE.search(block)
+    if not m:
+        return block, False
+    parsed = _to_num(value)
+    nums = _series_of(block)
+    if parsed is None or not nums:
+        return block, False
+    val, _dec = parsed
+    old_val_m = re.search(r'\n      value: "([^"]+)"', block)
+    old_parsed = _to_num(old_val_m.group(1)) if old_val_m else None
+    old_val = old_parsed[0] if old_parsed else None
+    same_day = bool(old_as_of) and old_as_of[:10] == new_as_of[:10]
+    older = bool(old_as_of) and new_as_of[:10] < old_as_of[:10]
+    if older:
+        return block, False
+    # 같은 날 같은 값이면(재실행·멱등) 시리즈를 다시 손대지 않는다
+    if same_day and old_val is not None and abs(old_val - val) < 1e-9:
+        return block, False
+    keep = len(nums)
+    if same_day:
+        nums[-1] = val
+    else:
+        nums = (nums + [val])[-max(2, keep):]
+    new_line = f"{m.group(1)}{', '.join(_fmt_num(n) for n in nums)}{m.group(3)}"
+    return block[: m.start()] + new_line + block[m.end() :], True
+
+
+def _block_series_problems(block: str) -> list[str]:
+    iid_m = re.search(r'\n      id: "([a-z0-9\-]+)"', block)
+    iid = iid_m.group(1) if iid_m else "?"
+    vm = re.search(r'\n      value: "([^"]+)"', block)
+    dm = re.search(r'\n      direction: "([^"]+)"', block)
+    cm = re.search(r'\n      change: "([^"]+)"', block)
+    if not vm or not dm:
+        return []
+    nums = _series_of(block)
+    if not nums or len(nums) < 2:
+        return [] if not dm else [f"{iid}: series가 없거나 2개 미만입니다"]
+    parsed = _to_num(vm.group(1))
+    if parsed is None:
+        return []
+    val, dec = parsed
+    out: list[str] = []
+    if round(nums[-1], dec) != round(val, dec):
+        out.append(f"{iid}: series 끝값 {nums[-1]} ≠ 표시 값 {vm.group(1)}")
+    step = nums[-1] - nums[-2]
+    direction = dm.group(1)
+    if direction == "up" and step <= 0:
+        out.append(f"{iid}: 마지막 구간 {nums[-2]}→{nums[-1]} 하락인데 direction=up")
+    elif direction == "down" and step >= 0:
+        out.append(f"{iid}: 마지막 구간 {nums[-2]}→{nums[-1]} 상승인데 direction=down")
+    elif direction == "flat" and step != 0:
+        out.append(f"{iid}: 마지막 구간 {nums[-2]}→{nums[-1]} 변동인데 direction=flat")
+    if cm:
+        c = cm.group(1).strip()
+        for ch in _MINUS_CHARS:
+            c = c.replace(ch, "-")
+        cdir = "up" if c.startswith("+") else "down" if c.startswith("-") else "flat" if c.startswith("0") else None
+        if cdir and cdir != direction:
+            out.append(f"{iid}: direction={direction} ≠ change({cm.group(1)})")
+    return out
+
+
+def series_problems(text: str) -> list[str]:
+    """today.ts 전체 지표의 series 정합 검사 — 문제가 없으면 빈 리스트."""
+    ind_start = text.find("  indicators: [")
+    ind_end = text.find("\n  items: [")
+    if ind_start == -1 or ind_end == -1:
+        return ["today.ts에서 indicators / items 배열을 찾지 못했습니다"]
+    body = text[ind_start:ind_end]
+    problems: list[str] = []
+    pos = 0
+    while True:
+        m = re.search(r'\n    \{\n      id: "', body[pos:])
+        if not m:
+            break
+        start = pos + m.start() + 1
+        end = brace_end(body, body.find("{", start))
+        if end == -1:
+            break
+        problems += _block_series_problems(body[start : end + 1])
+        pos = end + 1
+    return problems
+
+
 # ---------------------------------------------------------------------------- 갱신
 def update_text(text: str, payload: dict, *, schedule_connected: bool = False) -> tuple[str, dict]:
     """갱신 결과 텍스트와 계획을 돌려준다.
@@ -395,11 +525,17 @@ def update_text(text: str, payload: dict, *, schedule_connected: bool = False) -
         block = block_of(out, "id", ind["id"])
         if block is None:
             raise UpdateError(f"지표 블록을 찾지 못했습니다: {ind['id']}")
-        new_block = block
+        old_as_of_m = re.search(r'\n      asOf: "([^"]+)"', block)
+        old_as_of = old_as_of_m.group(1) if old_as_of_m else None
+        new_block, series_changed = update_series_block(block, ind["value"], ind["asOf"], old_as_of)
         for field in ("value", "change", "direction", "asOf", "asOfLabel", "source", "sourceUrl"):
             new_block = replace_field(new_block, field, ind[field])
         if "basis" in ind:
             new_block = replace_field(new_block, "basis", ind["basis"])
+        if series_changed:
+            bad = _block_series_problems(new_block)
+            if bad:
+                raise UpdateError("시리즈 정합 실패 — " + "; ".join(bad))
         out = out.replace(block, new_block, 1)
 
     overrides = {row["id"]: row for row in plan["items"]}
@@ -553,12 +689,23 @@ def main(argv: list[str] | None = None) -> int:
         help="등록된 정기 스케줄러가 넘기는 플래그 — 성공 회차에서만 '자동 확인'으로 전환(수동 실행은 쓰지 않는다)",
     )
     ap.add_argument("--no-verify", action="store_true", help="Node import 검증 건너뛰기(테스트용)")
+    ap.add_argument("--check-series", action="store_true", help="파일을 바꾸지 않고 지표 series 정합만 검사한다(끝값·등락 방향)")
     args = ap.parse_args(argv)
 
     target = pathlib.Path(args.file)
     if not target.exists():
         print(f"대상 파일이 없습니다: {target}", file=sys.stderr)
         return 2
+
+    if args.check_series:
+        problems = series_problems(target.read_text(encoding="utf-8"))
+        if problems:
+            print("시리즈 정합 실패:", file=sys.stderr)
+            for p in problems:
+                print(f"  - {p}", file=sys.stderr)
+            return 1
+        print(f"시리즈 정합 OK — {target}")
+        return 0
 
     if bool(args.input) == bool(args.fail):
         print("--input 또는 --fail 중 하나만 주세요", file=sys.stderr)

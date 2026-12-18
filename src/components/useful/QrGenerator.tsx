@@ -177,7 +177,7 @@ export default function QrGenerator({ compact = false }: { compact?: boolean }) 
                       o.value === "link"
                         ? "https://buffetkimz.com/apps"
                         : o.value === "tel"
-                          ? "010-4908-4175"
+                          ? "010-0000-0000"
                           : o.value === "email"
                             ? "hello@buffetkimz.com"
                             : "buffetkimz · 연금·보험 계산 노트",

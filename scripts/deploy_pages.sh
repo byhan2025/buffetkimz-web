@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
-# GitHub Pages 배포 — 서브패스(/buffetkimz-web/)로 빌드해 gh-pages 브랜치에 올린다.
-# 사용: SITE_URL=https://byhan2025.github.io BASE_PATH=/buffetkimz-web bash scripts/deploy_pages.sh
+# GitHub Pages 배포 — gh-pages 브랜치로 빌드해 올린다.
+# 사용: bash scripts/deploy_pages.sh
+#   기본은 서브패스(/buffetkimz-web) 빌드이고, public/CNAME 파일을 켜거나
+#   CUSTOM_DOMAIN=buffetkimz.com · DOMAIN_MODE=1 을 넘기면 도메인 루트(https://buffetkimz.com, /)로 전환된다.
+#   SITE_URL · BASE_PATH 환경변수로 직접 지정할 수도 있다.
 #
 # 2026-11-22 v8.0.0 — 자료앨범 카드 24장(약 31MB)이 더해져 dist가 85MB가 되자,
 #   빈 저장소에 dist 전부를 담아 force-push하던 방식이 `HTTP 413`으로 막혔다(푸시 한도).
@@ -13,13 +16,44 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-SITE_URL="${SITE_URL:-https://byhan2025.github.io}"
-BASE_PATH="${BASE_PATH:-/buffetkimz-web}"
+SITE_URL="${SITE_URL:-}"
+BASE_PATH="${BASE_PATH:-}"
 ORIGIN="$(git remote get-url origin)"
 MIRROR="${GH_PAGES_MIRROR:-$PWD/../.gh-pages-mirror}"
 
+# ── 도메인 전환 스위치 (2026-12-18) ──────────────────────────────────────────
+# 도메인 연결 직후 public/CNAME 파일(내용: buffetkimz.com) 하나만 켜거나 CUSTOM_DOMAIN=buffetkimz.com /
+# DOMAIN_MODE=1 을 넘기면 루트 도메인 빌드(SITE_URL=https://buffetkimz.com, BASE_PATH=/)로 즉시 바뀐다.
+# 지금처럼 켜지 않으면 GitHub Pages 서브패스(/buffetkimz-web)로 빌드한다.
+DOMAIN="${CUSTOM_DOMAIN:-}"
+if [ -z "$DOMAIN" ] && [ -f public/CNAME ]; then
+  DOMAIN="$(tr -d '\r\n' < public/CNAME | tr -d ' ')"
+fi
+if [ -z "$DOMAIN" ] && { [ "${DOMAIN_MODE:-0}" = "1" ] && [ -f deploy/CNAME ]; }; then
+  DOMAIN="$(tr -d '\r\n' < deploy/CNAME | tr -d ' ')"
+fi
+if [ -n "$DOMAIN" ]; then
+  : "${SITE_URL:=https://$DOMAIN}"
+  : "${BASE_PATH:=/}"
+else
+  : "${SITE_URL:=https://byhan2025.github.io}"
+  : "${BASE_PATH:=/buffetkimz-web}"
+fi
+
+# 배포 모드를 한 줄로 밝힌다. (도메인 모드에서 public/CNAME 을 자동으로 dist/CNAME 으로 옮긴다)
+echo "▶ 배포 모드: $([ -n "$DOMAIN" ] && echo "도메인 루트 ($DOMAIN · CNAME 유지)" || echo "GitHub Pages 서브패스") · SITE_URL=$SITE_URL BASE_PATH=$BASE_PATH"
+
 echo "▶ build  SITE_URL=$SITE_URL  BASE_PATH=$BASE_PATH"
 SITE_URL="$SITE_URL" BASE_PATH="$BASE_PATH" npm run build
+
+# 도메인 모드에서는 dist/CNAME을 반드시 남기고 내용을 검증한다(Astro가 public/을 dist로 복사한다).
+if [ -n "$DOMAIN" ]; then
+  if [ ! -f dist/CNAME ] || [ "$(tr -d '\r\n ' < dist/CNAME)" != "$DOMAIN" ]; then
+    printf '%s\n' "$DOMAIN" > dist/CNAME
+    echo "   dist/CNAME 을 작성했습니다: $DOMAIN"
+  fi
+  [ "$(tr -d '\r\n ' < dist/CNAME)" = "$DOMAIN" ] || { echo "중단: dist/CNAME 내용이 도메인과 다릅니다." >&2; exit 1; }
+fi
 
 # ── 용량 체크 — gh-pages 푸시 한도(413)에 걸리기 전에 눈으로 확인한다.
 python3 - <<'PY'
@@ -45,11 +79,20 @@ import sys
 
 dst = pathlib.Path(sys.argv[1])
 src = pathlib.Path("dist")
+# CNAME 유실 방어(2026-12-18) — 이전 배포에 도메인 CNAME이 있었는데 dist에 없더라도 지우지 않는다.
+# (도메인 연결 뒤 자동 갱신이 돌 때 CNAME이 사라져 사이트가 깨지는 일을 막는다.)
+kept_cname = None
+c = dst / "CNAME"
+if c.is_file():
+    kept_cname = c.read_text(encoding="utf-8").strip()
 for p in dst.iterdir():
     if p.name == ".git":
         continue
     shutil.rmtree(p) if p.is_dir() else p.unlink()
 shutil.copytree(src, dst, dirs_exist_ok=True)
+if not (dst / "CNAME").is_file() and kept_cname:
+    (dst / "CNAME").write_text(kept_cname + "\n", encoding="utf-8")
+    print(f"   CNAME 보존: {kept_cname}")
 (dst / ".nojekyll").touch()
 PY
 }

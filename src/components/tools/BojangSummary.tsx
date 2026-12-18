@@ -1,4 +1,5 @@
 import { useMemo, useRef, useState } from "react";
+import { withBase } from "@/config/site";
 import {
   GROUPS,
   LEVEL_LABELS,
@@ -1534,8 +1535,8 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
           </div>
           <p className="mt-2 text-[12px] leading-relaxed text-ink-faint">{rmModel.note}</p>
           <div className="mt-3 rounded-lg border border-line-soft bg-[#fbfbf8] px-3 py-2.5 text-[12px] leading-relaxed text-ink-soft">
-            정리한 표를 들고 상담에서 확인할 것 —{" "}
-            <a href="/apps/simpyeong-disclosure/run" className="font-semibold text-brand-deep link">
+            정리한 표를 들고 이어서 확인할 것 —{" "}
+            <a href={withBase("/apps/simpyeong-disclosure/run")} className="font-semibold text-brand-deep link">
               심평원 고지 정리
             </a>
             ,{" "}
@@ -1543,8 +1544,8 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
               보험금 청구서 자동 작성(청구한장)
             </a>
             ,{" "}
-            <a href="https://pf.kakao.com/_UxkVxnn/chat" target="_blank" rel="noopener" className="font-semibold text-brand-deep link">
-              1:1 상담문의
+            <a href="mailto:gogokhk2021@gmail.com" className="font-semibold text-brand-deep link">
+              오류 신고·의견 보내기
             </a>
             .
           </div>

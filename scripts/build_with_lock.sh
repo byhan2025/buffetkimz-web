@@ -37,7 +37,9 @@
 #   저장소와 gh-pages 미러의 2분 넘은 *.lock(logs·refs·index)을 지운다. `cannot lock ref 'HEAD'`로 배포가
 #   서는 일(11-28 실측)을 손으로 고치지 않아도 되게 하려는 것이다.
 #   BUFFETKIMZ_NODE_BIN  PATH 앞에 붙일 node 디렉터리(콜론 구분). 기본은 v22 → v26 순.
-#   SITE_URL / BASE_PATH  build-pages·deploy에 쓸 배포 주소(기본 https://byhan2025.github.io, /buffetkimz-web)
+#   SITE_URL / BASE_PATH  build-pages·deploy에 쓸 배포 주소 — 기본은 public/CNAME 이 없으면
+#                        https://byhan2025.github.io · /buffetkimz-web, 있으면(또는 CUSTOM_DOMAIN·DOMAIN_MODE=1)
+#                        https://buffetkimz.com · / 로 자동 전환된다.
 #
 # 종료 코드: 0 성공 · 1 단계 실패 · 2 사용법 오류 · 75 락 대기 시간 초과
 set -euo pipefail
@@ -60,8 +62,24 @@ LOCK_FILE="${BUILD_LOCK_FILE:-/tmp/buffetkimz-build.lock}"
 # 그래서 /tmp 락(브리프 지정 경로)과 작업공간 락을 둘 다 잡는다 — 둘 중 하나만 공유되어도 직렬화된다.
 LOCK_EXTRA="${BUILD_LOCK_EXTRA-/workspace/tmp/buffetkimz-build.lock}"
 LOCK_WAIT="${BUILD_LOCK_WAIT:-300}"
-SITE_URL="${SITE_URL:-https://byhan2025.github.io}"
-BASE_PATH="${BASE_PATH:-/buffetkimz-web}"
+SITE_URL="${SITE_URL:-}"
+BASE_PATH="${BASE_PATH:-}"
+# 도메인 전환 스위치(2026-12-18) — deploy_pages.sh 와 같은 규칙.
+# public/CNAME 파일을 켜거나 CUSTOM_DOMAIN=buffetkimz.com · DOMAIN_MODE=1 이면 루트 도메인 빌드.
+_DOMAIN="${CUSTOM_DOMAIN:-}"
+if [ -z "$_DOMAIN" ] && [ -f public/CNAME ]; then
+  _DOMAIN="$(tr -d '\r\n' < public/CNAME | tr -d ' ')"
+fi
+if [ -z "$_DOMAIN" ] && [ "${DOMAIN_MODE:-0}" = "1" ] && [ -f deploy/CNAME ]; then
+  _DOMAIN="$(tr -d '\r\n' < deploy/CNAME | tr -d ' ')"
+fi
+if [ -n "$_DOMAIN" ]; then
+  : "${SITE_URL:=https://$_DOMAIN}"
+  : "${BASE_PATH:=/}"
+else
+  : "${SITE_URL:=https://byhan2025.github.io}"
+  : "${BASE_PATH:=/buffetkimz-web}"
+fi
 DRY_RUN=0
 MIN_HTML=50
 
@@ -252,12 +270,12 @@ step_deploy() {
   if [ "$DRY_RUN" -eq 1 ]; then say "   (dry-run — 검사 생략)"; else assert_dist_ready "배포 직전" || return $?; fi
   # 2026-11-28 — 배포가 락 때문에 실패하면, 남은 락을 정리하고 **한 번만** 다시 시도한다.
   #   (실제로 `cannot lock ref 'HEAD'`로 한 번 서고, 그 실패가 만든 HEAD.lock 때문에 또 서는 일이 있었다.)
-  if ! run_step "npm run deploy:pages (gh-pages 델타 미러)" npm run deploy:pages; then
+  if ! run_step "npm run deploy:pages (gh-pages 델타 미러)" env SITE_URL="$SITE_URL" BASE_PATH="$BASE_PATH" npm run deploy:pages; then
     hr
     say "▶ 배포 실패 — 남은 git 락을 정리하고 한 번 다시 시도합니다"
     sleep 2
     cleanup_stale_git_locks 5
-    run_step "npm run deploy:pages (재시도)" npm run deploy:pages || return $?
+    run_step "npm run deploy:pages (재시도)" env SITE_URL="$SITE_URL" BASE_PATH="$BASE_PATH" npm run deploy:pages || return $?
   fi
   hr
   say "▶ 배포 후 dist 재확인"
@@ -274,7 +292,7 @@ step_all() {
   hr
   say "▶ dist 준비 검사"
   assert_dist_ready "배포 직전" || return $?
-  run_step "npm run deploy:pages (gh-pages 델타 미러)" npm run deploy:pages || return $?
+  run_step "npm run deploy:pages (gh-pages 델타 미러)" env SITE_URL="$SITE_URL" BASE_PATH="$BASE_PATH" npm run deploy:pages || return $?
   hr
   say "▶ 배포 후 dist 재확인"
   assert_dist_ready "배포 후" || return $?

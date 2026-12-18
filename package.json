@@ -10,7 +10,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "deploy:pages": "SITE_URL=https://byhan2025.github.io BASE_PATH=/buffetkimz-web bash scripts/deploy_pages.sh",
+    "deploy:pages": "bash scripts/deploy_pages.sh",
     "build:domain": "SITE_URL=https://buffetkimz.com BASE_PATH=/ npm run build",
     "build:pages": "SITE_URL=https://byhan2025.github.io BASE_PATH=/buffetkimz-web npm run build",
     "deploy:domain": "bash scripts/deploy_domain.sh",
