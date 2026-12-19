@@ -1972,6 +1972,182 @@
    "formula": "91.67127",
    "basis": "표면금리 4.84%·만기 10년 액면발행 채권을 수익률 5.97%로 재계산한 가격(액면 100 기준)",
    "source": "이 글 계산 · FRED BAMLC0A0CMEY 4.84%→5.97%"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "1,825시간",
+   "family": "time",
+   "formula": "10 * 365 * 30 / 60",
+   "basis": "하루 10분(연 3,650분)을 30년 이어 간 누적 시간(1,095,000분÷60)",
+   "source": "이 글 계산 · 하루 10분 × 365일 × 30년 ÷ 60"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "3,650분",
+   "family": "time",
+   "formula": "10 * 365",
+   "basis": "하루 10분을 1년(365일) 이어 간 누적 분",
+   "source": "이 글 계산 · 하루 10분 × 365일"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "228일",
+   "family": "time",
+   "formula": "10 * 365 * 30 / 60 / 8",
+   "basis": "하루 10분 30년 누적 1,825시간을 하루 8시간 노동일로 나눈 일수(228.125일을 반올림)",
+   "source": "이 글 계산 · 1,825시간 ÷ 8시간"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "24시간",
+   "family": "time",
+   "formula": "24 * 1",
+   "basis": "하루 24시간",
+   "source": "이 글 계산 · 하루 × 24시간"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "76일",
+   "family": "time",
+   "formula": "10 * 365 * 30 / 60 / 24",
+   "basis": "하루 10분 30년 누적 1,825시간을 24시간으로 나눈 일수(76.04일을 반올림)",
+   "source": "이 글 계산 · 1,825시간 ÷ 24시간"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "168시간",
+   "family": "time",
+   "formula": "24 * 7",
+   "basis": "일주일 24시간 × 7일",
+   "source": "이 글 계산 · 24시간 × 7일"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "1.5%",
+   "family": "pct",
+   "formula": "150 / 10080 * 100",
+   "basis": "일주일 168시간(10,080분) 가운데 150분의 비중(1.488%를 소수 첫째 자리로 반올림)",
+   "source": "이 글 계산 · 150분 ÷ 10,080분 × 100"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "7,800분",
+   "family": "time",
+   "formula": "150 * 52",
+   "basis": "일주일 150분을 1년 52주 이어 간 누적 분",
+   "source": "이 글 계산 · 150분 × 52주"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "130시간",
+   "family": "time",
+   "formula": "150 * 52 / 60",
+   "basis": "일주일 150분을 1년 52주 이어 간 누적 시간",
+   "source": "이 글 계산 · 7,800분 ÷ 60"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "1,825분",
+   "family": "time",
+   "formula": "5 * 365",
+   "basis": "하루 5분을 1년(365일) 이어 간 누적 분",
+   "source": "이 글 계산 · 하루 5분 × 365일"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "30.4시간",
+   "family": "time",
+   "formula": "5 * 365 / 60",
+   "basis": "하루 5분을 1년 이어 간 누적 시간(30.416시간을 소수 첫째 자리로 반올림)",
+   "source": "이 글 계산 · 1,825분 ÷ 60"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "912.5시간",
+   "family": "time",
+   "formula": "5 * 365 * 30 / 60",
+   "basis": "하루 5분을 30년 이어 간 누적 시간(54,750분÷60)",
+   "source": "이 글 계산 · 54,750분 ÷ 60"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "114일",
+   "family": "time",
+   "formula": "5 * 365 * 30 / 60 / 8",
+   "basis": "하루 5분 30년 누적 912.5시간을 하루 8시간 노동일로 나눈 일수(114.06일을 반올림)",
+   "source": "이 글 계산 · 912.5시간 ÷ 8시간"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "60.8시간",
+   "family": "time",
+   "formula": "10 * 365 / 60",
+   "basis": "하루 10분을 1년 이어 간 누적 시간(60.833시간을 소수 첫째 자리로 반올림)",
+   "source": "이 글 계산 · 3,650분 ÷ 60"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "3,900시간",
+   "family": "time",
+   "formula": "150 * 52 * 30 / 60",
+   "basis": "일주일 150분을 30년 이어 간 누적 시간(234,000분÷60)",
+   "source": "이 글 계산 · 234,000분 ÷ 60"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "487.5일",
+   "family": "time",
+   "formula": "150 * 52 * 30 / 60 / 8",
+   "basis": "일주일 150분 30년 누적 3,900시간을 하루 8시간 노동일로 나눈 일수",
+   "source": "이 글 계산 · 3,900시간 ÷ 8시간"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "54,750분",
+   "family": "time",
+   "formula": "5 * 365 * 30",
+   "basis": "하루 5분을 30년 이어 간 누적 분",
+   "source": "이 글 계산 · 1,825분 × 30년"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "234,000분",
+   "family": "time",
+   "formula": "150 * 52 * 30",
+   "basis": "일주일 150분을 30년 이어 간 누적 분",
+   "source": "이 글 계산 · 7,800분 × 30년"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "365일",
+   "family": "time",
+   "formula": "1 * 365",
+   "basis": "1년의 일수(평년 기준)",
+   "source": "이 글 계산 · 1년 = 365일"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "10,950일",
+   "family": "time",
+   "formula": "365 * 30",
+   "basis": "30년을 일수로 환산한 값",
+   "source": "이 글 계산 · 365일 × 30년"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "25분",
+   "family": "time",
+   "formula": "150 / 6",
+   "basis": "일주일 150분을 엿새로 나눈 하루 분",
+   "source": "이 글 계산 · 150분 ÷ 6일"
+  },
+  {
+   "document": "column-09-daily-10min-30year-1825hours-2026",
+   "text": "10,950번",
+   "family": "count",
+   "formula": "365 * 30",
+   "basis": "하루 한 번씩 30년을 채우는 횟수",
+   "source": "이 글 계산 · 365번 × 30년"
   }
  ]
 }

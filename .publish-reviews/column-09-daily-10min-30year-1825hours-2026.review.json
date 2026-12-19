@@ -1,0 +1,106 @@
+{
+  "slug": "column-09-daily-10min-30year-1825hours-2026",
+  "reviewedDraftHash": "sha256:bee7120df9c9922b1d44ba9e53da9351d95e69416bbd112381e3924c5383de76",
+  "hashAlgo": "sha256",
+  "hashSource": "draft-file",
+  "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/column-09-daily-10min-30year-1825hours-2026.md",
+  "scores": {
+    "content": 28,
+    "evidence": 24,
+    "search": 18,
+    "ai": 13,
+    "tech": 9
+  },
+  "total": 92,
+  "p0": [],
+  "blocking": false,
+  "reviewer": "보반과장 + 뮤즈대리",
+  "reviewedAt": "2026-12-19T17:06:30+09:00",
+  "rubric": {
+    "content": 30,
+    "evidence": 25,
+    "search": 20,
+    "ai": 15,
+    "tech": 10
+  },
+  "minTotal": 90,
+  "merge": "per-category-min",
+  "keys": [
+    {
+      "reviewer": "보반과장",
+      "key": 1,
+      "role": "수치·1차 출처·닥터총괄 검수 반영 (1-Key)",
+      "scope": [
+        "질병관리청 2025년 국민건강영양조사 보도자료 원문 대조(49.5%·26.4%·41.7%, 192개 지역 4,800가구, 34.8%→39.5%·16.7%→24.5%)",
+        "2024년 국민건강영양조사 보도자료와 PHWR 2026;19(26) 표 대조(52.1%·53.1%·52.5%, 75.8%·63.8%·53.9%)",
+        "JACC 2014 달리기 연구 원문 대조(55,137명·평균 15년·3,413명 사망·30%/45%·기대수명 3년·HR 0.72·0.42)",
+        "WHO 2020 지침 원문 대조(150~300분·75~150분·주 2일 이상·10분 조건 삭제)",
+        "Santos et al. Lancet Global Health 2023 원문 대조(499.2 million·US$301.8 billion·US$27.4 billion·63%·22%/9%/15%)",
+        "닥터총괄 검수 2건 반영 확인: 적게 뛴 집단 관찰 연구 표현, 근력운동 26.4% 별도 실천율 표기"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 24,
+        "search": 19,
+        "ai": 14,
+        "tech": 10
+      },
+      "total": 95,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "수치 검산 audit_number_checks 100/100(수치 219개·미확인 0·커버리지 100%)",
+        "제목 33자·요약 123자·메타 설명 130자, 태그 3개",
+        "출처 7건 모두 URL 있음(korea.kr·kdca.go.kr·phwr.org·yna.co.kr·jacc.org·pmc.ncbi.nlm.nih.gov)"
+      ],
+      "reviewedAt": "2026-12-19T17:05:00+09:00"
+    },
+    {
+      "reviewer": "뮤즈대리",
+      "key": 2,
+      "role": "문안·시각·썸네일·강조 기호 (2-Key)",
+      "scope": [
+        "AI 강조 기호 전수 점검(audit_emphasis_marks 0개)",
+        "줄표 0개·매거진형 인용구 2곳·형광펜 3곳 확인",
+        "썸네일 1200×630 WebP 실물 검수(잘림·겹침·오탈자 없음, 최소 대비 4.67:1)",
+        "관찰 연구 서술 범위 점검(단정 문장 없음, 상대위험 차이 명시)",
+        "answer-first 구조(질문 → 숫자 답 → 설명) 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 24,
+        "search": 18,
+        "ai": 13,
+        "tech": 9
+      },
+      "total": 92,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "썸네일 렌더 보고 lines=[64,64,64]·overflow false·minContrast 4.67",
+        "감정 표현 없이 수치 중심 문장 유지, 영업 유도 문구 없음"
+      ],
+      "reviewedAt": "2026-12-19T17:05:00+09:00"
+    }
+  ],
+  "keyTotals": {
+    "보반과장": 95,
+    "뮤즈대리": 92
+  },
+  "gate95": {},
+  "reruns": 0,
+  "maxReruns": 3,
+  "gate": {
+    "minTotal": 90,
+    "requireHashBinding": true
+  },
+  "generator": "scripts/generate_review_json.py",
+  "generatedAt": "2026-12-19T17:06:30+09:00",
+  "warnings": [],
+  "draft": {
+    "title": "하루 10분이 30년에 1,825시간이 됩니다: 유산소 기준 채운 성인은 49.5%",
+    "category": "finance",
+    "publishedAt": "2026-12-19",
+    "baseDate": "2026-12-19"
+  }
+}

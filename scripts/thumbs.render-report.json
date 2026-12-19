@@ -1,21 +1,21 @@
 [
   {
-    "slug": "column-08-active-fund-survivors-30year-dca-2026",
-    "out": "public/thumbs/column-08-active-fund-survivors-30year-dca-2026.webp",
-    "bytes": 53264,
+    "slug": "column-09-daily-10min-30year-1825hours-2026",
+    "out": "public/thumbs/column-09-daily-10min-30year-1825hours-2026.webp",
+    "bytes": 50550,
     "lines": [
       {
-        "text": "대형주 펀드 690개 중",
+        "text": "하루 10분을 30년 이어 가면",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "지수를 이긴 쪽은 51개",
+        "text": "1,825시간이 됩니다",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "30년 적립 6배는 달러 기준",
+        "text": "기준을 채운 성인은 49.5%",
         "size": 64,
         "overflow": false
       }
