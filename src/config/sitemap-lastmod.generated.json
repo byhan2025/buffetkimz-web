@@ -1,5 +1,5 @@
 {
-  "default": "2026-12-19",
+  "default": "2026-12-20",
   "paths": {
     "/posts/ai-coverage-tool": "2026-11-21",
     "/posts/ai-work-order": "2026-11-21",
@@ -43,6 +43,7 @@
     "/posts/finance-home-fund-deduction-caps-2026": "2026-12-17",
     "/posts/finance-jeonse-buttimok": "2026-11-22",
     "/posts/finance-loan-prepayment-fee-2026": "2026-11-26",
+    "/posts/finance-lotto-1255-prize-tax-net-payout-2026": "2026-12-20",
     "/posts/finance-personal-deduction-2026": "2026-12-02",
     "/posts/finance-pqc-asset-security-2026": "2026-12-06",
     "/posts/finance-rate-gap": "2026-11-21",
@@ -144,7 +145,7 @@
     "/gallery/pension-accounts": "2026-11-22",
     "/gallery/pension-draw-order": "2026-11-22",
     "/gallery/pension-retire-checklist": "2026-11-22",
-    "/board": "2026-12-19",
+    "/board": "2026-12-20",
     "/letters/2026-11-21": "2026-11-21"
   }
 }
