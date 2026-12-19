@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sat, 19 Dec 2026 09:24:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:30:25 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>로또 1등 20억 3,866만 원, 세금 떼면 13억 9,890만 원</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-lotto-1255-prize-tax-net-payout-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-lotto-1255-prize-tax-net-payout-2026/</guid>
+      <category>금융</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026년 12월 19일 제1255회 로또 1등 14명의 당첨금은 각 20억 3,866만 원입니다. 3억 원까지 22%, 넘는 부분 33%를 떼면 세금 6억 3,975만 7,800원, 실수령 13억 9,890만 2,200원입니다. 200만 원 이하인 3등 146만 원과 4·5등은 세금이 없습니다.</description>
+    </item>
     <item>
       <title>하루 10분이 30년에 1,825시간이 됩니다: 유산소 기준 채운 성인은 49.5%</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-09-daily-10min-30year-1825hours-2026/</link>
@@ -242,14 +250,6 @@
       <category>경제</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>미 연준이 2026년 12월 9일 기준금리를 4.00~4.25%로 0.25%포인트 올리고 2027년 말 전망 중간값을 4.6%로 높였습니다. 3,000만 원 정기예금 1년 한 통(세후 76만 1,400원)과 3·6·12개월 사다리(세후 80만 8,988원) 차이를 계산했습니다.</description>
-    </item>
-    <item>
-      <title>상속공제 5억 원, 8년 전 증여가 다시 붙는 순간</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/inheritance-deduction-and-prior-gift-10yr-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/inheritance-deduction-and-prior-gift-10yr-2026/</guid>
-      <category>금융</category>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>상속공제 5억 원은 상속세가 없다는 뜻이 아닙니다. 10년 안에 준 재산은 과세가액에 다시 붙고, 증여세액공제에는 비율 한도가 있습니다. 배우자와 자녀가 10억 원을 상속하고 8년 전 3억 원을 증여받았다면 상속세 1,000만 원과 증여세 4,000만 원이 남습니다.</description>
     </item>
   </channel>
 </rss>
