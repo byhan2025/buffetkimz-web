@@ -130,11 +130,11 @@ try:
                 page.get_by_role("tab", name="담보별").click()
                 page.wait_for_timeout(300)
 
-                # ③ 가상 비교 예시 — 보유·제안 두 벌
+                # ③ 가상 비교 예시 — 보유·조정안 두 벌
                 page.get_by_role("button", name="가상 비교 예시").click()
                 page.wait_for_timeout(900)
                 runner = page.locator("[data-runner]").inner_text()
-                for label in ("기존 · 제안 비교", "새로 세워지는 기둥", "간병인 사용 일당", "제안 후에도 비어 있는 기둥", "42,700원"):
+                for label in ("기존 · 조정안 비교", "새로 세워지는 기둥", "간병인 사용 일당", "조정 후에도 비어 있는 기둥", "42,700원"):
                     if label not in runner:
                         failures.append(f"비교에서 '{label}' 없음")
                 facts["compare"] = {"delta": "42,700"}

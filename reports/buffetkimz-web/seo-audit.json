@@ -1,8 +1,8 @@
 {
  "generated_at": null,
  "dist": "/workspace/apps/buffetkimz-web/dist",
- "pages_total": 515,
- "pages_indexable": 229,
+ "pages_total": 517,
+ "pages_indexable": 230,
  "health_score": 99.8,
  "categories": {
   "technical": 100,
@@ -49,8 +49,8 @@
   },
   "llms": {
    "present": true,
-   "bytes": 63883,
-   "links": 222,
+   "bytes": 64239,
+   "links": 223,
    "has_h1": true,
    "has_summary": true,
    "missing_key_paths": []
@@ -2706,7 +2706,7 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 54729,
+   "text_len": 54774,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 139,
@@ -2738,7 +2738,7 @@
     "Question",
     "Answer"
    ],
-   "text_len": 5524,
+   "text_len": 5521,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 137,
@@ -3427,7 +3427,7 @@
     "ImageObject",
     "WebSite"
    ],
-   "text_len": 15517,
+   "text_len": 15415,
    "images": 7,
    "img_no_alt": 0,
    "internal_links": 242,
@@ -3511,7 +3511,7 @@
     "ListItem",
     "WebPage"
    ],
-   "text_len": 6371,
+   "text_len": 6389,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -3569,7 +3569,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7227,
+   "text_len": 7219,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 164,
@@ -3603,7 +3603,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6590,
+   "text_len": 6578,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 163,
@@ -3637,7 +3637,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9116,
+   "text_len": 9128,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 164,
@@ -3703,7 +3703,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 8934,
+   "text_len": 8946,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -3927,10 +3927,10 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 12078,
+   "text_len": 12125,
    "images": 5,
    "img_no_alt": 0,
-   "internal_links": 160,
+   "internal_links": 161,
    "canonical": true,
    "og_image": true
   },
@@ -4574,7 +4574,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 12917,
+   "text_len": 12929,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 163,
@@ -5303,10 +5303,10 @@
     "ListItem",
     "ListItem"
    ],
-   "text_len": 34989,
-   "images": 120,
+   "text_len": 34937,
+   "images": 121,
    "img_no_alt": 0,
-   "internal_links": 499,
+   "internal_links": 502,
    "canonical": true,
    "og_image": true
   },
@@ -6328,12 +6328,47 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 5780,
-   "images": 14,
+   "text_len": 6024,
+   "images": 15,
    "img_no_alt": 0,
-   "internal_links": 178,
+   "internal_links": 181,
+   "canonical": true,
+   "og_image": true
+  },
+  "/posts/invest-ai-corporate-bond-loss-duration-2026/": {
+   "noindex": false,
+   "title": "미국 우량 회사채 1.85% 손실, 정크본드보다 못한 해에 갈린 것은 만기 · buffetkimz",
+   "title_len": 54,
+   "description_len": 135,
+   "h1": 1,
+   "h2": 15,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Question",
+    "Answer",
+    "Article",
+    "ImageObject",
+    "Thing",
+    "Thing",
+    "Thing",
+    "WebPage"
+   ],
+   "text_len": 13328,
+   "images": 5,
+   "img_no_alt": 0,
+   "internal_links": 161,
    "canonical": true,
    "og_image": true
   },
@@ -6364,7 +6399,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7196,
+   "text_len": 7208,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 163,
@@ -6398,7 +6433,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7015,
+   "text_len": 7027,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 164,
@@ -6432,7 +6467,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10022,
+   "text_len": 10016,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -6466,7 +6501,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6611,
+   "text_len": 6623,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 163,
@@ -6500,7 +6535,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 7147,
+   "text_len": 7159,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 163,
@@ -6534,7 +6569,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 9133,
+   "text_len": 9127,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 164,
@@ -6568,7 +6603,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10908,
+   "text_len": 10920,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 163,
@@ -6908,7 +6943,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 10656,
+   "text_len": 10650,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 161,
@@ -7443,7 +7478,7 @@
     "Thing",
     "WebPage"
    ],
-   "text_len": 6440,
+   "text_len": 6430,
    "images": 5,
    "img_no_alt": 0,
    "internal_links": 160,
@@ -10892,14 +10927,30 @@
     "ListItem",
     "ListItem",
     "ListItem",
+    "ListItem",
     "ListItem"
    ],
-   "text_len": 5252,
+   "text_len": 5257,
    "images": 9,
    "img_no_alt": 0,
    "internal_links": 162,
    "canonical": true,
    "og_image": true
+  },
+  "/topics/invest/invest-ai-corporate-bond-loss-duration-2026/": {
+   "noindex": true,
+   "title": "글로 이동",
+   "title_len": 5,
+   "description_len": 0,
+   "h1": 0,
+   "h2": 0,
+   "jsonld": [],
+   "text_len": 23,
+   "images": 0,
+   "img_no_alt": 0,
+   "internal_links": 1,
+   "canonical": true,
+   "og_image": false
   },
   "/topics/invest/invest-bond-duration/": {
    "noindex": true,
@@ -11404,7 +11455,7 @@
     "ListItem",
     "WebPage"
    ],
-   "text_len": 7283,
+   "text_len": 7286,
    "images": 2,
    "img_no_alt": 0,
    "internal_links": 148,

@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NASDAQ / META",
       "name": "메타",
       "sub": "SNS · 디지털 광고 · AI",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 1,680.1만 주" },
-        { "label": "RSI / 제공", "value": "59.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "59.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / TMO($714.15)·MRK($143.85)도 100점 동률",
       "headline": "소프트웨어·통신 강세 속 메타 100점 1위",
@@ -44,7 +44,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NYSE ARCA / XLC",
       "name": "미국 통신서비스 ETF",
       "sub": "Communication Services Select Sector SPDR",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 739.7만 주" },
-        { "label": "RSI / 제공", "value": "64.0" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "64.0" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / XLV($185.10)·XLRE($44.07)는 95점",
       "headline": "통신서비스 섹터, 반도체 약세와 엇갈렸다",
@@ -68,7 +68,7 @@
       "bg": "bg-03-treasury-vault.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KOSDAQ / 247540",
       "name": "에코프로비엠",
       "sub": "2차전지 양극재 · 소재",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 53.7만 주" },
-        { "label": "RSI / 제공", "value": "59.2" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "59.2" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 포스코퓨처엠(+8.99%)·에코프로(+8.66%)도 100점",
       "headline": "2차전지·철강이 코스피 +2.00%를 끌어올렸다",
@@ -92,7 +92,7 @@
       "bg": "bg-04-telecom-5g.webp"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 305720",
       "name": "KODEX 2차전지산업",
       "sub": "국내 2차전지 산업 ETF",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 424.4만 주" },
-        { "label": "RSI / 제공", "value": "58.8" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "58.8" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 TIGER 2차전지테마(+7.76%)·3위 KODEX 코스닥150(+4.33%)",
       "headline": "2차전지 ETF, 코스닥 강세를 그대로 담았다",

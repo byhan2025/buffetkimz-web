@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NASDAQ / NFLX",
       "name": "넷플릭스",
       "sub": "Netflix · 미디어 · 스트리밍",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "51,897,234주" },
-        { "label": "RSI / 제공", "value": "50.7" },
-        { "label": "골든 시그널 / 제공", "value": "90점", "emphasis": true }
+        { "label": "RSI", "value": "50.7" },
+        { "label": "골든 시그널", "value": "90점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 IBM($267.77, 90점)·3위 AMGN($466.91, 90점)",
       "headline": "반도체 급등 속 넷플릭스 +1.76% 정배열 90점 1위",
@@ -44,7 +44,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NYSE ARCA / XLC",
       "name": "커뮤니케이션 서비스 ETF",
       "sub": "Communication Services Select Sector SPDR",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "7,500,314주" },
-        { "label": "RSI / 제공", "value": "58.7" },
-        { "label": "골든 시그널 / 제공", "value": "90점", "emphasis": true }
+        { "label": "RSI", "value": "58.7" },
+        { "label": "골든 시그널", "value": "90점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 TLT($81.64, 85점)·3위 GLD($335.09, 85점)",
       "headline": "미국 ETF 1위 XLC 90점, TLT·GLD는 85점 뒤이어",
@@ -68,7 +68,7 @@
       "bg": "bg-03-treasury-vault.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KRX / 009150",
       "name": "삼성전기",
       "sub": "전자부품 · MLCC · 반도체 기판",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "659,761주" },
-        { "label": "RSI / 제공", "value": "64.1" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "64.1" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 포스코퓨처엠(100점)·3위 에코프로비엠(100점)",
       "headline": "삼성전기 +4.07%로 국내 주식 100점 1위",
@@ -92,7 +92,7 @@
       "bg": "bg-04-telecom-5g.webp"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 304660",
       "name": "KODEX 미국채울트라30년선물(H)",
       "sub": "미국 30년 국채 선물 환헤지 ETF",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "18,013주" },
-        { "label": "RSI / 제공", "value": "54.8" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "54.8" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 ACE 미국30년국채액티브(H)(95점)·3위 TIGER 30년스트립(95점)",
       "headline": "국내 ETF는 미국 30년 장기채(H) 100점 1위",

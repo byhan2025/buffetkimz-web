@@ -561,11 +561,11 @@ function SimpyeongPane({ compact = false }: { compact?: boolean }) {
         <div className="mt-4 space-y-4">
           <ResultLists result={result} />
 
-          {/* 정리한 표를 들고 이어서 할 일 — 보장 리모델링 · 청구서 작성 · 의견 보내기 (2026-12-11, 12-18 상담 링크 제거) */}
+          {/* 정리한 표를 들고 이어서 할 일 — 보장 구성 조정 · 청구서 작성 · 의견 보내기 (2026-12-11, 12-18 상담 링크 제거) */}
           <div className="mt-3 rounded-xl border border-line-soft bg-[#fbfbf8] px-3.5 py-3 text-[12.5px] leading-relaxed text-ink-soft">
             고지 정리 다음에 이어지는 자리 —{" "}
             <a href={withBase("/tools/bojang-summary/run")} className="font-semibold text-brand-deep link">
-              보장 리모델링 전후 비교
+              보장 구성 조정 전후 비교
             </a>
             ,{" "}
             <a href="https://claim-helper-dxz.pages.dev" target="_blank" rel="noopener" className="font-semibold text-brand-deep link">

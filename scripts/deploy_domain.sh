@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
 # 실 도메인(buffetkimz.com) 배포 — 루트 경로 빌드 + CNAME + gh-pages 푸시.
 #
-# 준비(한 번만):
-#   1) GitHub 저장소 Settings → Pages → Custom domain 에 buffetkimz.com 저장 (DNS 전파 전에도 가능)
-#   2) 카페24 DNS: 기존 웹호스팅/주차 A레코드 삭제 → GitHub Pages A 4개 + www CNAME
-#      (자세한 순서: reports/buffetkimz-web/domain-seo-v3/00-domain-dns-guide.md)
-#   3) dig buffetkimz.com +short 가 185.199.108.153 등을 돌려주는지 확인
+# 전환 순서(2026-12-19 — 반드시 이 순서. Pages 커스텀 도메인을 먼저 연결하면 다음 자동 갱신이 서브패스로 덮어 깨진다):
+#   1) public/CNAME(내용 buffetkimz.com)을 먼저 만들고 커밋·푸시한다.
+#   2) 이 스크립트(CONFIRM=deploy-domain)로 도메인 루트 빌드 + dist/CNAME 을 gh-pages 로 올린다.
+#      (= public/CNAME 을 먼저 켜고 build_with_lock.sh deploy 로 올리는 것과 같은 단계다. 둘 중 하나만 한다.)
+#   3) 그 다음에 GitHub 저장소 Settings → Pages → Custom domain 에 buffetkimz.com 을 저장하고 Enforce HTTPS 를 켠다.
+#   4) 카페24 DNS: 기존 웹호스팅/주차 A레코드 삭제 → GitHub Pages A 4개 + www CNAME
+#      (자세한 순서: deploy/DOMAIN-SWITCH-ORDER.md)
+#   5) dig buffetkimz.com +short 가 185.199.108.153 등을 돌려주는지 확인
 #
 # 사용:
 #   CONFIRM=deploy-domain bash scripts/deploy_domain.sh

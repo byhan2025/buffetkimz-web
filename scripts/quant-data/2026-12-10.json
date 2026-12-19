@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NYSE / GE",
       "name": "GE 에어로스페이스",
       "sub": "항공우주 · 엔진 · 산업재",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 402.8만 주" },
-        { "label": "RSI / 제공", "value": "61.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "61.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 CMCSA($27.17)·3위 META($651.17) 95점",
       "headline": "금리 인상일, 산업재·반도체 반등 속 GE 1위",
@@ -44,7 +44,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NYSE ARCA / GLD",
       "name": "SPDR 골드 셰어즈",
       "sub": "SPDR Gold Shares · 실물 금 ETF",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 1,355.2만 주" },
-        { "label": "RSI / 제공", "value": "57.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "57.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / IEMG($72.11)·VXUS($80.69)도 100점 동률",
       "headline": "미 국채 10년물 4.94% 하락 속 금 ETF 100점",
@@ -68,7 +68,7 @@
       "bg": "bg-03-treasury-vault.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KOSPI / 012330",
       "name": "현대모비스",
       "sub": "자동차부품 · 전장 · 모듈",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 72.4만 주" },
-        { "label": "RSI / 제공", "value": "58.1" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "58.1" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / S-Oil(+2.78%)·LG에너지솔루션(+1.99%)도 100점",
       "headline": "자동차·정유 강세 속 현대모비스 +9.13% 1위",
@@ -92,7 +92,7 @@
       "bg": "bg-04-telecom-5g.webp"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 091180",
       "name": "KODEX 자동차",
       "sub": "국내 자동차 산업 ETF",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 17.1만 주" },
-        { "label": "RSI / 제공", "value": "59.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "59.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 TIGER 은행(+1.19%)·3위 TIGER 현대차그룹+펀더멘털(+0.80%)",
       "headline": "완성차·부품 동반 강세, 자동차 ETF 100점 1위",

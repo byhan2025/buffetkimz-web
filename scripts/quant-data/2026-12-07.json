@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NASDAQ / AMGN",
       "name": "암젠",
       "sub": "바이오 · 글로벌 제약",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 230.3만 주" },
-        { "label": "RSI / 제공", "value": "58.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "58.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 맥도날드(MCD) +1.30%도 100점 동률",
       "headline": "월요일 개장 전, 바이오 방어주가 미국 1위",
@@ -44,7 +44,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NYSE ARCA / XLRE",
       "name": "미국 부동산·리츠 ETF",
       "sub": "Real Estate Select Sector SPDR",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 525.3만 주" },
-        { "label": "RSI / 제공", "value": "49.9" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "49.9" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 필수소비재 XLP +1.00%도 100점 동률",
       "headline": "반도체 급락 속 리츠·필수소비재가 앞섰다",
@@ -68,7 +68,7 @@
       "bg": "bg-03-treasury-vault.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KRX / 010130",
       "name": "고려아연",
       "sub": "비철금속 · 제련 · 신소재",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 3.4만 주" },
-        { "label": "RSI / 제공", "value": "56.1" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "56.1" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 5일·20일선 상승 추세 유지",
       "headline": "코스피 -5.01% 급락 속 비철금속 대표주 선방",
@@ -92,7 +92,7 @@
       "bg": "bg-04-telecom-5g.webp"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 385560",
       "name": "KBSTAR KIS국고채30년Enhanced",
       "sub": "국고채 30년 초장기 채권 ETF",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 7.5만 주" },
-        { "label": "RSI / 제공", "value": "54.9" },
-        { "label": "골든 시그널 / 제공", "value": "90점", "emphasis": true }
+        { "label": "RSI", "value": "54.9" },
+        { "label": "골든 시그널", "value": "90점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 하락장 속 안전자산 채권 강세",
       "headline": "변동성 장세, 초장기 국고채 ETF가 국내 1위",

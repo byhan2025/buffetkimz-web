@@ -30,7 +30,7 @@ import { Note, ResultStat, RunnerShell, SaveResultCard, Segmented, StickySummary
 /**
  * 보장분석 요약기 (공개 도구)
  *
- * 흐름: 증권·설계서(PDF 또는 붙여넣기) → 담보 표 → 그룹 요약 → (제안이 있으면) 비교.
+ * 흐름: 증권·설계서(PDF 또는 붙여넣기) → 담보 표 → 그룹 요약 → (조정안이 있으면) 비교.
  * 계산·분류는 전부 `src/lib/bojang/engine.js` 가 한다. 이 파일은 입력·편집·표시·인쇄만 맡는다.
  * InsureCRM 은 같은 엔진을 `bojang-core.js`(window.Bojang)로 받아 쓴다.
  *
@@ -280,7 +280,7 @@ function buildPrintHTML(summary: Summary, cmp: ReturnType<typeof compare> | null
     ? `<div class="pillar-cmp"><p><b>${esc(cpil.summaryLine)}</b> (${cpil.metDelta >= 0 ? "+" : "−"}${Math.abs(cpil.metDelta)})</p>
   ${cpil.built.length ? `<p>새로 세워지는 기둥 — ${cpil.built.map((i) => esc(i.label)).join(", ")}</p>` : ""}
   ${cpil.filled.length ? `<p>부족에서 충족으로 — ${cpil.filled.map((i) => esc(i.label)).join(", ")}</p>` : ""}
-  ${cpil.empty.length ? `<p>제안 후에도 비어 있는 기둥 ${cpil.empty.length} — ${cpil.empty.map((i) => esc(i.label)).join(", ")}</p>` : ""}
+  ${cpil.empty.length ? `<p>조정 후에도 비어 있는 기둥 ${cpil.empty.length} — ${cpil.empty.map((i) => esc(i.label)).join(", ")}</p>` : ""}
   ${cpil.lost.length ? `<p>약해지는 기둥 — ${cpil.lost.map((i) => esc(i.label)).join(", ")}</p>` : ""}</div>`
     : "";
 
@@ -347,14 +347,14 @@ ${ctHTML}
 
 ${
   cmp
-    ? `<h2>기존 · 제안 비교</h2>${cpilHTML}
-<table><thead><tr><th>그룹</th><th class="r">기존</th><th class="r">제안</th><th class="r">증감</th></tr></thead><tbody>${cmpRows}</tbody>
+    ? `<h2>기존 · 조정안 비교</h2>${cpilHTML}
+<table><thead><tr><th>그룹</th><th class="r">기존</th><th class="r">조정안</th><th class="r">증감</th></tr></thead><tbody>${cmpRows}</tbody>
 <tfoot><tr><th>월 보험료</th><th class="r">${COMPARE_MONEY(cmp.premium.before)}</th><th class="r">${COMPARE_MONEY(cmp.premium.after)}</th><th class="r">${
         cmp.premium.delta == null ? "-" : `${cmp.premium.delta > 0 ? "+" : "−"}${esc(formatMan(Math.abs(cmp.premium.delta)))}`
       }</th></tr></tfoot></table>`
     : ""
 }
-${changedRows ? `<h2>달라진 담보</h2><table><thead><tr><th>담보</th><th>구분</th><th class="r">기존</th><th class="r">제안</th><th class="r">증감</th></tr></thead><tbody>${changedRows}</tbody></table>` : ""}
+${changedRows ? `<h2>달라진 담보</h2><table><thead><tr><th>담보</th><th>구분</th><th class="r">기존</th><th class="r">조정안</th><th class="r">증감</th></tr></thead><tbody>${changedRows}</tbody></table>` : ""}
 
 ${checks ? `<h2>확인할 점</h2><ul>${checks}</ul>` : ""}
 
@@ -399,7 +399,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
   const summary = useMemo(
     () =>
       summarize(cur.rows, {
-        label: side === "before" ? "보유" : "제안",
+        label: side === "before" ? "보유" : "조정안",
         premium: cur.premium,
         at: baseDate,
         targets: Object.fromEntries(Object.entries(targets).filter(([, v]) => String(v).trim() !== "").map(([k, v]) => [k, Number(v)])),
@@ -414,7 +414,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
   const ct = summary.contractTable;
   const cpil = cmp?.pillars ?? null;
 
-  /* 2026-12-11 — 리모델링(유지·감액·해지·배서) 전후. 엔진 한 벌을 InsureCRM 과 같이 쓴다. */
+  /* 2026-12-11 — 구성 조정(유지·감액·해지·배서) 전후. 엔진 한 벌을 InsureCRM 과 같이 쓴다. */
   const [rmStatus, setRmStatus] = useState<Record<string, "keep" | "reduce" | "cancel" | "endorse">>({});
   const [rmPremium, setRmPremium] = useState<Record<string, string>>({});
   const [rmNote, setRmNote] = useState<Record<string, string>>({});
@@ -450,7 +450,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
     ws["!cols"] = [{ wch: 28 }, { wch: 20 }, { wch: 26 }, { wch: 12 }, { wch: 10 }, { wch: 16 }, { wch: 16 }];
     const wb = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(wb, ws, "전후 비교");
-    XLSX.writeFile(wb, `보장리모델링-${name.trim() || "고객"}-${baseDate.replace(/-/g, "")}.xlsx`);
+    XLSX.writeFile(wb, `보장조정-${name.trim() || "고객"}-${baseDate.replace(/-/g, "")}.xlsx`);
   };
 
   const setSideState = (s: Side, patch: Partial<SideState>) =>
@@ -561,7 +561,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
     const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = `보장분석_${side === "before" ? "보유" : "제안"}_${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `보장분석_${side === "before" ? "보유" : "조정안"}_${new Date().toISOString().slice(0, 10)}.csv`;
     document.body.append(a);
     a.click();
     a.remove();
@@ -689,27 +689,27 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
   };
 
   const loadSample = (s: Side) => {
-    applyText(s, SAMPLES[s], `예시 자료(${s === "before" ? "보유" : "제안"})`);
+    applyText(s, SAMPLES[s], `예시 자료(${s === "before" ? "보유" : "조정안"})`);
   };
 
-  /** 가상 비교 예시 — 보유·제안을 한 번에 채워 기둥 이동과 보험료 변화를 바로 보게 한다 */
+  /** 가상 비교 예시 — 보유·조정안을 한 번에 채워 기둥 이동과 보험료 변화를 바로 보게 한다 */
   const loadPair = () => {
     /* 직접 넣은 자료가 화면에 있으면 먼저 묻는다 — 저장되지 않은 입력을 말없이 지우지 않는다 */
     const typed = (["before", "after"] as Side[]).some(
       (s) => sides[s].rows.length > 0 && !String(sides[s].source || "").startsWith("예시"),
     );
-    if (typed && !window.confirm("지금 화면의 담보를 가상 예시(보유+제안)로 바꿉니다. 저장되지 않은 입력은 사라집니다.")) return;
+    if (typed && !window.confirm("지금 화면의 담보를 가상 예시(보유+조정안)로 바꿉니다. 저장되지 않은 입력은 사라집니다.")) return;
     applyText("before", SAMPLES.before, "예시 자료(가상) · 보유");
-    applyText("after", SAMPLES.after, "예시 자료(가상) · 제안");
+    applyText("after", SAMPLES.after, "예시 자료(가상) · 조정안");
     setSide("before");
-    setStatus("가상 예시(보유+제안)를 넣었습니다. 아래 기존 · 제안 비교에서 기둥 이동과 보험료 변화를 보세요.");
+    setStatus("가상 예시(보유+조정안)를 넣었습니다. 아래 기존 · 조정안 비교에서 기둥 이동과 보험료 변화를 보세요.");
   };
 
   return (
     <RunnerShell
       title="보장분석 요약기"
-      subtitle="증권·설계서의 담보를 그룹·계약 단위로 정리하고, 25개 보장 기둥과 기존·제안 비교를 한 화면에서 봅니다."
-      example="PDF를 올리거나 담보 목록을 붙여넣으면 그 자리에서 다시 정리합니다. [가상 비교 예시]를 누르면 보유·제안 두 벌이 한 번에 들어가 기둥 이동과 보험료 변화를 바로 볼 수 있습니다."
+      subtitle="증권·설계서의 담보를 그룹·계약 단위로 정리하고, 25개 보장 기둥과 기존·조정안 비교를 한 화면에서 봅니다."
+      example="PDF를 올리거나 담보 목록을 붙여넣으면 그 자리에서 다시 정리합니다. [가상 비교 예시]를 누르면 보유·조정안 두 벌이 한 번에 들어가 기둥 이동과 보험료 변화를 바로 볼 수 있습니다."
     >
       <div className="grid gap-4 md:grid-cols-2">
         <Segmented
@@ -718,7 +718,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
           onChange={(v) => setSide(v as Side)}
           options={[
             { value: "before", label: "보유(기존)" },
-            { value: "after", label: "제안(설계)" },
+            { value: "after", label: "조정안(설계)" },
           ]}
           hint="두 쪽을 모두 채우면 아래에 증감 비교가 나옵니다."
         />
@@ -737,7 +737,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
       <div className="mt-5 rounded-xl border border-line bg-white p-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="text-[13px] font-semibold text-ink">
-            {side === "before" ? "보유 증권·설계서" : "제안 설계서"}
+            {side === "before" ? "보유 증권·설계서" : "조정안 설계서"}
           </p>
           <div className="flex flex-wrap gap-1.5">
             <button
@@ -1250,7 +1250,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
       {cmp && (
         <div className="mt-5 rounded-xl border border-line bg-white p-4">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <p className="text-[13px] font-semibold text-ink">기존 · 제안 비교</p>
+            <p className="text-[13px] font-semibold text-ink">기존 · 조정안 비교</p>
             <p className="text-[12px] text-ink-muted">
               월 보험료 {won(cmp.premium.before)} → {won(cmp.premium.after)}{" "}
               {cmp.premium.delta != null && (
@@ -1262,7 +1262,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
             </p>
           </div>
 
-          {/* 기둥 이동 — 새로 세워지는 기둥 · 제안 후에도 비어 있는 기둥 · 보험료 변화 */}
+          {/* 기둥 이동 — 새로 세워지는 기둥 · 조정 후에도 비어 있는 기둥 · 보험료 변화 */}
           {cpil && (
             <div data-pillar-cmp className="mt-3 rounded-lg border border-line-soft bg-[#fbfbf8] p-3">
               <div className="flex flex-wrap items-baseline gap-2">
@@ -1292,7 +1292,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
                         </span>
                       ))
                     ) : (
-                      <span className="text-[12px] text-ink-faint">없음 — 제안에 새로 들어간 담보가 기둥을 세우지 못했습니다</span>
+                      <span className="text-[12px] text-ink-faint">없음 — 조정안에 새로 들어간 담보가 기둥을 세우지 못했습니다</span>
                     )}
                   </div>
                   {cpil.filled.length > 0 && (
@@ -1303,7 +1303,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
                 </div>
                 <div>
                   <p className="text-[12px] font-semibold text-[#a8455c]">
-                    제안 후에도 비어 있는 기둥 <span className="tabular-nums">{cpil.empty.length}</span>
+                    조정 후에도 비어 있는 기둥 <span className="tabular-nums">{cpil.empty.length}</span>
                   </p>
                   <div className="mt-1 flex flex-wrap gap-1">
                     {cpil.empty.slice(0, 12).map((i) => (
@@ -1325,7 +1325,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
             <div className="grid grid-cols-[minmax(0,1fr)_minmax(44px,auto)_minmax(44px,auto)_minmax(54px,auto)] gap-x-1.5 border-b border-line pb-1 text-[12px] font-semibold text-ink-faint">
               <span>그룹</span>
               <span className="text-right">기존</span>
-              <span className="text-right">제안</span>
+              <span className="text-right">조정안</span>
               <span className="text-right">증감</span>
             </div>
               {cmp.groups
@@ -1385,12 +1385,12 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
         </div>
       )}
 
-      {/* ④-2 리모델링 — 유지·감액·해지·배서 + 신규 제안 */}
+      {/* ④-2 구성 조정 — 유지·감액·해지·배서 + 추가 구성 */}
       {rmModel && (
         <div id="remodel" data-remodel className="mt-5 rounded-xl border border-line bg-white p-4">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <p className="text-[13px] font-semibold text-ink">
-              리모델링 전후 <span className="font-normal text-ink-faint">계약마다 유지·감액·해지·배서</span>
+              구성 조정 전후 <span className="font-normal text-ink-faint">계약마다 유지·감액·해지·배서</span>
             </p>
             <p className="text-[12px] text-ink-muted">
               월 보험료{" "}
@@ -1409,7 +1409,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
           <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
             {[
               { t: "지금 월 보험료", v: won(rmModel.premium.before), s: `계약 ${rmModel.contracts.length}건` },
-              { t: "정리 후 월 보험료", v: won(rmModel.premium.after), s: `제안 ${sides.after.rows.length}건 포함` },
+              { t: "정리 후 월 보험료", v: won(rmModel.premium.after), s: `추가 구성 ${sides.after.rows.length}건 포함` },
               {
                 t: "월 증감",
                 v: rmModel.premium.delta == null ? "—" : `${rmModel.premium.delta > 0 ? "+" : rmModel.premium.delta < 0 ? "−" : ""}${Math.abs(rmModel.premium.delta).toLocaleString("ko-KR")}원`,
@@ -1477,7 +1477,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
                       aria-pressed={(rmStatus[k.key] || "keep") === o.v}
                       onClick={() => {
                         setRmStatus((prev) => ({ ...prev, [k.key]: o.v }));
-                        /* 감액을 고르면 지금 보험료의 70%를 제안값으로 채운다(그대로 저장되는 숫자) */
+                        /* 감액을 고르면 지금 보험료의 70%를 조정값으로 채운다(그대로 저장되는 숫자) */
                         if (o.v === "reduce" && k.beforePremium && !rmPremium[k.key]) {
                           setRmPremium((prev) => ({ ...prev, [k.key]: String(Math.round((k.beforePremium! * 0.7) / 100) * 100) }));
                         }
@@ -1604,7 +1604,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
 
       <SaveResultCard
         title="보장분석 요약"
-        subtitle={`${side === "before" ? "보유" : "제안"} 설계 · 담보 ${summary.count}건`}
+        subtitle={`${side === "before" ? "보유" : "조정안"} 설계 · 담보 ${summary.count}건`}
         rows={[
           { label: "월 보험료", value: summary.premiumKnown ? won(summary.premium) : "확인 필요", sub: "담보 보험료 합" },
           {
@@ -1621,7 +1621,7 @@ export default function BojangSummary({ compact = false }: { compact?: boolean }
       <StickySummary
         items={[
           { label: "담보", value: `${summary.count}건` },
-          { label: side === "before" ? "보유 보험료" : "제안 보험료", value: summary.premiumKnown ? won(summary.premium) : "확인 필요" },
+          { label: side === "before" ? "보유 보험료" : "조정안 보험료", value: summary.premiumKnown ? won(summary.premium) : "확인 필요" },
           { label: "보장 기둥", value: `${pil.met} / ${pil.total}` },
           { label: "실손", value: summary.silson.label ?? "확인 필요" },
         ]}

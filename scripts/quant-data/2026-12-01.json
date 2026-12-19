@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NASDAQ / TSLA",
       "name": "테슬라",
       "sub": "전기차·에너지·로봇 · 자율주행",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 4,564만 주" },
-        { "label": "RSI / 제공", "value": "61.3" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "61.3" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 나스닥 +1.45%보다 큰 +3.43%",
       "headline": "미국장 반등을 앞장서 이끈 전기차 대장주",
@@ -44,7 +44,7 @@
       "bg": "bg-tesla-ev.png"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NYSE ARCA / XLC",
       "name": "미국 통신서비스 섹터",
       "sub": "Communication Services Select Sector SPDR",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 505.5만 주" },
-        { "label": "RSI / 제공", "value": "54.3" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "54.3" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 메타·알파벳·넷플릭스 등 대형주 중심",
       "headline": "통신·미디어 대형주가 미국 ETF 1위",
@@ -68,7 +68,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KRX / 066570",
       "name": "LG전자",
       "sub": "가전·전장 · 생활가전·TV·전장부품",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 131.5만 주" },
-        { "label": "RSI / 제공", "value": "59.0" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "59.0" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 현대모비스 +5.31%·현대차 +4.83% 뒤이어",
       "headline": "코스피 +6.21% 급반등의 중심, 전장·자동차",
@@ -92,7 +92,7 @@
       "bg": "bg-lg-appliance.png"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 233740",
       "name": "코스닥150레버리지",
       "sub": "KODEX · 코스닥150 지수 일간 수익률 2배 추종",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 1억 7,355만 주" },
-        { "label": "RSI / 제공", "value": "62.1" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "62.1" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 지수가 내리면 하락 폭도 두 배",
       "headline": "코스닥 반등을 두 배로 따라간 ETF",

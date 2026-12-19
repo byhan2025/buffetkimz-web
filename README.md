@@ -993,6 +993,22 @@ Node 22.12 이상.
   SITE_URL=https://byhan2025.github.io BASE_PATH=/buffetkimz-web npm run build
   ```
 
+### 도메인(buffetkimz.com) 전환 순서 — 반드시 이 순서로 (2026-12-19)
+
+Pages에 도메인을 먼저 연결하고 `public/CNAME` 없이 서브패스 빌드를 배포하면, 다음 자동 갱신 때 `gh-pages`가
+서브패스 빌드로 덮여 화면·링크가 깨진다. 그래서 순서를 고정하고 `deploy_pages.sh`에 안전장치를 두었다.
+
+1. `public/CNAME` 파일(내용 `buffetkimz.com`)을 **먼저** 만들고 커밋·푸시한다.
+2. `bash scripts/build_with_lock.sh deploy`(또는 `bash scripts/deploy_pages.sh`)로 도메인 루트 빌드 + `dist/CNAME`을
+   `gh-pages`에 배포한다. (`CONFIRM=deploy-domain bash scripts/deploy_domain.sh`가 이 단계를 대신할 수도 있다.)
+3. 그 다음에 GitHub 저장소 Settings → Pages → Custom domain에 `buffetkimz.com`을 저장하고 Enforce HTTPS를 켠다.
+4. 카페24 DNS를 GitHub Pages A 4개 + `www` CNAME으로 바꾼다.
+
+- **안전장치** — `scripts/deploy_pages.sh`의 `check_domain_switch_order`: 도메인 스위치(`public/CNAME`·`CUSTOM_DOMAIN`·
+  `DOMAIN_MODE=1`·github.io가 아닌 `SITE_URL`)가 하나도 없는데 GitHub Pages에 커스텀 도메인이 걸려 있거나
+  `gh-pages`에 `CNAME`이 살아 있으면, 서브패스 빌드로 덮지 않고 빌드 전에 exit 1로 중단한다.
+  (아직 도메인 연결 전에는 그대로 통과한다.) 자세한 내용은 `deploy/DOMAIN-SWITCH-ORDER.md`.
+
 - 내부 링크·자산·검색 인덱스는 `src/config/site.ts`의 `withBase()`/`absolute()`를 거친다.
   새 링크를 추가할 때 `href="/..."`를 그대로 쓰면 서브패스에서 깨지므로 `href={withBase("/...")}`를 쓴다.
   마크다운 본문의 내부 링크는 `astro.config.mjs`의 rehype 플러그인이 자동으로 접두를 붙인다.

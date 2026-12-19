@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NYSE / MCD",
       "name": "맥도날드",
       "sub": "McDonald's · 외식 · 프랜차이즈",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 502.7만 주" },
-        { "label": "RSI / 제공", "value": "64.2" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "64.2" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 AVGO($348.12, 95점)·3위 AMGN($474.83, 90점)",
       "headline": "기술주 하락 속 방어주 맥도날드 유일한 100점 1위",
@@ -44,7 +44,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NASDAQ / SQQQ",
       "name": "ProShares UltraPro Short QQQ",
       "sub": "나스닥 100 지수 일별 -3배 인버스 ETF",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 5,769.2만 주" },
-        { "label": "RSI / 제공", "value": "56.0" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "56.0" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 TLT($82.34, 100점)·3위 AGG($96.42, 100점)",
       "headline": "나스닥·반도체 하락에 인버스 SQQQ 100점 1위",
@@ -68,7 +68,7 @@
       "bg": "bg-03-treasury-vault.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KOSDAQ / 196170",
       "name": "알테오젠",
       "sub": "바이오 · 피하주사 플랫폼",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 47.5만 주" },
-        { "label": "RSI / 제공", "value": "63.3" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "63.3" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 삼성SDI(+6.84%, 100점)·3위 에코프로비엠(+5.25%, 100점)",
       "headline": "바이오·2차전지 강세 속 알테오젠 +8.42% 1위",
@@ -92,7 +92,7 @@
       "bg": "bg-04-telecom-5g.webp"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 233740",
       "name": "KODEX 코스닥150레버리지",
       "sub": "코스닥 150 지수 일별 2배 레버리지 ETF",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 1억 1,583만 주" },
-        { "label": "RSI / 제공", "value": "55.8" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "55.8" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 KODEX 2차전지산업(+4.47%)·3위 KODEX 코스닥150(+4.22%)",
       "headline": "코스닥 반등 수급 유입에 레버리지 ETF 100점 1위",

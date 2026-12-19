@@ -18,7 +18,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NYSE / HD",
       "name": "홈디포",
       "sub": "홈 인테리어·건축자재 유통",
@@ -29,8 +29,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 667만 주" },
-        { "label": "RSI / 제공", "value": "59.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "59.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 컴캐스트·맥도날드·P&G·애플도 100점 동률",
       "headline": "반도체 매도 속 인테리어·소비재로 방어 자금",
@@ -39,7 +39,7 @@
       "bg": "bg-hd-home.png"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NASDAQ / TLT",
       "name": "아이셰어즈 20년+ 국채",
       "sub": "iShares 20+ Year Treasury Bond",
@@ -50,8 +50,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 4,888만 주" },
-        { "label": "RSI / 제공", "value": "52.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "52.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 필수소비재(XLP) +0.46%·종합채권(AGG) +0.38% 뒤이어",
       "headline": "금리 하락에 20년 넘는 장기 국채로 자금 이동",
@@ -60,7 +60,7 @@
       "bg": "bg-03-treasury-vault.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KRX / 000100",
       "name": "유한양행",
       "sub": "제약·바이오 신약 개발",
@@ -71,8 +71,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 36.8만 주" },
-        { "label": "RSI / 제공", "value": "51.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "51.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 셀트리온 +3.83%·카카오뱅크 +3.29% 100점 동률",
       "headline": "코스피 급락일, 제약·바이오로 피난 수요",
@@ -81,7 +81,7 @@
       "bg": "bg-yuhan-bio.png"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 252670",
       "name": "KODEX 200선물인버스2X",
       "sub": "코스피200 선물 하루 -2배 추종",
@@ -92,8 +92,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 78.1억 주" },
-        { "label": "RSI / 제공", "value": "61.0" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "61.0" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / KODEX 인버스 +7.07% 동반 100점",
       "headline": "전일 -6.16% 급락의 기계적 반영",

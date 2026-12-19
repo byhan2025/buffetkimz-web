@@ -66,6 +66,10 @@ SITE_URL="${SITE_URL:-}"
 BASE_PATH="${BASE_PATH:-}"
 # 도메인 전환 스위치(2026-12-18) — deploy_pages.sh 와 같은 규칙.
 # public/CNAME 파일을 켜거나 CUSTOM_DOMAIN=buffetkimz.com · DOMAIN_MODE=1 이면 루트 도메인 빌드.
+# 전환 순서(2026-12-19): ① public/CNAME(내용 buffetkimz.com)을 먼저 켜고 커밋·푸시 → ② 이 스크립트 deploy로
+#   도메인 루트 빌드 + dist/CNAME 배포 → ③ GitHub Pages 커스텀 도메인 연결. Pages에 도메인이 걸려 있거나
+#   gh-pages에 CNAME이 남아 있는데 도메인 스위치가 없으면 deploy_pages.sh(check_domain_switch_order)가
+#   서브패스 빌드로 덮지 않고 exit 1로 중단한다.
 _DOMAIN="${CUSTOM_DOMAIN:-}"
 if [ -z "$_DOMAIN" ] && [ -f public/CNAME ]; then
   _DOMAIN="$(tr -d '\r\n' < public/CNAME | tr -d ' ')"

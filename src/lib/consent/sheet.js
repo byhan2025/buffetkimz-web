@@ -113,7 +113,7 @@ export function drawConsentSheet(ctx, record, opts) {
   ctx.fillText("진료자료 활용 동의서", pad, px(78));
   ctx.font = `500 ${px(13)}px ${FONT_SANS}`;
   ctx.fillStyle = "#c7d3e2";
-  ctx.fillText("확인증 · 계약 전 알릴의무 확인 및 보장 상담용", pad, px(104));
+  ctx.fillText("확인증 · 계약 전 알릴의무 확인용", pad, px(104));
 
   ctx.textAlign = "right";
   ctx.fillStyle = "#ffffff";
@@ -200,7 +200,7 @@ export function drawConsentSheet(ctx, record, opts) {
   ctx.font = `500 ${px(10)}px ${FONT_SANS}`;
   const retention =
     `보유기간: 목적 달성 후 지체 없이 파기(최대 ${RETENTION_DAYS}일) · ` +
-    "동의 거부권: 동의를 거부할 수 있으며, 거부하면 진료자료를 활용한 고지 확인과 보장 상담이 어렵습니다.";
+    "동의 거부권: 동의를 거부할 수 있으며, 거부하면 진료자료를 활용한 고지 확인이 어렵습니다.";
   drawWrapped(ctx, retention, pad, y + px(8), contentW, px(12.5), 2);
   y += px(32);
 
@@ -259,7 +259,7 @@ export function drawConsentSheet(ctx, record, opts) {
   ctx.font = `500 ${px(9.5)}px ${FONT_SANS}`;
   const note =
     `이 확인증은 고객 기기에서 만들어졌으며 서버로 전송되지 않았습니다. 받은 진료자료와 확인증 사본은 확인 후 ${RETENTION_DAYS}일 안에 파기합니다. ` +
-    "이 동의서는 상담 전 확인용이며, 보험회사 청약서의 고지의무를 대신하지 않습니다.";
+    "이 동의서는 계약 전 확인용이며, 보험회사 청약서의 고지의무를 대신하지 않습니다.";
   drawWrapped(ctx, note, pad, y, contentW, px(13), 3);
 
   // ── 가상 예시 표식

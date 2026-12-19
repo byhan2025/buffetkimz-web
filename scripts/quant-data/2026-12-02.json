@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NASDAQ / TSLA",
       "name": "테슬라",
       "sub": "전기차·에너지·로봇 · 자율주행",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 3,479만 주" },
-        { "label": "RSI / 제공", "value": "63.4" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "63.4" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 나스닥 +1.31%보다 큰 +2.59%",
       "headline": "3거래일 연속 오른 미국장에서 다시 1위",
@@ -44,7 +44,7 @@
       "bg": "bg-tesla-ev.png"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NYSE ARCA / XLC",
       "name": "미국 통신서비스 섹터",
       "sub": "Communication Services Select Sector SPDR",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 790.5만 주" },
-        { "label": "RSI / 제공", "value": "56.8" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "56.8" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 메타 +2.29%·알파벳 +1.63%가 견인",
       "headline": "빅테크 통신·미디어가 미국 ETF 1위",
@@ -68,7 +68,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KRX / 138040",
       "name": "메리츠금융지주",
       "sub": "금융지주 · 보험·증권·캐피탈",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 15.0만 주" },
-        { "label": "RSI / 제공", "value": "53.8" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "53.8" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 보험업종 +3.91%·포스코퓨처엠 +1.59% 뒤이어",
       "headline": "코스피 5,280선 회복, 금융지주가 국내 1위",
@@ -92,7 +92,7 @@
       "bg": "bg-kr-finance.png"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 091180",
       "name": "KODEX 자동차",
       "sub": "자동차 섹터 · 현대차·기아 등 국내 자동차주 추종",
@@ -103,8 +103,8 @@
       "tone": "down",
       "metrics": [
         { "label": "거래량", "value": "약 18.3만 주" },
-        { "label": "RSI / 제공", "value": "50.7" },
-        { "label": "골든 시그널 / 제공", "value": "95점", "emphasis": true }
+        { "label": "RSI", "value": "50.7" },
+        { "label": "골든 시그널", "value": "95점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 하루 조정에도 배열은 유지",
       "headline": "쉬어간 자동차, 정배열은 그대로",

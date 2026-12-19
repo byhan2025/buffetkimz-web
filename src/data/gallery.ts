@@ -115,10 +115,10 @@ export const galleryItems: GalleryItem[] = [
     tags: ["퀀트 스크리닝", "골든 시그널", "미국 주식", "국내 주식", "ETF"],
     slides: [
       { src: "/gallery/quant-screening-daily/01.webp", width: 1080, height: 1350, alt: "표지 — 4대 시장 퀀트 스크리닝, 미국 주식 NFLX·미국 ETF XLC·국내 주식 삼성전기·국내 ETF 미국채울트라30년", caption: "표지 — 골든 시그널로 본 4종목" },
-      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 / 제공 스크리닝 1위 — 넷플릭스 $59.60 (+1.76%), 거래량 51,897,234주, RSI / 제공 50.7, 골든 시그널 / 제공 90점", caption: "미국 주식 1위 — 넷플릭스 $59.60 (+1.76%)" },
-      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF / 제공 스크리닝 1위 — 커뮤니케이션 서비스 ETF $108.80 (+0.73%), 거래량 7,500,314주, RSI / 제공 58.7, 골든 시그널 / 제공 90점", caption: "미국 ETF 1위 — 커뮤니케이션 서비스 ETF $108.80 (+0.73%)" },
-      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 / 제공 스크리닝 1위 — 삼성전기 946,000원 (+4.07%), 거래량 659,761주, RSI / 제공 64.1, 골든 시그널 / 제공 100점", caption: "국내 주식 1위 — 삼성전기 946,000원 (+4.07%)" },
-      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF / 제공 스크리닝 1위 — KODEX 미국채울트라30년선물(H) 7,345원 (+0.14%), 거래량 18,013주, RSI / 제공 54.8, 골든 시그널 / 제공 100점", caption: "국내 ETF 1위 — KODEX 미국채울트라30년선물(H) 7,345원 (+0.14%)" },
+      { src: "/gallery/quant-screening-daily/02.webp", width: 1080, height: 1350, alt: "미국 주식 스크리닝 1위 — 넷플릭스 $59.60 (+1.76%), 거래량 51,897,234주, RSI 50.7, 골든 시그널 90점", caption: "미국 주식 1위 — 넷플릭스 $59.60 (+1.76%)" },
+      { src: "/gallery/quant-screening-daily/03.webp", width: 1080, height: 1350, alt: "미국 ETF 스크리닝 1위 — 커뮤니케이션 서비스 ETF $108.80 (+0.73%), 거래량 7,500,314주, RSI 58.7, 골든 시그널 90점", caption: "미국 ETF 1위 — 커뮤니케이션 서비스 ETF $108.80 (+0.73%)" },
+      { src: "/gallery/quant-screening-daily/04.webp", width: 1080, height: 1350, alt: "국내 주식 스크리닝 1위 — 삼성전기 946,000원 (+4.07%), 거래량 659,761주, RSI 64.1, 골든 시그널 100점", caption: "국내 주식 1위 — 삼성전기 946,000원 (+4.07%)" },
+      { src: "/gallery/quant-screening-daily/05.webp", width: 1080, height: 1350, alt: "국내 ETF 스크리닝 1위 — KODEX 미국채울트라30년선물(H) 7,345원 (+0.14%), 거래량 18,013주, RSI 54.8, 골든 시그널 100점", caption: "국내 ETF 1위 — KODEX 미국채울트라30년선물(H) 7,345원 (+0.14%)" },
       { src: "/gallery/quant-screening-daily/06.webp", width: 1080, height: 1350, alt: "개장 전, 세 가지 체크포인트 — 미국장 마감 S&P500 6,974.08 (+1.17%) / 나스닥 23,448.50 (+1.48%), 개장 전 시그널 미국 NFLX·XLC / 국내 삼성전기·미국채울트라30년, 환율·국내장 원/달러(08:20 역외) 1,354.61원 / 코스피 5,039.69 (+0.59%)", caption: "마무리 — 개장 전 체크포인트 3" },
     ],
     basis:

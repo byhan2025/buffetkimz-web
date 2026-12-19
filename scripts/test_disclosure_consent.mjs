@@ -11,7 +11,7 @@
  *  4. 작성 완료 조건 — 성명·연락처·생년월일·필수 2개·서명
  *  5. 동의번호 형식과 한국 시간 날짜
  *  6. 요약·안내 문구에 들어가야 하는 값(동의번호·보관기간·가상 예시 경고)
- *  7. 다섯 약속·동의 항목 구성(필수 2·선택 1)
+ *  7. 다섯 약속·동의 항목 구성(필수 2)
  */
 import assert from "node:assert/strict";
 import {
@@ -48,7 +48,7 @@ const valid = {
   name: "홍길동",
   phone: "010-1234-5678",
   birth: "1981-08-23",
-  checks: { privacy: true, sensitive: true, contact: false },
+  checks: { privacy: true, sensitive: true },
   hasSignature: true,
 };
 
@@ -112,12 +112,12 @@ check("생년월일 무효", () => {
   assert.ok(r.errors.birth);
 });
 check("필수 동의 누락", () => {
-  const r = validateConsent({ ...valid, checks: { privacy: true, sensitive: false, contact: true } }, TODAY);
+  const r = validateConsent({ ...valid, checks: { privacy: true, sensitive: false } }, TODAY);
   assert.equal(r.ok, false);
   assert.ok(r.errors.required);
 });
-check("선택 동의만 없으면 통과", () => {
-  const r = validateConsent({ ...valid, checks: { privacy: true, sensitive: true, contact: false } }, TODAY);
+check("유효한 작성(필수 2개 모두 동의)", () => {
+  const r = validateConsent({ ...valid, checks: { privacy: true, sensitive: true } }, TODAY);
   assert.equal(r.ok, true);
 });
 check("서명 없음", () => {
@@ -149,15 +149,17 @@ const record = {
   name: "홍길동",
   phone: "010-1234-5678",
   birth: "1981-08-23",
-  checks: { privacy: true, sensitive: true, contact: false },
+  checks: { privacy: true, sensitive: true },
   hasSignature: true,
   example: false,
 };
 check("요약에 핵심 값", () => {
   const s = buildSummary(record);
-  for (const t of ["DC-20261127-AB12", "2026년 11월 27일 15:04", "홍길동", "010-1234-5678", "미동의(선택)", "30일"]) {
+  for (const t of ["DC-20261127-AB12", "2026년 11월 27일 15:04", "홍길동", "010-1234-5678", "개인정보 수집·이용: 동의", "30일"]) {
     assert.ok(s.includes(t), `요약에 '${t}' 없음`);
   }
+  const s2 = buildSummary({ ...record, checks: { privacy: true, sensitive: false } });
+  assert.ok(s2.includes("미동의"), "미동의");
 });
 check("가상 예시 경고", () => {
   const s = buildSummary({ ...record, example: true });
@@ -182,13 +184,17 @@ check("다섯 약속", () => {
   assert.ok(PROMISES[1].title.includes("인증서"));
   assert.ok(PROMISES[4].title.includes("30일"));
 });
-check("필수 2·선택 1", () => {
-  assert.equal(CONSENT_ITEMS.length, 3);
+check("필수 2개", () => {
+  assert.equal(CONSENT_ITEMS.length, 2);
   assert.deepEqual(CONSENT_ITEMS.filter((i) => i.required).map((i) => i.key), ["privacy", "sensitive"]);
-  assert.equal(CONSENT_ITEMS.filter((i) => !i.required)[0].key, "contact");
+  assert.equal(CONSENT_ITEMS.filter((i) => !i.required).length, 0);
   const privacy = CONSENT_ITEMS[0];
   const keys = privacy.lines.map(([k]) => k);
   for (const k of ["목적", "항목", "보유기간", "거부권"]) assert.ok(keys.includes(k), `'${k}' 없음`);
+});
+check("상담·후속 연락 동의 문구 없음", () => {
+  const all = JSON.stringify(CONSENT_ITEMS) + JSON.stringify(PROMISES) + buildGuide(record, "https://buffetkimz.com/apps/disclosure-consent/run/");
+  for (const w of ["상담 안내", "후속 연락", "보장 상담"]) assert.ok(!all.includes(w), `'${w}' 남아 있음`);
 });
 check("서식 버전", () => assert.match(CONSENT_FORM_VERSION, /^\d{4}-\d{2}-\d{2}$/));
 

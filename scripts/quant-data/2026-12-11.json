@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NYSE / ABBV",
       "name": "애브비",
       "sub": "AbbVie · 제약 · 바이오",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 656.8만 주" },
-        { "label": "RSI / 제공", "value": "61.3" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "61.3" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 META($649.34)·3위 CMCSA($26.28)",
       "headline": "미 증시 50종목 중 46개 하락 속 제약·방어주 1위",
@@ -44,7 +44,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NASDAQ / SQQQ",
       "name": "ProShares SQQQ",
       "sub": "나스닥 100 3배 인버스 ETF",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 7,750.7만 주" },
-        { "label": "RSI / 제공", "value": "49.8" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "49.8" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 TLT($81.55, +0.59%)·3위 AGG($96.09, +0.19%)",
       "headline": "기술주 급락 속 나스닥 인버스·장기국채 상위권",
@@ -68,7 +68,7 @@
       "bg": "bg-03-treasury-vault.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KOSPI / 066570",
       "name": "LG전자",
       "sub": "가전 · 전장 · B2B 솔루션",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 166.3만 주" },
-        { "label": "RSI / 제공", "value": "63.0" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "63.0" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 SK하이닉스(+3.17%)·3위 대한항공(+2.58%)",
       "headline": "가전·반도체 동반 상승 속 LG전자 +4.03% 1위",
@@ -92,7 +92,7 @@
       "bg": "bg-04-telecom-5g.webp"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 122630",
       "name": "KODEX 레버리지",
       "sub": "코스피 200 일간 2배 추종 ETF",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 2,390.7만 주" },
-        { "label": "RSI / 제공", "value": "59.0" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "59.0" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 TIGER 중소형(+2.50%)·3위 TIGER 2차전지TOP10(+2.37%)",
       "headline": "코스피 1.71% 반등에 레버리지 ETF 100점 1위",

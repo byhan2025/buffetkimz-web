@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NASDAQ / PEP",
       "name": "펩시코",
       "sub": "음료·스낵 · 펩시·게토레이·프리토레이",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 308.6만 주" },
-        { "label": "RSI / 제공", "value": "57.4" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "57.4" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 버크셔해서웨이 100점 동률·코카콜라 95점",
       "headline": "반도체 급등일에도 1위는 음료·스낵",
@@ -44,7 +44,7 @@
       "bg": "bg-consumer-staples.png"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NYSE ARCA / XLP",
       "name": "미국 필수소비재 섹터",
       "sub": "Consumer Staples Select Sector SPDR",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 1,221.5만 주" },
-        { "label": "RSI / 제공", "value": "64.4" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "64.4" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / BNDX 100점 동률·TLT -1.18%는 85점",
       "headline": "필수소비재 ETF는 100점, 채권형은 85점으로",
@@ -68,7 +68,7 @@
       "bg": "bg-staples-warehouse.png"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KRX / 068270",
       "name": "셀트리온",
       "sub": "바이오의약품·항체 바이오시밀러",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 64.5만 주" },
-        { "label": "RSI / 제공", "value": "58.1" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "58.1" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 유한양행·HMM·크래프톤 100점 동률",
       "headline": "코스닥 +8.13% 급반등 뒤 월요일 개장 1위",
@@ -92,7 +92,7 @@
       "bg": "bg-yuhan-bio.png"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 385560",
       "name": "KBSTAR 국고채30년",
       "sub": "KIS국고채30년Enhanced · 국내 초장기 국채",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 6.8만 주" },
-        { "label": "RSI / 제공", "value": "63.5" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "63.5" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / KODEX 바이오 +7.99%·TIGER 국고채10년 85점",
       "headline": "금리 변동 속에서도 초장기 국채 100점",

@@ -1,5 +1,5 @@
 /**
- * 보장분석 요약 엔진 — 담보 목록을 주요 보장 그룹으로 묶고, 기존과 제안을 비교한다.
+ * 보장분석 요약 엔진 — 담보 목록을 주요 보장 그룹으로 묶고, 기존과 조정안을 비교한다.
  *
  * 쓰는 곳
  *  · buffetkimz.com — `src/components/tools/BojangSummary.tsx` 가 ES 모듈로 직접 import
@@ -662,7 +662,7 @@ export function readDocument(text, opts = {}) {
  * 담보 목록 → 그룹 요약.
  *
  * opts
- *  · label      자료 이름('보유', '제안' 등)
+ *  · label      자료 이름('보유', '조정안' 등)
  *  · premium    월 보험료 합계(원)
  *  · contracts  계약 건수
  *  · contractsMeta 계약 원장([{insurer, product, startDate, premium, payTerm, coverTerm}]) — 계약 단위 표에 보험료를 채운다
@@ -948,7 +948,7 @@ function buildChecks(groups, list, ctx) {
 const normKey = (s) => String(s || "").replace(/[\s()[\]]/g, "").replace(/무배당|특약|갱신형|비갱신형/g, "");
 
 /**
- * 기존 vs 제안 비교.
+ * 기존 vs 조정안 비교.
  * 그룹 단위 증감과, 같은 이름 담보의 금액 차이를 함께 낸다.
  */
 export function compare(before, after) {
@@ -1369,7 +1369,7 @@ function pillarValue(measure, items) {
 }
 
 /**
- * 보유 담보(또는 보유+제안) → 25개 기둥의 충족·부족·미보유와 '보장 기둥 N / 25'.
+ * 보유 담보(또는 보유+조정안) → 25개 기둥의 충족·부족·미보유와 '보장 기둥 N / 25'.
  *  · 충족(met)   : 기준금액 이상
  *  · 부족(short) : 담보는 있지만 기준금액에 못 미침
  *  · 미보유(none): 표에 없음(0원이 아니라 '없음')
@@ -1455,7 +1455,7 @@ export function pillars(coverages, opts = {}) {
 }
 
 /**
- * 기존 vs 제안 — 기둥 단위 이동.
+ * 기존 vs 조정안 — 기둥 단위 이동.
  *  change: new(미보유→충족, 새로 세워짐) · filled(부족→충족) · up(부족끼리 증액) ·
  *          lost(충족→아래로) · dropped(있던 담보가 빠짐) · same · none(여전히 미보유)
  */
@@ -1510,7 +1510,7 @@ export function pillarCompareLines(cmp) {
   if (cmp.metDelta) out.push(`충족 ${cmp.metDelta > 0 ? "+" : "−"}${Math.abs(cmp.metDelta)}개`);
   if (cmp.built.length) out.push(`새로 세워지는 기둥 — ${cmp.built.map((i) => i.label).join(", ")}`);
   if (cmp.filled.length) out.push(`부족에서 충족으로 — ${cmp.filled.map((i) => i.label).join(", ")}`);
-  if (cmp.empty.length) out.push(`제안 후에도 비어 있는 기둥 ${cmp.empty.length}개`);
+  if (cmp.empty.length) out.push(`조정 후에도 비어 있는 기둥 ${cmp.empty.length}개`);
   if (cmp.lost.length) out.push(`약해지는 기둥 — ${cmp.lost.map((i) => i.label).join(", ")}`);
   return out;
 }
@@ -1685,7 +1685,7 @@ export function buildMessage(summary, opts = {}) {
   return lines.join("\n");
 }
 
-/* ────────────────────── 리모델링(유지·감액·해지·배서) 전후 비교 ────────────────────── */
+/* ────────────────────── 구성 조정(유지·감액·해지·배서) 전후 비교 ────────────────────── */
 
 /** 계약에 붙는 상태 — 화면 버튼 순서도 이 순서다. */
 export const REMODEL_STATUS = [
@@ -1732,7 +1732,7 @@ function coreOf(sum, id) {
 }
 
 /**
- * 기존 계약을 유지·감액·해지·배서로 바꾸고 새 제안을 더했을 때의 전후를 한 번에 낸다.
+ * 기존 계약을 유지·감액·해지·배서로 바꾸고 추가 구성을 더했을 때의 전후를 한 번에 낸다.
  *
  * opts
  *   contracts       계약 원장([{insurer, product, startDate, premium, payTerm, coverTerm}]) — InsureCRM
@@ -1741,8 +1741,8 @@ function coreOf(sum, id) {
  *   reduceAmounts   { [담보열쇠]: 원 }       감액 시 담보별 조정 가입금액
  *   excluded        { [담보열쇠]: true }     배서 부담보(또는 해지 계약 안에서 뺄 담보)
  *   endorseNote     { [계약열쇠]: '부담보 …' } 배서 메모
- *   proposal        [담보 rows]              신규 제안(기존 유지분에 더한다)
- *   proposalPremium 원                       신규 제안 월 보험료 합계
+ *   proposal        [담보 rows]              추가 구성(기존 유지분에 더한다)
+ *   proposalPremium 원                       추가 구성 월 보험료 합계
  *   beforePremium   원                       보유 쪽 월 보험료(원장 합계가 우선)
  *
  * 원칙
@@ -1817,10 +1817,10 @@ export function remodel(coverages, opts = {}) {
 
   const beforePremium = opts.beforePremium != null ? Number(opts.beforePremium) || 0 : ct.premium;
   const afterPremiumOut = premiumUnknown && !afterPremium ? null : afterPremium;
-  /* 신규 제안도 '후'의 담보로 함께 센다 — 기존 유지분 + 신규 제안이 리모델링 후 보장이다. */
+  /* 추가 구성도 '후'의 담보로 함께 센다 — 기존 유지분 + 추가 구성이 조정 후 구성이다. */
   const afterAll = [...afterRows, ...proposal];
   const beforeSum = summarize(list, { label: "보유", premium: beforePremium, contracts: ct.count });
-  const afterSum = summarize(afterAll, { label: "리모델링 후", premium: afterPremiumOut, contracts: null });
+  const afterSum = summarize(afterAll, { label: "조정 후 구성", premium: afterPremiumOut, contracts: null });
   const cmp = compare(list, afterAll);
   const delta = beforePremium != null && afterPremiumOut != null ? afterPremiumOut - beforePremium : null;
 
@@ -1849,7 +1849,7 @@ export function remodel(coverages, opts = {}) {
     const who = c.unnamed ? "(계약 구분 없음)" : `${c.insurer || ""} ${c.product || ""}`.trim();
     lines.push(`${who} — ${c.statusLabel}${c.status === "cancel" ? "" : c.afterPremium != null ? ` · 월 ${c.afterPremium.toLocaleString("ko-KR")}원` : " · 보험료 확인 필요"}${c.note ? ` (${c.note})` : ""}`);
   }
-  if (proposal.length) lines.push(`신규 제안 ${proposal.length}건 · 월 ${proposalPremium.toLocaleString("ko-KR")}원`);
+  if (proposal.length) lines.push(`추가 구성 ${proposal.length}건 · 월 ${proposalPremium.toLocaleString("ko-KR")}원`);
   const weak = core.filter((g) => g.measure !== "presence" && g.delta < 0);
   if (weak.length) lines.push(`줄어드는 5대 담보 — ${weak.map((g) => g.label).join(", ")}`);
 
@@ -1857,7 +1857,7 @@ export function remodel(coverages, opts = {}) {
     format: "bojang-remodel/1",
     at: opts.at || "",
     name: opts.name || "",
-    label: "리모델링 전후 비교",
+    label: "구성 조정 전후 비교",
     contracts,
     changedCount: changed.length,
     statusCounts: REMODEL_STATUS.reduce((a, s) => ((a[s.key] = contracts.filter((c) => c.status === s.key).length), a), {}),
@@ -1913,7 +1913,7 @@ export function remodelMessage(model, opts = {}) {
     for (const c of kept) lines.push(`· ${c.unnamed ? "계약 구분 없음" : `${c.insurer || "보험사"} ${c.product || ""}`.trim()} · 월 ${won(c.afterPremium)}`);
   }
   if (model.proposal.length) {
-    lines.push("", "새로 제안하는 담보");
+    lines.push("", "추가 구성 담보");
     for (const r of model.proposal.slice(0, 8)) {
       const v = r.kind === "daily" ? `일 ${formatMan(r.amount)}` : r.kind === "rate" ? `${r.rate || ""} 비율` : formatMan(r.amount);
       lines.push(`· ${r.name} ${v}${r.premium ? ` · 월 ${won(r.premium)}` : ""}`);
@@ -1936,7 +1936,7 @@ export function remodelSheet(model, opts = {}) {
   const won = (n) => (n == null ? "" : Number(n));
   const man = (n) => (n == null ? "" : Math.round(Number(n) / 10000));
   const aoa = [];
-  aoa.push([`${opts.name || model.name || "고객"} 보장 리모델링 전후 비교`]);
+  aoa.push([`${opts.name || model.name || "고객"} 보장 구성 조정 전후 비교`]);
   aoa.push([`작성일 ${opts.date || model.at || ""}`, `담당 ${(opts.agent && opts.agent.name) || ""}`]);
   aoa.push([]);
   aoa.push(["월 보험료", "전", "후", "증감"]);
@@ -1961,7 +1961,7 @@ export function remodelSheet(model, opts = {}) {
   }
   if (model.proposal.length) {
     aoa.push([]);
-    aoa.push(["신규 제안", "그룹", "금액(만원)", "월 보험료(원)"]);
+    aoa.push(["추가 구성", "그룹", "금액(만원)", "월 보험료(원)"]);
     for (const r of model.proposal) {
       const group = GROUP_BY_ID[r.group];
       aoa.push([r.name, group ? group.label : r.group || "", r.kind === "daily" ? man(r.amount) : r.kind === "rate" ? (r.rate || "") : man(r.amount), won(r.premium)]);
@@ -2290,14 +2290,14 @@ export function buildBookHTML(summary, opts = {}) {
           : ""
       }${
         cpil.empty.length
-          ? `<p class="judge">제안 후에도 비어 있는 기둥 <span class="cnt">${cpil.empty.length}</span> — ${cpil.empty.map((i) => `<span class="chip2 none">${esc(i.label)}</span>`).join(" ")}</p>`
+          ? `<p class="judge">조정 후에도 비어 있는 기둥 <span class="cnt">${cpil.empty.length}</span> — ${cpil.empty.map((i) => `<span class="chip2 none">${esc(i.label)}</span>`).join(" ")}</p>`
           : ""
       }${
         cpil.lost.length ? `<p class="judge">약해지는 기둥 — ${cpil.lost.map((i) => `<span class="chip2 warn">${esc(i.label)}</span>`).join(" ")}</p>` : ""
       }`
     : "";
   const cmpHTML = cmp
-    ? `<section class="day"><h2>제안 비교</h2>${cmpPillarHTML}<table><thead><tr><th>그룹</th><th class="r">보유</th><th class="r">제안</th><th class="r">증감</th></tr></thead><tbody>${cmp.groups
+    ? `<section class="day"><h2>조정안 비교</h2>${cmpPillarHTML}<table><thead><tr><th>그룹</th><th class="r">보유</th><th class="r">조정안</th><th class="r">증감</th></tr></thead><tbody>${cmp.groups
         .filter((g) => g.status !== "none")
         .map((g) => `<tr><td>${esc(g.label)}</td><td class="r">${g.before.count ? man(g.before.lump) : "—"}</td><td class="r">${g.after.count ? man(g.after.lump) : "—"}</td><td class="r">${g.delta === 0 ? "—" : `${g.delta > 0 ? "+" : ""}${man(g.delta)}`}</td></tr>`)
         .join("")}</tbody></table></section>`

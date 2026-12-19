@@ -19,7 +19,7 @@ import {
 } from "../../lib/consent/engine.js";
 import { makeConsentPdf, makeConsentPng } from "../../lib/consent/sheet.js";
 
-type Checks = { privacy: boolean; sensitive: boolean; contact: boolean };
+type Checks = { privacy: boolean; sensitive: boolean };
 
 type Record_ = {
   no: string;
@@ -33,7 +33,7 @@ type Record_ = {
   example: boolean;
 };
 
-const EMPTY_CHECKS: Checks = { privacy: false, sensitive: false, contact: false };
+const EMPTY_CHECKS: Checks = { privacy: false, sensitive: false };
 
 const inputCls =
   "mt-1.5 w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-[14px] text-ink placeholder:text-ink-faint focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/15";
@@ -242,7 +242,7 @@ export default function DisclosureConsent({ compact = false }: { compact?: boole
     setName("홍길동");
     setPhone("010-1234-5678");
     setBirth("1981-08-23");
-    setChecks({ privacy: true, sensitive: true, contact: true });
+    setChecks({ privacy: true, sensitive: true });
     setErrors({});
     setExample(true);
     setDone(null);
@@ -496,7 +496,7 @@ export default function DisclosureConsent({ compact = false }: { compact?: boole
               동의 항목
             </h2>
             <p className="mt-0.5 text-[12px] text-ink-muted">
-              필수 2개에 체크해 주세요. 선택 항목은 동의하지 않아도 됩니다.
+              필수 2개 항목에 모두 체크해 주세요.
             </p>
             <div className="mt-3 space-y-2.5">
               {CONSENT_ITEMS.map((item) => (
@@ -688,7 +688,7 @@ export default function DisclosureConsent({ compact = false }: { compact?: boole
       )}
 
       <p className="text-[11.5px] leading-relaxed text-ink-faint">
-        이 동의서는 상담 전 확인용 서식입니다. 보험회사 청약서의 고지의무를 대신하지 않으며, 최종 문구는 소속 회사의 개인정보 처리방침과 동의서 양식을 함께 확인하세요.
+        이 동의서는 계약 전 확인용 서식입니다. 보험회사 청약서의 고지의무를 대신하지 않으며, 최종 문구는 소속 회사의 개인정보 처리방침과 동의서 양식을 함께 확인하세요.
         <span className="mono ml-1">서식 v{CONSENT_FORM_VERSION}</span>
       </p>
     </div>

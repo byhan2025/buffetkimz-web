@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NASDAQ / AMGN",
       "name": "암젠",
       "sub": "글로벌 바이오테크 · 의약품",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 355.9만 주" },
-        { "label": "RSI / 제공", "value": "56.9" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "56.9" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / IBM +2.48%도 100점 동률 기록",
       "headline": "반도체 쉬어간 밤, 바이오가 미국 1위",
@@ -44,7 +44,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NYSE ARCA / XLU",
       "name": "미국 유틸리티 섹터",
       "sub": "Utilities Select Sector SPDR",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 2,387.7만 주" },
-        { "label": "RSI / 제공", "value": "58.2" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "58.2" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 방어적 배당·전력 섹터로 순환매",
       "headline": "다우 7거래일 연속 상승 속 유틸리티 강세",
@@ -68,7 +68,7 @@
       "bg": "bg-03-treasury-vault.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KRX / 009150",
       "name": "삼성전기",
       "sub": "IT부품 · MLCC·반도체 기판",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 103.7만 주" },
-        { "label": "RSI / 제공", "value": "56.8" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "56.8" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / SK하이닉스 +2.46%도 100점 동률",
       "headline": "코스피 5거래일 연속 상승, IT부품이 국내 1위",
@@ -92,7 +92,7 @@
       "bg": "bg-04-telecom-5g.webp"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 396500",
       "name": "TIGER 2차전지TOP10",
       "sub": "국내 2차전지 대표 10종목 추종",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 1,019.5만 주" },
-        { "label": "RSI / 제공", "value": "49.8" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "49.8" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 4대 시장 1위 모두 100점 기록",
       "headline": "거래량 1,019만 주 동반한 2차전지 ETF 1위",

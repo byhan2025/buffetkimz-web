@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NASDAQ / AVGO",
       "name": "브로드컴",
       "sub": "Broadcom · 반도체 · AI 인프라",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 3,125.5만 주" },
-        { "label": "RSI / 제공", "value": "69.5" },
-        { "label": "골든 시그널 / 제공", "value": "85점", "emphasis": true }
+        { "label": "RSI", "value": "69.5" },
+        { "label": "골든 시그널", "value": "85점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 PG($171.84, 85점)·3위 CMCSA($25.79, 85점)",
       "headline": "하락장 속 브로드컴 +0.53% 버티며 85점 1위",
@@ -44,7 +44,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NASDAQ / SQQQ",
       "name": "ProShares UltraPro Short QQQ",
       "sub": "나스닥 100 지수 일별 -3배 인버스 ETF",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 5,598.0만 주" },
-        { "label": "RSI / 제공", "value": "53.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "53.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 LQD($104.07, 100점)·3위 VCIT($79.43, 100점)",
       "headline": "이틀째 하락에 인버스 SQQQ·채권 ETF 100점 상단",
@@ -68,7 +68,7 @@
       "bg": "bg-03-treasury-vault.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KRX / 030200",
       "name": "KT",
       "sub": "통신 · 유무선 네트워크 · B2B",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 87.3만 주" },
-        { "label": "RSI / 제공", "value": "57.1" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "57.1" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 현대모비스(389,000원, 95점)·3위 LG전자(151,400원, 95점)",
       "headline": "코스피 -2.36% 속 통신주 KT +2.61%로 100점 1위",
@@ -92,7 +92,7 @@
       "bg": "bg-04-telecom-5g.webp"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 233740",
       "name": "KODEX 코스닥150레버리지",
       "sub": "코스닥 150 지수 일별 2배 레버리지 ETF",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 1억 5,335만 주" },
-        { "label": "RSI / 제공", "value": "59.3" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "59.3" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 2위 KODEX 코스닥150(+1.36%)·3위 KODEX 바이오(+0.98%)",
       "headline": "코스닥 상대 강세에 레버리지 ETF +2.63% 1위",

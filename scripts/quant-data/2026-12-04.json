@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NASDAQ / CSCO",
       "name": "시스코 시스템즈",
       "sub": "네트워크 장비 · 엔터프라이즈 보안",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 3,247.0만 주" },
-        { "label": "RSI / 제공", "value": "58.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "58.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 캐터필러 +1.70%도 100점 동률 기록",
       "headline": "네트워크장비 강세 타고 미국 주식 1위",
@@ -44,7 +44,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NASDAQ / SOXX",
       "name": "미국 반도체 ETF",
       "sub": "iShares Semiconductor ETF",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 3,470.8만 주" },
-        { "label": "RSI / 제공", "value": "45.7" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "45.7" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 필라델피아 반도체 10,002.26(+3.90%)",
       "headline": "반도체지수 1만 선 돌파와 함께 ETF 1위",
@@ -68,7 +68,7 @@
       "bg": "bg-03-treasury-vault.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KRX / 034020",
       "name": "두산에너빌리티",
       "sub": "원전 · 발전플랜트 · 중공업",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 481.6만 주" },
-        { "label": "RSI / 제공", "value": "63.0" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "63.0" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 삼성전기 +6.53%·한화오션 +6.21%도 100점",
       "headline": "코스피 6거래일 연속 상승, 원전·중공업 1위",
@@ -92,7 +92,7 @@
       "bg": "bg-04-telecom-5g.webp"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 233740",
       "name": "KODEX 코스닥150레버리지",
       "sub": "코스닥150 일간 수익률 2배 추종",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 1억 3,085.1만 주" },
-        { "label": "RSI / 제공", "value": "58.7" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "58.7" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / KODEX 레버리지 +6.61%도 100점 동률",
       "headline": "코스닥 756선 회복 속 레버리지 ETF 1위",

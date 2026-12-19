@@ -18,7 +18,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NASDAQ / CMCSA",
       "name": "컴캐스트",
       "sub": "미디어·통신·브로드밴드",
@@ -29,8 +29,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 2,675만 주" },
-        { "label": "RSI / 제공", "value": "56.7" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "56.7" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 홈디포(HD) +2.20% 100점 동률",
       "headline": "반도체 차익실현 속 통신·가치주로 순환매",
@@ -39,7 +39,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NYSE ARCA / XLP",
       "name": "미국 필수소비재 섹터",
       "sub": "Consumer Staples Select Sector SPDR",
@@ -50,8 +50,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 2,166만 주" },
-        { "label": "RSI / 제공", "value": "49.7" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "49.7" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 11월 소비자신뢰지수 103.3 최고",
       "headline": "기술주 변동성 커지자 필수소비재로 자금 이동",
@@ -60,7 +60,7 @@
       "bg": "bg-consumer-staples.png"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KRX / 086790",
       "name": "하나금융지주",
       "sub": "금융지주·은행·배당주",
@@ -71,8 +71,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 67.8만 주" },
-        { "label": "RSI / 제공", "value": "58.7" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "58.7" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 카카오뱅크(323410) +2.65% 100점 동률",
       "headline": "코스피 5천피 회복일 외국인·기관 동반 매수 유입",
@@ -81,7 +81,7 @@
       "bg": "bg-kr-finance.png"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 091170",
       "name": "KODEX 은행",
       "sub": "KRX 은행 지수 추종",
@@ -92,8 +92,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 29.8만 주" },
-        { "label": "RSI / 제공", "value": "55.4" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "55.4" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 국내 금융·은행 섹터 동반 100점",
       "headline": "개별주와 섹터 ETF 모두 정배열 골든 시그널",

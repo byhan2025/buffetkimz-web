@@ -7,7 +7,7 @@
  *    문구를 고치면 두 곳을 함께 고친다.
  *
  * 통신·DOM 코드를 넣지 않는다. 입력값은 브라우저 안에서만 다룬다.
- * 이 동의서는 법률 자문이 아니라 상담 전 확인용 서식이며, 최종 문구는 소속 회사의
+ * 이 동의서는 법률 자문이 아니라 계약 전 확인용 서식이며, 최종 문구는 소속 회사의
  * 개인정보 처리방침·동의서 양식으로 한 번 더 확인한다.
  */
 
@@ -34,7 +34,7 @@ export const PROMISES = [
   {
     no: 4,
     title: "병력·고지 확인에만 사용합니다",
-    body: "계약 전 알릴의무 확인과 보장 상담 목적으로만 쓰고, 다른 목적이나 제3자 제공에 쓰지 않습니다.",
+    body: "계약 전 알릴의무 확인 목적으로만 쓰고, 다른 목적이나 제3자 제공에 쓰지 않습니다.",
   },
   {
     no: 5,
@@ -50,10 +50,10 @@ export const CONSENT_ITEMS = [
     required: true,
     title: "개인정보 수집·이용 동의",
     lines: [
-      ["목적", "보험 가입 전 계약 전 알릴의무 확인 및 보장 상담"],
+      ["목적", "보험 가입 전 계약 전 알릴의무 확인"],
       ["항목", "성명, 연락처, 생년월일, 고객이 직접 제출한 심평원 진료·투약 내역"],
       ["보유기간", "목적 달성 후 지체 없이 파기(최대 30일)"],
-      ["거부권", "동의를 거부할 수 있습니다. 거부하면 진료자료를 활용한 고지 확인과 보장 상담이 어렵습니다."],
+      ["거부권", "동의를 거부할 수 있습니다. 거부하면 진료자료를 활용한 고지 확인이 어렵습니다."],
     ],
   },
   {
@@ -62,18 +62,9 @@ export const CONSENT_ITEMS = [
     title: "민감정보(건강·질병 정보) 처리 동의",
     lines: [
       ["대상", "진단명, 투약 내역, 입원·수술 이력 등 건강·질병 정보"],
-      ["목적", "계약 전 알릴의무 확인 및 보장 상담"],
+      ["목적", "계약 전 알릴의무 확인"],
       ["보유기간", "목적 달성 후 지체 없이 파기(최대 30일)"],
       ["거부권", "민감정보 처리에 동의하지 않으면 진료자료를 활용한 확인이 어렵습니다."],
-    ],
-  },
-  {
-    key: "contact",
-    required: false,
-    title: "상담 안내·후속 연락 수신 동의",
-    lines: [
-      ["내용", "보장 상담 일정 안내와 후속 연락(전화·문자·메신저)"],
-      ["안내", "선택 항목입니다. 동의하지 않아도 동의서 작성과 상담은 진행됩니다."],
     ],
   },
 ];
@@ -202,7 +193,7 @@ export function makeConsentNo(nowIso = new Date().toISOString(), random = Math.r
 
 /**
  * 작성 완료 조건을 검사한다.
- * state: { name, phone, birth, checks: {privacy, sensitive, contact}, hasSignature }
+ * state: { name, phone, birth, checks: {privacy, sensitive}, hasSignature }
  * 돌려주는 값: { ok, errors: { name?, phone?, birth?, required?, signature? }, normalized }
  */
 export function validateConsent(state, today = new Date()) {
@@ -262,7 +253,7 @@ export function buildSummary(record) {
 export function buildGuide(record, url) {
   return [
     "[진료자료 활용 동의서 안내]",
-    "보험 가입 전 계약 전 알릴의무 확인과 보장 상담을 위해 진료자료 활용 동의를 받습니다.",
+    "보험 가입 전 계약 전 알릴의무 확인을 위해 진료자료 활용 동의를 받습니다.",
     "아래 주소에서 내용을 확인하고 직접 서명해 주세요.",
     url,
     "",

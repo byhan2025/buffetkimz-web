@@ -26,6 +26,7 @@ jobs:
       - run: npm ci
       # 저장소 변수(SITE_URL·BASE_PATH)나 public/CNAME 으로 배포 주소를 바꾼다.
       # public/CNAME 파일이 있으면 루트 도메인 빌드(https://buffetkimz.com, /), 없으면 서브패스 기본값.
+      # 도메인 전환 순서(deploy/DOMAIN-SWITCH-ORDER.md): ① public/CNAME 먼저 커밋·푸시 → ② 루트 빌드 배포 → ③ GitHub Pages Custom domain 연결.
       - name: Build
         run: |
           if [ -f public/CNAME ]; then

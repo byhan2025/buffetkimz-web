@@ -345,7 +345,7 @@ export function buildBookHTML(
   },
 ): string;
 
-/* ── v3.14.0 — 리모델링(유지·감액·해지·배서) 전후 비교 ── */
+/* ── v3.14.0 — 구성 조정(유지·감액·해지·배서) 전후 비교 ── */
 export type RemodelStatus = "keep" | "reduce" | "cancel" | "endorse";
 export type RemodelContract = {
   key: string;

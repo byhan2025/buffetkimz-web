@@ -20,7 +20,7 @@
   },
   "screens": [
     {
-      "badge": "미국 주식 / 제공 스크리닝 1위",
+      "badge": "미국 주식 스크리닝 1위",
       "ticker": "NASDAQ / META",
       "name": "메타",
       "sub": "SNS · 디지털 광고 · AI",
@@ -31,8 +31,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 1,572.0만 주" },
-        { "label": "RSI / 제공", "value": "55.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "55.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 5일·20일선 상승 추세 유지",
       "headline": "반도체·테슬라 급락 속 메타 홀로 100점 1위",
@@ -44,7 +44,7 @@
       "bg": "bg-02-media-streaming.webp"
     },
     {
-      "badge": "미국 ETF / 제공 스크리닝 1위",
+      "badge": "미국 ETF 스크리닝 1위",
       "ticker": "NYSE ARCA / XLC",
       "name": "미국 통신서비스 ETF",
       "sub": "Communication Services Select Sector SPDR",
@@ -55,8 +55,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 767.6만 주" },
-        { "label": "RSI / 제공", "value": "56.7" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "56.7" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 메타 강세 동반 섹터 1위",
       "headline": "통신서비스 섹터, 미국 하락장을 역행했다",
@@ -68,7 +68,7 @@
       "bg": "bg-03-treasury-vault.webp"
     },
     {
-      "badge": "국내 주식 / 제공 스크리닝 1위",
+      "badge": "국내 주식 스크리닝 1위",
       "ticker": "KRX / 009540",
       "name": "HD한국조선해양",
       "sub": "조선 · 해양플랜트 · 지주",
@@ -79,8 +79,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "약 18.6만 주" },
-        { "label": "RSI / 제공", "value": "60.6" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "60.6" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 삼성물산(+2.60%)·POSCO홀딩스(+2.50%)도 100점",
       "headline": "코스피 약보합 속 조선·지주·철강 정배열 선방",
@@ -92,7 +92,7 @@
       "bg": "bg-04-telecom-5g.webp"
     },
     {
-      "badge": "국내 ETF / 제공 스크리닝 1위",
+      "badge": "국내 ETF 스크리닝 1위",
       "ticker": "KRX / 210780",
       "name": "TIGER 코스피고배당",
       "sub": "국내 고배당 대형주 ETF",
@@ -103,8 +103,8 @@
       "tone": "up",
       "metrics": [
         { "label": "거래량", "value": "9,321주" },
-        { "label": "RSI / 제공", "value": "53.3" },
-        { "label": "골든 시그널 / 제공", "value": "100점", "emphasis": true }
+        { "label": "RSI", "value": "53.3" },
+        { "label": "골든 시그널", "value": "100점", "emphasis": true }
       ],
       "note": "이동평균선 정배열 / 연말 배당·밸류업 수급 유입",
       "headline": "배당 시즌 앞두고 고배당 ETF가 100점 1위",

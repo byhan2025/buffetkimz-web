@@ -77,7 +77,19 @@ if (!arg("data") || !fs.existsSync(DATA_PATH)) {
 
 // ── 검증: 금지어·필수값 ──────────────────────────────────────────────────────
 const FORBIDDEN = ["실시간", "속보", "긴급", "상담 신청", "문의 주세요", "가입 권유", "지금 바로 가입", "수익 보장"];
-const data = JSON.parse(fs.readFileSync(DATA_PATH, "utf8"));
+// 2026-12-19 — 예전 템플릿에서 교체 중 남은 '/ 제공' 표기(예: '미국 주식 / 제공 스크리닝 1위', 'RSI / 제공',
+// '골든 시그널 / 제공')를 렌더 전에 걷어낸다. '1위'·'골든 시그널' 표현은 그대로 두고 잔존 '/ 제공'만 지운다.
+const stripRemnant = (v) => {
+  if (typeof v === "string") return v.replace(/\s*\/\s*제공/g, "");
+  if (Array.isArray(v)) return v.map(stripRemnant);
+  if (v && typeof v === "object") {
+    const out = {};
+    for (const [k, x] of Object.entries(v)) out[k] = stripRemnant(x);
+    return out;
+  }
+  return v;
+};
+const data = stripRemnant(JSON.parse(fs.readFileSync(DATA_PATH, "utf8")));
 const flat = [];
 const walk = (v, p = "") => {
   if (typeof v === "string") flat.push([p, v]);
@@ -540,7 +552,9 @@ if (GALLERY) {
     } else {
       const s = data.screens[c.id - 2];
       alt = `${s.badge} — ${s.name} ${s.price} (${s.change}), ${s.metrics.map((m) => `${m.label} ${m.value}`).join(", ")}`;
-      caption = `${s.badge.split(" / ")[0]} 1위 — ${s.name} ${s.price} (${s.change})`;
+      // badge에서 시장 이름만 뽑는다 — '미국 주식 / 제공 스크리닝 1위'·'미국 주식 스크리닝 1위' 둘 다 '미국 주식'으로
+      const marketName = s.badge.split(" / ")[0].replace(/\s*(?:제공\s*)?스크리닝\s*1위$/, "").replace(/\s*1위$/, "").trim();
+      caption = `${marketName} 1위 — ${s.name} ${s.price} (${s.change})`;
     }
     return { src, width: 1080, height: 1350, alt, caption };
   });
