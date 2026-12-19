@@ -2148,6 +2148,114 @@
    "formula": "365 * 30",
    "basis": "하루 한 번씩 30년을 채우는 횟수",
    "source": "이 글 계산 · 365번 × 30년"
+  },
+  {
+   "document": "finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "14명",
+   "value": 14,
+   "family": "count",
+   "formula": "14",
+   "basis": "제1255회 로또 6/45 1등 당첨자 수 — 매일경제 보도 14명. 표 머리 등수 표기의 인원",
+   "source": "매일경제 「[속보] 로또 1255회 1등 14명 나왔다…각 20억3866만원씩 잭팟」(2026. 12. 19. 21:40)"
+  },
+  {
+   "document": "finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "73명",
+   "value": 73,
+   "family": "count",
+   "formula": "73",
+   "basis": "제1255회 로또 6/45 2등 당첨자 수 — 매일경제 보도 73명",
+   "source": "매일경제(2026. 12. 19. 21:40)"
+  },
+  {
+   "document": "finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "3,266명",
+   "value": 3266,
+   "family": "count",
+   "formula": "3266",
+   "basis": "제1255회 로또 6/45 3등 당첨자 수 — 매일경제 보도 3,266명",
+   "source": "매일경제(2026. 12. 19. 21:40)"
+  },
+  {
+   "document": "finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "165,982명",
+   "value": 165982,
+   "family": "count",
+   "formula": "165982",
+   "basis": "제1255회 로또 6/45 4등 당첨자 수 — 매일경제 보도 16만5982명",
+   "source": "매일경제(2026. 12. 19. 21:40)"
+  },
+  {
+   "document": "finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "2,604,574명",
+   "value": 2604574,
+   "family": "count",
+   "formula": "2604574",
+   "basis": "제1255회 로또 6/45 5등 당첨자 수 — 매일경제 보도 260만4574명",
+   "source": "매일경제(2026. 12. 19. 21:40)"
+  },
+  {
+   "document": "finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "0원",
+   "value": 0,
+   "family": "krw",
+   "formula": "0",
+   "basis": "복권 당첨금이 건별로 200만 원 이하이면 소득세를 과세하지 않으므로 200만 원 당첨금의 세금은 0원",
+   "source": "소득세법 제84조 제2호·국세청 안내(200만 원 이하 비과세)"
+  },
+  {
+   "document": "2026-12-20-finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "14명",
+   "value": 14,
+   "family": "count",
+   "formula": "14",
+   "basis": "제1255회 로또 6/45 1등 당첨자 수 — 매일경제 보도 14명. 표 머리 등수 표기의 인원",
+   "source": "매일경제 「[속보] 로또 1255회 1등 14명 나왔다…각 20억3866만원씩 잭팟」(2026. 12. 19. 21:40)"
+  },
+  {
+   "document": "2026-12-20-finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "73명",
+   "value": 73,
+   "family": "count",
+   "formula": "73",
+   "basis": "제1255회 로또 6/45 2등 당첨자 수 — 매일경제 보도 73명",
+   "source": "매일경제(2026. 12. 19. 21:40)"
+  },
+  {
+   "document": "2026-12-20-finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "3,266명",
+   "value": 3266,
+   "family": "count",
+   "formula": "3266",
+   "basis": "제1255회 로또 6/45 3등 당첨자 수 — 매일경제 보도 3,266명",
+   "source": "매일경제(2026. 12. 19. 21:40)"
+  },
+  {
+   "document": "2026-12-20-finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "165,982명",
+   "value": 165982,
+   "family": "count",
+   "formula": "165982",
+   "basis": "제1255회 로또 6/45 4등 당첨자 수 — 매일경제 보도 16만5982명",
+   "source": "매일경제(2026. 12. 19. 21:40)"
+  },
+  {
+   "document": "2026-12-20-finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "2,604,574명",
+   "value": 2604574,
+   "family": "count",
+   "formula": "2604574",
+   "basis": "제1255회 로또 6/45 5등 당첨자 수 — 매일경제 보도 260만4574명",
+   "source": "매일경제(2026. 12. 19. 21:40)"
+  },
+  {
+   "document": "2026-12-20-finance-lotto-1255-prize-tax-net-payout-2026",
+   "text": "0원",
+   "value": 0,
+   "family": "krw",
+   "formula": "0",
+   "basis": "복권 당첨금이 건별로 200만 원 이하이면 소득세를 과세하지 않으므로 200만 원 당첨금의 세금은 0원",
+   "source": "소득세법 제84조 제2호·국세청 안내(200만 원 이하 비과세)"
   }
  ]
 }
