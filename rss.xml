@@ -9,8 +9,24 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sat, 19 Dec 2026 00:27:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:24:04 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>하루 10분이 30년에 1,825시간이 됩니다: 유산소 기준 채운 성인은 49.5%</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-09-daily-10min-30year-1825hours-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-09-daily-10min-30year-1825hours-2026/</guid>
+      <category>금융</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2025년 국민건강영양조사에서 19세 이상 성인의 유산소 신체활동 실천율은 49.5%, 근력운동 실천율은 26.4%였습니다. 하루 10분은 30년에 1,825시간이 되고, 주 30~59분 달리기는 달리지 않은 사람보다 사망위험이 28% 낮게 관찰됐습니다.</description>
+    </item>
+    <item>
+      <title>MRI에 디스크가 보여도, 영상만으로 수술을 정할 수 없는 이유</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-lumbar-disc-herniation-m51/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-lumbar-disc-herniation-m51/</guid>
+      <category>보험</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MRI에서 추간판이 보인다는 사실만으로 수술이 필요한 것은 아닙니다. 추간판탈출증은 89~92%가 비수술적 치료로 4~6주 안에 호전되며, 신경 압박과 근력 저하의 정도가 치료 선택을 가릅니다. 보존치료 4~6주와 급여 기준, M51 질병코드, 수술비·실손 약관 확인 지점을 정리했습니다.</description>
+    </item>
     <item>
       <title>미국 우량 회사채 1.85% 손실, 정크본드보다 못한 해에 갈린 것은 만기</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/invest-ai-corporate-bond-loss-duration-2026/</link>
@@ -234,22 +250,6 @@
       <category>금융</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <description>상속공제 5억 원은 상속세가 없다는 뜻이 아닙니다. 10년 안에 준 재산은 과세가액에 다시 붙고, 증여세액공제에는 비율 한도가 있습니다. 배우자와 자녀가 10억 원을 상속하고 8년 전 3억 원을 증여받았다면 상속세 1,000만 원과 증여세 4,000만 원이 남습니다.</description>
-    </item>
-    <item>
-      <title>현금을 모으는 사람이 늘 초라해 보이는 이유</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-01-cash-safety-and-assets-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-01-cash-safety-and-assets-2026/</guid>
-      <category>투자</category>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>통화량이 물가보다 빨리 불어나는 구간에서 현금의 안전함은 곧 조용한 손실입니다. M2·물가·S&amp;P500 7년 수치와 통장 3개 분리 순서를 정리합니다.</description>
-    </item>
-    <item>
-      <title>물가가 3.8%인데 금리를 더 올린다, 대출과 예금 중 먼저 정리할 쪽</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-inflation-peak-repay-vs-deposit/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-inflation-peak-repay-vs-deposit/</guid>
-      <category>경제</category>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>미국 물가지수(PCE)는 2026년 10월에도 1년 전보다 3.8% 올랐고 연준은 12월 8~9일 회의를 남겨뒀습니다. 방향을 맞히는 대신 같은 0.25%포인트가 3억 원 대출에서 연 75만 원, 1,000만 원 예금에서 연 2만 5,000원이 되는 잔액 기준으로 대출과 예금의 순서를 정리했습니다.</description>
     </item>
   </channel>
 </rss>
