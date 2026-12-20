@@ -1,0 +1,104 @@
+{
+  "slug": "column-10-productive-finance-isa-3year-dividend-2026",
+  "reviewedDraftHash": "sha256:e5549e73250bf60a398e3588490b92045a2feca0abdd6ddc129db0589cc70a39",
+  "hashAlgo": "sha256",
+  "hashSource": "draft-file",
+  "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/column-10-productive-finance-isa-3year-dividend-2026.md",
+  "scores": {
+    "content": 28,
+    "evidence": 24,
+    "search": 18,
+    "ai": 13,
+    "tech": 9
+  },
+  "total": 92,
+  "p0": [],
+  "blocking": false,
+  "reviewer": "보반과장 + 뮤즈대리",
+  "reviewedAt": "2026-12-20T16:53:03+09:00",
+  "rubric": {
+    "content": 30,
+    "evidence": 25,
+    "search": 20,
+    "ai": 15,
+    "tech": 10
+  },
+  "minTotal": 90,
+  "merge": "per-category-min",
+  "keys": [
+    {
+      "reviewer": "보반과장",
+      "key": 1,
+      "role": "수치·법령·1차 출처·닥터총괄 검수 반영 (1-Key)",
+      "scope": [
+        "국회 의안 2223419(조세특례제한법 대안) 제91조의29 조문 대조: 2027년 1월 1일 시행, 이자·배당 비과세 한도 없음, 총 2억 원·연 2,000만 원×(1+경과연수 최대 9)−누적, 계약기간 3년, 국내 자산 한정, 청년 10%·연 200만 원 소득공제",
+        "현행 조세특례제한법 제91조의18 제5항 대조: 기존 ISA 비과세 한도는 계약 해지일 기준 손익통산 순소득에 적용됨",
+        "닥터총괄 검수(426714724) 반영 확인: 2억 원 기준 연 1% 손익분기점 문구 전면 삭제, 동일 1억 원 3년·매년 배당 100만 원 예시로 교체(일반형 9만 9,000원·서민형 0원·새 계좌 0원), 5절 누적 순소득 표현 교정",
+        "농어촌특별세법 대안 2223418·재정경제부 세제개편안·제53회 국무회의·금융위 2027년 하반기 출시 보도 대조"
+      ],
+      "scores": {
+        "content": 29,
+        "evidence": 24,
+        "search": 19,
+        "ai": 14,
+        "tech": 10
+      },
+      "total": 96,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "audit_number_checks --slug column-10-productive-finance-isa-3year-dividend-2026 --fetch-sources 100/100(수치 133개·미확인 0·커버리지 100%)",
+        "audit_emphasis_marks 0개(글 124편) · 금지어 0 · 줄표 0개 · 인용구 2곳 · 형광펜 3곳",
+        "제목 43자·메타 설명 135자·태그 3개, 출처 7건 모두 URL 있음(likms.assembly.go.kr·law.go.kr·korea.kr·donga.com·news.tf.co.kr)"
+      ],
+      "reviewedAt": "2026-12-20T16:55:00+09:00"
+    },
+    {
+      "reviewer": "뮤즈대리",
+      "key": 2,
+      "role": "문안·시각·썸네일·강조 기호 (2-Key)",
+      "scope": [
+        "AI 강조 기호 전수 점검(audit_emphasis_marks 0개)",
+        "줄표 0개·매거진형 인용구 2곳·형광펜 3곳 확인",
+        "썸네일 1200×630 WebP 실물 검수(잘림·겹침·오탈자 없음, 최소 대비 8.24:1)",
+        "answer-first 구조(질문 → 숫자 답 → 설명)와 표 4행 가독성 확인",
+        "비영업 원칙·담백한 문체·과장 표현 없음 확인"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 24,
+        "search": 18,
+        "ai": 13,
+        "tech": 9
+      },
+      "total": 92,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "썸네일 렌더 보고 lines=[64,64,64]·overflow false·minContrast 8.24",
+        "제목·요약·표에서 손익분기점 표현 0건, 누적 순소득 기준 일관"
+      ],
+      "reviewedAt": "2026-12-20T16:55:00+09:00"
+    }
+  ],
+  "keyTotals": {
+    "보반과장": 96,
+    "뮤즈대리": 92
+  },
+  "gate95": {},
+  "reruns": 0,
+  "maxReruns": 3,
+  "gate": {
+    "minTotal": 90,
+    "requireHashBinding": true
+  },
+  "generator": "scripts/generate_review_json.py",
+  "generatedAt": "2026-12-20T16:53:03+09:00",
+  "warnings": [],
+  "draft": {
+    "title": "세금을 없앤 계좌는 시장을 좁혔습니다: 1억 원 3년 배당 300만 원의 세금",
+    "category": "finance",
+    "publishedAt": "2026-12-20",
+    "baseDate": "2026-12-20"
+  }
+}
