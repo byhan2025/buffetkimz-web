@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 20 Dec 2026 08:11:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:27:50 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>청년미래적금 3차 소득 문턱 폐지, 장병내일준비적금 가입기한 2029년</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-youth-future-savings-third-round-2027/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-youth-future-savings-third-round-2027/</guid>
+      <category>금융</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2027년 1분기 청년미래적금 3차 모집은 소득 요건이 사라지고 우대형 기여금이 12%에서 15%로 오릅니다. 월 50만 원씩 36개월 넣으면 기여금은 일반형 108만 원, 우대형 270만 원, 지방 중소기업 450만 원입니다. 장병내일준비적금 비과세 가입기한은 2029년 12월 31일까지 늘어납니다.</description>
+    </item>
     <item>
       <title>세금을 없앤 계좌는 시장을 좁혔습니다: 1억 원 3년 배당 300만 원의 세금</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-10-productive-finance-isa-3year-dividend-2026/</link>
@@ -242,14 +250,6 @@
       <category>금융</category>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <description>미국 개인투자자 66,465가구의 6년 매매 기록에서 비용 차감 전 연평균 수익률은 18.7%였지만 비용을 빼자 16.4%로 내려갔습니다. 회전율과 판단 근거를 대조하는 매매일지 여섯 칸을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>담석이 있는데 왜 누구는 지켜보고 누구는 수술할까: 담낭염·췌장염과 수술비·ERCP 약관</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-gallstone-cholecystitis-pancreatitis/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-gallstone-cholecystitis-pancreatitis/</guid>
-      <category>보험</category>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description>건강검진 복부 초음파에서 담석(K80)이 발견돼도 무증상이면 경과 관찰이 원칙이지만, 담낭관·총담관을 막으면 급성 담낭염(K81)이나 담석성 췌장염(K85)으로 이어집니다. 복강경 담낭절제술과 내시경 역행 담췌관 조영술(ERCP)의 수술비 약관 차이를 정리했습니다.</description>
     </item>
   </channel>
 </rss>
