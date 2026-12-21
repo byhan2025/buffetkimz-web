@@ -2446,6 +2446,240 @@
    "formula": "12000000 / 0.033",
    "basis": "연 1,200만 원 부족분 ÷ 3.30% = 363,636,364원 → 만 원 단위 반올림",
    "source": "이 글 계산"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "1만 달러",
+   "value": 10000,
+   "family": "usd",
+   "formula": "10000",
+   "basis": "1만 달러 = 10,000달러 기준 예시",
+   "source": "미국 재무부·FRED 환율 1,325.28원"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "1,325만 2,800원",
+   "value": 13252800,
+   "family": "krw",
+   "formula": "10000 * 1325.28",
+   "basis": "1만 달러 × 원/달러 1,325.28원(2026-12-11 FRED DEXKOUS)",
+   "source": "FRED DEXKOUS 2026-12-11 1,325.28원"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "62만 8,183원",
+   "value": 628183,
+   "family": "krw",
+   "formula": "13252800 * 0.0474",
+   "basis": "원금 1,325만 2,800원 × 미국 1년물 4.74%(2026-12-18 미 재무부) = 628,182.72원, 원 단위 반올림",
+   "source": "미국 재무부 Daily Treasury Par Yield Curve Rates 2026-12-18 1년 4.74%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "43만 716원",
+   "value": 430716,
+   "family": "krw",
+   "formula": "13252800 * 0.0325",
+   "basis": "원금 1,325만 2,800원 × 한국은행 기준금리 3.25% 가정",
+   "source": "한국은행 기준금리 2026-11-26 3.25%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "53만 1,443원",
+   "value": 531443,
+   "family": "krw",
+   "formula": "13252800 * 0.0474 * (1 - 0.154)",
+   "basis": "세전 이자 628,182.72원에서 이자소득세 15.4%를 뺀 531,442.58원, 원 단위 반올림",
+   "source": "소득세법 제129조 14% + 지방세법 제103조의3 1.4% = 15.4%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "36만 4,386원",
+   "value": 364386,
+   "family": "krw",
+   "formula": "13252800 * 0.0325 * (1 - 0.154)",
+   "basis": "원화예금 세전 이자 430,716원에서 이자소득세 15.4%를 뺀 364,385.74원, 원 단위 반올림",
+   "source": "소득세법 제129조 14% + 지방세법 제103조의3 1.4% = 15.4%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "16만 7,057원",
+   "value": 167057,
+   "family": "krw",
+   "formula": "13252800 * (0.0474 - 0.0325) * (1 - 0.154)",
+   "basis": "세후 이자 차이 531,442.58원 - 364,385.74원 = 167,056.85원, 원 단위 반올림",
+   "source": "미국 1년물 4.74%·한국은행 기준금리 3.25%·이자소득세 15.4%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "4.0100%",
+   "value": 4.01,
+   "family": "pct",
+   "formula": "0.0474 * (1 - 0.154) * 100",
+   "basis": "달러예금 세후 금리: 4.74% × (1 - 0.154) = 4.01004%",
+   "source": "미국 1년물 4.74%·이자소득세 15.4%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "2.7495%",
+   "value": 2.7495,
+   "family": "pct",
+   "formula": "0.0325 * (1 - 0.154) * 100",
+   "basis": "원화예금 세후 금리: 3.25% × (1 - 0.154) = 2.7495%",
+   "source": "한국은행 기준금리 3.25%·이자소득세 15.4%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "1.2605%포인트",
+   "value": 1.2605,
+   "family": "pp",
+   "formula": "(0.0474 - 0.0325) * (1 - 0.154) * 100",
+   "basis": "세후 금리 차이: (4.74% - 3.25%) × (1 - 0.154) = 1.26054%포인트",
+   "source": "미국 1년물 4.74%·한국은행 기준금리 3.25%·이자소득세 15.4%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "1,308.57원",
+   "value": 1308.57,
+   "family": "krw",
+   "formula": "1325.28 * (1 - 0.0126054)",
+   "basis": "환율 손익분기: 1,325.28원 × (1 - 0.0126054) = 1,308.5743원 → 1,308.57원",
+   "source": "FRED DEXKOUS 1,325.28원·세후 금리 차이 1.26054%포인트"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "1,308.6원",
+   "value": 1308.6,
+   "family": "krw",
+   "formula": "1325.28 * (1 - 0.0126054)",
+   "basis": "환율 손익분기 1,308.5743원을 소수 첫째 자리로 반올림한 1,308.6원",
+   "source": "FRED DEXKOUS 1,325.28원·세후 금리 차이 1.26054%포인트"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "0.03%포인트",
+   "value": 0.03,
+   "family": "pp",
+   "formula": "3 * 0.01",
+   "basis": "3bp = 0.03%포인트",
+   "source": "CNBC 2026-12-21 10년물 3bp 이상 상승"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "0.5%포인트",
+   "value": 0.5,
+   "family": "pp",
+   "formula": "4.6 - 4.1",
+   "basis": "연준 2027년 말 기준금리 중간값 4.6% - 9월 전망 4.1% = 0.5%포인트",
+   "source": "연준 경제전망요약(SEP) 2026-12-09 2027년 4.6%, 9월 4.1%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "1.00%포인트",
+   "value": 1.0,
+   "family": "pp",
+   "formula": "4.25 - 3.25",
+   "basis": "한미 기준금리 상단 격차: 미국 4.25% - 한국 3.25% = 1.00%포인트",
+   "source": "연준 FOMC 성명서 4.00~4.25%·한국은행 기준금리 3.25%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "1.50%포인트",
+   "value": 1.5,
+   "family": "pp",
+   "formula": "4.75 - 3.25",
+   "basis": "한미 기준금리 상단 격차: 2027년 1분기 두 차례 인상 시 미국 4.75% - 한국 3.25% = 1.50%포인트",
+   "source": "한은 뉴욕사무소 2027년 전망(상단 4.75%)·한국은행 기준금리 3.25%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "1,312.03원",
+   "value": 1312.03,
+   "family": "krw",
+   "formula": "1325.28 * (1 - 0.01)",
+   "basis": "환율 1% 하락 가정: 1,325.28원 × 0.99 = 1,312.0272원 → 1,312.03원",
+   "source": "FRED DEXKOUS 1,325.28원"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "13만 2,528원",
+   "value": 132528,
+   "family": "krw",
+   "formula": "13252800 * 0.01",
+   "basis": "환율 1% 하락 시 원금 환차손: 1,325만 2,800원 × 0.01 = 132,528원",
+   "source": "FRED DEXKOUS 1,325.28원"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "39만 8,915원",
+   "value": 398915,
+   "family": "krw",
+   "formula": "13252800 * (0.0474 * 0.846 - 0.01)",
+   "basis": "환율 1% 하락 시 달러예금의 원화 환산 세후 수익: 531,442.58원 - 132,528원 = 398,914.58원 → 398,915원",
+   "source": "FRED DEXKOUS 1,325.28원·세후 이자 53만 1,443원"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "3만 4,529원",
+   "value": 34529,
+   "family": "krw",
+   "formula": "13252800 * (0.0474 - 0.0325) * 0.846 - 132528",
+   "basis": "환율 1% 하락 시 차이: 달러예금 398,914.58원 - 원화예금 364,385.74원 = 34,528.85원 → 34,529원",
+   "source": "FRED DEXKOUS 1,325.28원·세후 이자 차이 16만 7,057원"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "1,298.77원",
+   "value": 1298.77,
+   "family": "krw",
+   "formula": "1325.28 * (1 - 0.02)",
+   "basis": "환율 2% 하락 가정: 1,325.28원 × 0.98 = 1,298.7744원 → 1,298.77원",
+   "source": "FRED DEXKOUS 1,325.28원"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "26만 5,056원",
+   "value": 265056,
+   "family": "krw",
+   "formula": "13252800 * 0.02",
+   "basis": "환율 2% 하락 시 원금 환차손: 1,325만 2,800원 × 0.02 = 265,056원",
+   "source": "FRED DEXKOUS 1,325.28원"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "26만 6,387원",
+   "value": 266387,
+   "family": "krw",
+   "formula": "13252800 * (0.0474 * 0.846 - 0.02)",
+   "basis": "환율 2% 하락 시 달러예금의 원화 환산 세후 수익: 531,442.58원 - 265,056원 = 266,386.58원 → 266,387원",
+   "source": "FRED DEXKOUS 1,325.28원·세후 이자 53만 1,443원"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "9만 7,999원",
+   "value": 97999,
+   "family": "krw",
+   "formula": "13252800 * 0.02 - 13252800 * (0.0474 - 0.0325) * 0.846",
+   "basis": "환율 2% 하락 시 차이: 원화예금 364,385.74원 - 달러예금 266,386.58원 = 97,999.15원 → 97,999원",
+   "source": "FRED DEXKOUS 1,325.28원·세후 이자 차이 16만 7,057원"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "1.2605%",
+   "value": 1.2605,
+   "family": "pct",
+   "formula": "(0.0474 - 0.0325) * (1 - 0.154) * 100",
+   "basis": "세후 금리 차이 1.26054%포인트를 환율 하락률로 쓴 수치 — (4.74% - 3.25%) × (1 - 0.154) = 1.26054%",
+   "source": "미국 1년물 4.74%·한국은행 기준금리 3.25%·이자소득세 15.4%"
+  },
+  {
+   "document": "finance-us-10y-dollar-deposit-breakeven-2026",
+   "text": "1.50%p",
+   "value": 1.5,
+   "family": "pp",
+   "formula": "4.75 - 3.25",
+   "basis": "소제목의 한미 기준금리 상단 격차: 미국 4.75% - 한국 3.25% = 1.50%포인트",
+   "source": "한은 뉴욕사무소 2027년 전망(상단 4.75%)·한국은행 기준금리 3.25%"
   }
  ]
 }
