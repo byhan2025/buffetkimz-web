@@ -1,0 +1,1969 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T10:11:15+09:00",
+ "label": "10:00 장초반",
+ "session": {
+  "marketStatus": "OPEN",
+  "lastTradedAt": "2026-12-21T10:11:18+09:00",
+  "kospiTotal": 2497,
+  "kosdaqTotal": 1838
+ },
+ "source": {
+  "quotes": "네이버 증권 공개 시세 (m.stock.naver.com)",
+  "news": "네이버 뉴스 공개 헤드라인 (종목별 최신 기사)",
+  "note": "공개 시세·헤드라인만 사용. 타사 가공 데이터·유료 리포트는 쓰지 않는다."
+ },
+ "indices": [
+  {
+   "code": "KOSPI",
+   "name": "코스피",
+   "value": "5,179.68",
+   "change": "29.20",
+   "changeRate": 0.57,
+   "tone": "up"
+  },
+  {
+   "code": "KOSDAQ",
+   "name": "코스닥",
+   "value": "757.29",
+   "change": "10.37",
+   "changeRate": 1.39,
+   "tone": "up"
+  }
+ ],
+ "breadth": {
+  "total": 2666,
+  "up": 1613,
+  "down": 819,
+  "flat": 234
+ },
+ "temperature": {
+  "score": 63,
+  "label": "온기",
+  "upRatio": 0.605,
+  "indexAvgRate": 0.98,
+  "formula": "상승 종목 비율 60% + 코스피·코스닥 평균 등락률(±3%) 40%"
+ },
+ "industries": [
+  {
+   "no": 287,
+   "name": "소프트웨어",
+   "changeRate": 13.63,
+   "total": 81,
+   "rise": 60,
+   "fall": 13,
+   "flat": 8
+  },
+  {
+   "no": 262,
+   "name": "생명과학도구및서비스",
+   "changeRate": 7.41,
+   "total": 45,
+   "rise": 34,
+   "fall": 5,
+   "flat": 6
+  },
+  {
+   "no": 273,
+   "name": "자동차",
+   "changeRate": 7.4,
+   "total": 13,
+   "rise": 9,
+   "fall": 2,
+   "flat": 2
+  },
+  {
+   "no": 307,
+   "name": "전자제품",
+   "changeRate": 7.02,
+   "total": 16,
+   "rise": 9,
+   "fall": 5,
+   "flat": 2
+  },
+  {
+   "no": 267,
+   "name": "IT서비스",
+   "changeRate": 6.22,
+   "total": 120,
+   "rise": 86,
+   "fall": 27,
+   "flat": 7
+  },
+  {
+   "no": 316,
+   "name": "건강관리업체및서비스",
+   "changeRate": 5.22,
+   "total": 29,
+   "rise": 21,
+   "fall": 7,
+   "flat": 1
+  },
+  {
+   "no": 270,
+   "name": "자동차부품",
+   "changeRate": 5.16,
+   "total": 148,
+   "rise": 105,
+   "fall": 31,
+   "flat": 12
+  },
+  {
+   "no": 288,
+   "name": "건강관리기술",
+   "changeRate": 4.57,
+   "total": 13,
+   "rise": 12,
+   "fall": 1,
+   "flat": 0
+  },
+  {
+   "no": 293,
+   "name": "컴퓨터와주변기기",
+   "changeRate": 4.02,
+   "total": 21,
+   "rise": 9,
+   "fall": 9,
+   "flat": 3
+  },
+  {
+   "no": 294,
+   "name": "통신장비",
+   "changeRate": 3.73,
+   "total": 54,
+   "rise": 36,
+   "fall": 11,
+   "flat": 7
+  },
+  {
+   "no": 300,
+   "name": "양방향미디어와서비스",
+   "changeRate": 3.61,
+   "total": 15,
+   "rise": 12,
+   "fall": 2,
+   "flat": 1
+  },
+  {
+   "no": 279,
+   "name": "건설",
+   "changeRate": 2.71,
+   "total": 74,
+   "rise": 48,
+   "fall": 16,
+   "flat": 10
+  },
+  {
+   "no": 333,
+   "name": "무선통신서비스",
+   "changeRate": 2.54,
+   "total": 4,
+   "rise": 2,
+   "fall": 2,
+   "flat": 0
+  },
+  {
+   "no": 265,
+   "name": "판매업체",
+   "changeRate": 2.45,
+   "total": 9,
+   "rise": 4,
+   "fall": 3,
+   "flat": 2
+  },
+  {
+   "no": 299,
+   "name": "기계",
+   "changeRate": 2.42,
+   "total": 105,
+   "rise": 62,
+   "fall": 36,
+   "flat": 7
+  },
+  {
+   "no": 292,
+   "name": "핸드셋",
+   "changeRate": 2.35,
+   "total": 55,
+   "rise": 29,
+   "fall": 20,
+   "flat": 6
+  },
+  {
+   "no": 323,
+   "name": "해운사",
+   "changeRate": 2.33,
+   "total": 11,
+   "rise": 4,
+   "fall": 7,
+   "flat": 0
+  },
+  {
+   "no": 276,
+   "name": "복합기업",
+   "changeRate": 2.32,
+   "total": 25,
+   "rise": 16,
+   "fall": 9,
+   "flat": 0
+  },
+  {
+   "no": 321,
+   "name": "증권",
+   "changeRate": 2.2,
+   "total": 39,
+   "rise": 32,
+   "fall": 7,
+   "flat": 0
+  },
+  {
+   "no": 330,
+   "name": "생명보험",
+   "changeRate": 2.11,
+   "total": 3,
+   "rise": 3,
+   "fall": 0,
+   "flat": 0
+  },
+  {
+   "no": 277,
+   "name": "창업투자",
+   "changeRate": 1.94,
+   "total": 86,
+   "rise": 34,
+   "fall": 37,
+   "flat": 15
+  },
+  {
+   "no": 326,
+   "name": "항공화물운송과물류",
+   "changeRate": 1.94,
+   "total": 13,
+   "rise": 10,
+   "fall": 2,
+   "flat": 1
+  },
+  {
+   "no": 336,
+   "name": "다각화된통신서비스",
+   "changeRate": 1.92,
+   "total": 3,
+   "rise": 2,
+   "fall": 1,
+   "flat": 0
+  },
+  {
+   "no": 281,
+   "name": "건강관리장비와용품",
+   "changeRate": 1.77,
+   "total": 106,
+   "rise": 66,
+   "fall": 23,
+   "flat": 17
+  },
+  {
+   "no": 325,
+   "name": "전기유틸리티",
+   "changeRate": 1.7,
+   "total": 4,
+   "rise": 2,
+   "fall": 2,
+   "flat": 0
+  },
+  {
+   "no": 269,
+   "name": "디스플레이장비및부품",
+   "changeRate": 1.65,
+   "total": 72,
+   "rise": 42,
+   "fall": 21,
+   "flat": 9
+  },
+  {
+   "no": 298,
+   "name": "가정용기기와용품",
+   "changeRate": 1.58,
+   "total": 19,
+   "rise": 14,
+   "fall": 4,
+   "flat": 1
+  },
+  {
+   "no": 271,
+   "name": "레저용장비와제품",
+   "changeRate": 1.36,
+   "total": 12,
+   "rise": 6,
+   "fall": 3,
+   "flat": 3
+  },
+  {
+   "no": 289,
+   "name": "건축자재",
+   "changeRate": 1.15,
+   "total": 50,
+   "rise": 24,
+   "fall": 21,
+   "flat": 5
+  },
+  {
+   "no": 25,
+   "name": "기타",
+   "changeRate": 1.07,
+   "total": 1563,
+   "rise": 1116,
+   "fall": 279,
+   "flat": 168
+  },
+  {
+   "no": 312,
+   "name": "가스유틸리티",
+   "changeRate": 1.07,
+   "total": 11,
+   "rise": 6,
+   "fall": 4,
+   "flat": 1
+  },
+  {
+   "no": 315,
+   "name": "손해보험",
+   "changeRate": 1.04,
+   "total": 12,
+   "rise": 11,
+   "fall": 1,
+   "flat": 0
+  },
+  {
+   "no": 317,
+   "name": "호텔,레스토랑,레저",
+   "changeRate": 1.03,
+   "total": 20,
+   "rise": 16,
+   "fall": 4,
+   "flat": 0
+  },
+  {
+   "no": 324,
+   "name": "상업서비스와공급품",
+   "changeRate": 0.96,
+   "total": 30,
+   "rise": 13,
+   "fall": 8,
+   "flat": 9
+  },
+  {
+   "no": 297,
+   "name": "가정용품",
+   "changeRate": 0.92,
+   "total": 12,
+   "rise": 7,
+   "fall": 3,
+   "flat": 2
+  },
+  {
+   "no": 328,
+   "name": "전문소매",
+   "changeRate": 0.9,
+   "total": 4,
+   "rise": 2,
+   "fall": 2,
+   "flat": 0
+  },
+  {
+   "no": 263,
+   "name": "게임엔터테인먼트",
+   "changeRate": 0.82,
+   "total": 34,
+   "rise": 22,
+   "fall": 8,
+   "flat": 4
+  },
+  {
+   "no": 322,
+   "name": "비철금속",
+   "changeRate": 0.82,
+   "total": 31,
+   "rise": 20,
+   "fall": 8,
+   "flat": 3
+  },
+  {
+   "no": 304,
+   "name": "철강",
+   "changeRate": 0.77,
+   "total": 61,
+   "rise": 32,
+   "fall": 25,
+   "flat": 4
+  },
+  {
+   "no": 274,
+   "name": "섬유,의류,신발,호화품",
+   "changeRate": 0.75,
+   "total": 84,
+   "rise": 47,
+   "fall": 31,
+   "flat": 6
+  },
+  {
+   "no": 310,
+   "name": "광고",
+   "changeRate": 0.72,
+   "total": 20,
+   "rise": 10,
+   "fall": 7,
+   "flat": 3
+  },
+  {
+   "no": 284,
+   "name": "우주항공과국방",
+   "changeRate": 0.71,
+   "total": 38,
+   "rise": 26,
+   "fall": 9,
+   "flat": 3
+  },
+  {
+   "no": 285,
+   "name": "방송과엔터테인먼트",
+   "changeRate": 0.62,
+   "total": 59,
+   "rise": 32,
+   "fall": 16,
+   "flat": 11
+  },
+  {
+   "no": 320,
+   "name": "건축제품",
+   "changeRate": 0.61,
+   "total": 11,
+   "rise": 4,
+   "fall": 6,
+   "flat": 1
+  },
+  {
+   "no": 309,
+   "name": "음료",
+   "changeRate": 0.6,
+   "total": 16,
+   "rise": 9,
+   "fall": 4,
+   "flat": 3
+  },
+  {
+   "no": 282,
+   "name": "전자장비와기기",
+   "changeRate": 0.57,
+   "total": 104,
+   "rise": 63,
+   "fall": 32,
+   "flat": 9
+  },
+  {
+   "no": 301,
+   "name": "은행",
+   "changeRate": 0.51,
+   "total": 11,
+   "rise": 9,
+   "fall": 2,
+   "flat": 0
+  },
+  {
+   "no": 314,
+   "name": "출판",
+   "changeRate": 0.5,
+   "total": 6,
+   "rise": 4,
+   "fall": 2,
+   "flat": 0
+  },
+  {
+   "no": 283,
+   "name": "전기제품",
+   "changeRate": 0.49,
+   "total": 67,
+   "rise": 36,
+   "fall": 19,
+   "flat": 12
+  },
+  {
+   "no": 318,
+   "name": "종이와목재",
+   "changeRate": 0.46,
+   "total": 14,
+   "rise": 9,
+   "fall": 4,
+   "flat": 1
+  },
+  {
+   "no": 331,
+   "name": "복합유틸리티",
+   "changeRate": 0.46,
+   "total": 1,
+   "rise": 1,
+   "fall": 0,
+   "flat": 0
+  },
+  {
+   "no": 290,
+   "name": "교육서비스",
+   "changeRate": 0.45,
+   "total": 24,
+   "rise": 14,
+   "fall": 6,
+   "flat": 4
+  },
+  {
+   "no": 302,
+   "name": "식품과기본식료품소매",
+   "changeRate": 0.32,
+   "total": 7,
+   "rise": 6,
+   "fall": 1,
+   "flat": 0
+  },
+  {
+   "no": 264,
+   "name": "백화점과일반상점",
+   "changeRate": 0.23,
+   "total": 14,
+   "rise": 8,
+   "fall": 6,
+   "flat": 0
+  },
+  {
+   "no": 313,
+   "name": "석유와가스",
+   "changeRate": 0.22,
+   "total": 19,
+   "rise": 6,
+   "fall": 10,
+   "flat": 3
+  },
+  {
+   "no": 338,
+   "name": "사무용전자제품",
+   "changeRate": 0.22,
+   "total": 1,
+   "rise": 1,
+   "fall": 0,
+   "flat": 0
+  },
+  {
+   "no": 280,
+   "name": "부동산",
+   "changeRate": 0.18,
+   "total": 29,
+   "rise": 15,
+   "fall": 11,
+   "flat": 3
+  },
+  {
+   "no": 296,
+   "name": "운송인프라",
+   "changeRate": 0.17,
+   "total": 8,
+   "rise": 6,
+   "fall": 2,
+   "flat": 0
+  },
+  {
+   "no": 306,
+   "name": "전기장비",
+   "changeRate": 0.1,
+   "total": 37,
+   "rise": 20,
+   "fall": 12,
+   "flat": 5
+  },
+  {
+   "no": 295,
+   "name": "에너지장비및서비스",
+   "changeRate": 0.09,
+   "total": 39,
+   "rise": 15,
+   "fall": 18,
+   "flat": 6
+  },
+  {
+   "no": 305,
+   "name": "항공사",
+   "changeRate": 0.04,
+   "total": 9,
+   "rise": 2,
+   "fall": 5,
+   "flat": 2
+  },
+  {
+   "no": 337,
+   "name": "카드",
+   "changeRate": 0.0,
+   "total": 1,
+   "rise": 0,
+   "fall": 0,
+   "flat": 1
+  },
+  {
+   "no": 329,
+   "name": "도로와철도운송",
+   "changeRate": -0.08,
+   "total": 8,
+   "rise": 4,
+   "fall": 3,
+   "flat": 1
+  },
+  {
+   "no": 272,
+   "name": "화학",
+   "changeRate": -0.09,
+   "total": 121,
+   "rise": 77,
+   "fall": 33,
+   "flat": 11
+  },
+  {
+   "no": 268,
+   "name": "식품",
+   "changeRate": -0.1,
+   "total": 90,
+   "rise": 42,
+   "fall": 36,
+   "flat": 12
+  },
+  {
+   "no": 339,
+   "name": "다각화된소비자서비스",
+   "changeRate": -0.2,
+   "total": 3,
+   "rise": 1,
+   "fall": 2,
+   "flat": 0
+  },
+  {
+   "no": 308,
+   "name": "인터넷과카탈로그소매",
+   "changeRate": -0.25,
+   "total": 6,
+   "rise": 2,
+   "fall": 3,
+   "flat": 1
+  },
+  {
+   "no": 278,
+   "name": "반도체와반도체장비",
+   "changeRate": -0.3,
+   "total": 180,
+   "rise": 90,
+   "fall": 82,
+   "flat": 8
+  },
+  {
+   "no": 291,
+   "name": "조선",
+   "changeRate": -0.35,
+   "total": 33,
+   "rise": 13,
+   "fall": 15,
+   "flat": 5
+  },
+  {
+   "no": 266,
+   "name": "화장품",
+   "changeRate": -0.4,
+   "total": 65,
+   "rise": 37,
+   "fall": 22,
+   "flat": 6
+  },
+  {
+   "no": 286,
+   "name": "생물공학",
+   "changeRate": -0.42,
+   "total": 62,
+   "rise": 37,
+   "fall": 20,
+   "flat": 5
+  },
+  {
+   "no": 327,
+   "name": "디스플레이패널",
+   "changeRate": -0.45,
+   "total": 6,
+   "rise": 2,
+   "fall": 2,
+   "flat": 2
+  },
+  {
+   "no": 319,
+   "name": "기타금융",
+   "changeRate": -0.63,
+   "total": 7,
+   "rise": 4,
+   "fall": 3,
+   "flat": 0
+  },
+  {
+   "no": 311,
+   "name": "포장재",
+   "changeRate": -0.66,
+   "total": 27,
+   "rise": 13,
+   "fall": 9,
+   "flat": 5
+  },
+  {
+   "no": 332,
+   "name": "문구류",
+   "changeRate": -0.78,
+   "total": 1,
+   "rise": 0,
+   "fall": 1,
+   "flat": 0
+  },
+  {
+   "no": 303,
+   "name": "가구",
+   "changeRate": -0.93,
+   "total": 11,
+   "rise": 4,
+   "fall": 6,
+   "flat": 1
+  },
+  {
+   "no": 275,
+   "name": "담배",
+   "changeRate": -0.93,
+   "total": 1,
+   "rise": 0,
+   "fall": 1,
+   "flat": 0
+  },
+  {
+   "no": 334,
+   "name": "무역회사와판매업체",
+   "changeRate": -1.01,
+   "total": 8,
+   "rise": 6,
+   "fall": 1,
+   "flat": 1
+  },
+  {
+   "no": 261,
+   "name": "제약",
+   "changeRate": -1.17,
+   "total": 172,
+   "rise": 100,
+   "fall": 50,
+   "flat": 22
+  }
+ ],
+ "themes": [
+  {
+   "no": 597,
+   "name": "오가노이드",
+   "changeRate": 11.15,
+   "rise": 7,
+   "fall": 2,
+   "total": 9
+  },
+  {
+   "no": 56,
+   "name": "NI(네트워크통합)",
+   "changeRate": 8.27,
+   "rise": 7,
+   "fall": 0,
+   "total": 7
+  },
+  {
+   "no": 149,
+   "name": "원격진료/비대면진료(U-Healthcare)",
+   "changeRate": 6.99,
+   "rise": 18,
+   "fall": 3,
+   "total": 22
+  },
+  {
+   "no": 55,
+   "name": "보안주(정보)",
+   "changeRate": 6.38,
+   "rise": 46,
+   "fall": 5,
+   "total": 53
+  },
+  {
+   "no": 435,
+   "name": "재택근무/스마트워크",
+   "changeRate": 6.18,
+   "rise": 14,
+   "fall": 1,
+   "total": 15
+  },
+  {
+   "no": 426,
+   "name": "양자암호/양자컴퓨팅",
+   "changeRate": 5.96,
+   "rise": 25,
+   "fall": 2,
+   "total": 27
+  }
+ ],
+ "themesWeak": [
+  {
+   "no": 8,
+   "name": "화폐/금융자동화기기(디지털화폐 등)",
+   "changeRate": 0.26,
+   "rise": 6,
+   "fall": 4,
+   "total": 11
+  },
+  {
+   "no": 487,
+   "name": "건강기능식품",
+   "changeRate": 0.25,
+   "rise": 23,
+   "fall": 17,
+   "total": 42
+  }
+ ],
+ "leadSector": {
+  "no": 287,
+  "name": "소프트웨어",
+  "changeRate": 13.63,
+  "rise": 60,
+  "fall": 13,
+  "total": 81,
+  "valueEok": 14974.5,
+  "stockCount": 79,
+  "stocks": [
+   {
+    "name": "인터엑스",
+    "code": "480200",
+    "market": "KOSDAQ",
+    "changeRate": 160.63,
+    "valueEok": 3942.7,
+    "priceLabel": "20,850원"
+   },
+   {
+    "name": "엔키화이트햇",
+    "code": "0091L0",
+    "market": "KOSDAQ",
+    "changeRate": 17.67,
+    "valueEok": 3774.6,
+    "priceLabel": "93,900원"
+   },
+   {
+    "name": "다비오",
+    "code": "0012G0",
+    "market": "KOSDAQ",
+    "changeRate": 0.89,
+    "valueEok": 2700.2,
+    "priceLabel": "28,250원"
+   },
+   {
+    "name": "안랩",
+    "code": "053800",
+    "market": "KOSDAQ",
+    "changeRate": 16.31,
+    "valueEok": 1215.5,
+    "priceLabel": "378,000원"
+   },
+   {
+    "name": "윈스테크넷",
+    "code": "136540",
+    "market": "KOSDAQ",
+    "changeRate": 17.5,
+    "valueEok": 691.9,
+    "priceLabel": "29,550원"
+   },
+   {
+    "name": "엑스게이트",
+    "code": "356680",
+    "market": "KOSDAQ",
+    "changeRate": 9.6,
+    "valueEok": 640.0,
+    "priceLabel": "32,550원"
+   },
+   {
+    "name": "라온시큐어",
+    "code": "042510",
+    "market": "KOSDAQ",
+    "changeRate": 6.47,
+    "valueEok": 553.9,
+    "priceLabel": "29,600원"
+   },
+   {
+    "name": "지니언스",
+    "code": "263860",
+    "market": "KOSDAQ",
+    "changeRate": 8.01,
+    "valueEok": 453.1,
+    "priceLabel": "70,100원"
+   },
+   {
+    "name": "아톤",
+    "code": "158430",
+    "market": "KOSDAQ",
+    "changeRate": 11.35,
+    "valueEok": 146.6,
+    "priceLabel": "8,930원"
+   },
+   {
+    "name": "샌즈랩",
+    "code": "411080",
+    "market": "KOSDAQ",
+    "changeRate": 5.26,
+    "valueEok": 137.6,
+    "priceLabel": "9,200원"
+   },
+   {
+    "name": "MDS테크",
+    "code": "086960",
+    "market": "KOSDAQ",
+    "changeRate": 14.87,
+    "valueEok": 76.0,
+    "priceLabel": "2,510원"
+   },
+   {
+    "name": "엠로",
+    "code": "058970",
+    "market": "KOSDAQ",
+    "changeRate": 29.99,
+    "valueEok": 50.6,
+    "priceLabel": "17,990원"
+   }
+  ]
+ },
+ "weakSector": {
+  "no": 261,
+  "name": "제약",
+  "changeRate": -1.17,
+  "rise": 100,
+  "fall": 50,
+  "total": 172,
+  "valueEok": 518.3,
+  "stockCount": 99,
+  "stocks": [
+   {
+    "name": "보로노이",
+    "code": "310210",
+    "market": "KOSDAQ",
+    "changeRate": 3.6,
+    "valueEok": 99.8,
+    "priceLabel": "216,000원"
+   },
+   {
+    "name": "삼천당제약",
+    "code": "000250",
+    "market": "KOSDAQ",
+    "changeRate": 4.0,
+    "valueEok": 97.7,
+    "priceLabel": "208,000원"
+   },
+   {
+    "name": "유한양행",
+    "code": "000100",
+    "market": "KOSPI",
+    "changeRate": 0.67,
+    "valueEok": 31.2,
+    "priceLabel": "75,300원"
+   },
+   {
+    "name": "아리바이오랩",
+    "code": "261780",
+    "market": "KOSDAQ",
+    "changeRate": 7.31,
+    "valueEok": 29.1,
+    "priceLabel": "4,990원"
+   },
+   {
+    "name": "큐리언트",
+    "code": "115180",
+    "market": "KOSDAQ",
+    "changeRate": 5.5,
+    "valueEok": 26.2,
+    "priceLabel": "23,000원"
+   },
+   {
+    "name": "아이엠바이오로직스",
+    "code": "493280",
+    "market": "KOSDAQ",
+    "changeRate": 1.21,
+    "valueEok": 24.2,
+    "priceLabel": "15,910원"
+   }
+  ]
+ },
+ "sectors": [
+  {
+   "no": 287,
+   "name": "소프트웨어",
+   "changeRate": 13.63,
+   "rise": 60,
+   "fall": 13,
+   "total": 81,
+   "valueEok": 14974.5,
+   "stockCount": 79,
+   "stocks": [
+    {
+     "name": "인터엑스",
+     "code": "480200",
+     "market": "KOSDAQ",
+     "changeRate": 160.63,
+     "valueEok": 3942.7,
+     "priceLabel": "20,850원"
+    },
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0",
+     "market": "KOSDAQ",
+     "changeRate": 17.67,
+     "valueEok": 3774.6,
+     "priceLabel": "93,900원"
+    },
+    {
+     "name": "다비오",
+     "code": "0012G0",
+     "market": "KOSDAQ",
+     "changeRate": 0.89,
+     "valueEok": 2700.2,
+     "priceLabel": "28,250원"
+    },
+    {
+     "name": "안랩",
+     "code": "053800",
+     "market": "KOSDAQ",
+     "changeRate": 16.31,
+     "valueEok": 1215.5,
+     "priceLabel": "378,000원"
+    },
+    {
+     "name": "윈스테크넷",
+     "code": "136540",
+     "market": "KOSDAQ",
+     "changeRate": 17.5,
+     "valueEok": 691.9,
+     "priceLabel": "29,550원"
+    },
+    {
+     "name": "엑스게이트",
+     "code": "356680",
+     "market": "KOSDAQ",
+     "changeRate": 9.6,
+     "valueEok": 640.0,
+     "priceLabel": "32,550원"
+    },
+    {
+     "name": "라온시큐어",
+     "code": "042510",
+     "market": "KOSDAQ",
+     "changeRate": 6.47,
+     "valueEok": 553.9,
+     "priceLabel": "29,600원"
+    },
+    {
+     "name": "지니언스",
+     "code": "263860",
+     "market": "KOSDAQ",
+     "changeRate": 8.01,
+     "valueEok": 453.1,
+     "priceLabel": "70,100원"
+    }
+   ]
+  },
+  {
+   "no": 262,
+   "name": "생명과학도구및서비스",
+   "changeRate": 7.41,
+   "rise": 34,
+   "fall": 5,
+   "total": 45,
+   "valueEok": 963.5,
+   "stockCount": 42,
+   "stocks": [
+    {
+     "name": "마크로젠",
+     "code": "038290",
+     "market": "KOSDAQ",
+     "changeRate": 28.95,
+     "valueEok": 198.1,
+     "priceLabel": "18,840원"
+    },
+    {
+     "name": "지씨지놈",
+     "code": "340450",
+     "market": "KOSDAQ",
+     "changeRate": 17.51,
+     "valueEok": 182.8,
+     "priceLabel": "13,690원"
+    },
+    {
+     "name": "큐리오시스",
+     "code": "494120",
+     "market": "KOSDAQ",
+     "changeRate": 29.46,
+     "valueEok": 148.5,
+     "priceLabel": "26,150원"
+    },
+    {
+     "name": "올릭스",
+     "code": "226950",
+     "market": "KOSDAQ",
+     "changeRate": 0.44,
+     "valueEok": 102.0,
+     "priceLabel": "114,800원"
+    },
+    {
+     "name": "큐리옥스바이오시스템즈",
+     "code": "445680",
+     "market": "KOSDAQ",
+     "changeRate": 19.91,
+     "valueEok": 83.5,
+     "priceLabel": "51,500원"
+    },
+    {
+     "name": "토모큐브",
+     "code": "475960",
+     "market": "KOSDAQ",
+     "changeRate": 19.53,
+     "valueEok": 62.5,
+     "priceLabel": "38,250원"
+    },
+    {
+     "name": "엠비디",
+     "code": "498150",
+     "market": "KOSDAQ",
+     "changeRate": 29.82,
+     "valueEok": 40.0,
+     "priceLabel": "6,160원"
+    },
+    {
+     "name": "소마젠",
+     "code": "950200",
+     "market": "KOSDAQ",
+     "changeRate": 29.85,
+     "valueEok": 33.9,
+     "priceLabel": "3,415원"
+    }
+   ]
+  },
+  {
+   "no": 273,
+   "name": "자동차",
+   "changeRate": 7.4,
+   "rise": 9,
+   "fall": 2,
+   "total": 13,
+   "valueEok": 1615.0,
+   "stockCount": 13,
+   "stocks": [
+    {
+     "name": "현대차",
+     "code": "005380",
+     "market": "KOSPI",
+     "changeRate": 8.81,
+     "valueEok": 1197.1,
+     "priceLabel": "296,500원"
+    },
+    {
+     "name": "기아",
+     "code": "000270",
+     "market": "KOSPI",
+     "changeRate": 6.44,
+     "valueEok": 287.1,
+     "priceLabel": "102,500원"
+    },
+    {
+     "name": "현대차2우B",
+     "code": "005387",
+     "market": "KOSPI",
+     "changeRate": 4.41,
+     "valueEok": 75.7,
+     "priceLabel": "151,500원"
+    },
+    {
+     "name": "현대차우",
+     "code": "005385",
+     "market": "KOSPI",
+     "changeRate": 5.05,
+     "valueEok": 43.7,
+     "priceLabel": "145,600원"
+    },
+    {
+     "name": "현대차3우B",
+     "code": "005389",
+     "market": "KOSPI",
+     "changeRate": 4.71,
+     "valueEok": 7.2,
+     "priceLabel": "144,500원"
+    },
+    {
+     "name": "KG모빌리티",
+     "code": "003620",
+     "market": "KOSPI",
+     "changeRate": 1.71,
+     "valueEok": 1.5,
+     "priceLabel": "2,080원"
+    },
+    {
+     "name": "KG케미칼",
+     "code": "001390",
+     "market": "KOSPI",
+     "changeRate": -0.29,
+     "valueEok": 1.0,
+     "priceLabel": "3,380원"
+    },
+    {
+     "name": "KG모빌리티플랫폼",
+     "code": "381970",
+     "market": "KOSPI",
+     "changeRate": 1.96,
+     "valueEok": 0.6,
+     "priceLabel": "4,675원"
+    }
+   ]
+  },
+  {
+   "no": 307,
+   "name": "전자제품",
+   "changeRate": 7.02,
+   "rise": 9,
+   "fall": 5,
+   "total": 16,
+   "valueEok": 1210.0,
+   "stockCount": 16,
+   "stocks": [
+    {
+     "name": "LG전자",
+     "code": "066570",
+     "market": "KOSPI",
+     "changeRate": 7.42,
+     "valueEok": 1177.8,
+     "priceLabel": "173,700원"
+    },
+    {
+     "name": "LG전자우",
+     "code": "066575",
+     "market": "KOSPI",
+     "changeRate": 5.23,
+     "valueEok": 21.7,
+     "priceLabel": "60,400원"
+    },
+    {
+     "name": "유비벨록스",
+     "code": "089850",
+     "market": "KOSDAQ",
+     "changeRate": 3.08,
+     "valueEok": 7.8,
+     "priceLabel": "4,185원"
+    },
+    {
+     "name": "팅크웨어",
+     "code": "084730",
+     "market": "KOSDAQ",
+     "changeRate": 5.22,
+     "valueEok": 0.9,
+     "priceLabel": "5,440원"
+    },
+    {
+     "name": "가온그룹",
+     "code": "078890",
+     "market": "KOSDAQ",
+     "changeRate": 3.11,
+     "valueEok": 0.8,
+     "priceLabel": "3,650원"
+    },
+    {
+     "name": "아남전자",
+     "code": "008700",
+     "market": "KOSPI",
+     "changeRate": -0.08,
+     "valueEok": 0.7,
+     "priceLabel": "1,318원"
+    },
+    {
+     "name": "새로닉스",
+     "code": "042600",
+     "market": "KOSDAQ",
+     "changeRate": -2.75,
+     "valueEok": 0.1,
+     "priceLabel": "8,490원"
+    },
+    {
+     "name": "케이아이이",
+     "code": "009140",
+     "market": "KOSPI",
+     "changeRate": 1.56,
+     "valueEok": 0.1,
+     "priceLabel": "7,170원"
+    }
+   ]
+  },
+  {
+   "no": 267,
+   "name": "IT서비스",
+   "changeRate": 6.22,
+   "rise": 86,
+   "fall": 27,
+   "total": 120,
+   "valueEok": 4405.6,
+   "stockCount": 95,
+   "stocks": [
+    {
+     "name": "LG씨엔에스",
+     "code": "064400",
+     "market": "KOSPI",
+     "changeRate": 3.91,
+     "valueEok": 1113.9,
+     "priceLabel": "101,000원"
+    },
+    {
+     "name": "삼성에스디에스",
+     "code": "018260",
+     "market": "KOSPI",
+     "changeRate": 8.08,
+     "valueEok": 1030.0,
+     "priceLabel": "307,500원"
+    },
+    {
+     "name": "현대오토에버",
+     "code": "307950",
+     "market": "KOSPI",
+     "changeRate": 13.69,
+     "valueEok": 486.4,
+     "priceLabel": "473,500원"
+    },
+    {
+     "name": "에스피소프트",
+     "code": "443670",
+     "market": "KOSDAQ",
+     "changeRate": 6.19,
+     "valueEok": 285.8,
+     "priceLabel": "7,890원"
+    },
+    {
+     "name": "엘리스",
+     "code": "0158S0",
+     "market": "KOSDAQ",
+     "changeRate": 4.7,
+     "valueEok": 189.2,
+     "priceLabel": "60,100원"
+    },
+    {
+     "name": "한국정보인증",
+     "code": "053300",
+     "market": "KOSDAQ",
+     "changeRate": 6.73,
+     "valueEok": 146.8,
+     "priceLabel": "10,470원"
+    },
+    {
+     "name": "한국전자인증",
+     "code": "041460",
+     "market": "KOSDAQ",
+     "changeRate": 1.1,
+     "valueEok": 106.4,
+     "priceLabel": "5,520원"
+    },
+    {
+     "name": "NHN",
+     "code": "181710",
+     "market": "KOSPI",
+     "changeRate": 13.91,
+     "valueEok": 94.8,
+     "priceLabel": "74,500원"
+    }
+   ]
+  },
+  {
+   "no": 270,
+   "name": "자동차부품",
+   "changeRate": 5.16,
+   "rise": 105,
+   "fall": 31,
+   "total": 148,
+   "valueEok": 2673.0,
+   "stockCount": 100,
+   "stocks": [
+    {
+     "name": "현대모비스",
+     "code": "012330",
+     "market": "KOSPI",
+     "changeRate": 8.5,
+     "valueEok": 1341.3,
+     "priceLabel": "447,000원"
+    },
+    {
+     "name": "삼현",
+     "code": "437730",
+     "market": "KOSDAQ",
+     "changeRate": 0.25,
+     "valueEok": 221.3,
+     "priceLabel": "81,300원"
+    },
+    {
+     "name": "한라캐스트",
+     "code": "125490",
+     "market": "KOSDAQ",
+     "changeRate": 5.58,
+     "valueEok": 206.5,
+     "priceLabel": "14,950원"
+    },
+    {
+     "name": "페스카로",
+     "code": "0015S0",
+     "market": "KOSDAQ",
+     "changeRate": 2.37,
+     "valueEok": 156.9,
+     "priceLabel": "10,800원"
+    },
+    {
+     "name": "HL만도",
+     "code": "204320",
+     "market": "KOSPI",
+     "changeRate": 7.11,
+     "valueEok": 134.0,
+     "priceLabel": "43,700원"
+    },
+    {
+     "name": "한온시스템",
+     "code": "018880",
+     "market": "KOSPI",
+     "changeRate": 4.26,
+     "valueEok": 125.7,
+     "priceLabel": "3,795원"
+    },
+    {
+     "name": "화신정공",
+     "code": "126640",
+     "market": "KOSDAQ",
+     "changeRate": 4.56,
+     "valueEok": 57.5,
+     "priceLabel": "3,895원"
+    },
+    {
+     "name": "삼기",
+     "code": "122350",
+     "market": "KOSDAQ",
+     "changeRate": 1.61,
+     "valueEok": 57.2,
+     "priceLabel": "2,215원"
+    }
+   ]
+  },
+  {
+   "no": 288,
+   "name": "건강관리기술",
+   "changeRate": 4.57,
+   "rise": 12,
+   "fall": 1,
+   "total": 13,
+   "valueEok": 375.4,
+   "stockCount": 13,
+   "stocks": [
+    {
+     "name": "루닛",
+     "code": "328130",
+     "market": "KOSDAQ",
+     "changeRate": 0.76,
+     "valueEok": 94.4,
+     "priceLabel": "20,000원"
+    },
+    {
+     "name": "씨어스",
+     "code": "458870",
+     "market": "KOSDAQ",
+     "changeRate": 10.62,
+     "valueEok": 86.5,
+     "priceLabel": "22,400원"
+    },
+    {
+     "name": "GC메디아이",
+     "code": "032620",
+     "market": "KOSDAQ",
+     "changeRate": 7.2,
+     "valueEok": 68.3,
+     "priceLabel": "4,540원"
+    },
+    {
+     "name": "쓰리빌리언",
+     "code": "394800",
+     "market": "KOSDAQ",
+     "changeRate": 8.22,
+     "valueEok": 57.1,
+     "priceLabel": "11,850원"
+    },
+    {
+     "name": "비트컴퓨터",
+     "code": "032850",
+     "market": "KOSDAQ",
+     "changeRate": 4.76,
+     "valueEok": 27.4,
+     "priceLabel": "5,060원"
+    },
+    {
+     "name": "스카이랩스",
+     "code": "386380",
+     "market": "KOSDAQ",
+     "changeRate": 4.99,
+     "valueEok": 9.6,
+     "priceLabel": "7,580원"
+    },
+    {
+     "name": "뷰노",
+     "code": "338220",
+     "market": "KOSDAQ",
+     "changeRate": 1.89,
+     "valueEok": 9.6,
+     "priceLabel": "8,090원"
+    },
+    {
+     "name": "뉴로핏",
+     "code": "380550",
+     "market": "KOSDAQ",
+     "changeRate": 8.49,
+     "valueEok": 7.6,
+     "priceLabel": "7,410원"
+    }
+   ]
+  },
+  {
+   "no": 261,
+   "name": "제약",
+   "changeRate": -1.17,
+   "rise": 100,
+   "fall": 50,
+   "total": 172,
+   "valueEok": 518.3,
+   "stockCount": 99,
+   "stocks": [
+    {
+     "name": "보로노이",
+     "code": "310210",
+     "market": "KOSDAQ",
+     "changeRate": 3.6,
+     "valueEok": 99.8,
+     "priceLabel": "216,000원"
+    },
+    {
+     "name": "삼천당제약",
+     "code": "000250",
+     "market": "KOSDAQ",
+     "changeRate": 4.0,
+     "valueEok": 97.7,
+     "priceLabel": "208,000원"
+    },
+    {
+     "name": "유한양행",
+     "code": "000100",
+     "market": "KOSPI",
+     "changeRate": 0.67,
+     "valueEok": 31.2,
+     "priceLabel": "75,300원"
+    },
+    {
+     "name": "아리바이오랩",
+     "code": "261780",
+     "market": "KOSDAQ",
+     "changeRate": 7.31,
+     "valueEok": 29.1,
+     "priceLabel": "4,990원"
+    },
+    {
+     "name": "큐리언트",
+     "code": "115180",
+     "market": "KOSDAQ",
+     "changeRate": 5.5,
+     "valueEok": 26.2,
+     "priceLabel": "23,000원"
+    },
+    {
+     "name": "아이엠바이오로직스",
+     "code": "493280",
+     "market": "KOSDAQ",
+     "changeRate": 1.21,
+     "valueEok": 24.2,
+     "priceLabel": "15,910원"
+    },
+    {
+     "name": "현대약품",
+     "code": "004310",
+     "market": "KOSPI",
+     "changeRate": 0.8,
+     "valueEok": 17.7,
+     "priceLabel": "7,560원"
+    },
+    {
+     "name": "오름테라퓨틱",
+     "code": "475830",
+     "market": "KOSDAQ",
+     "changeRate": 4.9,
+     "valueEok": 16.7,
+     "priceLabel": "19,280원"
+    }
+   ]
+  }
+ ],
+ "sectorsDropped": [
+  "건강관리업체및서비스",
+  "무역회사와판매업체"
+ ],
+ "ranks": {
+  "minValueEok": 30.0,
+  "gainers": [
+   {
+    "name": "인터엑스",
+    "code": "480200",
+    "market": "KOSDAQ",
+    "price": 20850,
+    "priceLabel": "20,850원",
+    "changeRate": 160.63,
+    "tone": "up",
+    "valueEok": 3942.7,
+    "valueLabel": "3,942억",
+    "rank": 1
+   },
+   {
+    "name": "엠로",
+    "code": "058970",
+    "market": "KOSDAQ",
+    "price": 17990,
+    "priceLabel": "17,990원",
+    "changeRate": 29.99,
+    "tone": "up",
+    "valueEok": 50.6,
+    "valueLabel": "50억",
+    "rank": 2
+   },
+   {
+    "name": "아이엠비디엑스",
+    "code": "461030",
+    "market": "KOSDAQ",
+    "price": 3560,
+    "priceLabel": "3,560원",
+    "changeRate": 29.93,
+    "tone": "up",
+    "valueEok": 33.5,
+    "valueLabel": "33억",
+    "rank": 3
+   },
+   {
+    "name": "지니너스",
+    "code": "389030",
+    "market": "KOSDAQ",
+    "price": 2805,
+    "priceLabel": "2,805원",
+    "changeRate": 29.86,
+    "tone": "up",
+    "valueEok": 54.7,
+    "valueLabel": "54억",
+    "rank": 4
+   },
+   {
+    "name": "소마젠",
+    "code": "950200",
+    "market": "KOSDAQ",
+    "price": 3415,
+    "priceLabel": "3,415원",
+    "changeRate": 29.85,
+    "tone": "up",
+    "valueEok": 33.9,
+    "valueLabel": "33억",
+    "rank": 5
+   },
+   {
+    "name": "엠비디",
+    "code": "498150",
+    "market": "KOSDAQ",
+    "price": 6160,
+    "priceLabel": "6,160원",
+    "changeRate": 29.82,
+    "tone": "up",
+    "valueEok": 40.0,
+    "valueLabel": "39억",
+    "rank": 6
+   },
+   {
+    "name": "큐리오시스",
+    "code": "494120",
+    "market": "KOSDAQ",
+    "price": 26150,
+    "priceLabel": "26,150원",
+    "changeRate": 29.46,
+    "tone": "up",
+    "valueEok": 148.5,
+    "valueLabel": "148억",
+    "rank": 7
+   },
+   {
+    "name": "마크로젠",
+    "code": "038290",
+    "market": "KOSDAQ",
+    "price": 18840,
+    "priceLabel": "18,840원",
+    "changeRate": 28.95,
+    "tone": "up",
+    "valueEok": 198.1,
+    "valueLabel": "198억",
+    "rank": 8
+   }
+  ],
+  "losers": [
+   {
+    "name": "KBI동양철관",
+    "code": "008970",
+    "market": "KOSPI",
+    "price": 1292,
+    "priceLabel": "1,292원",
+    "changeRate": -11.75,
+    "tone": "down",
+    "valueEok": 69.6,
+    "valueLabel": "69억",
+    "rank": 1
+   },
+   {
+    "name": "알지노믹스",
+    "code": "476830",
+    "market": "KOSDAQ",
+    "price": 31800,
+    "priceLabel": "31,800원",
+    "changeRate": -11.3,
+    "tone": "down",
+    "valueEok": 131.1,
+    "valueLabel": "131억",
+    "rank": 2
+   },
+   {
+    "name": "아이텍",
+    "code": "119830",
+    "market": "KOSDAQ",
+    "price": 4915,
+    "priceLabel": "4,915원",
+    "changeRate": -8.98,
+    "tone": "down",
+    "valueEok": 32.4,
+    "valueLabel": "32억",
+    "rank": 3
+   },
+   {
+    "name": "애니플러스",
+    "code": "310200",
+    "market": "KOSDAQ",
+    "price": 2405,
+    "priceLabel": "2,405원",
+    "changeRate": -7.5,
+    "tone": "down",
+    "valueEok": 32.4,
+    "valueLabel": "32억",
+    "rank": 4
+   },
+   {
+    "name": "지투지바이오",
+    "code": "456160",
+    "market": "KOSDAQ",
+    "price": 56300,
+    "priceLabel": "56,300원",
+    "changeRate": -7.1,
+    "tone": "down",
+    "valueEok": 87.5,
+    "valueLabel": "87억",
+    "rank": 5
+   },
+   {
+    "name": "대동기어",
+    "code": "008830",
+    "market": "KOSDAQ",
+    "price": 2940,
+    "priceLabel": "2,940원",
+    "changeRate": -6.67,
+    "tone": "down",
+    "valueEok": 34.9,
+    "valueLabel": "34억",
+    "rank": 6
+   },
+   {
+    "name": "엑시콘",
+    "code": "092870",
+    "market": "KOSDAQ",
+    "price": 60800,
+    "priceLabel": "60,800원",
+    "changeRate": -6.32,
+    "tone": "down",
+    "valueEok": 116.7,
+    "valueLabel": "116억",
+    "rank": 7
+   },
+   {
+    "name": "래블업",
+    "code": "0147B0",
+    "market": "KOSDAQ",
+    "price": 16800,
+    "priceLabel": "16,800원",
+    "changeRate": -6.25,
+    "tone": "down",
+    "valueEok": 40.4,
+    "valueLabel": "40억",
+    "rank": 8
+   }
+  ],
+  "tradingValue": [
+   {
+    "name": "삼성전자",
+    "code": "005930",
+    "market": "KOSPI",
+    "price": 178300,
+    "priceLabel": "178,300원",
+    "changeRate": 0.11,
+    "tone": "up",
+    "valueEok": 7632.2,
+    "valueLabel": "7,632억",
+    "rank": 1
+   },
+   {
+    "name": "SK하이닉스",
+    "code": "000660",
+    "market": "KOSPI",
+    "price": 1215000,
+    "priceLabel": "1,215,000원",
+    "changeRate": -0.82,
+    "tone": "down",
+    "valueEok": 7479.2,
+    "valueLabel": "7,479억",
+    "rank": 2
+   },
+   {
+    "name": "인터엑스",
+    "code": "480200",
+    "market": "KOSDAQ",
+    "price": 20850,
+    "priceLabel": "20,850원",
+    "changeRate": 160.63,
+    "tone": "up",
+    "valueEok": 3942.7,
+    "valueLabel": "3,942억",
+    "rank": 3
+   },
+   {
+    "name": "엔키화이트햇",
+    "code": "0091L0",
+    "market": "KOSDAQ",
+    "price": 93900,
+    "priceLabel": "93,900원",
+    "changeRate": 17.67,
+    "tone": "up",
+    "valueEok": 3774.6,
+    "valueLabel": "3,774억",
+    "rank": 4
+   },
+   {
+    "name": "다비오",
+    "code": "0012G0",
+    "market": "KOSDAQ",
+    "price": 28250,
+    "priceLabel": "28,250원",
+    "changeRate": 0.89,
+    "tone": "up",
+    "valueEok": 2700.2,
+    "valueLabel": "2,700억",
+    "rank": 5
+   },
+   {
+    "name": "삼성전기",
+    "code": "009150",
+    "market": "KOSPI",
+    "price": 981000,
+    "priceLabel": "981,000원",
+    "changeRate": 0.41,
+    "tone": "up",
+    "valueEok": 1529.8,
+    "valueLabel": "1,529억",
+    "rank": 6
+   },
+   {
+    "name": "드림시큐리티",
+    "code": "203650",
+    "market": "KOSDAQ",
+    "price": 4310,
+    "priceLabel": "4,310원",
+    "changeRate": 20.06,
+    "tone": "up",
+    "valueEok": 1386.4,
+    "valueLabel": "1,386억",
+    "rank": 7
+   },
+   {
+    "name": "현대모비스",
+    "code": "012330",
+    "market": "KOSPI",
+    "price": 447000,
+    "priceLabel": "447,000원",
+    "changeRate": 8.5,
+    "tone": "up",
+    "valueEok": 1341.3,
+    "valueLabel": "1,341억",
+    "rank": 8
+   },
+   {
+    "name": "안랩",
+    "code": "053800",
+    "market": "KOSDAQ",
+    "price": 378000,
+    "priceLabel": "378,000원",
+    "changeRate": 16.31,
+    "tone": "up",
+    "valueEok": 1215.5,
+    "valueLabel": "1,215억",
+    "rank": 9
+   },
+   {
+    "name": "현대차",
+    "code": "005380",
+    "market": "KOSPI",
+    "price": 296500,
+    "priceLabel": "296,500원",
+    "changeRate": 8.81,
+    "tone": "up",
+    "valueEok": 1197.1,
+    "valueLabel": "1,197억",
+    "rank": 10
+   }
+  ]
+ },
+ "news": {
+  "topValue": {
+   "stock": "삼성전자",
+   "code": "005930",
+   "items": [
+    {
+     "title": "한국 개미만 '울상'인 줄 알았더니…&quot;순탄찮다&quot;는 월가 이유가",
+     "press": "한국경제TV",
+     "datetime": "202612211008",
+     "url": "https://n.news.naver.com/mnews/article/215/0001276909",
+     "stock": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "title": "전남광주특별시, 민선 9기 투자유치 3조 7,936억",
+     "press": "kbc광주방송",
+     "datetime": "202612211007",
+     "url": "https://n.news.naver.com/mnews/article/660/0000124062",
+     "stock": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "title": "삼성액티브운용, 'KoAct 미국S&amp;P500액티브' 22일 상장",
+     "press": "한국경제",
+     "datetime": "202612211005",
+     "url": "https://n.news.naver.com/mnews/article/015/0005367929",
+     "stock": "삼성전자",
+     "code": "005930"
+    }
+   ]
+  },
+  "leadSector": {
+   "stock": "인터엑스",
+   "code": "480200",
+   "sector": "소프트웨어",
+   "items": []
+  }
+ }
+}
