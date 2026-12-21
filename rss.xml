@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 08:12:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:42:48 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>미국 10년물 5% 재돌파, 1만 달러 예금의 환율 손익분기는 1,308.6원</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-us-10y-dollar-deposit-breakeven-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-us-10y-dollar-deposit-breakeven-2026/</guid>
+      <category>금융</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>미국 10년물 국채금리가 12월 21일 5.016%로 다시 5%를 넘었습니다. 1만 달러를 연 4.74%로 1년 맡기면 세후 이자는 53만 1,443원이고, 같은 원금을 연 3.25%로 가정한 원화예금보다 16만 7,057원 많지만 환율이 1,308.6원 아래로 내려가면 이 차이는 사라집니다.</description>
+    </item>
     <item>
       <title>배당 5,000만 원, 연 3.30% 가정: 원금 15억 1,515만 원</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-11-dividend-50m-principal-2026/</link>
@@ -242,14 +250,6 @@
       <category>보험</category>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <description>혈액검사에서 사구체 여과율(eGFR)이 한 번 낮게 나왔다고 바로 만성콩팥병(N18)으로 확정되지는 않습니다. 3개월 지속 기준과 알부민뇨 병기, 그리고 말기신부전 진단비·동정맥루 수술비·산정특례 약관 구조를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>돈 급할 때 ISA·연금저축·IRP, 16.5% 안 물고 빼는 순서</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/isa-pension-irp-partial-withdrawal-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/isa-pension-irp-partial-withdrawal-2026/</guid>
-      <category>연금</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <description>연말 급전 시 ISA 납입원금·연금저축 당해 납입분은 추징세 없이 인출되지만, IRP는 시행령이 정한 사유가 아니면 부분 인출이 불가합니다. 일반 연금외수령 900만 원 전부가 세액공제분·운용수익이면 지방소득세 포함 16.5%(148만 5,000원)가 부과됩니다.</description>
     </item>
   </channel>
 </rss>
