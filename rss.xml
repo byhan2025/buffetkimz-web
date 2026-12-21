@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 20 Dec 2026 23:27:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:12:19 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>배당 5,000만 원, 연 3.30% 가정: 원금 15억 1,515만 원</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-11-dividend-50m-principal-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-11-dividend-50m-principal-2026/</guid>
+      <category>금융</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>연 5,000만 원 배당에 30일 SEC 수익률 연 3.30%를 가정하면 15억 1,515만 원이 필요합니다. 후행 분배율 2.98%로는 16억 7,785만 원입니다. 세후 5,000만 원의 17억 9,096만 원은 3.30% 수익률과 국내 원천징수 15.4%만 가정한 예시입니다.</description>
+    </item>
     <item>
       <title>청년미래적금 3차 소득 문턱 폐지, 장병내일준비적금 가입기한 2029년</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-youth-future-savings-third-round-2027/</link>
@@ -18,6 +26,14 @@
       <category>금융</category>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <description>2027년 1분기 청년미래적금 3차 모집은 소득 요건이 사라지고 우대형 기여금이 12%에서 15%로 오릅니다. 월 50만 원씩 36개월 넣으면 기여금은 일반형 108만 원, 우대형 270만 원, 지방 중소기업 450만 원입니다. 장병내일준비적금 비과세 가입기한은 2029년 12월 31일까지 늘어납니다.</description>
+    </item>
+    <item>
+      <title>감염 뒤 숨이 차고 의식이 흐려진다면, 패혈증을 먼저 의심해야 합니다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-sepsis-systemic-response-a41/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-sepsis-systemic-response-a41/</guid>
+      <category>보험</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>패혈증은 감염에 대한 면역 반응이 조절되지 않아 장기가 손상되는 응급 상태입니다. 매년 약 4,890만 명이 발생하고 1,100만 명이 사망해 전체 사망의 19.7%를 차지합니다. 호흡곤란·의식 저하는 즉시 응급 진료 신호이며, 1시간 항생제 원칙과 A41 코드, 실손 약관 확인 지점을 정리했습니다.</description>
     </item>
     <item>
       <title>세금을 없앤 계좌는 시장을 좁혔습니다: 1억 원 3년 배당 300만 원의 세금</title>
@@ -234,22 +250,6 @@
       <category>연금</category>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <description>연말 급전 시 ISA 납입원금·연금저축 당해 납입분은 추징세 없이 인출되지만, IRP는 시행령이 정한 사유가 아니면 부분 인출이 불가합니다. 일반 연금외수령 900만 원 전부가 세액공제분·운용수익이면 지방소득세 포함 16.5%(148만 5,000원)가 부과됩니다.</description>
-    </item>
-    <item>
-      <title>국고채 3년·10년 금리차 0.167%p, 1억 세후 차이는 월 1만 1,774원</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/bond-yield-curve-167bp-gap-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/bond-yield-curve-167bp-gap-2026/</guid>
-      <category>투자</category>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description>기준금리 인상에도 장기 국고채 금리가 내리면서 3년물과 10년물 금리차가 0.167%p로 좁혀졌습니다. 1억원 기준 세후 이자와 미국 물가·재정적자 변수를 계산했습니다.</description>
-    </item>
-    <item>
-      <title>수익률 18.7%가 16.4%로 줄었다: 매매일지에 남길 여섯 칸</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-03-trading-journal-six-fields-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-03-trading-journal-six-fields-2026/</guid>
-      <category>금융</category>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description>미국 개인투자자 66,465가구의 6년 매매 기록에서 비용 차감 전 연평균 수익률은 18.7%였지만 비용을 빼자 16.4%로 내려갔습니다. 회전율과 판단 근거를 대조하는 매매일지 여섯 칸을 정리했습니다.</description>
     </item>
   </channel>
 </rss>
