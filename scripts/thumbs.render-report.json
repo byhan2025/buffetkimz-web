@@ -1,21 +1,21 @@
 [
   {
-    "slug": "column-11-dividend-50m-principal-2026",
-    "out": "public/thumbs/column-11-dividend-50m-principal-2026.webp",
-    "bytes": 73020,
+    "slug": "column-12-age30-100m-household-stats-2026",
+    "out": "public/thumbs/column-12-age30-100m-household-stats-2026.webp",
+    "bytes": 70700,
     "lines": [
       {
-        "text": "배당 5,000만 원의 가격표",
+        "text": "30살의 1억은",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "연 3.30% 가정",
+        "text": "개인의 숫자가",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "원금 15억 1,515만 원",
+        "text": "아니었습니다",
         "size": 64,
         "overflow": false
       }
