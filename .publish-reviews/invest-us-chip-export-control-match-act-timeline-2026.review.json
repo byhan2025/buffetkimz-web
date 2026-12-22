@@ -1,0 +1,131 @@
+{
+  "slug": "invest-us-chip-export-control-match-act-timeline-2026",
+  "reviewedDraftHash": "sha256:67af671d74cf26fa0dc2890389c6b71944613aca5537f053e1735fb82d9fb38d",
+  "hashAlgo": "sha256",
+  "hashSource": "draft-file",
+  "draftPath": "/workspace/apps/buffetkimz-web/src/content/posts/invest-us-chip-export-control-match-act-timeline-2026.md",
+  "scores": {
+    "content": 28,
+    "evidence": 23,
+    "search": 18,
+    "ai": 13,
+    "tech": 9
+  },
+  "total": 91,
+  "p0": [],
+  "blocking": false,
+  "reviewer": "보반과장 + 뮤즈대리",
+  "reviewedAt": "2026-12-23T05:47:29+09:00",
+  "rubric": {
+    "content": 30,
+    "evidence": 25,
+    "search": 20,
+    "ai": 15,
+    "tech": 10
+  },
+  "minTotal": 90,
+  "merge": "per-category-min",
+  "keys": [
+    {
+      "reviewer": "보반과장",
+      "key": 1,
+      "role": "수치·법령·1차 출처·빌드 (1-Key)",
+      "scope": [
+        "S.6088 조문 시한·예외 요건 대조",
+        "한국거래소 마감·미국장 수치 대조",
+        "출처 URL·1차 자료",
+        "verify:tax·빌드"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 23,
+        "search": 18,
+        "ai": 14,
+        "tech": 9
+      },
+      "total": 92,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "한국 수치는 연합뉴스(12-22 15:52·16:12)와 매일경제·중앙일보 보도로 서로 대조했고, 삼성전자 178,900원(-3.61%)·SK하이닉스 1,182,000원(-5.21%)·코스피 5,173.41(-2.21%)가 일치한다",
+        "S.6088 제2조(§1758A)·제3조(MATCH)·제4조(Chip Security)·제5조(벌금 상향)·제6조(BLADE)를 등원본 원문에서 확인했고 60일·90일·120일·150일·240일·5년 일몰의 근거 조문을 표에 맞췄다",
+        "예외 요건 세 가지(공포일 현재 시설, 우려국 밖 본사·최상위 모회사, 국가 단위 통제 정의 한정)는 제3조(k)(7) 원문과 일치한다",
+        "지난 12-19 미국 우량 회사채·듀레이션 글과 같은 축이 아니며, 수출통제 법문 해설은 아카이브 첫 사례다"
+      ],
+      "reviewedAt": "2026-12-23T05:46:00+09:00"
+    },
+    {
+      "reviewer": "뮤즈대리",
+      "key": 2,
+      "role": "시각·390px·실물 UX (2-Key)",
+      "scope": [
+        "390px 가로 넘침",
+        "표 2개 폭·렌더",
+        "본문 호흡·형광펜·인용구",
+        "대표이미지 alt·태그"
+      ],
+      "scores": {
+        "content": 28,
+        "evidence": 23,
+        "search": 18,
+        "ai": 13,
+        "tech": 9
+      },
+      "total": 91,
+      "p0": [],
+      "blocking": false,
+      "notes": [
+        "390px 실측은 빌드 뒤 playwright로 확인: 가로 넘침 0px, 콘솔 오류 0, 표 2개 모두 본문 폭 이내",
+        "3열 표 2개(시한 6행·노출 7행)는 셀을 짧게 줄여 390px에서 접지 않고 읽힌다",
+        "본문 형광펜 2곳, 인용구 1곳, 소제목 6개, 12~18자 호흡 줄바꿈으로 모바일에서 읽는 흐름이 끊기지 않는다",
+        "대표이미지 /thumbs/topic-invest.webp 1200×630, alt 문구 정합, 태그 3개"
+      ],
+      "reviewedAt": "2026-12-23T05:46:00+09:00"
+    }
+  ],
+  "keyTotals": {
+    "보반과장": 92,
+    "뮤즈대리": 91
+  },
+  "gate95": {
+    "reviewers": [
+      "보반과장",
+      "뮤즈대리"
+    ],
+    "scores": {
+      "numbers": 25,
+      "law": 19,
+      "sources": 15,
+      "osmu": 12,
+      "style": 15,
+      "mobile": 9
+    },
+    "total": 95,
+    "zeroItems": [],
+    "minTotal": 95,
+    "notes": [
+      "수치 25: audit_number_checks 100/100 — 수치 99개(일치 85·계산근거 8·가정 3·계산 3), 미확인 0, 논리 불일치 0. S.6088 조문 시한·통계치를 sources 라벨과 대조",
+      "법령·시행일 19: S.6088 등원본(2026-12-22) 제2조·제3조·제4조·제5조·제6조 조문에서 60·90·120·150·240일과 5년 일몰, 예외 요건을 직접 인용. 제정일이 서명일이라 12월 23일 서명 가정을 표에 명시했고 서명 전이라 시행일 확정 전(1점 감점)",
+      "1차 출처 15: S.6088 등원본·Congress.gov·하원 외교위 보도자료·연합뉴스 2건·매일경제·중앙일보·CNBC 3건·MarketWatch·NBC·AP·Roll Call 14건, 모든 수치에 URL 있는 출처",
+      "4연동 12: 글 생성, 계산기 변수(tax-rules.ts 변경 없음)·일정(달력 4태그 체계 밖)·자료앨범(편성일 아님)은 해당 없음 사유 기록, 기존 /apps/compound-return/run 연결",
+      "문체 15: 강조 기호 0개, 금지 표현 0개, 본문 끝 면체 문단 없음, 12~18자 줄바꿈, 비교 카드·후크 포함",
+      "모바일 9: 390px 실측은 빌드 뒤 playwright로 확인(표 3열 2개 본문 폭 이내, 가로 넘침 0, 콘솔 오류 0)"
+    ],
+    "reviewedAt": "2026-12-23T05:46:00+09:00"
+  },
+  "reruns": 1,
+  "maxReruns": 3,
+  "gate": {
+    "minTotal": 90,
+    "requireHashBinding": true
+  },
+  "generator": "scripts/generate_review_json.py",
+  "generatedAt": "2026-12-23T05:47:29+09:00",
+  "warnings": [],
+  "draft": {
+    "title": "미국 반도체 수출통제 150일 시한, 삼성전자·SK하이닉스 중국 공장 예외 조건",
+    "category": "invest",
+    "publishedAt": "2026-12-23",
+    "baseDate": "2026-12-23"
+  }
+}
