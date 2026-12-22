@@ -4,13 +4,13 @@
 
 운영: buffetkimz(개인 금융 콘텐츠 기록). 편집 원칙: ① 금융위·금감원·국세청·공단·법령 원문을 먼저 확인하고 기준일을 남깁니다. ② 자동화 초안은 사람이 다시 읽습니다. ③ 계산은 방문자 브라우저 안에서만 하고 입력값을 서버로 보내지 않습니다. ④ 특정 상품·운용사를 권하지 않습니다.
 
-이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 12. 22.입니다. 글 130편 · 계산기 35종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
+이 파일은 llms.txt 표준(llmstxt.org) 형식입니다. 링크는 모두 절대 URL이고, 사이트 기준일은 2026. 12. 23.입니다. 글 131편 · 계산기 35종 · 카드뉴스 22세트 · 강의 17강(계획 41강)이 공개되어 있습니다.
 
 인용하실 때: 숫자와 조건에는 그 글의 기준일을 함께 밝혀 주세요. 제도·약관·금리는 기준일 이후 바뀔 수 있어, 기준일 없는 인용은 독자에게 오해를 만듭니다. 1차 출처 URL은 각 글 하단 "기준과 출처"에 있습니다.
 
 ## 핵심 구역
 
-- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 130편, 8개 분야
+- [자산리포트](https://byhan2025.github.io/buffetkimz-web/posts/): 기준일·1차 출처를 붙인 글 131편, 8개 분야
 - [앱스토어](https://byhan2025.github.io/buffetkimz-web/apps/): 가입 없이 쓰는 계산기 35종
 - [자료앨범](https://byhan2025.github.io/buffetkimz-web/gallery/): 카드뉴스·인포그래픽 22세트
 - [금융생활학교(아카데미)](https://byhan2025.github.io/buffetkimz-web/academy/): 6 STEP 41강 중 17강 공개 · 초등·청소년·첫 월급·가계·자산형성·은퇴 6트랙
@@ -22,7 +22,7 @@
 ## 자산리포트 — 분야
 
 - [금융](https://byhan2025.github.io/buffetkimz-web/posts/finance/): 금리와 대출, 환율과 통장. 뉴스의 첫 문장과 내 계좌 사이에 놓인 몇 단계를 풀어 씁니다. (52편)
-- [투자](https://byhan2025.github.io/buffetkimz-web/posts/invest/): 수익률 이야기보다 먼저, 얼마를 잃고도 버틸 수 있는 구조를 적습니다. (12편)
+- [투자](https://byhan2025.github.io/buffetkimz-web/posts/invest/): 수익률 이야기보다 먼저, 얼마를 잃고도 버틸 수 있는 구조를 적습니다. (13편)
 - [경제](https://byhan2025.github.io/buffetkimz-web/posts/economy/): 지표 하나가 내 살림에 닿기까지의 경로를 따라갑니다. 환율, 물가, 금리, 성장. (13편)
 - [보험](https://byhan2025.github.io/buffetkimz-web/posts/insurance/): 약관과 증권을 읽는 기준. 지급되는 조건과 지급되지 않는 조건을 함께 보고, 담보의 빈 칸을 순서대로 확인합니다. (32편)
 - [노후준비](https://byhan2025.github.io/buffetkimz-web/posts/retire/): 은퇴 후 30년을 버티게 하는 것은 목돈보다 매달 나가는 돈의 구조입니다. (4편)
@@ -33,7 +33,7 @@
 ## 주제 허브 — 분야별 공식 기관과 계산기
 
 - [금융 허브](https://byhan2025.github.io/buffetkimz-web/topics/finance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 4종, 기록 52편
-- [투자 허브](https://byhan2025.github.io/buffetkimz-web/topics/invest/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 4종, 기록 12편
+- [투자 허브](https://byhan2025.github.io/buffetkimz-web/topics/invest/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 4종, 기록 13편
 - [경제 허브](https://byhan2025.github.io/buffetkimz-web/topics/economy/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 13편
 - [보험 허브](https://byhan2025.github.io/buffetkimz-web/topics/insurance/): 먼저 알아둘 3가지, 공식 기관 5곳, 계산기 5종, 기록 32편
 - [노후준비 허브](https://byhan2025.github.io/buffetkimz-web/topics/retire/): 먼저 알아둘 3가지, 공식 기관 4곳, 계산기 3종, 기록 4편
@@ -43,6 +43,7 @@
 
 ## 자산리포트 — 글 (최신순)
 
+- [미국 반도체 수출통제 150일 시한, 삼성전자·SK하이닉스 중국 공장 예외 조건](https://byhan2025.github.io/buffetkimz-web/posts/invest-us-chip-export-control-match-act-timeline-2026/): 투자 · 기준일 2026. 12. 23. · 미국 하원이 12월 21일 수출통제현대화법(S.6088)을 331대 0으로 보내 서명만 남았습니다. 공포…
 - [30살의 1억은 개인의 숫자가 아니었습니다: 30~39세 중앙값 1억 5,460만 원](https://byhan2025.github.io/buffetkimz-web/posts/column-12-age30-100m-household-stats-2026/): 금융 · 기준일 2026. 12. 22. · 2026년 가계금융복지조사에서 가구주 29세 이하 가구의 순자산 중앙값은 4,600만 원, 평균은 8,41…
 - [미국 10년물 5% 재돌파, 1만 달러 예금의 환율 손익분기는 1,308.6원](https://byhan2025.github.io/buffetkimz-web/posts/finance-us-10y-dollar-deposit-breakeven-2026/): 금융 · 기준일 2026. 12. 22. · 미국 10년물 국채금리가 12월 21일 5.016%로 다시 5%를 넘었습니다. 1만 달러를 연 4.74%로…
 - [백신을 맞고도 감염됐다면, 면역 기억에 무슨 일이 있었던 걸까](https://byhan2025.github.io/buffetkimz-web/posts/insurance-vaccine-immune-memory/): 보험 · 기준일 2026. 12. 22. · 백신을 맞고도 감염돼도 효과가 없었던 것은 아닙니다. 홍역 백신은 2회 접종으로 97%, 1회로 93%를…

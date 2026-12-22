@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 22 Dec 2026 08:13:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:37:11 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>미국 반도체 수출통제 150일 시한, 삼성전자·SK하이닉스 중국 공장 예외 조건</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/invest-us-chip-export-control-match-act-timeline-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/invest-us-chip-export-control-match-act-timeline-2026/</guid>
+      <category>투자</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>미국 하원이 12월 21일 수출통제현대화법(S.6088)을 331대 0으로 보내 서명만 남았습니다. 공포 150일 안에 동맹국이 같은 수준의 장비 통제를 맞춰야 하고, 공포일 현재 있던 삼성전자·SK하이닉스 중국 공장은 예외입니다. 12월 23일 서명 가정 시 150일은 2027년 5월 22일입니다.</description>
+    </item>
     <item>
       <title>30살의 1억은 개인의 숫자가 아니었습니다: 30~39세 중앙값 1억 5,460만 원</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-12-age30-100m-household-stats-2026/</link>
@@ -242,14 +250,6 @@
       <category>보험</category>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
       <description>옆구리 통증이 가라앉았다고 신장결석이 반드시 배출된 것은 아닙니다. 5mm 미만 자연 배출 기준과 영상·소변검사의 역할 구분, 수신증 위험, 그리고 체외충격파쇄석술(ESWL)과 요관경 수술비 약관 구조를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>미국주식 연말 손실 확정, 12월 31일 국내 결제가 중요한 이유</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/overseas-stock-year-end-sell-deadline-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/overseas-stock-year-end-sell-deadline-2026/</guid>
-      <category>투자</category>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026년 귀속 해외주식 양도세는 12월 31일 국내 결제분까지만 합산됩니다. 증권사 공지마다 다른 마지막 체결 시각과 장후거래 인정 여부, 650만 원 이익 계좌의 88만 원 절세 차이, 당일 재매수 순서를 정리했습니다.</description>
     </item>
   </channel>
 </rss>
