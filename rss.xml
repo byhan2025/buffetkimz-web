@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 21:42:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:13:25 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>30살의 1억은 개인의 숫자가 아니었습니다: 30~39세 중앙값 1억 5,460만 원</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-12-age30-100m-household-stats-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-12-age30-100m-household-stats-2026/</guid>
+      <category>금융</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026년 가계금융복지조사에서 가구주 29세 이하 가구의 순자산 중앙값은 4,600만 원, 평균은 8,417만 원입니다. 30~39세 가구는 중앙값 1억 5,460만 원, 평균 2억 6,785만 원이고 69.7퍼센트가 빚이 있습니다. 30살의 1억은 가구와 시간, 월 적립액으로 바꿔야 하는 목표입니다.</description>
+    </item>
     <item>
       <title>미국 10년물 5% 재돌파, 1만 달러 예금의 환율 손익분기는 1,308.6원</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-us-10y-dollar-deposit-breakeven-2026/</link>
@@ -18,6 +26,14 @@
       <category>금융</category>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>미국 10년물 국채금리가 12월 21일 5.016%로 다시 5%를 넘었습니다. 1만 달러를 연 4.74%로 1년 맡기면 세후 이자는 53만 1,443원이고, 같은 원금을 연 3.25%로 가정한 원화예금보다 16만 7,057원 많지만 환율이 1,308.6원 아래로 내려가면 이 차이는 사라집니다.</description>
+    </item>
+    <item>
+      <title>백신을 맞고도 감염됐다면, 면역 기억에 무슨 일이 있었던 걸까</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-vaccine-immune-memory/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-vaccine-immune-memory/</guid>
+      <category>보험</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>백신을 맞고도 감염돼도 효과가 없었던 것은 아닙니다. 홍역 백신은 2회 접종으로 97%, 1회로 93%를 막지만 100%는 아니며 면역이 자리 잡기까지 수 주가 걸립니다. 면역 기억의 원리와 이상반응, 국가보상·실손 약관 확인 지점을 정리했습니다.</description>
     </item>
     <item>
       <title>배당 5,000만 원, 연 3.30% 가정: 원금 15억 1,515만 원</title>
@@ -234,22 +250,6 @@
       <category>투자</category>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
       <description>2026년 귀속 해외주식 양도세는 12월 31일 국내 결제분까지만 합산됩니다. 증권사 공지마다 다른 마지막 체결 시각과 장후거래 인정 여부, 650만 원 이익 계좌의 88만 원 절세 차이, 당일 재매수 순서를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>가구소득 0.8% 늘 때 비소비지출은 11% 늘었다: 지출 점검 순서</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-04-non-consumption-spending-order-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-04-non-consumption-spending-order-2026/</guid>
-      <category>금융</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026년 3분기 가구소득은 0.8% 늘었지만 세금·이자·이전지출 등 비소비지출이 11.0% 증가해 처분가능소득은 1.7%, 흑자액은 11.2% 줄었습니다. 고정 지출 점검 순서를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>콩팥 수치 한 번 낮으면 바로 만성콩팥병일까: 사구체 여과율·알부민뇨와 N18 약관</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-ckd-egfr-albuminuria-stages/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-ckd-egfr-albuminuria-stages/</guid>
-      <category>보험</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <description>혈액검사에서 사구체 여과율(eGFR)이 한 번 낮게 나왔다고 바로 만성콩팥병(N18)으로 확정되지는 않습니다. 3개월 지속 기준과 알부민뇨 병기, 그리고 말기신부전 진단비·동정맥루 수술비·산정특례 약관 구조를 정리했습니다.</description>
     </item>
   </channel>
 </rss>
