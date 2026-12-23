@@ -1,21 +1,21 @@
 [
   {
-    "slug": "column-12-age30-100m-household-stats-2026",
-    "out": "public/thumbs/column-12-age30-100m-household-stats-2026.webp",
-    "bytes": 70700,
+    "slug": "column-13-samsung-apple-profit-valuation-2026",
+    "out": "public/thumbs/column-13-samsung-apple-profit-valuation-2026.webp",
+    "bytes": 54784,
     "lines": [
       {
-        "text": "30살의 1억은",
+        "text": "영업이익은 29.5% 더",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "개인의 숫자가",
+        "text": "버는데 몸값은",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "아니었습니다",
+        "text": "5.8분의 1입니다",
         "size": 64,
         "overflow": false
       }
