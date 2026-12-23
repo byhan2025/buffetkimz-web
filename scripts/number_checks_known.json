@@ -2878,6 +2878,33 @@
    "formula": "5562916.4329 / 40584450.132 * 100",
    "basis": "2025년 29세 이하 원리금상환액 평균 556만 원 ÷ 처분가능소득 평균 4,058만 원 = 13.71퍼센트. 두 평균의 비율",
    "source": "한국은행 · 2026년 가계금융복지조사 부록 통계표"
+  },
+  {
+   "document": "insurance-antimicrobial-resistance-u82",
+   "text": "470만 명",
+   "value": 4700000,
+   "family": "count",
+   "formula": "4.7 * 1000000",
+   "basis": "WHO 항생제 내성 팩트시트(2026. 7. 16.)가 2021년 세균성 항생제 내성과 관련된 사망을 more than 4.7 million deaths로 밝힌 값을 만 단위로 환산",
+   "source": "세계보건기구(WHO) · Antimicrobial resistance fact sheet (2026. 7. 16.)"
+  },
+  {
+   "document": "insurance-antimicrobial-resistance-u82",
+   "text": "4,120억 달러",
+   "value": 412000000000,
+   "family": "usd",
+   "formula": "412 * 1000000000",
+   "basis": "WHO 팩트시트가 2035년까지 내성 세균 감염 치료 비용을 US$ 412 billion annually로 추계한 값을 억 달러로 표기",
+   "source": "세계보건기구(WHO) · Antimicrobial resistance fact sheet (2026. 7. 16.)"
+  },
+  {
+   "document": "insurance-antimicrobial-resistance-u82",
+   "text": "443억 달러",
+   "value": 44300000000,
+   "family": "usd",
+   "formula": "44.3 * 1000000000",
+   "basis": "WHO 팩트시트가 생산성 손실을 additional productivity losses of US$ 443 billion per year로 추계한 값을 억 달러로 표기",
+   "source": "세계보건기구(WHO) · Antimicrobial resistance fact sheet (2026. 7. 16.)"
   }
  ]
 }
