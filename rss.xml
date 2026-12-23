@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 08:36:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:40:59 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>비트코인 50% 빠진 해, 가상자산 세금은 2029년으로 밀렸다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-crypto-tax-2029-bitcoin-cycle-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-crypto-tax-2029-bitcoin-cycle-2026/</guid>
+      <category>금융</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026년 12월 22일 법률 제22151호 공포로 가상자산 과세가 2029년 1월 1일로 2년 미뤄졌습니다. 세율 22%와 연 250만 원 공제는 그대로입니다. 2029년 전 보유분은 2028년 12월 31일 시가와 매수가 중 큰 금액이 취득가액이 되고, 2029년 결손금부터 3년 이월공제됩니다.</description>
+    </item>
     <item>
       <title>영업이익은 29.5퍼센트 더 버는데 몸값은 5.8분의 1입니다</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-13-samsung-apple-profit-valuation-2026/</link>
@@ -242,14 +250,6 @@
       <category>보험</category>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>소변볼 때 아픈 증상에 열과 옆구리 통증이 더해졌다면 방광염이 아니라 상부 요로인 신장까지 침범한 신우신염일 수 있습니다. 세균성·비감염성 방광염 구분, KCD 코드(N30·N10)와 입원·실손 약관 확인 포인트를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>PBR 1배 미만 1,626개, 0.5배가 0.8배보다 비싼 이유와 회복 산수</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/invest-low-pbr-roe-value-trap-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/invest-low-pbr-roe-value-trap-2026/</guid>
-      <category>투자</category>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>주가 하락으로 PBR 1배 미만 상장사가 1,626개까지 늘었습니다. PBR 0.5배와 0.8배 기업에 1억원을 넣었을 때 연간 이익 차이와 반토막 계좌 회복 기간을 계산했습니다.</description>
     </item>
   </channel>
 </rss>
