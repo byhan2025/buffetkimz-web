@@ -216,13 +216,27 @@
    "fetchedAt": "2026-12-23T17:31:21+09:00",
    "file": "2026-12-23.json",
    "marketStatus": "OPEN"
+  },
+  "2026-12-24|1000": {
+   "date": "2026-12-24",
+   "label": "10:00 장초반",
+   "fetchedAt": "2026-12-24T10:15:45+09:00",
+   "file": "2026-12-24-1000.json",
+   "marketStatus": "OPEN"
+  },
+  "2026-12-24|close": {
+   "date": "2026-12-24",
+   "label": "장마감",
+   "fetchedAt": "2026-12-24T17:16:14+09:00",
+   "file": "2026-12-24.json",
+   "marketStatus": "OPEN"
   }
  },
  "latest": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "label": "장마감",
-  "fetchedAt": "2026-12-23T17:31:21+09:00",
-  "file": "2026-12-23.json",
+  "fetchedAt": "2026-12-24T17:16:14+09:00",
+  "file": "2026-12-24.json",
   "marketStatus": "OPEN"
  }
 }

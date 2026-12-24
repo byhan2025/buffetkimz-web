@@ -175,16 +175,27 @@
     "market-2026-12-23-03.png"
    ],
    "dir": "/workspace/reports/buffetkimz-web/market-cards"
+  },
+  "2026-12-24|10:00 장초반": {
+   "date": "2026-12-24",
+   "label": "10:00 장초반",
+   "renderedAt": "2026-12-24T01:16:51.519Z",
+   "files": [
+    "market-2026-12-24-01.png",
+    "market-2026-12-24-02.png",
+    "market-2026-12-24-03.png"
+   ],
+   "dir": "/workspace/reports/buffetkimz-web/market-cards"
   }
  },
  "latest": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "label": "10:00 장초반",
-  "renderedAt": "2026-12-23T01:16:19.986Z",
+  "renderedAt": "2026-12-24T01:16:51.519Z",
   "files": [
-   "market-2026-12-23-01.png",
-   "market-2026-12-23-02.png",
-   "market-2026-12-23-03.png"
+   "market-2026-12-24-01.png",
+   "market-2026-12-24-02.png",
+   "market-2026-12-24-03.png"
   ],
   "dir": "/workspace/reports/buffetkimz-web/market-cards"
  }
