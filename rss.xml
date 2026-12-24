@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 24 Dec 2026 08:25:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:38:12 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>수도권 집 세 놓고 지방 가면, 주택연금 274만 원에 189만 원이 더해진다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/retire-housing-pension-ansim-trust-2027/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/retire-housing-pension-ansim-trust-2027/</guid>
+      <category>노후준비</category>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2027년 1월 1일부터 수도권 주택연금 가입자가 전월세 안심신탁으로 집을 세 놓고 비수도권으로 이주해도 주택연금을 계속 받습니다. 8억 2,000만 원 아파트·76세·72세 부부는 주택연금 274만 원에 안심신탁 189만 원이 더해져 월 463만 원, 지방 전세 기회비용을 빼면 월 407만 원입니다.</description>
+    </item>
     <item>
       <title>150개 기관을 옮긴 뒤, 2024년 혁신도시→수도권 순유출 893명</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-14-public-agency-relocation-893-2026/</link>
@@ -242,14 +250,6 @@
       <category>금융</category>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <description>서울 아파트값이 2주 연속 내리고 고가 경매 낙찰률이 15.2%로 떨어진 가운데, 2026년 12월 현행 스트레스 DSR 3.0%p와 시가 구간별 6억·4억·2억 원 대출 상한, 필요 현금을 연봉별로 계산했습니다.</description>
-    </item>
-    <item>
-      <title>전립선비대증, 암이 아닌데도 배뇨 증상과 약관을 따로 봐야 하는 이유</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-bph-prostate-enlargement-n40/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-bph-prostate-enlargement-n40/</guid>
-      <category>보험</category>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>밤마다 화장실을 찾는다고 전립선암을 뜻하는 것은 아니지만, 두 질환은 초기 배뇨 증상이 겹쳐 검사로 가려야 합니다. 전립선비대증(N40)의 요도 압박 기전, PSA 감별 기준, 급여·비급여 시술별 실손 입원 및 질병수술비 약관 확인 포인트를 정리했습니다.</description>
     </item>
   </channel>
 </rss>
