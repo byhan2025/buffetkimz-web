@@ -2031,6 +2031,24 @@
    "sub": "영업이익 274조 vs 211조 · 시총 1,147조 vs 6,647조 · 4.2배 vs 31.4배",
    "date": "2026.12.23",
    "alt": "어두운 남색 책상 위에 황동 저울 두 개가 나란히 놓여 있고, 오른쪽 저울 접시에는 황금색 동전 탑이 높게 쌓여 있으며, 옆에 황동 모래시계와 검은 장부가 놓인 에디토리얼 일러스트"
+  },
+  {
+   "slug": "insurance-hpv-cervical-precancer",
+   "out": "public/thumbs/insurance-hpv-cervical-precancer.webp",
+   "art": "scripts/thumb-bg/insurance-hpv-cervical-precancer.png",
+   "badge": [
+    "보험",
+    "약관 해독"
+   ],
+   "accent": "#F2D08C",
+   "headline": [
+    "HPV 양성이 나왔다면",
+    "감염과 암 사이의 거리"
+   ],
+   "accentLine": 1,
+   "sub": "70~80% 자연소멸 · CIN 3는 D06 · 원추절제술 1종",
+   "date": "2026.12.24",
+   "alt": "어두운 남색 바탕 위에 반투명 유리 질감의 자궁경부 점막 단면이 놓여 있고, 한가운데 원뿔 모양으로 도려진 절제면 주변의 비정상 세포들이 따뜻한 주황빛으로 빛나며, 위쪽으로 작은 구형 바이러스 입자들이 떠 있고, 오른쪽 아래에 황동 모래시계와 캘리퍼스를 배치한 에디토리얼 일러스트"
   }
  ]
 }
