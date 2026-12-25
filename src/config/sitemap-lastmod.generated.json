@@ -1,5 +1,5 @@
 {
-  "default": "2026-12-24",
+  "default": "2026-12-25",
   "paths": {
     "/posts/ai-coverage-tool": "2026-11-21",
     "/posts/ai-work-order": "2026-11-21",
@@ -19,6 +19,7 @@
     "/posts/column-12-age30-100m-household-stats-2026": "2026-12-22",
     "/posts/column-13-samsung-apple-profit-valuation-2026": "2026-12-23",
     "/posts/column-14-public-agency-relocation-893-2026": "2026-12-24",
+    "/posts/column-15-clothing-shoes-beauty-spending-2026": "2026-12-25",
     "/posts/credit-card-payment-date-billing-cycle-2026": "2026-12-06",
     "/posts/credit-card-revolving-fee-calculation": "2026-11-27",
     "/posts/credit-score-check-and-management-2026": "2026-11-27",
@@ -86,6 +87,7 @@
     "/posts/insurance-osteoarthritis-knee-joint-m17": "2026-12-17",
     "/posts/insurance-osteoporosis-remodeling-fracture": "2026-12-16",
     "/posts/insurance-parkinson-dopamine-g20": "2026-12-02",
+    "/posts/insurance-pcos-insulin-resistance": "2026-12-25",
     "/posts/insurance-pneumonia-alveoli-j18": "2026-12-06",
     "/posts/insurance-rheumatoid-arthritis-synovium-m05": "2026-12-18",
     "/posts/insurance-sepsis-systemic-response-a41": "2026-12-21",
@@ -130,6 +132,7 @@
     "/posts/rate-cut-request-2026-checklist": "2026-11-26",
     "/posts/retire-fixed-cost": "2026-11-21",
     "/posts/retire-housing-pension-2026": "2026-12-02",
+    "/posts/retire-housing-pension-ansim-trust-2027": "2026-12-25",
     "/posts/retire-pension-timing": "2026-11-23",
     "/posts/retire-severance-db-dc": "2026-11-22",
     "/posts/savings-500k-4pct-12month-interest": "2026-12-02",
@@ -159,7 +162,7 @@
     "/gallery/pension-accounts": "2026-11-22",
     "/gallery/pension-draw-order": "2026-11-22",
     "/gallery/pension-retire-checklist": "2026-11-22",
-    "/board": "2026-12-24",
+    "/board": "2026-12-25",
     "/letters/2026-11-21": "2026-11-21"
   }
 }
