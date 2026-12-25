@@ -9,8 +9,24 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 24 Dec 2026 21:38:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:19:30 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>옷과 신발은 4.6퍼센트 줄었는데 미용실은 2.3퍼센트 늘었습니다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-15-clothing-shoes-beauty-spending-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-15-clothing-shoes-beauty-spending-2026/</guid>
+      <category>금융</category>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026년 3분기 가계동향조사에서 가구의 의류·신발 지출은 전년동기 대비 4.6퍼센트 줄어 소비지출의 3.7퍼센트로 2019년 조사 통합 이후 가장 낮았습니다. 이미용서비스는 명목 2.3퍼센트 늘었지만 실질로는 0.1퍼센트 줄었습니다. 자기관리 세 항목 합계 19만 6,000원을 숫자로 봅니다.</description>
+    </item>
+    <item>
+      <title>초음파에 난포가 많다는 말을 들었다면, 먼저 진단 기준을 확인해야 합니다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-pcos-insulin-resistance/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-pcos-insulin-resistance/</guid>
+      <category>보험</category>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>초음파에서 난포가 많다는 소견만으로 다낭성 난소 증후군(PCOS)이 확정되지는 않습니다. 성인은 세 가지 기준 중 두 가지 이상을 충족하고 다른 원인을 배제해야 진단하며, 자궁내막암 위험은 3~6배로 보고됩니다. E28.2 질병코드와 수술분류표·실손 약관을 정리했습니다.</description>
+    </item>
     <item>
       <title>수도권 집 세 놓고 지방 가면, 주택연금 274만 원에 189만 원이 더해진다</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/retire-housing-pension-ansim-trust-2027/</link>
@@ -234,22 +250,6 @@
       <category>보험</category>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>가벼운 낙상이나 기침만으로도 골절이 생겼다면 외부 충격보다 뼈의 강도 저하가 원인일 수 있습니다. 뼈 재형성 불균형 기전과 DXA T-score -2.5 기준, 질병코드 M81·M80·상해 골절 S코드의 보험 확인 포인트를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>연금계좌 적격 종신계약 세율 3.3%, 은퇴 뒤 연금이 월 100만원씩 흔들리는 이유</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/pension-lifetime-vs-fixed-payout-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/pension-lifetime-vs-fixed-payout-2026/</guid>
-      <category>연금</category>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026년부터 연금계좌 종신계약 원천징수세율이 3.3%로 내려가고 21년차 이후 이연퇴직소득 지급분 감면 비율(50%)이 신설됐습니다. 적립기 수익률과 인출기 안정성 사이에서 연금 수령 방식을 고르는 기준을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>서울 집값 2주 하락과 30억 경매 낙찰률 15%, 내 연봉으로 살 수 있는 집값 한도</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-seoul-apt-drop-dsr-limit-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-seoul-apt-drop-dsr-limit-2026/</guid>
-      <category>금융</category>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>서울 아파트값이 2주 연속 내리고 고가 경매 낙찰률이 15.2%로 떨어진 가운데, 2026년 12월 현행 스트레스 DSR 3.0%p와 시가 구간별 6억·4억·2억 원 대출 상한, 필요 현금을 연봉별로 계산했습니다.</description>
     </item>
   </channel>
 </rss>
