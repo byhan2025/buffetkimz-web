@@ -3202,6 +3202,267 @@
    "formula": "395000000 * 0.0435 / 12",
    "basis": "1호 계약 예치금 3억 9,500만 원 × 약정수익률 세전 연 4.35% ÷ 12개월 = 1,431,875원 → 월 143만 원(반올림)",
    "source": "국토교통부·HUG 2026-11-04 안심신탁 모집공고(약정수익률 세전 연 4.35%)와 연합뉴스TV 2026-12-17 1호 계약(예치금 3억 9,500만 원)으로 직접 계산"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "6,533원",
+   "value": 6533.0,
+   "family": "krw",
+   "formula": "196000 / 30",
+   "basis": "19만 6,000원 ÷ 30일 = 6,533.3원 → 하루 6,533원(30일 환산 예시)",
+   "source": "국가데이터처 가계동향조사 보도자료의 의류·신발 11만 3,000원·이미용서비스 3만 5,000원·위생및이미용용품 4만 8,000원 합계로 직접 계산"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "7.2퍼센트",
+   "value": 7.2,
+   "family": "pct",
+   "formula": "7.2",
+   "basis": "의류·신발 실질 증감률 -7.2퍼센트(보도자료 표 2)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료 표 2"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "3.7퍼센트",
+   "value": 3.7,
+   "family": "pct",
+   "formula": "3.7",
+   "basis": "교육 실질 증감률 -3.7퍼센트(보도자료 표 2)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료 표 2"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "31개",
+   "value": 31.0,
+   "family": "count",
+   "formula": "31",
+   "basis": "2019년 통합 시계열 1분기부터 2026년 3분기까지 31개 분기(2019~2025년 28개 분기 + 2026년 3개 분기)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 통계표 1.4 소비지출 구성비 추이"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "17.9퍼센트",
+   "value": 17.9,
+   "family": "pct",
+   "formula": "17.9",
+   "basis": "기타개인용품 실질 증감률 -17.9퍼센트(보도자료 기타상품·서비스 표)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "7.3퍼센트",
+   "value": 7.3,
+   "family": "pct",
+   "formula": "7.3",
+   "basis": "기타서비스 명목 증감률 -7.3퍼센트(보도자료 기타상품·서비스 표)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "13.9퍼센트",
+   "value": 13.9,
+   "family": "pct",
+   "formula": "13.9",
+   "basis": "기타서비스 실질 증감률 -13.9퍼센트(보도자료 기타상품·서비스 표)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "3.4시간",
+   "value": 3.4,
+   "family": "time",
+   "formula": "35000 / 10320",
+   "basis": "이미용서비스 3만 5,000원 ÷ 2026년 최저임금 시간당 10,320원 = 3.391시간 → 3.4시간",
+   "source": "국가데이터처 가계동향조사 보도자료와 고용노동부 2026년 적용 최저임금 고시로 직접 계산"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "56.6퍼센트",
+   "value": 56.6,
+   "family": "pct",
+   "formula": "56.6",
+   "basis": "2026년 3분기 소득 1분위 적자가구 비율 56.6퍼센트(통계표 1.7)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 통계표 1.7 소득 5분위별 적자가구 비율 추이"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "43.4퍼센트",
+   "value": 43.4,
+   "family": "pct",
+   "formula": "100 - 56.6",
+   "basis": "1분위 중 적자가구가 아닌 비율 100 - 56.6 = 43.4퍼센트",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 통계표 1.7로 직접 계산"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "4.6퍼센트",
+   "value": 4.6,
+   "family": "pct",
+   "formula": "4.6",
+   "basis": "의류·신발 명목 증감률 -4.6퍼센트(보도자료 표 2)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료 표 2"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "19만 6,000원",
+   "value": 196000.0,
+   "family": "krw",
+   "formula": "113000 + 35000 + 48000",
+   "basis": "의류·신발 11만 3,000원 + 이미용서비스 3만 5,000원 + 위생및이미용용품 4만 8,000원 = 19만 6,000원",
+   "source": "국가데이터처 가계동향조사 보도자료 항목 금액 합계로 직접 계산"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "2.4퍼센트",
+   "value": 2.4,
+   "family": "pct",
+   "formula": "2.4",
+   "basis": "교육 명목 증감률 -2.4퍼센트(보도자료 표 2)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료 표 2"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "5.9퍼센트",
+   "value": 5.9,
+   "family": "pct",
+   "formula": "5.9",
+   "basis": "소득 1분위 의류·신발 증감률 -5.9퍼센트(통계표 1.5)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 통계표 1.5 소득 5분위별 가계수지"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "8.9퍼센트",
+   "value": 8.9,
+   "family": "pct",
+   "formula": "8.9",
+   "basis": "소득 5분위 의류·신발 증감률 -8.9퍼센트(통계표 1.5)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 통계표 1.5 소득 5분위별 가계수지"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "1.4퍼센트",
+   "value": 1.4,
+   "family": "pct",
+   "formula": "1.4",
+   "basis": "기타상품·서비스 실질 증감률 -1.4퍼센트(보도자료 표 2)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료 표 2"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "4.2퍼센트",
+   "value": 4.2,
+   "family": "pct",
+   "formula": "4.2",
+   "basis": "소득 5분위 기타상품·서비스 +4.2퍼센트(통계표 1.5)·2026년 11월 기타상품·서비스 물가 +4.2퍼센트",
+   "source": "국가데이터처 가계동향조사 통계표 1.5·2026년 11월 소비자물가동향"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "1.1퍼센트",
+   "value": 1.1,
+   "family": "pct",
+   "formula": "1.1",
+   "basis": "위생및이미용용품 실질 증감률 -1.1퍼센트(보도자료 기타상품·서비스 표)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "15.4퍼센트",
+   "value": 15.4,
+   "family": "pct",
+   "formula": "15.4",
+   "basis": "기타개인용품 명목 증감률 -15.4퍼센트(보도자료), 19만 6,000원 ÷ 흑자액 127만 6,000원 = 15.4퍼센트",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료로 직접 계산"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "6.8퍼센트",
+   "value": 6.8,
+   "family": "pct",
+   "formula": "6.8",
+   "basis": "복지시설 명목 증감률 -6.8퍼센트(보도자료 기타상품·서비스 표)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "13.4퍼센트",
+   "value": 13.4,
+   "family": "pct",
+   "formula": "13.4",
+   "basis": "복지시설 실질 증감률 -13.4퍼센트(보도자료 기타상품·서비스 표)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 보도자료"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "8만 3,000원",
+   "value": 83000.0,
+   "family": "krw",
+   "formula": "35000 + 48000",
+   "basis": "이미용서비스 3만 5,000원 + 위생및이미용용품 4만 8,000원 = 8만 3,000원",
+   "source": "국가데이터처 가계동향조사 보도자료 항목 금액 합계로 직접 계산"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "15.6퍼센트",
+   "value": 15.6,
+   "family": "pct",
+   "formula": "472 / 3030 * 100",
+   "basis": "식료품·비주류음료 47만 2,000원 ÷ 소비지출 303만 원 = 15.58퍼센트 → 15.6퍼센트",
+   "source": "국가데이터처 가계동향조사 통계표 1.4로 직접 계산"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "11.8퍼센트",
+   "value": 11.8,
+   "family": "pct",
+   "formula": "357 / 3030 * 100",
+   "basis": "교통·운송 35만 7,000원 ÷ 소비지출 303만 원 = 11.78퍼센트 → 11.8퍼센트",
+   "source": "국가데이터처 가계동향조사 통계표 1.4로 직접 계산"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "34만 4,000원",
+   "value": 344000.0,
+   "family": "krw",
+   "formula": "344000",
+   "basis": "소득 1분위 흑자액 -34만 4,000원(통계표 1.5·표 5)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 통계표 1.5"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "9.8퍼센트",
+   "value": 9.8,
+   "family": "pct",
+   "formula": "9.8",
+   "basis": "소득 5분위 적자가구 비율 9.8퍼센트(통계표 1.7)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 통계표 1.7"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "2.7퍼센트",
+   "value": 2.7,
+   "family": "pct",
+   "formula": "2.7",
+   "basis": "소득 1분위 소득 증감률 -2.7퍼센트(표 5)·2026년 11월 소비자물가 전년동월비 +2.7퍼센트",
+   "source": "국가데이터처 가계동향조사 표 5·2026년 11월 소비자물가동향"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "5.4퍼센트",
+   "value": 5.4,
+   "family": "pct",
+   "formula": "5.4",
+   "basis": "소득 1분위 처분가능소득 증감률 -5.4퍼센트(표 5)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 표 5"
+  },
+  {
+   "document": "column-15-clothing-shoes-beauty-spending-2026",
+   "text": "9.5퍼센트",
+   "value": 9.5,
+   "family": "pct",
+   "formula": "9.5",
+   "basis": "소득 1분위 기타상품·서비스 증감률 -9.5퍼센트(통계표 1.5)",
+   "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 통계표 1.5"
   }
  ]
 }
