@@ -1,1 +1,0 @@
-export{t as default}from"./SearchApp.BeHosi90.js";
