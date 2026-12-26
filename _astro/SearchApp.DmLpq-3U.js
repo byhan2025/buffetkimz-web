@@ -1,0 +1,1 @@
+export{t as default}from"./SearchApp.yaSG9kh2.js";
