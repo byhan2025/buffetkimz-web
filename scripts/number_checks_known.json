@@ -3463,6 +3463,78 @@
    "formula": "9.5",
    "basis": "소득 1분위 기타상품·서비스 증감률 -9.5퍼센트(통계표 1.5)",
    "source": "국가데이터처 2026년 3/4분기 가계동향조사 결과 통계표 1.5"
+  },
+  {
+   "document": "column-16-instagram-reels-45-percent-under-one-day-2026",
+   "text": "24시간",
+   "value": 24,
+   "family": "time",
+   "formula": "1 * 24",
+   "basis": "메타가 밝힌 올라온 지 하루가 안 된 영상(less than one day old)을 24시간으로 옮긴 단위 환산. 24시간 중간 점검과 7일 누적 지표는 글의 권고 주기",
+   "source": "Meta 2026년 3분기 실적 설명회 발언록의 하루(one day) 기준을 시간 단위로 환산해 직접 계산"
+  },
+  {
+   "document": "column-16-instagram-reels-45-percent-under-one-day-2026",
+   "text": "24시간",
+   "value": 24,
+   "family": "time",
+   "formula": "1 * 24",
+   "basis": "메타가 밝힌 올라온 지 하루가 안 된 영상(less than one day old)을 24시간으로 옮긴 단위 환산. 24시간 중간 점검과 7일 누적 지표는 글의 권고 주기",
+   "source": "Meta 2026년 3분기 실적 설명회 발언록의 하루(one day) 기준을 시간 단위로 환산해 직접 계산"
+  },
+  {
+   "document": "column-16-instagram-reels-45-percent-under-one-day-2026",
+   "text": "24시간",
+   "value": 24,
+   "family": "time",
+   "formula": "1 * 24",
+   "basis": "메타가 밝힌 올라온 지 하루가 안 된 영상(less than one day old)을 24시간으로 옮긴 단위 환산. 24시간 중간 점검과 7일 누적 지표는 글의 권고 주기",
+   "source": "Meta 2026년 3분기 실적 설명회 발언록의 하루(one day) 기준을 시간 단위로 환산해 직접 계산"
+  },
+  {
+   "document": "column-16-instagram-reels-45-percent-under-one-day-2026",
+   "text": "24시간",
+   "value": 24,
+   "family": "time",
+   "formula": "1 * 24",
+   "basis": "메타가 밝힌 올라온 지 하루가 안 된 영상(less than one day old)을 24시간으로 옮긴 단위 환산. 24시간 중간 점검과 7일 누적 지표는 글의 권고 주기",
+   "source": "Meta 2026년 3분기 실적 설명회 발언록의 하루(one day) 기준을 시간 단위로 환산해 직접 계산"
+  },
+  {
+   "document": "column-16-instagram-reels-45-percent-under-one-day-2026",
+   "text": "24시간",
+   "value": 24,
+   "family": "time",
+   "formula": "1 * 24",
+   "basis": "메타가 밝힌 올라온 지 하루가 안 된 영상(less than one day old)을 24시간으로 옮긴 단위 환산. 24시간 중간 점검과 7일 누적 지표는 글의 권고 주기",
+   "source": "Meta 2026년 3분기 실적 설명회 발언록의 하루(one day) 기준을 시간 단위로 환산해 직접 계산"
+  },
+  {
+   "document": "column-16-instagram-reels-45-percent-under-one-day-2026",
+   "text": "24시간",
+   "value": 24,
+   "family": "time",
+   "formula": "1 * 24",
+   "basis": "메타가 밝힌 올라온 지 하루가 안 된 영상(less than one day old)을 24시간으로 옮긴 단위 환산. 24시간 중간 점검과 7일 누적 지표는 글의 권고 주기",
+   "source": "Meta 2026년 3분기 실적 설명회 발언록의 하루(one day) 기준을 시간 단위로 환산해 직접 계산"
+  },
+  {
+   "document": "column-16-instagram-reels-45-percent-under-one-day-2026",
+   "text": "1.10",
+   "value": 1.1,
+   "family": "none",
+   "formula": "1 + 0.10",
+   "basis": "광고 노출 10퍼센트 증가를 배수 1.10으로 나타낸 값",
+   "source": "Meta 2026년 3분기 실적 발표의 광고 노출 +10퍼센트에서 직접 계산"
+  },
+  {
+   "document": "column-16-instagram-reels-45-percent-under-one-day-2026",
+   "text": "1.14",
+   "value": 1.14,
+   "family": "none",
+   "formula": "1 + 0.14",
+   "basis": "광고 한 건당 평균 단가 14퍼센트 상승을 배수 1.14로 나타낸 값",
+   "source": "Meta 2026년 3분기 실적 발표의 건당 평균 단가 +14퍼센트에서 직접 계산"
   }
  ]
 }
