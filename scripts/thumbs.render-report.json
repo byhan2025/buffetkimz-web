@@ -1,16 +1,21 @@
 [
   {
-    "slug": "column-16-instagram-reels-45-percent-under-one-day-2026",
-    "out": "public/thumbs/column-16-instagram-reels-45-percent-under-one-day-2026.webp",
-    "bytes": 50840,
+    "slug": "column-17-ai-datacenter-power-kepco-2026",
+    "out": "public/thumbs/column-17-ai-datacenter-power-kepco-2026.webp",
+    "bytes": 73756,
     "lines": [
       {
-        "text": "릴스 추천의 45퍼센트는",
+        "text": "데이터센터 전력 수요는",
         "size": 64,
         "overflow": false
       },
       {
-        "text": "하루도 안 된 영상입니다",
+        "text": "두 배 전망, 한전 3분기",
+        "size": 64,
+        "overflow": false
+      },
+      {
+        "text": "영업이익은 71퍼센트 감소",
         "size": 64,
         "overflow": false
       }
