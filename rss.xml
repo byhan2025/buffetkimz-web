@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 27 Dec 2026 08:33:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:36:25 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>부동산 상위 1% 문턱 34억 원, 중위 1억 7,000만 원과 20배 벌어졌습니다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-real-estate-top1-34eok-20x-gap-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-real-estate-top1-34eok-20x-gap-2026/</guid>
+      <category>금융</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2025년 3월 말 부동산 자산 상위 1% 기준선은 34억 원, 중위값은 1억 7,000만 원입니다. 1년 만에 16.7배에서 20배로 벌어졌습니다. 수도권·규제지역에서 34억 원 집 한 채는 주담대 상한 2억 원에 취득세 1억 1,220만 원을 더해 현금 33억 1,220만 원이 필요합니다.</description>
+    </item>
     <item>
       <title>데이터센터 전력 수요 두 배 전망, 한전 3분기 영업이익은 71퍼센트 줄었습니다</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-17-ai-datacenter-power-kepco-2026/</link>
@@ -242,14 +250,6 @@
       <category>금융</category>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>2027년 1월 1일부터 월세 세액공제 대상 한도가 연 1,400만 원으로 오르고 청년은 17%가 적용됩니다. 부양가족 기본공제 요건은 소득금액 100만 원에서 300만 원으로 오릅니다. 2026년 연금계좌 공제는 올해 정상 처리된 납입액 기준이므로 금융회사·계좌별 연말 마감일과 시각을 확인해야 합니다.</description>
-    </item>
-    <item>
-      <title>아침마다 손가락이 뻣뻣하다면, 혈액검사 하나로 류마티스관절염을 단정할 수 없는 이유</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-rheumatoid-arthritis-synovium-m05/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-rheumatoid-arthritis-synovium-m05/</guid>
-      <category>보험</category>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>아침에 손가락이 1시간 넘게 뻣뻣한 증상은 단순 과사용만으로 설명되지 않습니다. 국내 인구의 0.5~1.0%에서 발병하는 류마티스관절염의 활막 염증 기전과 2010 ACR/EULAR 진단 기준, M05·M06 질병코드, 산정특례 7% 적용과 실손·수술비 약관 확인 지점을 정리했습니다.</description>
     </item>
   </channel>
 </rss>
