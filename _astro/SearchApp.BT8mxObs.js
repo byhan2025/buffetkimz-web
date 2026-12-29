@@ -1,1 +1,0 @@
-export{t as default}from"./SearchApp.fT7xCt1e.js";
