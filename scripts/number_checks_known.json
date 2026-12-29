@@ -4255,6 +4255,42 @@
    "formula": "8934500000000 / 22524",
    "basis": "2025년 상속세 총결정세액 8조 9,345억 원(8,934,500,000,000원) ÷ 결정 피상속인 22,524명 = 396,665,779원, 만 원 단위 반올림 3억 9,667만 원",
    "source": "e-나라지표 상속세 결정현황(89,345억 원, 22,524명)"
+  },
+  {
+   "document": "2026-12-30-invest-taiwan-dividend-governance-gap-2026",
+   "text": "5.4배",
+   "value": 5.4,
+   "family": "multiple",
+   "formula": "1309883 / 241218",
+   "basis": "TWSE 2026년 10월 정기정액 거래호수 0050 1,309,883호 ÷ 개별주 TSMC 241,218호 = 5.43배",
+   "source": "TWSE 2026년 10월 정기정액 거래호수 통계"
+  },
+  {
+   "document": "invest-taiwan-dividend-governance-gap-2026",
+   "text": "5.4배",
+   "value": 5.4,
+   "family": "multiple",
+   "formula": "1309883 / 241218",
+   "basis": "TWSE 2026년 10월 정기정액 거래호수 0050 1,309,883호 ÷ 개별주 TSMC 241,218호 = 5.43배",
+   "source": "TWSE 2026년 10월 정기정액 거래호수 통계"
+  },
+  {
+   "document": "2026-12-30-invest-taiwan-dividend-governance-gap-2026",
+   "text": "1.9배",
+   "value": 1.9,
+   "family": "multiple",
+   "formula": "314.03 / 162.92",
+   "basis": "SITCA ETF 정기정액 월 금액 2026년 10월 314.03억 대만달러 ÷ 2025년 10월 162.92억 대만달러 = 1.93배",
+   "source": "SITCA ETF 정기정액 통계"
+  },
+  {
+   "document": "invest-taiwan-dividend-governance-gap-2026",
+   "text": "1.9배",
+   "value": 1.9,
+   "family": "multiple",
+   "formula": "314.03 / 162.92",
+   "basis": "SITCA ETF 정기정액 월 금액 2026년 10월 314.03억 대만달러 ÷ 2025년 10월 162.92억 대만달러 = 1.93배",
+   "source": "SITCA ETF 정기정액 통계"
   }
  ]
 }
