@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 30 Dec 2026 08:22:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:36:58 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>FOMC 의사록의 50bp 카드, 3억 원 변동대출 이자 세 시나리오</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-fomc-minutes-50bp-household-scenarios-2027/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-fomc-minutes-50bp-household-scenarios-2027/</guid>
+      <category>경제</category>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026년 12월 8~9일 FOMC 의사록에서 거의 모든 참석자가 추가 인상을 지지했고, 두 참석자는 50bp 인상도 검토했다. 연준 장기 금리 전망은 3.4%로 오르고 2027년 말 중간값은 4.6%다. 3억 원 변동금리 대출의 연 이자는 시나리오별로 150만 원에서 300만 원까지 늘어난다.</description>
+    </item>
     <item>
       <title>31일이 지나면 닫히는 900만 원 공제 칸, 사라지는 돈은 아닙니다</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-20-pension-900-isa-year-end-deadline-2026/</link>
@@ -242,14 +250,6 @@
       <category>금융</category>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <description>2027년 1분기 청년미래적금 3차 모집은 소득 요건이 사라지고 우대형 기여금이 12%에서 15%로 오릅니다. 월 50만 원씩 36개월 넣으면 기여금은 일반형 108만 원, 우대형 270만 원, 지방 중소기업 450만 원입니다. 장병내일준비적금 비과세 가입기한은 2029년 12월 31일까지 늘어납니다.</description>
-    </item>
-    <item>
-      <title>감염 뒤 숨이 차고 의식이 흐려진다면, 패혈증을 먼저 의심해야 합니다</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-sepsis-systemic-response-a41/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-sepsis-systemic-response-a41/</guid>
-      <category>보험</category>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description>패혈증은 감염에 대한 면역 반응이 조절되지 않아 장기가 손상되는 응급 상태입니다. 매년 약 4,890만 명이 발생하고 1,100만 명이 사망해 전체 사망의 19.7%를 차지합니다. 호흡곤란·의식 저하는 즉시 응급 진료 신호이며, 1시간 항생제 원칙과 A41 코드, 실손 약관 확인 지점을 정리했습니다.</description>
     </item>
   </channel>
 </rss>
