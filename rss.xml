@@ -9,8 +9,24 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 29 Dec 2026 21:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:22:53 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>31일이 지나면 닫히는 900만 원 공제 칸, 사라지는 돈은 아닙니다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-20-pension-900-isa-year-end-deadline-2026/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-20-pension-900-isa-year-end-deadline-2026/</guid>
+      <category>금융</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026년 귀속 연금계좌 세액공제 한도 900만 원은 12월 31일까지 납입분에만 적용됩니다. 900만 원은 사라지는 현금이 아니라 공제 대상 납입 한도이고, ISA 납입 칸은 계산식 안에 남아 내년으로 이어지며 비과세 한도 200만 원·400만 원은 해지 때 계산됩니다.</description>
+    </item>
+    <item>
+      <title>가족 중 암 환자가 있어도, 유전 소인과 확정 발병은 다릅니다</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-hereditary-cancer-predisposition-penetrance/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-hereditary-cancer-predisposition-penetrance/</guid>
+      <category>보험</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>가족력이 있다고 암이 정해진 것은 아닙니다. 유전성 암은 전체 암의 5~10%이며, BRCA1·BRCA2 변이도 평생 위험을 높일 뿐 발병을 확정하지 않습니다. 유전상담과 침투도, 진단확정 기준, 예방적 수술 급여, Z80·Z15.0 코드와 고지의무를 정리했습니다.</description>
+    </item>
     <item>
       <title>대만 증시가 한국보다 덜 흔들린 이유: 배당 하한·월매출·지배구조 평가</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/invest-taiwan-dividend-governance-gap-2026/</link>
@@ -234,22 +250,6 @@
       <category>보험</category>
       <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
       <description>패혈증은 감염에 대한 면역 반응이 조절되지 않아 장기가 손상되는 응급 상태입니다. 매년 약 4,890만 명이 발생하고 1,100만 명이 사망해 전체 사망의 19.7%를 차지합니다. 호흡곤란·의식 저하는 즉시 응급 진료 신호이며, 1시간 항생제 원칙과 A41 코드, 실손 약관 확인 지점을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>세금을 없앤 계좌는 시장을 좁혔습니다: 1억 원 3년 배당 300만 원의 세금</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/column-10-productive-finance-isa-3year-dividend-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/column-10-productive-finance-isa-3year-dividend-2026/</guid>
-      <category>금융</category>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>생산적금융 ISA는 2027년 1월 1일부터 이자와 배당을 한도 없이 비과세합니다. 같은 1억 원을 3년 보유해 매년 배당 100만 원을 받으면 누적 순소득 300만 원에서 기존 일반형 ISA는 9만 9,000원을 내고 새 계좌는 0원입니다.</description>
-    </item>
-    <item>
-      <title>로또 1등 20억 3,866만 원, 세금 떼면 13억 9,890만 원</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/finance-lotto-1255-prize-tax-net-payout-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/finance-lotto-1255-prize-tax-net-payout-2026/</guid>
-      <category>금융</category>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026년 12월 19일 제1255회 로또 1등 14명의 당첨금은 각 20억 3,866만 원입니다. 3억 원까지 22%, 넘는 부분 33%를 떼면 세금 6억 3,975만 7,800원, 실수령 13억 9,890만 2,200원입니다. 200만 원 이하인 3등 146만 원과 4·5등은 세금이 없습니다.</description>
     </item>
   </channel>
 </rss>
