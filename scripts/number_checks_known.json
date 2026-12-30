@@ -4309,6 +4309,132 @@
    "formula": "1485000 - 495000",
    "basis": "16.5퍼센트 전액 공제 148만 5,000원 − 5.5퍼센트 연금 과세 49만 5,000원 = 99만 원(600만 원 × 16.5퍼센트와 같은 금액)",
    "source": "소득세법 제59조의3·제129조"
+  },
+  {
+   "document": "2026-12-31-economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "4.75%",
+   "value": 4.75,
+   "family": "pct",
+   "formula": "4.25 + 0.5",
+   "basis": "현재 목표범위 상단 4.25%에 0.25%포인트 두 번(0.50%포인트)을 더한 4.75% — A 경로 4.50~4.75%의 상단. 2027년 6월·9월 등 시점은 정하지 않은 산술 경로",
+   "source": "미 연방준비제도 FOMC 의사록(2026-12-30)·SEP(2026-12-09) 목표범위 4.00~4.25%와 25bp 두 번 경로의 산술"
+  },
+  {
+   "document": "2026-12-31-economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "1.50%포인트",
+   "value": 1.5,
+   "family": "pp",
+   "formula": "4.75 - 3.25",
+   "basis": "A 경로 상단 4.75% − 한국은행 기준금리 3.25% = 1.50%포인트",
+   "source": "한국은행 기준금리 추이(2026-11-26 3.25%)와 A 경로 상단의 차"
+  },
+  {
+   "document": "2026-12-31-economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "5.25%",
+   "value": 5.25,
+   "family": "pct",
+   "formula": "4.25 + 1.0",
+   "basis": "현재 목표범위 상단 4.25%에 0.50%포인트 두 번(1.00%포인트)을 더한 5.25% — C 경로 5.00~5.25%의 상단",
+   "source": "미 연방준비제도 FOMC 의사록(2026-12-30)의 50bp 인상 논의와 목표범위 4.00~4.25%의 산술"
+  },
+  {
+   "document": "2026-12-31-economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "4.75",
+   "value": 4.75,
+   "family": "pct",
+   "formula": "4.25 + 0.5",
+   "basis": "B 경로 4.75~5.00%의 하단 — 현재 목표범위 상단 4.25%에 0.25%포인트 두 번(0.50%포인트)을 더한 값",
+   "source": "미 연방준비제도 FOMC 의사록(2026-12-30) 목표범위 4.00~4.25%와 25bp 세 번 경로의 산술"
+  },
+  {
+   "document": "2026-12-31-economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "1.75%포인트",
+   "value": 1.75,
+   "family": "pp",
+   "formula": "5.00 - 3.25",
+   "basis": "B 경로 상단 5.00% − 한국은행 기준금리 3.25% = 1.75%포인트",
+   "source": "한국은행 기준금리 추이(2026-11-26 3.25%)와 B 경로 상단의 차"
+  },
+  {
+   "document": "2026-12-31-economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "3.75%",
+   "value": 3.75,
+   "family": "pct",
+   "formula": "3.00 + 0.75",
+   "basis": "기준 예금 연 3.00%에 B 경로 0.25%포인트 세 번(0.75%포인트)을 더한 3.75%",
+   "source": "기준 예금 연 3.00% 가정과 B 경로 금리 상승폭의 산술"
+  },
+  {
+   "document": "2026-12-31-economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "12개월",
+   "value": 12,
+   "family": "period",
+   "formula": "1 * 12",
+   "basis": "1년을 개월로 바꾼 값(3·6·12개월 만기 사다리)",
+   "source": "1년 = 12개월"
+  },
+  {
+   "document": "economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "4.75%",
+   "value": 4.75,
+   "family": "pct",
+   "formula": "4.25 + 0.5",
+   "basis": "현재 목표범위 상단 4.25%에 0.25%포인트 두 번(0.50%포인트)을 더한 4.75% — A 경로 4.50~4.75%의 상단. 2027년 6월·9월 등 시점은 정하지 않은 산술 경로",
+   "source": "미 연방준비제도 FOMC 의사록(2026-12-30)·SEP(2026-12-09) 목표범위 4.00~4.25%와 25bp 두 번 경로의 산술"
+  },
+  {
+   "document": "economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "1.50%포인트",
+   "value": 1.5,
+   "family": "pp",
+   "formula": "4.75 - 3.25",
+   "basis": "A 경로 상단 4.75% − 한국은행 기준금리 3.25% = 1.50%포인트",
+   "source": "한국은행 기준금리 추이(2026-11-26 3.25%)와 A 경로 상단의 차"
+  },
+  {
+   "document": "economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "5.25%",
+   "value": 5.25,
+   "family": "pct",
+   "formula": "4.25 + 1.0",
+   "basis": "현재 목표범위 상단 4.25%에 0.50%포인트 두 번(1.00%포인트)을 더한 5.25% — C 경로 5.00~5.25%의 상단",
+   "source": "미 연방준비제도 FOMC 의사록(2026-12-30)의 50bp 인상 논의와 목표범위 4.00~4.25%의 산술"
+  },
+  {
+   "document": "economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "4.75",
+   "value": 4.75,
+   "family": "pct",
+   "formula": "4.25 + 0.5",
+   "basis": "B 경로 4.75~5.00%의 하단 — 현재 목표범위 상단 4.25%에 0.25%포인트 두 번(0.50%포인트)을 더한 값",
+   "source": "미 연방준비제도 FOMC 의사록(2026-12-30) 목표범위 4.00~4.25%와 25bp 세 번 경로의 산술"
+  },
+  {
+   "document": "economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "1.75%포인트",
+   "value": 1.75,
+   "family": "pp",
+   "formula": "5.00 - 3.25",
+   "basis": "B 경로 상단 5.00% − 한국은행 기준금리 3.25% = 1.75%포인트",
+   "source": "한국은행 기준금리 추이(2026-11-26 3.25%)와 B 경로 상단의 차"
+  },
+  {
+   "document": "economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "3.75%",
+   "value": 3.75,
+   "family": "pct",
+   "formula": "3.00 + 0.75",
+   "basis": "기준 예금 연 3.00%에 B 경로 0.25%포인트 세 번(0.75%포인트)을 더한 3.75%",
+   "source": "기준 예금 연 3.00% 가정과 B 경로 금리 상승폭의 산술"
+  },
+  {
+   "document": "economy-fomc-minutes-50bp-household-scenarios-2027",
+   "text": "12개월",
+   "value": 12,
+   "family": "period",
+   "formula": "1 * 12",
+   "basis": "1년을 개월로 바꾼 값(3·6·12개월 만기 사다리)",
+   "source": "1년 = 12개월"
   }
  ]
 }
