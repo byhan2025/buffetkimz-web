@@ -4534,6 +4534,454 @@
    "formula": "4.96+1",
    "basis": "기준금리 4.96퍼센트에서 1퍼센트포인트를 더한 비교 금리",
    "source": "금리 1퍼센트포인트 상승 비교 시나리오"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "833만 원",
+   "value": 8330000,
+   "family": "krw",
+   "formula": "2500000*0.22/(0.22-0.154)",
+   "basis": "해외 상장 ETF 양도소득세 22%(연 250만 원 기본공제)와 국내 상장 해외·원자재 ETF 배당소득세 15.4%가 같아지는 연간 차익: 0.22×(G−250만 원)=0.154×G → G=833만 3,333원",
+   "source": "소득세법 제104조·지방세법 제103조의3·전국투자자교육협의회 ETF 세금 안내로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "8.53%",
+   "value": 8.53,
+   "family": "pct",
+   "formula": "1439.0/1325.9*100-100",
+   "basis": "원/달러가 2025년 마지막 거래일 1,439.0원에서 2026년 12월 31일 1,325.9원으로 내렸으니 달러 자산이 원화로 본전이 되려면 1,439.0÷1,325.9−1=8.53% 올라야 한다",
+   "source": "연합뉴스 원/달러 환율(2026-12-31)로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "13.30달러",
+   "value": 13.3,
+   "family": "usd",
+   "formula": "6.031*2204.62/1000",
+   "basis": "COMEX 구리 1파운드 6.031달러를 1톤(2,204.62파운드) 기준으로 바꿔 1,000으로 나눈 1kg당 달러: 6.031×2,204.62÷1,000=13.296달러",
+   "source": "CNBC 2026-12-31 COMEX 구리 종가로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "17,629원",
+   "value": 17629,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9",
+   "basis": "1kg당 13.296달러에 원/달러 1,325.9원을 곱한 값: 13.296×1,325.9=17,629원",
+   "source": "CNBC 2026-12-31 종가·연합뉴스 환율로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1,058달러",
+   "value": 1058,
+   "family": "usd",
+   "formula": "6.031*2204.62-12238",
+   "basis": "COMEX 종가 환산 톤당 1만 3,296.06달러에서 같은 날 LME 1만 2,238달러를 뺀 값",
+   "source": "CNBC 2026-12-31 종가·이데일리 LME 시세로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "3,500억 원",
+   "value": 350000000000,
+   "family": "krw",
+   "formula": "26.4*0.1*100000000*1325.9",
+   "basis": "2025년 HS 7403 수입액 26.4억 달러의 10%인 2.64억 달러를 원/달러 1,325.9원으로 환산한 값",
+   "source": "UN Comtrade·관세청 통계와 연합뉴스 환율로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1조 899억 원",
+   "value": 1089900000000,
+   "family": "krw",
+   "formula": "82.2*0.1*100000000*1325.9",
+   "basis": "2025년 HS 74 구리 수입 82.2억 달러의 10%인 8.22억 달러를 원/달러 1,325.9원으로 환산한 값",
+   "source": "UN Comtrade·관세청 통계와 연합뉴스 환율로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "2.4배",
+   "value": 2.4,
+   "family": "multiple",
+   "formula": "53.2/22.3",
+   "basis": "IEA 전기차 1대 구리 53.2kg ÷ 내연기관차 22.3kg = 2.386배",
+   "source": "IEA Minerals used in electric cars(2021)로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "14만 681원",
+   "value": 140681,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.15*53.2",
+   "basis": "전기차 1대 구리 53.2kg에 kg당 15% 관세 몫 2,644.39원을 곱한 값: 53.2×2,644.39=140,681원",
+   "source": "CNBC 종가·연합뉴스 환율·IEA 구리 사용량으로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "28만 1,363원",
+   "value": 281363,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.30*53.2",
+   "basis": "전기차 1대 구리 53.2kg에 kg당 30% 관세 몫 5,288.78원을 곱한 값: 53.2×5,288.78=281,363원",
+   "source": "CNBC 종가·연합뉴스 환율·IEA 구리 사용량으로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "5만 8,970원",
+   "value": 58970,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.15*22.3",
+   "basis": "내연기관차 구리 22.3kg에 kg당 15% 관세 몫 2,644.39원을 곱한 값: 22.3×2,644.39=58,970원",
+   "source": "CNBC 종가·연합뉴스 환율·IEA 구리 사용량으로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1.35%",
+   "value": 1.35,
+   "family": "pct",
+   "formula": "(1.1*1325.9/1439.0-1)*100",
+   "basis": "달러로 10% 오른 자산을 1,439.0원에 사서 1,325.9원에 팔면 원화 수익률은 (1.10×1,325.9÷1,439.0−1)=1.35%",
+   "source": "연합뉴스 원/달러 환율(2026-12-31)로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "8.6%",
+   "value": 8.6,
+   "family": "pct",
+   "formula": "(6.031*2204.62-12238)/12238*100",
+   "basis": "COMEX 환산 톤당 1만 3,296.06달러가 LME 1만 2,238달러보다 8.6% 높다",
+   "source": "CNBC·이데일리 시세로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1,763만 원",
+   "value": 17630000,
+   "family": "krw",
+   "formula": "6.031*2204.62*1325.9",
+   "basis": "COMEX 구리 1파운드 6.031달러를 톤당 1만 3,296.06달러로 바꿔 원/달러 1,325.9원을 곱한 값",
+   "source": "CNBC·연합뉴스로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "264만 원",
+   "value": 2640000,
+   "family": "krw",
+   "formula": "6.031*2204.62*1325.9*0.15",
+   "basis": "COMEX 종가 환산 톤당 가격의 15%",
+   "source": "CNBC·연합뉴스로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "529만 원",
+   "value": 5290000,
+   "family": "krw",
+   "formula": "6.031*2204.62*1325.9*0.30",
+   "basis": "COMEX 종가 환산 톤당 가격의 30%",
+   "source": "CNBC·연합뉴스로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1,994달러",
+   "value": 1994,
+   "family": "usd",
+   "formula": "6.031*2204.62*0.15",
+   "basis": "COMEX 종가 환산 톤당 가격 1만 3,296.06달러의 15%",
+   "source": "CNBC 종가로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "3,989달러",
+   "value": 3989,
+   "family": "usd",
+   "formula": "6.031*2204.62*0.30",
+   "basis": "COMEX 종가 환산 톤당 가격 1만 3,296.06달러의 30%",
+   "source": "CNBC 종가로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1.99달러",
+   "value": 1.99,
+   "family": "usd",
+   "formula": "6.031*2204.62/1000*0.15",
+   "basis": "kg당 13.296달러의 15%",
+   "source": "CNBC 종가로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "3.99달러",
+   "value": 3.99,
+   "family": "usd",
+   "formula": "6.031*2204.62/1000*0.30",
+   "basis": "kg당 13.296달러의 30%",
+   "source": "CNBC 종가로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "2,644원",
+   "value": 2644,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.15",
+   "basis": "kg당 17,629원의 15%",
+   "source": "CNBC·연합뉴스로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "5,289원",
+   "value": 5289,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.30",
+   "basis": "kg당 17,629원의 30%",
+   "source": "CNBC·연합뉴스로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "14만 원",
+   "value": 140000,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.15*53.2",
+   "basis": "전기차 1대 구리 53.2kg에 kg당 15% 관세 몫을 곱한 140,681원을 만 원 단위로 반올림",
+   "source": "CNBC·연합뉴스·IEA로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "833만 원",
+   "value": 8330000,
+   "family": "krw",
+   "formula": "2500000*0.22/(0.22-0.154)",
+   "basis": "해외 상장 ETF 양도소득세 22%(연 250만 원 기본공제)와 국내 상장 해외·원자재 ETF 배당소득세 15.4%가 같아지는 연간 차익: 0.22×(G−250만 원)=0.154×G → G=833만 3,333원",
+   "source": "소득세법 제104조·지방세법 제103조의3·전국투자자교육협의회 ETF 세금 안내로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "8.53%",
+   "value": 8.53,
+   "family": "pct",
+   "formula": "1439.0/1325.9*100-100",
+   "basis": "원/달러가 2025년 마지막 거래일 1,439.0원에서 2026년 12월 31일 1,325.9원으로 내렸으니 달러 자산이 원화로 본전이 되려면 1,439.0÷1,325.9−1=8.53% 올라야 한다",
+   "source": "연합뉴스 원/달러 환율(2026-12-31)로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "13.30달러",
+   "value": 13.3,
+   "family": "usd",
+   "formula": "6.031*2204.62/1000",
+   "basis": "COMEX 구리 1파운드 6.031달러를 1톤(2,204.62파운드) 기준으로 바꿔 1,000으로 나눈 1kg당 달러: 6.031×2,204.62÷1,000=13.296달러",
+   "source": "CNBC 2026-12-31 COMEX 구리 종가로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "17,629원",
+   "value": 17629,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9",
+   "basis": "1kg당 13.296달러에 원/달러 1,325.9원을 곱한 값: 13.296×1,325.9=17,629원",
+   "source": "CNBC 2026-12-31 종가·연합뉴스 환율로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1,058달러",
+   "value": 1058,
+   "family": "usd",
+   "formula": "6.031*2204.62-12238",
+   "basis": "COMEX 종가 환산 톤당 1만 3,296.06달러에서 같은 날 LME 1만 2,238달러를 뺀 값",
+   "source": "CNBC 2026-12-31 종가·이데일리 LME 시세로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "3,500억 원",
+   "value": 350000000000,
+   "family": "krw",
+   "formula": "26.4*0.1*100000000*1325.9",
+   "basis": "2025년 HS 7403 수입액 26.4억 달러의 10%인 2.64억 달러를 원/달러 1,325.9원으로 환산한 값",
+   "source": "UN Comtrade·관세청 통계와 연합뉴스 환율로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1조 899억 원",
+   "value": 1089900000000,
+   "family": "krw",
+   "formula": "82.2*0.1*100000000*1325.9",
+   "basis": "2025년 HS 74 구리 수입 82.2억 달러의 10%인 8.22억 달러를 원/달러 1,325.9원으로 환산한 값",
+   "source": "UN Comtrade·관세청 통계와 연합뉴스 환율로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "2.4배",
+   "value": 2.4,
+   "family": "multiple",
+   "formula": "53.2/22.3",
+   "basis": "IEA 전기차 1대 구리 53.2kg ÷ 내연기관차 22.3kg = 2.386배",
+   "source": "IEA Minerals used in electric cars(2021)로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "14만 681원",
+   "value": 140681,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.15*53.2",
+   "basis": "전기차 1대 구리 53.2kg에 kg당 15% 관세 몫 2,644.39원을 곱한 값: 53.2×2,644.39=140,681원",
+   "source": "CNBC 종가·연합뉴스 환율·IEA 구리 사용량으로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "28만 1,363원",
+   "value": 281363,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.30*53.2",
+   "basis": "전기차 1대 구리 53.2kg에 kg당 30% 관세 몫 5,288.78원을 곱한 값: 53.2×5,288.78=281,363원",
+   "source": "CNBC 종가·연합뉴스 환율·IEA 구리 사용량으로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "5만 8,970원",
+   "value": 58970,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.15*22.3",
+   "basis": "내연기관차 구리 22.3kg에 kg당 15% 관세 몫 2,644.39원을 곱한 값: 22.3×2,644.39=58,970원",
+   "source": "CNBC 종가·연합뉴스 환율·IEA 구리 사용량으로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1.35%",
+   "value": 1.35,
+   "family": "pct",
+   "formula": "(1.1*1325.9/1439.0-1)*100",
+   "basis": "달러로 10% 오른 자산을 1,439.0원에 사서 1,325.9원에 팔면 원화 수익률은 (1.10×1,325.9÷1,439.0−1)=1.35%",
+   "source": "연합뉴스 원/달러 환율(2026-12-31)로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "8.6%",
+   "value": 8.6,
+   "family": "pct",
+   "formula": "(6.031*2204.62-12238)/12238*100",
+   "basis": "COMEX 환산 톤당 1만 3,296.06달러가 LME 1만 2,238달러보다 8.6% 높다",
+   "source": "CNBC·이데일리 시세로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1,763만 원",
+   "value": 17630000,
+   "family": "krw",
+   "formula": "6.031*2204.62*1325.9",
+   "basis": "COMEX 구리 1파운드 6.031달러를 톤당 1만 3,296.06달러로 바꿔 원/달러 1,325.9원을 곱한 값",
+   "source": "CNBC·연합뉴스로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "264만 원",
+   "value": 2640000,
+   "family": "krw",
+   "formula": "6.031*2204.62*1325.9*0.15",
+   "basis": "COMEX 종가 환산 톤당 가격의 15%",
+   "source": "CNBC·연합뉴스로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "529만 원",
+   "value": 5290000,
+   "family": "krw",
+   "formula": "6.031*2204.62*1325.9*0.30",
+   "basis": "COMEX 종가 환산 톤당 가격의 30%",
+   "source": "CNBC·연합뉴스로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1,994달러",
+   "value": 1994,
+   "family": "usd",
+   "formula": "6.031*2204.62*0.15",
+   "basis": "COMEX 종가 환산 톤당 가격 1만 3,296.06달러의 15%",
+   "source": "CNBC 종가로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "3,989달러",
+   "value": 3989,
+   "family": "usd",
+   "formula": "6.031*2204.62*0.30",
+   "basis": "COMEX 종가 환산 톤당 가격 1만 3,296.06달러의 30%",
+   "source": "CNBC 종가로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1.99달러",
+   "value": 1.99,
+   "family": "usd",
+   "formula": "6.031*2204.62/1000*0.15",
+   "basis": "kg당 13.296달러의 15%",
+   "source": "CNBC 종가로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "3.99달러",
+   "value": 3.99,
+   "family": "usd",
+   "formula": "6.031*2204.62/1000*0.30",
+   "basis": "kg당 13.296달러의 30%",
+   "source": "CNBC 종가로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "2,644원",
+   "value": 2644,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.15",
+   "basis": "kg당 17,629원의 15%",
+   "source": "CNBC·연합뉴스로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "5,289원",
+   "value": 5289,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.30",
+   "basis": "kg당 17,629원의 30%",
+   "source": "CNBC·연합뉴스로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "14만 원",
+   "value": 140000,
+   "family": "krw",
+   "formula": "6.031*2204.62/1000*1325.9*0.15*53.2",
+   "basis": "전기차 1대 구리 53.2kg에 kg당 15% 관세 몫을 곱한 140,681원을 만 원 단위로 반올림",
+   "source": "CNBC·연합뉴스·IEA로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "7.86%",
+   "value": 7.86,
+   "family": "pct",
+   "formula": "(1439.0-1325.9)/1439.0*100",
+   "basis": "원/달러가 1,439.0원에서 1,325.9원으로 내린 폭 113.1원을 1,439.0원으로 나눈 값: 113.1÷1,439.0=7.86%",
+   "source": "연합뉴스 원/달러 환율(2026-12-31)로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "7.86%",
+   "value": 7.86,
+   "family": "pct",
+   "formula": "(1439.0-1325.9)/1439.0*100",
+   "basis": "원/달러가 1,439.0원에서 1,325.9원으로 내린 폭 113.1원을 1,439.0원으로 나눈 값: 113.1÷1,439.0=7.86%",
+   "source": "연합뉴스 원/달러 환율(2026-12-31)로 직접 계산"
+  },
+  {
+   "document": "2027-01-01-economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1.10",
+   "value": 1.1,
+   "formula": "1.1",
+   "basis": "달러 기준 10% 상승을 (1+0.10)으로 쓴 것이며, 원화 수익률 1.35%의 계산식 1.10×1,325.9÷1,439.0−1에 들어가는 값",
+   "source": "연합뉴스 원/달러 환율(2026-12-31)로 직접 계산"
+  },
+  {
+   "document": "economy-copper-tariff-15-30-2027-household-tax",
+   "text": "1.10",
+   "value": 1.1,
+   "formula": "1.1",
+   "basis": "달러 기준 10% 상승을 (1+0.10)으로 쓴 것이며, 원화 수익률 1.35%의 계산식 1.10×1,325.9÷1,439.0−1에 들어가는 값",
+   "source": "연합뉴스 원/달러 환율(2026-12-31)로 직접 계산"
   }
  ]
 }
