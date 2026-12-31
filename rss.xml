@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 31 Dec 2026 08:21:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:40:22 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>구리 15% 관세 1월 1일 발효, 1톤당 264만 원…전기차와 ETF 세금</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-copper-tariff-15-30-2027-household-tax/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-copper-tariff-15-30-2027-household-tax/</guid>
+      <category>경제</category>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>미국이 2027년 1월 1일부터 정제 구리 수입에 15% 관세를 매기고 2028년에는 30%로 올립니다. COMEX 구리 6.031달러 기준 15%는 톤당 약 264만 원이고, 전기차 1대 구리 53.2kg에는 14만 원, 해외 상장 구리 ETF 차익 1,000만 원에는 165만 원의 세금이 붙습니다.</description>
+    </item>
     <item>
       <title>월 250만 원을 30년 갚으면 원금은 4억 6,783만 원입니다</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-21-mortgage-250-30-year-stress-dsr-2026/</link>
@@ -242,14 +250,6 @@
       <category>금융</category>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <description>미국 10년물 국채금리가 12월 21일 5.016%로 다시 5%를 넘었습니다. 1만 달러를 연 4.74%로 1년 맡기면 세후 이자는 53만 1,443원이고, 같은 원금을 연 3.25%로 가정한 원화예금보다 16만 7,057원 많지만 환율이 1,308.6원 아래로 내려가면 이 차이는 사라집니다.</description>
-    </item>
-    <item>
-      <title>백신을 맞고도 감염됐다면, 면역 기억에 무슨 일이 있었던 걸까</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/insurance-vaccine-immune-memory/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/insurance-vaccine-immune-memory/</guid>
-      <category>보험</category>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>백신을 맞고도 감염돼도 효과가 없었던 것은 아닙니다. 홍역 백신은 2회 접종으로 97%, 1회로 93%를 막지만 100%는 아니며 면역이 자리 잡기까지 수 주가 걸립니다. 면역 기억의 원리와 이상반응, 국가보상·실손 약관 확인 지점을 정리했습니다.</description>
     </item>
   </channel>
 </rss>
