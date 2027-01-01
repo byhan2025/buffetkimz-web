@@ -4982,6 +4982,105 @@
    "formula": "1.1",
    "basis": "달러 기준 10% 상승을 (1+0.10)으로 쓴 것이며, 원화 수익률 1.35%의 계산식 1.10×1,325.9÷1,439.0−1에 들어가는 값",
    "source": "연합뉴스 원/달러 환율(2026-12-31)로 직접 계산"
+  },
+  {
+   "document": "column-22-consumption-propensity-138-2026",
+   "text": "35세",
+   "value": 35,
+   "family": "age",
+   "formula": "35",
+   "basis": "평생 소득 배분 예시에서 35세에 벌기 시작해 65세까지 30년 일하고 90세까지 사는 가정을 둔 것",
+   "source": "35세·65세·90세 가정으로 직접 계산"
+  },
+  {
+   "document": "column-22-consumption-propensity-138-2026",
+   "text": "55년",
+   "value": 55,
+   "family": "period",
+   "formula": "30+25",
+   "basis": "65세까지 30년을 벌고 90세까지 25년을 사는 기간을 더한 55년",
+   "source": "30년 소득 기간과 25년 지출 기간을 더해 직접 계산"
+  },
+  {
+   "document": "column-22-consumption-propensity-138-2026",
+   "text": "25년",
+   "value": 25,
+   "family": "period",
+   "formula": "90-65",
+   "basis": "65세까지 벌고 90세까지 사는 경우의 65세 이후 25년",
+   "source": "35세·65세·90세 가정으로 직접 계산"
+  },
+  {
+   "document": "column-22-consumption-propensity-138-2026",
+   "text": "4,200만 원",
+   "value": 42000000,
+   "family": "krw",
+   "formula": "42000000",
+   "basis": "항상소득 계산 예시에 놓은 연 세후 소득 4,200만 원",
+   "source": "평생 소득 배분 예시의 가정값으로 직접 설정"
+  },
+  {
+   "document": "column-22-consumption-propensity-138-2026",
+   "text": "12억 6,000만 원",
+   "value": 1260000000,
+   "family": "krw",
+   "formula": "42000000*30",
+   "basis": "연 세후 소득 4,200만 원 × 30년 = 12억 6,000만 원",
+   "source": "연 세후 소득 4,200만 원과 30년 근로 기간으로 직접 계산"
+  },
+  {
+   "document": "column-22-consumption-propensity-138-2026",
+   "text": "1,260,000,000원",
+   "value": 1260000000,
+   "family": "krw",
+   "formula": "42000000*30",
+   "basis": "연 세후 소득 4,200만 원 × 30년 = 1,260,000,000원",
+   "source": "연 세후 소득 4,200만 원과 30년 근로 기간으로 직접 계산"
+  },
+  {
+   "document": "column-22-consumption-propensity-138-2026",
+   "text": "2,290만 9,000원",
+   "value": 22909000,
+   "family": "krw",
+   "formula": "22909000",
+   "basis": "평생 소득 12억 6,000만 원 ÷ 55년 = 22,909,090.9원을 천 원 단위로 반올림한 연 2,290만 9,000원",
+   "source": "평생 소득을 55년으로 나눠 직접 계산(천 원 단위 반올림)"
+  },
+  {
+   "document": "column-22-consumption-propensity-138-2026",
+   "text": "190만 9,091원",
+   "value": 1909091,
+   "family": "krw",
+   "formula": "42000000*30/55/12",
+   "basis": "평생 소득 12억 6,000만 원 ÷ 55년 ÷ 12개월 = 1,909,090.9원을 반올림한 월 190만 9,091원",
+   "source": "평생 소득을 55년, 12개월로 나눠 직접 계산"
+  },
+  {
+   "document": "column-22-consumption-propensity-138-2026",
+   "text": "25.0퍼센트",
+   "value": 25.0,
+   "family": "pct",
+   "formula": "500/2000*100",
+   "basis": "500만 원 지출 ÷ 연 항상소득 2,000만 원 × 100 = 25.0퍼센트",
+   "source": "항상소득 대비 지출 비율 예시로 직접 계산"
+  },
+  {
+   "document": "column-22-consumption-propensity-138-2026",
+   "text": "11.9퍼센트",
+   "value": 11.9,
+   "family": "pct",
+   "formula": "500/4200*100",
+   "basis": "500만 원 지출 ÷ 연 항상소득 4,200만 원 × 100 = 11.9048퍼센트를 반올림한 11.9퍼센트",
+   "source": "항상소득 대비 지출 비율 예시로 직접 계산"
+  },
+  {
+   "document": "column-22-consumption-propensity-138-2026",
+   "text": "41만 6,667원",
+   "value": 416667,
+   "family": "krw",
+   "formula": "5000000/12",
+   "basis": "500만 원 성과급을 12개월로 나눈 월 416,666.7원을 반올림한 41만 6,667원",
+   "source": "500만 원을 12개월로 나눠 직접 계산"
   }
  ]
 }
