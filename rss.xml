@@ -9,8 +9,16 @@
     <managingEditor>buffetkimz</managingEditor>
     <generator>buffetkimz-web (Astro)</generator>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 01 Jan 2027 08:19:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:34:43 GMT</lastBuildDate>
     <atom:link href="https://byhan2025.github.io/buffetkimz-web/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>휘발유 최고가격 1월 1일 해제…유가 48%·엘니뇨가 장바구니와 대출에 오는 길</title>
+      <link>https://byhan2025.github.io/buffetkimz-web/posts/economy-gasoline-cap-lift-el-nino-household-2027/</link>
+      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/economy-gasoline-cap-lift-el-nino-household-2027/</guid>
+      <category>경제</category>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>2027년 1월 1일 0시부터 휘발유 최고가격이 해제되고 경유·등유 상한은 1,713원과 1,320원으로 유지됩니다. 2026년 브렌트유는 48% 올라 90.33달러에 마감했고 국내 휘발유는 10.9% 올랐습니다. 유가와 엘니뇨가 장바구니와 대출 이자에 오는 경로를 숫자로 계산했습니다.</description>
+    </item>
     <item>
       <title>소득 1분위는 처분가능소득의 138퍼센트를 썼습니다</title>
       <link>https://byhan2025.github.io/buffetkimz-web/posts/column-22-consumption-propensity-138-2026/</link>
@@ -242,14 +250,6 @@
       <category>보험</category>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <description>항생제 내성은 몸이 아니라 세균 집단이 약을 이겨내는 과정입니다. 2023년 전 세계에서 확인된 세균 감염 6건 중 1건이 내성이었고, 국내 급성상기도감염 항생제 처방률은 2025년 43.54%였습니다. 내성 기전, 법정감염병 분류, 실손·감염병 특약·수술비 약관의 확인 지점을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>미국 반도체 수출통제 150일 기한, 삼성전자·SK하이닉스 중국 공장 예외 조건</title>
-      <link>https://byhan2025.github.io/buffetkimz-web/posts/invest-us-chip-export-control-match-act-timeline-2026/</link>
-      <guid isPermaLink="true">https://byhan2025.github.io/buffetkimz-web/posts/invest-us-chip-export-control-match-act-timeline-2026/</guid>
-      <category>투자</category>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>트럼프 대통령이 12월 27일 서명도 거부권도 쓰지 않겠다고 밝혀 S.6088은 2027년 1월 1일 성립 전망입니다(12월 28일 미제정). 150일은 동맹국이 아니라 미국 당국의 의회 인증·규정 발행 기한이고, 제3조(k)(7)은 삼성전자·SK하이닉스 중국 공장 거래를 국가 단위 통제에서 뺍니다.</description>
     </item>
   </channel>
 </rss>
