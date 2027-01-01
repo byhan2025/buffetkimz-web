@@ -5081,6 +5081,330 @@
    "formula": "5000000/12",
    "basis": "500만 원 성과급을 12개월로 나눈 월 416,666.7원을 반올림한 41만 6,667원",
    "source": "500만 원을 12개월로 나눠 직접 계산"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "108달러",
+   "value": null,
+   "family": "usd",
+   "formula": "108",
+   "basis": "브렌트유 2026년 10월 평균 배럴당 108달러 — 산업통상부 제15차 석유 최고가격 보도자료 국제유가 표",
+   "source": "산업통상부 (참고자료) 휘발유 최고가격, 2027년 1월 1일부로 해제(2026-12-31)"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "158.99",
+   "value": null,
+   "family": "none",
+   "formula": "158.987",
+   "basis": "석유 1배럴의 리터 환산(158.987리터) — 158.99로 반올림",
+   "source": "1배럴=158.987리터 국제 원유 거래 단위"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "11만 9,769원",
+   "value": null,
+   "family": "krw",
+   "formula": "90.33*1325.9",
+   "basis": "브렌트 90.33달러×원/달러 1,325.9원=119,768.55원, 1원 단위 반올림",
+   "source": "CNBC 2026-12-31 유가와 연합뉴스 원/달러 환율로 직접 계산"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "61.03달러",
+   "value": null,
+   "family": "usd",
+   "formula": "90.33/1.48",
+   "basis": "2026년 말 브렌트 90.33달러는 2026년 48% 상승 결과다. 2025년 말 가격은 90.33÷1.48=61.03달러",
+   "source": "CNBC 2026-12-31 보도(브렌트 48% 상승)로 역산"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "244원",
+   "value": null,
+   "family": "krw",
+   "formula": "90.33*1325.9/158.987-90.33/1.48*1325.9/158.987",
+   "basis": "같은 환율 1,325.9원과 158.987리터로 계산한 2025년 말 리터당 원유 원가 509.00원과 2026년 말 753.32원의 차이",
+   "source": "CNBC 브렌트 90.33달러·48% 상승, 연합뉴스 환율로 직접 계산"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "31.1%",
+   "value": null,
+   "family": "pct",
+   "formula": "31.1",
+   "basis": "산업통상부 2026년 수출입 동향: 2026년 원유 수입 987억 달러(+31.1%)",
+   "source": "산업통상부 2026년 12월 및 연간 수출입 동향(2027-01-01)"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "25.2%",
+   "value": null,
+   "family": "pct",
+   "formula": "25.2",
+   "basis": "산업통상부 2026년 수출입 동향: 가스 수입 382억 달러(+25.2%)",
+   "source": "산업통상부 2026년 12월 및 연간 수출입 동향(2027-01-01)"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "57.5%",
+   "value": null,
+   "family": "pct",
+   "formula": "57.5",
+   "basis": "산업통상부 2026년 수출입 동향: 12월 원유 도입단가 +57.5%",
+   "source": "산업통상부 2026년 12월 및 연간 수출입 동향(2027-01-01)"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "73.0%",
+   "value": null,
+   "family": "pct",
+   "formula": "73.0",
+   "basis": "산업통상부 2026년 11월 수출입 동향: 11월 원유 도입단가 121.1달러(+73.0%)",
+   "source": "산업통상부 2026년 11월 수출입 동향(2026-12-01)"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "33.9%",
+   "value": null,
+   "family": "pct",
+   "formula": "33.9",
+   "basis": "산업통상부 2026년 수출입 동향: 12월 두바이유 83.1달러(+33.9%)",
+   "source": "산업통상부 2026년 12월 및 연간 수출입 동향(2027-01-01)"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "530만 달러",
+   "value": null,
+   "family": "usd",
+   "formula": "5300000",
+   "basis": "CNBC 엘니뇨 보도: SK가스가 2026년 8월 파나마 운하 우선 통항에 낸 530만 달러",
+   "source": "CNBC 2027-01-01 엘니뇨 보도(파나마 운하·하파크로이트)"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "3.9%",
+   "value": null,
+   "family": "pct",
+   "formula": "3.9",
+   "basis": "국가데이터처 2026년 연간 신선식품지수 -3.9%(표에는 마이너스 부호가 함께 적힘)",
+   "source": "국가데이터처 2026년 12월 및 연간 소비자물가동향(2026-12-31)"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "125만 원",
+   "value": null,
+   "family": "krw",
+   "formula": "500000000*0.0025",
+   "basis": "5억 원×0.25%p=연 125만 원",
+   "source": "한국은행 기준금리 3.25%와 변동금리 대출 5억 원 가정으로 직접 계산"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "18만 78원",
+   "value": null,
+   "family": "krw",
+   "formula": "1800.78*100",
+   "basis": "오피넷 보통휘발유 1,800.78원×월 100리터=월 180,078원",
+   "source": "한국석유공사 오피넷 2027-01-01 가격으로 직접 계산"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "216만 936원",
+   "value": null,
+   "family": "krw",
+   "formula": "1800.78*100*12",
+   "basis": "1,800.78원×100리터×12개월=연 2,160,936원",
+   "source": "한국석유공사 오피넷 2027-01-01 가격으로 직접 계산"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "81만 원",
+   "value": null,
+   "family": "krw",
+   "formula": "30000000*0.027",
+   "basis": "3,000만 원×2026년 소비자물가 상승률 2.7%=81만 원",
+   "source": "국가데이터처 2026년 연간 소비자물가 2.7%로 직접 계산"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "87만 원",
+   "value": null,
+   "family": "krw",
+   "formula": "30000000*0.029",
+   "basis": "3,000만 원×2026년 12월 소비자물가 상승률 2.9%=87만 원",
+   "source": "국가데이터처 2026년 12월 소비자물가 2.9%로 직접 계산"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "108달러",
+   "value": null,
+   "family": "usd",
+   "formula": "108",
+   "basis": "브렌트유 2026년 10월 평균 배럴당 108달러 — 산업통상부 제15차 석유 최고가격 보도자료 국제유가 표",
+   "source": "산업통상부 (참고자료) 휘발유 최고가격, 2027년 1월 1일부로 해제(2026-12-31)"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "158.99",
+   "value": null,
+   "family": "none",
+   "formula": "158.987",
+   "basis": "석유 1배럴의 리터 환산(158.987리터) — 158.99로 반올림",
+   "source": "1배럴=158.987리터 국제 원유 거래 단위"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "11만 9,769원",
+   "value": null,
+   "family": "krw",
+   "formula": "90.33*1325.9",
+   "basis": "브렌트 90.33달러×원/달러 1,325.9원=119,768.55원, 1원 단위 반올림",
+   "source": "CNBC 2026-12-31 유가와 연합뉴스 원/달러 환율로 직접 계산"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "61.03달러",
+   "value": null,
+   "family": "usd",
+   "formula": "90.33/1.48",
+   "basis": "2026년 말 브렌트 90.33달러는 2026년 48% 상승 결과다. 2025년 말 가격은 90.33÷1.48=61.03달러",
+   "source": "CNBC 2026-12-31 보도(브렌트 48% 상승)로 역산"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "244원",
+   "value": null,
+   "family": "krw",
+   "formula": "90.33*1325.9/158.987-90.33/1.48*1325.9/158.987",
+   "basis": "같은 환율 1,325.9원과 158.987리터로 계산한 2025년 말 리터당 원유 원가 509.00원과 2026년 말 753.32원의 차이",
+   "source": "CNBC 브렌트 90.33달러·48% 상승, 연합뉴스 환율로 직접 계산"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "31.1%",
+   "value": null,
+   "family": "pct",
+   "formula": "31.1",
+   "basis": "산업통상부 2026년 수출입 동향: 2026년 원유 수입 987억 달러(+31.1%)",
+   "source": "산업통상부 2026년 12월 및 연간 수출입 동향(2027-01-01)"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "25.2%",
+   "value": null,
+   "family": "pct",
+   "formula": "25.2",
+   "basis": "산업통상부 2026년 수출입 동향: 가스 수입 382억 달러(+25.2%)",
+   "source": "산업통상부 2026년 12월 및 연간 수출입 동향(2027-01-01)"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "57.5%",
+   "value": null,
+   "family": "pct",
+   "formula": "57.5",
+   "basis": "산업통상부 2026년 수출입 동향: 12월 원유 도입단가 +57.5%",
+   "source": "산업통상부 2026년 12월 및 연간 수출입 동향(2027-01-01)"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "73.0%",
+   "value": null,
+   "family": "pct",
+   "formula": "73.0",
+   "basis": "산업통상부 2026년 11월 수출입 동향: 11월 원유 도입단가 121.1달러(+73.0%)",
+   "source": "산업통상부 2026년 11월 수출입 동향(2026-12-01)"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "33.9%",
+   "value": null,
+   "family": "pct",
+   "formula": "33.9",
+   "basis": "산업통상부 2026년 수출입 동향: 12월 두바이유 83.1달러(+33.9%)",
+   "source": "산업통상부 2026년 12월 및 연간 수출입 동향(2027-01-01)"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "530만 달러",
+   "value": null,
+   "family": "usd",
+   "formula": "5300000",
+   "basis": "CNBC 엘니뇨 보도: SK가스가 2026년 8월 파나마 운하 우선 통항에 낸 530만 달러",
+   "source": "CNBC 2027-01-01 엘니뇨 보도(파나마 운하·하파크로이트)"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "3.9%",
+   "value": null,
+   "family": "pct",
+   "formula": "3.9",
+   "basis": "국가데이터처 2026년 연간 신선식품지수 -3.9%(표에는 마이너스 부호가 함께 적힘)",
+   "source": "국가데이터처 2026년 12월 및 연간 소비자물가동향(2026-12-31)"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "125만 원",
+   "value": null,
+   "family": "krw",
+   "formula": "500000000*0.0025",
+   "basis": "5억 원×0.25%p=연 125만 원",
+   "source": "한국은행 기준금리 3.25%와 변동금리 대출 5억 원 가정으로 직접 계산"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "18만 78원",
+   "value": null,
+   "family": "krw",
+   "formula": "1800.78*100",
+   "basis": "오피넷 보통휘발유 1,800.78원×월 100리터=월 180,078원",
+   "source": "한국석유공사 오피넷 2027-01-01 가격으로 직접 계산"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "216만 936원",
+   "value": null,
+   "family": "krw",
+   "formula": "1800.78*100*12",
+   "basis": "1,800.78원×100리터×12개월=연 2,160,936원",
+   "source": "한국석유공사 오피넷 2027-01-01 가격으로 직접 계산"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "81만 원",
+   "value": null,
+   "family": "krw",
+   "formula": "30000000*0.027",
+   "basis": "3,000만 원×2026년 소비자물가 상승률 2.7%=81만 원",
+   "source": "국가데이터처 2026년 연간 소비자물가 2.7%로 직접 계산"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "87만 원",
+   "value": null,
+   "family": "krw",
+   "formula": "30000000*0.029",
+   "basis": "3,000만 원×2026년 12월 소비자물가 상승률 2.9%=87만 원",
+   "source": "국가데이터처 2026년 12월 소비자물가 2.9%로 직접 계산"
+  },
+  {
+   "document": "2027-01-02-economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "8만 7,000원",
+   "value": null,
+   "family": "krw",
+   "formula": "3000000*0.029",
+   "basis": "월 300만 원×12월 소비자물가 상승률 2.9%=월 87,000원",
+   "source": "국가데이터처 2026년 12월 소비자물가 2.9%로 직접 계산"
+  },
+  {
+   "document": "economy-gasoline-cap-lift-el-nino-household-2027",
+   "text": "8만 7,000원",
+   "value": null,
+   "family": "krw",
+   "formula": "3000000*0.029",
+   "basis": "월 300만 원×12월 소비자물가 상승률 2.9%=월 87,000원",
+   "source": "국가데이터처 2026년 12월 소비자물가 2.9%로 직접 계산"
   }
  ]
 }
