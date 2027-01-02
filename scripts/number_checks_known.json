@@ -5405,6 +5405,51 @@
    "formula": "3000000*0.029",
    "basis": "월 300만 원×12월 소비자물가 상승률 2.9%=월 87,000원",
    "source": "국가데이터처 2026년 12월 소비자물가 2.9%로 직접 계산"
+  },
+  {
+   "document": "column-23-culture-arts-attendance-67-3-2026",
+   "text": "7.7퍼센트포인트",
+   "value": 7.7,
+   "family": "pp",
+   "formula": "75.0-67.3",
+   "basis": "매체 이용 관람률 75.0퍼센트에서 현장 관람률 67.3퍼센트를 뺀 차이",
+   "source": "문화체육관광부 보도자료 수치로 직접 계산"
+  },
+  {
+   "document": "column-23-culture-arts-attendance-67-3-2026",
+   "text": "75.4퍼센트",
+   "value": 75.4,
+   "family": "pct",
+   "formula": "75.4",
+   "basis": "2025년 조사 월 가구소득 600만 원 이상 가구의 개인 현장 관람률",
+   "source": "문화체육관광부 2026년 국민문화예술활동조사 보도자료(2026. 12. 28.)"
+  },
+  {
+   "document": "column-23-culture-arts-attendance-67-3-2026",
+   "text": "20.7퍼센트",
+   "value": 20.7,
+   "family": "pct",
+   "formula": "20.7",
+   "basis": "2025년 조사 월 가구소득 100만 원 미만 가구의 개인 현장 관람률",
+   "source": "문화체육관광부 2026년 국민문화예술활동조사 보도자료(2026. 12. 28.)"
+  },
+  {
+   "document": "column-23-culture-arts-attendance-67-3-2026",
+   "text": "3.6배",
+   "value": 3.6,
+   "family": "multiple",
+   "formula": "81.7/23.0",
+   "basis": "81.7퍼센트를 23.0퍼센트로 나눈 3.552를 반올림한 약 3.6배",
+   "source": "문화체육관광부 보도자료 수치로 직접 계산"
+  },
+  {
+   "document": "column-23-culture-arts-attendance-67-3-2026",
+   "text": "1만 2,000원",
+   "value": 12000,
+   "family": "krw",
+   "formula": "12000",
+   "basis": "시간당 가격 비교를 위한 가정 예시로 설정한 월 구독료 12,000원",
+   "source": "화면 관람 시간당 단가 비교용 가정"
   }
  ]
 }
